@@ -321,3 +321,25 @@ describe("register password length", () => {
     expect(result.error.username).toBe("Enter your username");
   });
 });
+
+describe("register admin usernames", () => {
+  afterEach(() => {
+    delete process.env.BITPART_ADMINS;
+  });
+
+  it("refuses an admin's username in any case, without saying why", async () => {
+    process.env.BITPART_ADMINS = "Root Admin,ops";
+
+    const result = await register(
+      undefined,
+      buildFormData({
+        username: "root admin",
+        password: "a-long-enough-password",
+      }),
+    );
+
+    expect(result.error.username).toBe("This username isn't available.");
+    expect(mocks.createUser).not.toHaveBeenCalled();
+    expect(mocks.recordSignup).not.toHaveBeenCalled();
+  });
+});

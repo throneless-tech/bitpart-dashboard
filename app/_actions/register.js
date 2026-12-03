@@ -2,6 +2,7 @@
 import { traceAction } from "@/app/_lib/otel";
 import { errorFields, logger } from "@/app/_lib/logger";
 import { recordSignup as countSignup } from "@/app/_lib/events";
+import { isReservedUsername } from "@/app/_lib/admin-list";
 import { prisma } from "@/lib/prisma";
 import { headers } from "next/headers";
 import { redirect } from "next/navigation";
@@ -52,6 +53,11 @@ export const register = traceAction(
             passwordConfirm: "Passwords do not match.",
           },
         };
+      }
+
+      if (isReservedUsername(username)) {
+        countSignup({ email, outcome: "duplicate" });
+        return { error: { username: "This username isn't available." } };
       }
 
       const ip = clientIp(await headers());

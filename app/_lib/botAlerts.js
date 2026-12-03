@@ -140,12 +140,31 @@ export const claimAlert = async (botId, kind, cooldownMs) => {
 
 const canEmail = (user) => !!realEmail(user) && user.notifyBotIssues;
 
+export const checkOutcome = (error, response) => {
+  if (error) {
+    return error.timedOut
+      ? "timeout"
+      : error.unreachable
+        ? "unreachable"
+        : "error";
+  }
+
+  return response?.message_type === "Error" ? "error" : "ok";
+};
+
+const recordCheck = (bot, outcome) =>
+  prisma.bot.update({
+    where: { id: bot.id },
+    data: { lastCheckedAt: new Date(), lastCheckOutcome: outcome },
+  });
+
 export const checkBot = async (bot, { cooldownMs }) => {
   let response;
 
   try {
     response = await readBotBitpart(bot.bitpartId, bot.instance);
   } catch (error) {
+    await recordCheck(bot, checkOutcome(error));
     // bitpart unreachable: not the owner's problem, and not worth an email
     logger.warn(
       {
@@ -164,6 +183,7 @@ export const checkBot = async (bot, { cooldownMs }) => {
   rememberStatus(bot, health.status);
 
   if (health.status === "unknown") {
+    await recordCheck(bot, checkOutcome(null, response));
     return "unknown";
   }
 
@@ -175,11 +195,10 @@ export const checkBot = async (bot, { cooldownMs }) => {
     challengeToken: health.challengeToken,
   };
 
-  if (
-    Object.entries(status).some(([k, v]) => (bot[k] ?? null) !== (v ?? null))
-  ) {
-    await prisma.bot.update({ where: { id: bot.id }, data: status });
-  }
+  await prisma.bot.update({
+    where: { id: bot.id },
+    data: { ...status, lastCheckedAt: new Date(), lastCheckOutcome: "ok" },
+  });
 
   // a cleared problem resets its cooldown, so the next incident alerts at once
   if (cleared.length) {

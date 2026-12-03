@@ -161,7 +161,7 @@ export default function CreateBotFlow({ username }) {
 
       if (
         fetched?.user?.consent_agree === false ||
-        fetched?.bots.length >= MAX_BOTS
+        fetched?.bots.length >= (fetched?.user?.maxBots ?? MAX_BOTS)
       ) {
         setNotAllowed(true);
       }

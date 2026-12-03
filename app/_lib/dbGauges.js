@@ -62,17 +62,20 @@ export const linkStatusBuckets = (statuses) =>
 
 let latest = { users: [], bots: [] };
 
+export const findUsersForCounts = () =>
+  prisma.user.findMany({
+    select: {
+      email: true,
+      emailVerified: true,
+      emailOtpEnabled: true,
+      twoFactor: { select: { verified: true } },
+      _count: { select: { passkeys: true } },
+    },
+  });
+
 export const refreshCounts = async () => {
   const [users, bots] = await Promise.all([
-    prisma.user.findMany({
-      select: {
-        email: true,
-        emailVerified: true,
-        emailOtpEnabled: true,
-        twoFactor: { select: { verified: true } },
-        _count: { select: { passkeys: true } },
-      },
-    }),
+    findUsersForCounts(),
     prisma.bot.groupBy({
       by: ["botType", "instance"],
       _count: { _all: true },

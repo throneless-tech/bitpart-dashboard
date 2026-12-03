@@ -30,8 +30,7 @@ class WSConnection {
 
     this._socket = new WebSocket(this.url, { headers });
 
-    // reject whatever is waiting rather than throwing from the listener,
-    // which would be an uncaught exception
+    // throwing from the listener would be an uncaught exception
     this._socket.on("error", (err) => this._fail(err));
     this._socket.on("close", () =>
       this._fail(new Error("Bitpart closed the connection before replying.")),
@@ -65,7 +64,6 @@ class WSConnection {
     this._socket?.close();
   }
 
-  // give up on the connection straight away, whatever state it's in
   terminate() {
     this._socket?.terminate();
   }
@@ -92,7 +90,6 @@ class WSConnection {
   }
 }
 
-// how long to wait for bitpart, from connecting to its reply
 const DEFAULT_TIMEOUT_MS = 30 * 1000;
 
 export const bitpartTimeout = () =>

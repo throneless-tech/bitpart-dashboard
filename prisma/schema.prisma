@@ -11,31 +11,34 @@ generator client {
 // user, session, account, verification and rateLimit are the better auth
 // models (see auth.js). the password hash lives on the credential account.
 model User {
-  id               String     @id @default(cuid())
+  id               String             @id @default(cuid())
   // better auth's display name; kept equal to username
   name             String
-  username         String     @unique
+  username         String             @unique
   // accounts without an email get a placeholder (app/_lib/placeholderEmail.js)
-  email            String     @unique
-  emailVerified    Boolean    @default(false)
+  email            String             @unique
+  emailVerified    Boolean            @default(false)
   image            String?
   // new address waiting for confirmation, while the current one stays in use
   pendingEmail     String?
   // email alerts about bot problems; only sent when the user has an email
-  notifyBotIssues  Boolean    @default(true)
+  notifyBotIssues  Boolean            @default(true)
   // second factor at password login: totp (TwoFactor.verified) and/or email
   // codes. better auth sets twoFactorEnabled; emailOtpEnabled is ours, as
   // better auth can't turn email codes on per user (see app/_lib/mfa.js)
-  twoFactorEnabled Boolean    @default(false)
-  emailOtpEnabled  Boolean    @default(false)
+  twoFactorEnabled Boolean            @default(false)
+  emailOtpEnabled  Boolean            @default(false)
   accounts         Account[]
   sessions         Session[]
   twoFactor        TwoFactor?
   passkeys         Passkey[]
   bots             Bot[]
-  consent_agree    Boolean    @default(false)
-  createdAt        DateTime   @default(now())
-  updatedAt        DateTime   @updatedAt
+  consent_agree    Boolean            @default(false)
+  maxBots          Int?
+  lastLoginAt      DateTime?
+  templateGrants   BotTemplateGrant[]
+  createdAt        DateTime           @default(now())
+  updatedAt        DateTime           @updatedAt
 }
 
 // totp secret and backup codes, both encrypted with the auth secret. a row
@@ -124,10 +127,10 @@ model RateLimit {
 }
 
 model Bot {
-  id                     String     @id @default(cuid())
+  id                     String       @id @default(cuid())
   botType                String
   botName                String
-  bitpartId              String     @unique
+  bitpartId              String       @unique
   phone                  String?
   countryCode            String
   name                   String
@@ -150,15 +153,19 @@ model Bot {
   vpnName                String?
   instance               String
   qrLink                 String
-  expireTimer            Int        @default(0)
+  expireTimer            Int          @default(0)
   // last signal link and send status seen by the alert poller
   lastLinkStatus         String?
   lastSendStatus         String?
   // captcha token from bitpart while a challenge is outstanding
   challengeToken         String?
+  lastCheckedAt          DateTime?
+  lastCheckOutcome       String?
+  templateId             String?
+  template               BotTemplate? @relation(fields: [templateId], references: [id], onDelete: SetNull)
   alerts                 BotAlert[]
   creatorId              String
-  creator                User       @relation(fields: [creatorId], references: [id])
+  creator                User         @relation(fields: [creatorId], references: [id])
 
   createdAt DateTime @default(now())
   updatedAt DateTime @updatedAt
@@ -198,4 +205,39 @@ model State {
   id           Int     @id @default(autoincrement())
   name         String  @unique @default("default")
   lastInstance String?
+}
+
+model BotTemplate {
+  id          String             @id @default(cuid())
+  name        String             @unique
+  description String?
+  csml        String
+  createdById String?
+  bots        Bot[]
+  grants      BotTemplateGrant[]
+  createdAt   DateTime           @default(now())
+  updatedAt   DateTime           @updatedAt
+}
+
+model BotTemplateGrant {
+  userId     String
+  user       User        @relation(fields: [userId], references: [id], onDelete: Cascade)
+  templateId String
+  template   BotTemplate @relation(fields: [templateId], references: [id], onDelete: Cascade)
+  createdAt  DateTime    @default(now())
+
+  @@id([userId, templateId])
+}
+
+model AdminAuditLog {
+  id         String   @id @default(cuid())
+  adminId    String
+  action     String
+  targetType String?
+  targetId   String?
+  details    Json?
+  createdAt  DateTime @default(now())
+
+  @@index([createdAt])
+  @@index([targetType, targetId])
 }

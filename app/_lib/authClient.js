@@ -26,6 +26,7 @@ export const useSession = () => {
             id: data.user.id,
             name: data.user.username,
             email: realEmail(data.user),
+            isAdmin: !!data.user.isAdmin,
           },
         }
       : null,

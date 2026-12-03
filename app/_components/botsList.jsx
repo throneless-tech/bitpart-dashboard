@@ -29,6 +29,7 @@ export default function BotsList({ username }) {
   const [isFetching, setIsFetching] = useState(true);
   const [bots, setBots] = useState([]);
   const [consentAgree, setConsentAgree] = useState(false);
+  const [maxBots, setMaxBots] = useState(MAX_BOTS);
 
   // color mode
   const color = useColorModeValue("black", "white");
@@ -38,6 +39,7 @@ export default function BotsList({ username }) {
       const fetched = await getUserBots(username);
       setBots(fetched.bots);
       setConsentAgree(fetched.user.consent_agree);
+      setMaxBots(fetched.user.maxBots ?? MAX_BOTS);
     } catch (error) {
       throw new Error(error.message);
     } finally {
@@ -127,10 +129,15 @@ export default function BotsList({ username }) {
         <Button
           as="a"
           colorPalette="purple"
-          disabled={bots?.consent_agree === false || (bots && bots.length > 3)}
+          disabled={
+            bots?.consent_agree === false || (bots && bots.length >= maxBots)
+          }
           href="/create"
           onClick={(e) => {
-            if (bots?.consent_agree === false || (bots && bots.length > 3)) {
+            if (
+              bots?.consent_agree === false ||
+              (bots && bots.length >= maxBots)
+            ) {
               e.preventDefault();
             }
           }}
@@ -138,7 +145,7 @@ export default function BotsList({ username }) {
         >
           Create a new bot
         </Button>
-        {bots && bots.length >= MAX_BOTS ? (
+        {bots && bots.length >= maxBots ? (
           <Text fontSize="sm" marginTop={2} style={{ fontStyle: "italic" }}>
             You have reached the limit on how many bots a user may create.
             Please delete a bot if you would like to create a new one.

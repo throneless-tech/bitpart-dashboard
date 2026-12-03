@@ -1,6 +1,7 @@
 import { createAuthMiddleware } from "better-auth/api";
 import { count, setSpanAttributes } from "@/app/_lib/otel";
-import { logger } from "@/app/_lib/logger";
+import { errorFields, logger } from "@/app/_lib/logger";
+import { prisma } from "@/lib/prisma";
 import { recordAccountEvent } from "@/app/_lib/events";
 
 // counts login attempts (dashboard.logins) from better auth's hooks. the
@@ -61,6 +62,17 @@ export const recordLogin = ({ method, outcome, userId }) => {
   }
 };
 
+export const touchLastLogin = async (userId) => {
+  try {
+    await prisma.user.update({
+      where: { id: userId },
+      data: { lastLoginAt: new Date() },
+    });
+  } catch (error) {
+    logger.warn(errorFields(error), "failed to record last login");
+  }
+};
+
 // better auth plugin: an after hook on every login step
 export const loginTelemetry = () => ({
   id: "bitpart-login-telemetry",
@@ -72,11 +84,14 @@ export const loginTelemetry = () => ({
           const method = loginMethod(ctx.path);
           const returned = ctx.context.returned;
 
-          recordLogin({
-            method,
-            outcome: loginOutcome(method, returned),
-            userId: isAPIError(returned) ? undefined : returned?.user?.id,
-          });
+          const outcome = loginOutcome(method, returned);
+          const userId = isAPIError(returned) ? undefined : returned?.user?.id;
+
+          recordLogin({ method, outcome, userId });
+
+          if (outcome === "ok" && userId) {
+            await touchLastLogin(userId);
+          }
         }),
       },
       {

@@ -1,6 +1,7 @@
 "use server";
 
 import { prisma } from "@/lib/prisma";
+import { botLimit } from "@/app/_lib/botLimit";
 
 // actions
 import { getUser } from "./getUser";
@@ -23,6 +24,7 @@ export const getUserBots = async (username) => {
       bots,
       user: {
         consent_agree: user.consent_agree,
+        maxBots: botLimit(user),
       },
     };
   } catch (error) {

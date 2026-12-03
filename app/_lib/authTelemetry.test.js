@@ -1,4 +1,10 @@
-import { beforeAll, describe, expect, it } from "vitest";
+import { beforeAll, beforeEach, describe, expect, it, vi } from "vitest";
+
+const mocks = vi.hoisted(() => ({ userUpdate: vi.fn(async () => ({})) }));
+
+vi.mock("@/lib/prisma", () => ({
+  prisma: { user: { update: mocks.userUpdate } },
+}));
 import { APIError } from "better-auth/api";
 import { setUpTestTelemetry } from "./otel.testing";
 import {
@@ -97,5 +103,50 @@ describe("login counting", () => {
     ]);
     // never the username
     expect(JSON.stringify(points)).not.toContain("alice");
+  });
+});
+
+describe("lastLoginAt", () => {
+  beforeEach(() => mocks.userUpdate.mockClear());
+
+  it("is set after a successful login only", async () => {
+    const [hook] = loginTelemetry().hooks.after;
+    const run = (path, returned) =>
+      hook.handler({ path, body: {}, context: { returned } });
+
+    await run("/sign-in/username", { twoFactorRedirect: true });
+    await run("/sign-in/email", apiError("UNAUTHORIZED", "INVALID"));
+    await run(
+      "/two-factor/verify-totp",
+      apiError("UNAUTHORIZED", "INVALID_CODE"),
+    );
+    expect(mocks.userUpdate).not.toHaveBeenCalled();
+
+    await run("/two-factor/verify-totp", { token: "t", user: { id: "u1" } });
+    await run("/passkey/verify-authentication", {
+      session: {},
+      user: { id: "u2" },
+    });
+
+    expect(mocks.userUpdate.mock.calls.map(([q]) => q.where.id)).toEqual([
+      "u1",
+      "u2",
+    ]);
+    expect(mocks.userUpdate.mock.calls[0][0].data.lastLoginAt).toBeInstanceOf(
+      Date,
+    );
+  });
+
+  it("doesn't stop the login if the write fails", async () => {
+    mocks.userUpdate.mockRejectedValueOnce(new Error("db down"));
+    const [hook] = loginTelemetry().hooks.after;
+
+    await expect(
+      hook.handler({
+        path: "/sign-in/username",
+        body: {},
+        context: { returned: { token: "t", user: { id: "u1" } } },
+      }),
+    ).resolves.toBeUndefined();
   });
 });

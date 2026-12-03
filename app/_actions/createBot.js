@@ -14,6 +14,7 @@ import { getUser } from "./getUser";
 import { escapeSpecials } from "@/app/_utils/escapeSpecials";
 import { emsUrl, sendBitpartMessage } from "@/app/_lib/bitpart";
 import { expireTimerSeconds } from "@/app/_lib/expireTimer";
+import { botLimit } from "@/app/_lib/botLimit";
 
 // create the bot on the bitpart server
 export const createBotBitpart = async (
@@ -78,6 +79,25 @@ export const createBot = traceAction(
         result = await prisma.$transaction(
           async (tx) => {
             delete data.csv; // we are not saving the codes here
+
+            // find the user to attach the bot to
+            const user = await getUser(username);
+
+            if (!user) {
+              throw new Error("Not authorized to create a bot.");
+            }
+
+            // in the serializable transaction so concurrent requests can't both pass
+            const limit = botLimit(user);
+            const existing = await tx.bot.count({
+              where: { creatorId: user.id },
+            });
+
+            if (existing >= limit) {
+              throw new Error(
+                `You can have at most ${limit} bots. Delete one to create another.`,
+              );
+            }
 
             const expireTimer = expireTimerSeconds(data);
 
@@ -148,9 +168,6 @@ export const createBot = traceAction(
             if (channelLink?.message_type === "Error") {
               throw new Error(channelLink.data.response);
             }
-
-            // find the user to attach the bot to
-            const user = await getUser(username);
 
             // create the bot in the prisma db
             const bot = await tx.bot.create({

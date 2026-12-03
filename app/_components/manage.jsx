@@ -1,0 +1,177 @@
+"use client";
+
+import {
+  Badge,
+  Box,
+  Heading,
+  SimpleGrid,
+  Stack,
+  Table,
+  Tabs,
+  Text,
+} from "@chakra-ui/react";
+
+import { geistMono } from "@/app/fonts";
+
+const SERVER_COLORS = {
+  reachable: "green",
+  unreachable: "red",
+  timeout: "orange",
+  error: "red",
+};
+
+const BOT_TYPE_LABELS = {
+  broadcast: "Broadcast",
+  tipline: "Tipline",
+  helpdesk: "Helpdesk",
+  vpn: "VPN",
+  esim: "eSIM",
+  custom: "Custom",
+};
+
+const STATUS_LABELS = {
+  linked: ["Linked", "green.500"],
+  unlinked: ["Unlinked", "yellow.500"],
+  failing: ["Failing", "red.500"],
+  unreachable: ["Dashboard can't reach bitpart", "orange.500"],
+  stale: ["Not checked recently", "gray.400"],
+};
+
+const SubHeading = ({ children }) => (
+  <Heading
+    as="h2"
+    className={geistMono.className}
+    marginBottom={4}
+    marginTop={10}
+    size="md"
+  >
+    {children}
+  </Heading>
+);
+
+const Figure = ({ label, value }) => (
+  <Box borderRadius="md" borderWidth="1px" padding={4}>
+    <Text color="fg.muted" fontSize="sm">
+      {label}
+    </Text>
+    <Text className={geistMono.className} fontSize="2xl" fontWeight="bold">
+      {value}
+    </Text>
+  </Box>
+);
+
+function Servers({ servers }) {
+  if (!servers.length) {
+    return <Text fontSize="sm">BITPART_SERVER_HOSTS is not set.</Text>;
+  }
+
+  return (
+    <Table.Root size="sm">
+      <Table.Header>
+        <Table.Row>
+          <Table.ColumnHeader>Server</Table.ColumnHeader>
+          <Table.ColumnHeader>Status</Table.ColumnHeader>
+          <Table.ColumnHeader textAlign="end">Response time</Table.ColumnHeader>
+          <Table.ColumnHeader textAlign="end">Bots</Table.ColumnHeader>
+        </Table.Row>
+      </Table.Header>
+      <Table.Body>
+        {servers.map((server) => (
+          <Table.Row key={server.host}>
+            <Table.Cell className={geistMono.className}>
+              {server.instance}
+            </Table.Cell>
+            <Table.Cell>
+              <Badge colorPalette={SERVER_COLORS[server.status] ?? "gray"}>
+                {server.status}
+              </Badge>
+            </Table.Cell>
+            <Table.Cell textAlign="end">{server.latencyMs} ms</Table.Cell>
+            <Table.Cell textAlign="end">{server.bots}</Table.Cell>
+          </Table.Row>
+        ))}
+      </Table.Body>
+    </Table.Root>
+  );
+}
+
+function BotStatus({ botStatus, total }) {
+  return (
+    <Stack gap={3}>
+      {Object.entries(STATUS_LABELS).map(([key, [label, color]]) => {
+        const value = botStatus[key] ?? 0;
+        const share = total ? (value / total) * 100 : 0;
+
+        return (
+          <Box key={key}>
+            <Stack direction="row" justifyContent="space-between">
+              <Text fontSize="sm">{label}</Text>
+              <Text className={geistMono.className} fontSize="sm">
+                {value}
+              </Text>
+            </Stack>
+            <Box
+              backgroundColor="bg.muted"
+              borderRadius="sm"
+              height={2}
+              marginTop={1}
+            >
+              <Box
+                backgroundColor={color}
+                borderRadius="sm"
+                height="100%"
+                width={`${share}%`}
+              />
+            </Box>
+          </Box>
+        );
+      })}
+    </Stack>
+  );
+}
+
+function Status({ status }) {
+  return (
+    <>
+      <SubHeading>Servers</SubHeading>
+      <Servers servers={status.servers} />
+
+      <SubHeading>Users</SubHeading>
+      <SimpleGrid columns={[2, 4]} gap={4}>
+        <Figure label="Users" value={status.users.total} />
+        <Figure label="Confirmed email" value={status.users.confirmedEmail} />
+        <Figure label="Two-step verification" value={status.users.mfa} />
+        <Figure label="Passkeys" value={status.users.passkeys} />
+      </SimpleGrid>
+
+      <SubHeading>Bots by type</SubHeading>
+      <SimpleGrid columns={[2, 3, 6]} gap={4}>
+        {Object.entries(BOT_TYPE_LABELS).map(([type, label]) => (
+          <Figure key={type} label={label} value={status.botTypes[type] ?? 0} />
+        ))}
+      </SimpleGrid>
+
+      <SubHeading>Bot status</SubHeading>
+      <Text color="fg.muted" fontSize="sm" marginBottom={4}>
+        From the alert poller&apos;s last check of each bot.{" "}
+        {status.lastPoll
+          ? `Last poll: ${new Date(status.lastPoll).toLocaleString()}.`
+          : "No bot has been checked yet."}
+      </Text>
+      <BotStatus botStatus={status.botStatus} total={status.totalBots} />
+    </>
+  );
+}
+
+export default function Manage({ status }) {
+  return (
+    <Tabs.Root defaultValue="status" variant="line">
+      <Tabs.List>
+        <Tabs.Trigger value="status">Status</Tabs.Trigger>
+      </Tabs.List>
+      <Tabs.Content value="status">
+        <Status status={status} />
+      </Tabs.Content>
+    </Tabs.Root>
+  );
+}

@@ -425,3 +425,18 @@ describe("two-factor and passkey config", () => {
     expect(authOptions.session.freshAge).toBe(10 * 60);
   });
 });
+
+describe("session.user.isAdmin", () => {
+  it("is true only for usernames in BITPART_ADMINS", async () => {
+    process.env.BITPART_ADMINS = "Old User";
+    const { headers } = await passwordLogin();
+    const session = await auth.api.getSession({ headers });
+
+    expect(session.user.isAdmin).toBe(true);
+    expect(JSON.stringify(session)).not.toContain("BITPART_ADMINS");
+
+    process.env.BITPART_ADMINS = "someone else";
+    expect((await auth.api.getSession({ headers })).user.isAdmin).toBe(false);
+    delete process.env.BITPART_ADMINS;
+  });
+});

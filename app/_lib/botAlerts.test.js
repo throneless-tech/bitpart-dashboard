@@ -304,9 +304,33 @@ describe("checkBot", () => {
 
     expect(mocks.sendBotAlert).not.toHaveBeenCalled();
     expect(bot.lastLinkStatus).toBe("linked");
+    expect(bot.lastCheckOutcome).toBe("error");
+    expect(bot.lastCheckedAt).toBeInstanceOf(Date);
   });
 
-  it("only writes the bot when its status changes", async () => {
+  it("records why bitpart didn't answer", async () => {
+    const bot = newBot();
+    mocks.db.bots.push(bot);
+
+    mocks.readBotBitpart.mockRejectedValueOnce(
+      Object.assign(new Error("refused"), { unreachable: true }),
+    );
+    await checkBot(bot, { cooldownMs: COOLDOWN });
+    expect(bot.lastCheckOutcome).toBe("unreachable");
+
+    mocks.readBotBitpart.mockRejectedValueOnce(
+      Object.assign(new Error("slow"), { timedOut: true, unreachable: false }),
+    );
+    await checkBot(bot, { cooldownMs: COOLDOWN });
+    expect(bot.lastCheckOutcome).toBe("timeout");
+
+    mocks.readBotBitpart.mockResolvedValueOnce({ message_type: "Error" });
+    await checkBot(bot, { cooldownMs: COOLDOWN });
+    expect(bot.lastCheckOutcome).toBe("error");
+    expect(bot.lastLinkStatus).toBe("linked");
+  });
+
+  it("records every check, and keeps the status up to date", async () => {
     const bot = newBot();
     mocks.db.bots.push(bot);
 
@@ -314,7 +338,10 @@ describe("checkBot", () => {
     await check(bot, { send_status: "ok" });
     await check(bot, { send_status: "ok" });
 
-    expect(mocks.prisma.bot.update).toHaveBeenCalledTimes(1);
+    expect(mocks.prisma.bot.update).toHaveBeenCalledTimes(3);
+    expect(bot.lastCheckOutcome).toBe("ok");
+    expect(bot.lastCheckedAt).toBeInstanceOf(Date);
+    expect(bot.lastSendStatus).toBe("ok");
 
     await check(bot, {
       send_status: "challenge_required",
@@ -325,7 +352,7 @@ describe("checkBot", () => {
       challenge_token: "tok2",
     });
 
-    expect(mocks.prisma.bot.update).toHaveBeenCalledTimes(3);
+    expect(mocks.prisma.bot.update).toHaveBeenCalledTimes(5);
     expect(bot.challengeToken).toBe("tok2");
   });
 

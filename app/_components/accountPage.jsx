@@ -12,7 +12,7 @@ import { useColorModeValue } from "@/app/_components/ui/color-mode";
 import { geistMono } from "@/app/fonts";
 
 // page shared by the account pages (forgot/reset password, confirm email)
-export default function AccountPage({ children, session, title }) {
+export default function AccountPage({ children, maxW = "lg", session, title }) {
   const color = useColorModeValue("purple.600", "purple.400");
 
   return (
@@ -20,7 +20,7 @@ export default function AccountPage({ children, session, title }) {
       <Container py={6}>
         <Header session={session} />
       </Container>
-      <Container py={[6, 12]} maxW="lg">
+      <Container py={[6, 12]} maxW={maxW}>
         <Heading
           as="h1"
           className={geistMono.className}

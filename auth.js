@@ -4,6 +4,7 @@ import { nextCookies } from "better-auth/next-js";
 import { username } from "better-auth/plugins/username";
 import { twoFactor } from "better-auth/plugins/two-factor";
 import { passkey } from "@better-auth/passkey";
+import { customSession } from "better-auth/plugins/custom-session";
 import bcrypt from "bcryptjs";
 import { headers } from "next/headers";
 
@@ -14,6 +15,7 @@ import { EMAIL_CODE_MINUTES } from "@/app/_lib/accountEmails";
 import { sendTwoFactorOTP, twoFactorMethods } from "@/app/_lib/mfa";
 import { loginTelemetry } from "@/app/_lib/authTelemetry";
 import { realEmail } from "@/app/_lib/placeholderEmail";
+import { isAdminUsername } from "@/app/_lib/admin-list";
 
 const baseURL = process.env.BETTER_AUTH_URL ?? process.env.APP_URL;
 
@@ -143,6 +145,10 @@ export const authOptions = {
       rpName: "Bitpart",
       origin: siteURL?.origin,
     }),
+    customSession(async ({ user, session }) => ({
+      session,
+      user: { ...user, isAdmin: isAdminUsername(user.username) },
+    })),
     // must be last
     nextCookies(),
   ],
@@ -169,6 +175,7 @@ export const auth = async () => {
       id: session.user.id,
       name: session.user.username,
       email: realEmail(session.user),
+      isAdmin: !!session.user.isAdmin,
     },
   };
 };

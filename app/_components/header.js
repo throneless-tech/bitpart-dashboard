@@ -108,6 +108,17 @@ export default function Header(props) {
                                 My Bots
                               </Link>
                             </Menu.Item>
+                            {session.user?.isAdmin ? (
+                              <Menu.Item>
+                                <Link
+                                  color={textColor}
+                                  href="/manage"
+                                  variant="plain"
+                                >
+                                  Manage
+                                </Link>
+                              </Menu.Item>
+                            ) : null}
                             <Menu.Item>
                               <Link
                                 color={textColor}
@@ -185,6 +196,11 @@ export default function Header(props) {
                       <Link color={textColor} href="/my-bots" variant="plain">
                         My Bots
                       </Link>
+                      {session.user?.isAdmin ? (
+                        <Link color={textColor} href="/manage" variant="plain">
+                          Manage
+                        </Link>
+                      ) : null}
                       <Link color={textColor} href="/settings" variant="plain">
                         Settings
                       </Link>

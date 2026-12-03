@@ -3,7 +3,14 @@ import { getSessionCookie } from "better-auth/cookies";
 
 // pages that need a logged in user. only checks the cookie is there; the
 // pages check the session itself with auth().
-const protectedPaths = ["/create", "/edit", "/my-bots", "/settings", "/view"];
+const protectedPaths = [
+  "/create",
+  "/edit",
+  "/my-bots",
+  "/settings",
+  "/view",
+  "/manage",
+];
 
 export function middleware(request: NextRequest) {
   const { pathname } = request.nextUrl;
