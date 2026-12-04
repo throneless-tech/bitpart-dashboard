@@ -16,7 +16,7 @@ import {
 } from "@/app/_components/ui/number-input";
 import { useColorModeValue } from "@/app/_components/ui/color-mode";
 
-export const HelpdeskForm = ({ bot }) => {
+export const HelpdeskForm = ({ bot, translationOnly = false }) => {
   const { t } = useLingui();
 
   const {
@@ -41,15 +41,17 @@ export const HelpdeskForm = ({ bot }) => {
 
   return (
     <>
-      <Field
-        errorText={!!errors?.name && errors.name.message}
-        helperText={t`Name your helpdesk. This is the name that is visible to your users. It can mirror the bot name, organization name, or be different.`}
-        invalid={!!errors?.name}
-        label={t`Public name`}
-        required
-      >
-        <Input {...register("name")} />
-      </Field>
+      {translationOnly ? null : (
+        <Field
+          errorText={!!errors?.name && errors.name.message}
+          helperText={t`Name your helpdesk. This is the name that is visible to your users. It can mirror the bot name, organization name, or be different.`}
+          invalid={!!errors?.name}
+          label={t`Public name`}
+          required
+        >
+          <Input {...register("name")} />
+        </Field>
+      )}
       <Field
         errorText={!!errors?.referral && errors.referral.message}
         helperText={t`Add a phone number, Signal username, or link to a service that a person should contact if they need emergency assistance. For example, this could be emergency services or your work phone. It depends on your helpdesk as to what is appropriate.`}

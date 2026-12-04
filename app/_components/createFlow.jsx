@@ -85,6 +85,9 @@ import { parseCSV } from "@/app/_actions/csv";
 // constants
 import { MAX_BOTS } from "@/app/constants";
 import { useSiteLinks } from "@/app/_components/siteLinks";
+import LanguageTabs, {
+  useTranslationValidation,
+} from "@/app/_components/languageTabs";
 
 // fonts
 import { funnel, geistMono } from "../fonts";
@@ -143,10 +146,19 @@ const valuesToUnregister = [
   "vpnName",
 ];
 
+const BOT_FORMS = {
+  broadcast: BroadcastForm,
+  esim: EsimForm,
+  helpdesk: HelpdeskForm,
+  tipline: TiplineForm,
+  vpn: VpnForm,
+};
+
 export default function CreateBotFlow({ username }) {
   const { i18n, t } = useLingui();
 
   const links = useSiteLinks();
+  const translationValidation = useTranslationValidation();
   const router = useRouter();
   const searchParams = useSearchParams();
   const [open, setOpen] = useState(false);
@@ -208,7 +220,11 @@ export default function CreateBotFlow({ username }) {
   }, [step]);
 
   const methods = useForm({
-    defaultValues: { botType: "broadcast" },
+    defaultValues: {
+      botType: "broadcast",
+      languages: ["en"],
+      defaultLanguage: "en",
+    },
     mode: "onBlur",
     resolver: yupResolver(botSchema(i18n)),
   });
@@ -230,6 +246,10 @@ export default function CreateBotFlow({ username }) {
 
   // submit bot creation for bitpart server and prisma db
   const onSubmit = async (data) => {
+    if (!(await translationValidation.validateAll())) {
+      alert(t`Some fields in another language need fixing.`);
+      return;
+    }
     setIsFetching(true);
     setOpen(true);
     const passcode = await createPasscode();
@@ -516,25 +536,18 @@ export default function CreateBotFlow({ username }) {
                   </Trans>
                 </Text>
               </Flex>
-              {botType == "broadcast" ? (
-                <BroadcastForm />
-              ) : botType == "esim" ? (
-                <EsimForm />
-              ) : botType == "helpdesk" ? (
-                <HelpdeskForm />
-              ) : botType == "tipline" ? (
-                <TiplineForm />
-              ) : botType == "vpn" ? (
-                <VpnForm />
+              {BOT_FORMS[botType] ? (
+                <LanguageTabs
+                  FormComponent={BOT_FORMS[botType]}
+                  validators={translationValidation.validators}
+                />
               ) : (
-                <>
-                  <Text>
-                    <Trans>
-                      Something went wrong. Please contact a system
-                      administrator: no bot type selected.
-                    </Trans>
-                  </Text>
-                </>
+                <Text>
+                  <Trans>
+                    Something went wrong. Please contact a system administrator:
+                    no bot type selected.
+                  </Trans>
+                </Text>
               )}
             </StepsContent>
             <StepsContent

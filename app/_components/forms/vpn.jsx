@@ -20,7 +20,7 @@ import { useColorModeValue } from "@/app/_components/ui/color-mode";
 // icons
 import { FiDownload } from "react-icons/fi";
 
-export const VpnForm = ({ bot }) => {
+export const VpnForm = ({ bot, translationOnly = false }) => {
   const { t } = useLingui();
 
   // color mode
@@ -64,15 +64,17 @@ export const VpnForm = ({ bot }) => {
 
   return (
     <>
-      <Field
-        errorText={!!errors?.name && errors.name.message}
-        helperText={t`This is the name that is visible to your users. It can mirror the bot name, organization name, or be different.`}
-        invalid={!!errors?.name}
-        label={t`Public name`}
-        required
-      >
-        <Input placeholder={t`VPN Distributor`} {...register("name")} />
-      </Field>
+      {translationOnly ? null : (
+        <Field
+          errorText={!!errors?.name && errors.name.message}
+          helperText={t`This is the name that is visible to your users. It can mirror the bot name, organization name, or be different.`}
+          invalid={!!errors?.name}
+          label={t`Public name`}
+          required
+        >
+          <Input placeholder={t`VPN Distributor`} {...register("name")} />
+        </Field>
+      )}
       <Field
         errorText={!!errors?.description && errors.description.message}
         helperText={t`Enter one sentence describing your group or organization, why you distribute VPNs or who the VPN distribution is for. Also include locations where the VPN codes work.`}
@@ -277,7 +279,9 @@ export const VpnForm = ({ bot }) => {
             invalid={!!errors?.csv}
             errorText={!!errors?.csv && errors.csv.message}
           >
-            <FileUploader register={register("csv")} />
+            {translationOnly ? null : (
+              <FileUploader register={register("csv")} />
+            )}
           </Field>
         </Fieldset.Content>
       </Fieldset.Root>

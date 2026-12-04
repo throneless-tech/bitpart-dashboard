@@ -22,7 +22,7 @@ import { Field } from "@/app/_components/ui/field";
 // components imports
 import { useColorModeValue } from "@/app/_components/ui/color-mode";
 
-export const BroadcastForm = ({ bot }) => {
+export const BroadcastForm = ({ bot, translationOnly = false }) => {
   const { t } = useLingui();
 
   const {
@@ -52,15 +52,17 @@ export const BroadcastForm = ({ bot }) => {
 
   return (
     <>
-      <Field
-        errorText={!!errors?.name && errors.name.message}
-        helperText={t`Name your channel. This is the name that is visible to your users. It can mirror the bot name, organization name, or be different.`}
-        invalid={!!errors?.name}
-        label={t`Public name`}
-        required
-      >
-        <Input placeholder={t`Broadcast channel`} {...register("name")} />
-      </Field>
+      {translationOnly ? null : (
+        <Field
+          errorText={!!errors?.name && errors.name.message}
+          helperText={t`Name your channel. This is the name that is visible to your users. It can mirror the bot name, organization name, or be different.`}
+          invalid={!!errors?.name}
+          label={t`Public name`}
+          required
+        >
+          <Input placeholder={t`Broadcast channel`} {...register("name")} />
+        </Field>
+      )}
       <Field
         errorText={!!errors?.description && errors.description.message}
         helperText={t`Offer a short description of why you set up this broadcast channel, who manages it, and why messages will be sent.`}

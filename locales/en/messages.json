@@ -70,6 +70,7 @@
       "Anyone who has consented to receive messages from your bot will be able to request to see a menu, which offers them the option to learn about the bot. Fill out these sections below to customize the text."
     ],
     "1n4yHR": ["An amount is required"],
+    "1wdDm9": ["Add language"],
     "1yZ1JX": [
       "You'll get backup codes when you turn on an authenticator app or email codes."
     ],
@@ -429,6 +430,7 @@
     "Tz0i8g": ["Settings"],
     "U3pytU": ["Admin"],
     "U8kF5B": [["0"], " ms"],
+    "U9PfwN": ["Default language"],
     "UJmAAK": ["Subject"],
     "URmyfc": ["Details"],
     "UZKLEA": ["Passkeys"],
@@ -469,6 +471,7 @@
     "XF58Js": ["Email sign-in codes are already off."],
     "XKt7ZI": ["Question is required"],
     "XNJ+rq": ["Bot limit"],
+    "XYYomJ": ["Some fields in another language need fixing."],
     "XwR7nm": ["Your eSIM distribution bot has now been created!"],
     "Xxhrrr": ["Or start from a custom bot made for you:"],
     "YA/qAK": ["They don't have an email address."],
@@ -537,6 +540,7 @@
     "cyFpA+": ["Go to your settings"],
     "cyLJM2": ["admin"],
     "d1DWsb": ["No templates yet."],
+    "d3m4BR": ["Remove this language"],
     "d4qJ7A": [
       "Your bot's admin code is <0>",
       ["0"],
@@ -735,6 +739,7 @@
     "rwb0vL": [
       "Changing your password logs you out on every device, including this one."
     ],
+    "s2oWpP": ["Choose a language"],
     "sE1vzV": ["Consent to Terms of Use and Privacy Policy"],
     "sGH11W": ["Server"],
     "sHzXML": [
@@ -799,6 +804,9 @@
     "y/NCrb": ["Enter a whole number greater than 0, up to about 68 years"],
     "yEPv9S": [
       "Something went wrong. Please contact a system administrator: no bot type selected."
+    ],
+    "yLc/8x": [
+      "The bot name, public name and disappearing messages timer are shared by every language. People choose a language when they first message the bot, and can send \"language\" to choose again."
     ],
     "yMmkKG": [
       "How long your users can expect to have to wait for a reply, eg., '24 hours' or '2 days' or '1 week'."

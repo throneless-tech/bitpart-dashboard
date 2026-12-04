@@ -6,7 +6,7 @@ import { useFormContext } from "react-hook-form";
 import { Heading, Input, Stack, Textarea } from "@chakra-ui/react";
 import { Field } from "@/app/_components/ui/field";
 
-export const TiplineForm = ({ bot }) => {
+export const TiplineForm = ({ bot, translationOnly = false }) => {
   const { t } = useLingui();
 
   const {
@@ -16,15 +16,17 @@ export const TiplineForm = ({ bot }) => {
 
   return (
     <>
-      <Field
-        errorText={!!errors?.name && errors.name.message}
-        helperText={t`Name your tipline. This is the name that is visible to your users. It can mirror the bot name, organization name, or be different.`}
-        invalid={!!errors?.name}
-        label={t`Public name`}
-        required
-      >
-        <Input {...register("name")} />
-      </Field>
+      {translationOnly ? null : (
+        <Field
+          errorText={!!errors?.name && errors.name.message}
+          helperText={t`Name your tipline. This is the name that is visible to your users. It can mirror the bot name, organization name, or be different.`}
+          invalid={!!errors?.name}
+          label={t`Public name`}
+          required
+        >
+          <Input {...register("name")} />
+        </Field>
+      )}
       <Field
         errorText={!!errors?.privacyPolicy && errors.privacyPolicy.message}
         helperText={t`Anyone interacting or using your bot will be able to send the bot 'My data' to access this information. Customize the above text to reflect your organization's data rights policy.`}

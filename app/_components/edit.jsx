@@ -33,6 +33,9 @@ import { useColorModeValue } from "@/app/_components/ui/color-mode";
 // form imports
 import { BasicsForm } from "@/app/_components/forms/basics";
 import { CustomForm } from "@/app/_components/forms/custom";
+import LanguageTabs, {
+  useTranslationValidation,
+} from "@/app/_components/languageTabs";
 import { BroadcastForm } from "@/app/_components/forms/broadcast";
 import { EsimForm } from "@/app/_components/forms/esim";
 import { HelpdeskForm } from "@/app/_components/forms/helpdesk";
@@ -68,8 +71,17 @@ const valuesToUnregister = [
   "vpnName",
 ];
 
+const BOT_FORMS = {
+  broadcast: BroadcastForm,
+  esim: EsimForm,
+  helpdesk: HelpdeskForm,
+  tipline: TiplineForm,
+  vpn: VpnForm,
+};
+
 export default function EditBotFlow({ botId, username }) {
-  const { i18n } = useLingui();
+  const { i18n, t } = useLingui();
+  const translationValidation = useTranslationValidation();
   const router = useRouter();
   const [notAllowed, setNotAllowed] = useState(false);
   const [open, setOpen] = useState(false);
@@ -113,6 +125,10 @@ export default function EditBotFlow({ botId, username }) {
 
   // submit bot creation for bitpart server and prisma db
   const onSubmit = async (data) => {
+    if (!(await translationValidation.validateAll())) {
+      alert(t`Some fields in another language need fixing.`);
+      return;
+    }
     setIsFetching(true);
     setOpen(true);
 
@@ -223,66 +239,11 @@ export default function EditBotFlow({ botId, username }) {
           </Heading>
           {bot?.botType === "custom" ? (
             <CustomForm bot={bot} />
-          ) : bot?.botType == "broadcast" ? (
-            <>
-              <Text fontSize="sm" marginBottom={8}>
-                <Trans>
-                  Anyone who has signed up to receive messages from your bot
-                  will be able to request to see a menu, which offers them the
-                  option to learn about the bot. Fill out these sections below
-                  to customize the text.
-                </Trans>
-              </Text>
-              <BroadcastForm bot={bot} />
-            </>
-          ) : bot?.botType == "esim" ? (
-            <>
-              <Text fontSize="sm" marginBottom={8}>
-                <Trans>
-                  Anyone who has started a conversation with your bot will be
-                  able to request to see a menu, which offers them the option to
-                  learn about the bot. Fill out these sections below to
-                  customize the text.
-                </Trans>
-              </Text>
-              <EsimForm bot={bot} />
-            </>
-          ) : bot?.botType == "helpdesk" ? (
-            <>
-              <Text fontSize="sm" marginBottom={8}>
-                <Trans>
-                  Anyone who has started a conversation with your bot will be
-                  able to request to see a menu, which offers them the option to
-                  learn about the bot. Fill out these sections below to
-                  customize the text.
-                </Trans>
-              </Text>
-              <HelpdeskForm bot={bot} />
-            </>
-          ) : bot?.botType == "tipline" ? (
-            <>
-              <Text fontSize="sm" marginBottom={8}>
-                <Trans>
-                  Anyone who has started a conversation with your bot will be
-                  able to request to see a menu, which offers them the option to
-                  learn about the bot. Fill out these sections below to
-                  customize the text.
-                </Trans>
-              </Text>
-              <TiplineForm bot={bot} />
-            </>
-          ) : bot?.botType == "vpn" ? (
-            <>
-              <Text fontSize="sm" marginBottom={8}>
-                <Trans>
-                  Anyone who has started a conversation with your bot will be
-                  able to request to see a menu, which offers them the option to
-                  learn about the bot. Fill out these sections below to
-                  customize the text.
-                </Trans>
-              </Text>
-              <VpnForm bot={bot} />
-            </>
+          ) : BOT_FORMS[bot?.botType] ? (
+            <LanguageTabs
+              FormComponent={BOT_FORMS[bot.botType]}
+              validators={translationValidation.validators}
+            />
           ) : (
             <Spinner size="xl" />
           )}
