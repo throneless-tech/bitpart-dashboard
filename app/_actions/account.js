@@ -1,4 +1,6 @@
 "use server";
+import { t } from "@lingui/core/macro";
+import { getI18n } from "@/app/_i18n/server";
 import { traceAction } from "@/app/_lib/otel";
 import { errorFields, logger } from "@/app/_lib/logger";
 import { recordAccountEvent } from "@/app/_lib/events";
@@ -26,7 +28,7 @@ import {
 } from "@/app/_lib/placeholderEmail";
 import {
   MIN_PASSWORD_LENGTH,
-  PASSWORD_LENGTH_MESSAGE,
+  passwordLengthMessage,
 } from "@/app/_lib/definitions";
 
 const RESET_REQUESTED_MESSAGE =
@@ -45,7 +47,7 @@ const isUniqueViolation = (error) =>
 
 const checkNewPassword = (password, passwordConfirm) => {
   if (!password || password.length < MIN_PASSWORD_LENGTH) {
-    return PASSWORD_LENGTH_MESSAGE;
+    return passwordLengthMessage();
   }
 
   if (password !== passwordConfirm) {
@@ -138,11 +140,15 @@ export const setBotIssueNotifications = traceAction(
     const user = await getUser(username);
 
     if (!user) {
-      return { error: "You must be logged in to do this." };
+      return { error: t(await getI18n())`You must be logged in to do this.` };
     }
 
     if (enabled && !realEmail(user)) {
-      return { error: "Add an email address to turn on notifications." };
+      return {
+        error: t(
+          await getI18n(),
+        )`Add an email address to turn on notifications.`,
+      };
     }
 
     await prisma.user.update({
@@ -166,7 +172,11 @@ export const requestPasswordReset = traceAction(
     const identifier = formData.get("identifier")?.trim();
 
     if (!identifier) {
-      return { error: { identifier: "Enter your username or email address." } };
+      return {
+        error: {
+          identifier: t(await getI18n())`Enter your username or email address.`,
+        },
+      };
     }
 
     const user = await prisma.user.findFirst({
@@ -216,8 +226,9 @@ export const resetPassword = traceAction(
     } catch {
       return {
         error: {
-          general:
-            "This reset link is invalid or has expired. Please request a new one.",
+          general: t(
+            await getI18n(),
+          )`This reset link is invalid or has expired. Please request a new one.`,
         },
       };
     }
@@ -314,7 +325,7 @@ export const resendVerificationEmail = traceAction(
     const user = await getUser(username);
 
     if (!user) {
-      return { error: "You must be logged in to do this." };
+      return { error: t(await getI18n())`You must be logged in to do this.` };
     }
 
     const email = realEmail(user);
@@ -348,10 +359,15 @@ export const resendVerificationEmail = traceAction(
     }
 
     return sent
-      ? { success: "Confirmation email sent. Check your inbox." }
+      ? {
+          success: t(
+            await getI18n(),
+          )`Confirmation email sent. Check your inbox.`,
+        }
       : {
-          error:
-            "We couldn't send a confirmation email right now. If you just requested one, wait a couple of minutes and try again.",
+          error: t(
+            await getI18n(),
+          )`We couldn't send a confirmation email right now. If you just requested one, wait a couple of minutes and try again.`,
         };
   },
 );
@@ -375,17 +391,27 @@ export const changeEmail = traceAction(
       !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email) ||
       isPlaceholderEmail(email)
     ) {
-      return { error: { email: "Enter a valid email address." } };
+      return {
+        error: { email: t(await getI18n())`Enter a valid email address.` },
+      };
     }
 
     const current = realEmail(user);
 
     if (email === current?.toLowerCase()) {
-      return { error: { email: "This is already your email address." } };
+      return {
+        error: {
+          email: t(await getI18n())`This is already your email address.`,
+        },
+      };
     }
 
     if (await emailInUse(email, user.id)) {
-      return { error: { email: "This email address is already in use." } };
+      return {
+        error: {
+          email: t(await getI18n())`This email address is already in use.`,
+        },
+      };
     }
 
     // a confirmed address stays until the new one is confirmed. otherwise
@@ -407,7 +433,11 @@ export const changeEmail = traceAction(
       ));
     } catch (err) {
       if (isUniqueViolation(err)) {
-        return { error: { email: "This email address is already in use." } };
+        return {
+          error: {
+            email: t(await getI18n())`This email address is already in use.`,
+          },
+        };
       }
       throw err;
     }
@@ -437,7 +467,7 @@ export const cancelEmailChange = traceAction(
     const user = await getUser(username);
 
     if (!user) {
-      return { error: "You must be logged in to do this." };
+      return { error: t(await getI18n())`You must be logged in to do this.` };
     }
 
     // verifyEmail refuses the change's link once pendingEmail is cleared
@@ -447,7 +477,7 @@ export const cancelEmailChange = traceAction(
     });
     await clearMailThrottle("verify-email", user.id);
 
-    return { success: "Email change cancelled." };
+    return { success: t(await getI18n())`Email change cancelled.` };
   },
 );
 
@@ -467,8 +497,9 @@ export const removeEmail = traceAction(
     if (user.emailOtpEnabled) {
       return {
         error: {
-          general:
-            "Turn off email sign-in codes (under Security) before removing your email address.",
+          general: t(
+            await getI18n(),
+          )`Turn off email sign-in codes (under Security) before removing your email address.`,
         },
       };
     }
@@ -487,7 +518,9 @@ export const removeEmail = traceAction(
     await clearMailThrottle("reset-password", user.id);
 
     recordAccountEvent("email_removed", user.id);
-    return { success: "Your email address has been removed." };
+    return {
+      success: t(await getI18n())`Your email address has been removed.`,
+    };
   },
 );
 
@@ -550,7 +583,7 @@ export const setLocale = traceAction(
     const user = await getUser(username);
 
     if (!user) {
-      return { error: "You must be logged in to do this." };
+      return { error: t(await getI18n())`You must be logged in to do this.` };
     }
 
     const locale = value && availableLocales().includes(value) ? value : null;

@@ -1,4 +1,6 @@
 "use server";
+import { t } from "@lingui/core/macro";
+import { getI18n } from "@/app/_i18n/server";
 import { traceAction } from "@/app/_lib/otel";
 import { prisma } from "@/lib/prisma";
 import { getUser } from "./getUser";
@@ -85,8 +87,9 @@ export const submitBotChallenge = traceAction(
 
     if (!captcha || !CAPTCHA_PATTERN.test(captcha)) {
       return {
-        error:
-          'Paste the whole link from the "Open Signal" button. It starts with signalcaptcha://',
+        error: t(
+          await getI18n(),
+        )`Paste the whole link from the "Open Signal" button. It starts with signalcaptcha://`,
       };
     }
 
@@ -111,7 +114,9 @@ export const submitBotChallenge = traceAction(
           outcome: "rejected",
         });
         return {
-          error: `Signal didn't accept that captcha: ${response.data?.response ?? "unknown error"}. Solve a new one and try again.`,
+          error: t(
+            await getI18n(),
+          )`Signal didn't accept that captcha: ${response.data?.response ?? "unknown error"}. Solve a new one and try again.`,
         };
       }
     } catch (error) {
@@ -126,8 +131,9 @@ export const submitBotChallenge = traceAction(
         outcome: "error",
       });
       return {
-        error:
-          "We couldn't reach the Bitpart server. Please try again in a few minutes.",
+        error: t(
+          await getI18n(),
+        )`We couldn't reach the Bitpart server. Please try again in a few minutes.`,
       };
     }
 
@@ -142,8 +148,9 @@ export const submitBotChallenge = traceAction(
     });
 
     return {
-      success:
-        "Captcha submitted. Your bot should be able to send messages again shortly.",
+      success: t(
+        await getI18n(),
+      )`Captcha submitted. Your bot should be able to send messages again shortly.`,
     };
   },
 );

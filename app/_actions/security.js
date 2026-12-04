@@ -1,4 +1,6 @@
 "use server";
+import { t } from "@lingui/core/macro";
+import { getI18n } from "@/app/_i18n/server";
 import { traceAction } from "@/app/_lib/otel";
 import { errorFields, logger } from "@/app/_lib/logger";
 import { recordAccountEvent } from "@/app/_lib/events";
@@ -46,7 +48,11 @@ export const startTotpSetup = traceAction(
     const existing = await findTwoFactor(user.id);
 
     if (existing?.verified) {
-      return { error: { general: "An authenticator app is already set up." } };
+      return {
+        error: {
+          general: t(await getI18n())`An authenticator app is already set up.`,
+        },
+      };
     }
 
     let result;
@@ -99,13 +105,15 @@ export const confirmTotpSetup = traceAction(
     } catch {
       return {
         error: {
-          code: "That code didn't work. Check the time on your phone is right, and try the newest code.",
+          code: t(
+            await getI18n(),
+          )`That code didn't work. Check the time on your phone is right, and try the newest code.`,
         },
       };
     }
 
     recordAccountEvent("totp_enabled", user.id);
-    return { success: "Your authenticator app is on." };
+    return { success: t(await getI18n())`Your authenticator app is on.` };
   },
 );
 
@@ -122,7 +130,9 @@ export const disableTotp = traceAction(
     }
 
     if (!(await findTwoFactor(user.id))?.verified) {
-      return { error: { general: "No authenticator app is set up." } };
+      return {
+        error: { general: t(await getI18n())`No authenticator app is set up.` },
+      };
     }
 
     if (user.emailOtpEnabled) {
@@ -143,7 +153,7 @@ export const disableTotp = traceAction(
     }
 
     recordAccountEvent("totp_disabled", user.id);
-    return { success: "Your authenticator app is off." };
+    return { success: t(await getI18n())`Your authenticator app is off.` };
   },
 );
 
@@ -162,14 +172,17 @@ export const enableEmailCodes = traceAction(
     if (!canUseEmailCodes(user)) {
       return {
         error: {
-          general:
-            "Add and confirm an email address before turning on email sign-in codes.",
+          general: t(
+            await getI18n(),
+          )`Add and confirm an email address before turning on email sign-in codes.`,
         },
       };
     }
 
     if (user.emailOtpEnabled) {
-      return { success: "Email sign-in codes are already on." };
+      return {
+        success: t(await getI18n())`Email sign-in codes are already on.`,
+      };
     }
 
     const existing = await findTwoFactor(user.id);
@@ -195,7 +208,10 @@ export const enableEmailCodes = traceAction(
     });
 
     recordAccountEvent("email_codes_enabled", user.id);
-    return { success: "Email sign-in codes are on.", backupCodes };
+    return {
+      success: t(await getI18n())`Email sign-in codes are on.`,
+      backupCodes,
+    };
   },
 );
 
@@ -212,7 +228,9 @@ export const disableEmailCodes = traceAction(
     }
 
     if (!user.emailOtpEnabled) {
-      return { success: "Email sign-in codes are already off." };
+      return {
+        success: t(await getI18n())`Email sign-in codes are already off.`,
+      };
     }
 
     await prisma.user.update({
@@ -233,7 +251,7 @@ export const disableEmailCodes = traceAction(
     }
 
     recordAccountEvent("email_codes_disabled", user.id);
-    return { success: "Email sign-in codes are off." };
+    return { success: t(await getI18n())`Email sign-in codes are off.` };
   },
 );
 
@@ -252,8 +270,9 @@ export const regenerateBackupCodes = traceAction(
     if (!(await findTwoFactor(user.id)) || !user.twoFactorEnabled) {
       return {
         error: {
-          general:
-            "Turn on an authenticator app or email codes to get backup codes.",
+          general: t(
+            await getI18n(),
+          )`Turn on an authenticator app or email codes to get backup codes.`,
         },
       };
     }
@@ -266,7 +285,9 @@ export const regenerateBackupCodes = traceAction(
 
       recordAccountEvent("backup_codes_regenerated", user.id);
       return {
-        success: "New backup codes made. Your old ones no longer work.",
+        success: t(
+          await getI18n(),
+        )`New backup codes made. Your old ones no longer work.`,
         backupCodes,
       };
     } catch (err) {
@@ -287,7 +308,7 @@ export const renamePasskey = traceAction(
     }
 
     if (!name) {
-      return { error: { name: "Enter a name." } };
+      return { error: { name: t(await getI18n())`Enter a name.` } };
     }
 
     try {
@@ -296,10 +317,12 @@ export const renamePasskey = traceAction(
         headers: await headers(),
       });
     } catch {
-      return { error: { general: "Couldn't rename that passkey." } };
+      return {
+        error: { general: t(await getI18n())`Couldn't rename that passkey.` },
+      };
     }
 
-    return { success: "Passkey renamed." };
+    return { success: t(await getI18n())`Passkey renamed.` };
   },
 );
 
@@ -318,10 +341,10 @@ export const deletePasskey = traceAction(
         headers: await headers(),
       });
     } catch {
-      return { error: "Couldn't remove that passkey." };
+      return { error: t(await getI18n())`Couldn't remove that passkey.` };
     }
 
     recordAccountEvent("passkey_removed", user.id);
-    return { success: "Passkey removed." };
+    return { success: t(await getI18n())`Passkey removed.` };
   },
 );

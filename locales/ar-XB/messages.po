@@ -25,6 +25,11 @@ msgstr ""
 msgid "(Uploaded)"
 msgstr ""
 
+#. placeholder {0}: template._count.bots
+#: app/_actions/admin.js:920
+msgid "{0} bots use this template. Delete them first."
+msgstr ""
+
 #. placeholder {0}: server.latencyMs
 #: app/_components/manage.jsx:109
 msgid "{0} ms"
@@ -69,6 +74,18 @@ msgstr ""
 msgid "a right to privacy;"
 msgstr ""
 
+#: app/_actions/admin.js:811
+msgid "A template with this name already exists."
+msgstr ""
+
+#: app/_actions/register.js:85
+msgid "A user with these credentials already exists."
+msgstr ""
+
+#: app/_actions/admin.js:1062
+msgid "A user with this username or email already exists."
+msgstr ""
+
 #: app/_components/forms/broadcast.jsx:68
 #: app/_components/forms/esim.jsx:73
 #: app/_components/forms/helpdesk.jsx:67
@@ -106,8 +123,20 @@ msgstr ""
 msgid "Add a phone number, Signal username, or link to a service that a person should contact if they need emergency assistance. For example, this could be emergency services or your work phone. It depends on your helpdesk as to what is appropriate."
 msgstr ""
 
+#: app/_actions/admin.js:1046
+msgid "Add an email address to send a reset link, or set a password."
+msgstr ""
+
+#: app/_actions/account.js:148
+msgid "Add an email address to turn on notifications."
+msgstr ""
+
 #: app/_components/securitySettings.jsx:243
 msgid "Add and confirm an email address above to use email sign-in codes."
+msgstr ""
+
+#: app/_actions/security.js:175
+msgid "Add and confirm an email address before turning on email sign-in codes."
 msgstr ""
 
 #: app/_components/forms/broadcast.jsx:168
@@ -143,12 +172,20 @@ msgstr ""
 msgid "Admin code"
 msgstr ""
 
+#: app/_actions/admin.js:720
+msgid "Admin code changed and the bot re-saved."
+msgstr ""
+
 #: app/_components/needsSecondFactor.jsx:10
 msgid "Admin tools need two-step verification. Set up an authenticator app, email codes or a passkey first."
 msgstr ""
 
 #: app/_components/privacyConsent.jsx:42
 msgid "Agree to Terms of Use and Privacy Policy here"
+msgstr ""
+
+#: app/_actions/security.js:53
+msgid "An authenticator app is already set up."
 msgstr ""
 
 #: app/_components/drawer/privacyPolicy.js:103
@@ -233,6 +270,11 @@ msgstr ""
 msgid "Bitpart"
 msgstr ""
 
+#. placeholder {0}: validation.error
+#: app/_actions/admin.js:820
+msgid "Bitpart rejected the CSML: {0}"
+msgstr ""
+
 #: app/_components/drawer/privacyPolicy.js:178
 msgid "Bitpart seeks to minimize the amount of personal information that is collected from you and works to promptly delete that data once it is no longer required. For instance, after you finish a conversation <0> [after X days] </0> we will delete your data from our system."
 msgstr ""
@@ -249,8 +291,16 @@ msgstr ""
 msgid "Bot limit"
 msgstr ""
 
+#: app/_actions/admin.js:470
+msgid "Bot limit saved."
+msgstr ""
+
 #: app/_components/forms/basics.jsx:58
 msgid "Bot name"
+msgstr ""
+
+#: app/_actions/admin.js:682
+msgid "Bot re-saved to bitpart."
 msgstr ""
 
 #: app/_components/edit.jsx:221
@@ -296,6 +346,10 @@ msgstr ""
 msgid "Captcha link"
 msgstr ""
 
+#: app/_actions/linkBot.js:151
+msgid "Captcha submitted. Your bot should be able to send messages again shortly."
+msgstr ""
+
 #: app/_components/challenge.jsx:98
 msgid "Captchas expire quickly, so paste the link straight away. If Signal rejects it, solve a new one."
 msgstr ""
@@ -330,6 +384,14 @@ msgstr ""
 
 #: app/_components/signup.js:57
 msgid "Choose a username"
+msgstr ""
+
+#: app/_actions/admin.js:1181
+msgid "Choose some users to delete."
+msgstr ""
+
+#: app/_actions/admin.js:1484
+msgid "Choose some users."
 msgstr ""
 
 #: app/_components/createFlow.jsx:334
@@ -383,6 +445,10 @@ msgstr ""
 msgid "Confirm your data"
 msgstr ""
 
+#: app/_actions/account.js:363
+msgid "Confirmation email sent. Check your inbox."
+msgstr ""
+
 #: app/_components/manage.jsx:170
 msgid "Confirmed email"
 msgstr ""
@@ -406,6 +472,14 @@ msgstr ""
 
 #: app/_components/drawer/privacyPolicy.js:200
 msgid "Contact us at <0>contact@bitp.art</0> with any questions"
+msgstr ""
+
+#: app/_actions/security.js:344
+msgid "Couldn't remove that passkey."
+msgstr ""
+
+#: app/_actions/security.js:321
+msgid "Couldn't rename that passkey."
 msgstr ""
 
 #: app/_components/botsList.jsx:151
@@ -560,6 +634,10 @@ msgstr ""
 msgid "Email a reset link"
 msgstr ""
 
+#: app/_actions/account.js:480
+msgid "Email change cancelled."
+msgstr ""
+
 #: app/_components/securitySettings.jsx:469
 msgid "Email codes"
 msgstr ""
@@ -568,12 +646,32 @@ msgstr ""
 msgid "Email me when one of my bots has a problem"
 msgstr ""
 
+#: app/_actions/admin.js:235
+msgid "Email removed."
+msgstr ""
+
 #: app/_components/manageUsers.jsx:166
 msgid "Email selected"
 msgstr ""
 
 #: app/_components/manageEmailUsers.jsx:52
 msgid "Email selected users"
+msgstr ""
+
+#: app/_actions/security.js:232
+msgid "Email sign-in codes are already off."
+msgstr ""
+
+#: app/_actions/security.js:184
+msgid "Email sign-in codes are already on."
+msgstr ""
+
+#: app/_actions/security.js:254
+msgid "Email sign-in codes are off."
+msgstr ""
+
+#: app/_actions/security.js:212
+msgid "Email sign-in codes are on."
 msgstr ""
 
 #: app/_components/settings.jsx:193
@@ -589,6 +687,25 @@ msgstr ""
 msgid "End all sessions"
 msgstr ""
 
+#: app/_actions/admin.js:784
+#: app/_actions/security.js:311
+msgid "Enter a name."
+msgstr ""
+
+#: app/_actions/admin.js:537
+msgid "Enter a subject and a message."
+msgstr ""
+
+#: app/_actions/account.js:395
+#: app/_actions/admin.js:167
+#: app/_actions/admin.js:1039
+msgid "Enter a valid email address."
+msgstr ""
+
+#: app/_actions/admin.js:454
+msgid "Enter a whole number of 0 or more, or leave it blank."
+msgstr ""
+
 #: app/_components/forms/helpdesk.jsx:65
 msgid "Enter one sentence about who you are and what this helpline offers. This information will be shared in the first message, after the name of the helpdesk. "
 msgstr ""
@@ -601,12 +718,30 @@ msgstr ""
 msgid "Enter one sentence describing your group or organization, why you distribute VPNs or who the VPN distribution is for. Also include locations where the VPN codes work."
 msgstr ""
 
+#: app/_actions/admin.js:798
+msgid "Enter the CSML."
+msgstr ""
+
 #: app/_components/forgotPassword.jsx:39
 msgid "Enter the username or email address for your account. If the account has an email address, we'll send it a link to reset your password. Accounts without an email address can't reset their password."
 msgstr ""
 
 #: app/_components/signup.js:41
 msgid "Enter your email address"
+msgstr ""
+
+#: app/_lib/definitions.js:19
+#: app/_lib/definitions.js:27
+msgid "Enter your password"
+msgstr ""
+
+#: app/_lib/definitions.js:18
+#: app/_lib/definitions.js:24
+msgid "Enter your username"
+msgstr ""
+
+#: app/_actions/account.js:177
+msgid "Enter your username or email address."
 msgstr ""
 
 #: app/_components/forms/esim.jsx:67
@@ -639,6 +774,12 @@ msgstr ""
 
 #: app/_components/manage.jsx:190
 msgid "From the alert poller's last check of each bot."
+msgstr ""
+
+#. placeholder {0}: users.length
+#. placeholder {1}: templates.length
+#: app/_actions/admin.js:1505
+msgid "Gave {0} users access to {1} templates."
 msgstr ""
 
 #: app/_components/manageBots.jsx:250
@@ -824,6 +965,10 @@ msgstr ""
 msgid "Log in with your device's fingerprint, face or screen lock instead of your password. Logging in with a passkey doesn't ask for a code."
 msgstr ""
 
+#: app/_actions/admin.js:435
+msgid "Logged out of {count} sessions."
+msgstr ""
+
 #: app/_components/header.js:166
 #: app/_components/header.js:240
 #: app/_components/verifyEmail.jsx:31
@@ -923,6 +1068,10 @@ msgstr ""
 msgid "New admin code"
 msgstr ""
 
+#: app/_actions/security.js:288
+msgid "New backup codes made. Your old ones no longer work."
+msgstr ""
+
 #: app/_components/manageEditUser.jsx:181
 msgid "New email address"
 msgstr ""
@@ -933,6 +1082,10 @@ msgstr ""
 
 #: app/_components/managePager.jsx:73
 msgid "Next"
+msgstr ""
+
+#: app/_actions/security.js:134
+msgid "No authenticator app is set up."
 msgstr ""
 
 #: app/_components/manageBots.jsx:556
@@ -1007,6 +1160,14 @@ msgstr ""
 msgid "Passkey name"
 msgstr ""
 
+#: app/_actions/security.js:348
+msgid "Passkey removed."
+msgstr ""
+
+#: app/_actions/security.js:325
+msgid "Passkey renamed."
+msgstr ""
+
 #: app/_components/manage.jsx:174
 #: app/_components/manageEditUser.jsx:258
 #: app/_components/securitySettings.jsx:485
@@ -1024,8 +1185,25 @@ msgstr ""
 msgid "Password and sessions"
 msgstr ""
 
+#: app/_lib/definitions.js:11
+msgid "Password must contain at least {length} characters"
+msgstr ""
+
+#: app/_actions/admin.js:414
+msgid "Password reset link sent."
+msgstr ""
+
+#: app/_actions/admin.js:1055
+#: app/_actions/register.js:54
+msgid "Passwords do not match."
+msgstr ""
+
 #: app/_components/challenge.jsx:91
 msgid "Paste the link below. It starts with"
+msgstr ""
+
+#: app/_actions/linkBot.js:90
+msgid "Paste the whole link from the \"Open Signal\" button. It starts with signalcaptcha://"
 msgstr ""
 
 #: app/_components/drawer/tiplineMyData.js:18
@@ -1322,6 +1500,11 @@ msgstr ""
 msgid "Signal"
 msgstr ""
 
+#. placeholder {0}: response.data?.response ?? "unknown error"
+#: app/_actions/linkBot.js:117
+msgid "Signal didn't accept that captcha: {0}. Solve a new one and try again."
+msgstr ""
+
 #: app/_lib/accountEmails.js:173
 msgid ""
 "Signal is asking your bot \"{name}\" to solve a captcha before it can send more messages. Until it's solved, the bot can't send messages.\n"
@@ -1402,6 +1585,10 @@ msgstr ""
 msgid "Target"
 msgstr ""
 
+#: app/_actions/admin.js:936
+msgid "Template deleted."
+msgstr ""
+
 #: app/_components/forms/custom.jsx:21
 msgid "template. Saving re-sends the template's current flow to the bot."
 msgstr ""
@@ -1410,8 +1597,16 @@ msgstr ""
 msgid "Templates"
 msgstr ""
 
+#: app/_actions/admin.js:505
+msgid "Templates saved."
+msgstr ""
+
 #: app/_components/header.js:52
 msgid "Terms of Use and Privacy"
+msgstr ""
+
+#: app/_actions/admin.js:559
+msgid "Test sent to your email address."
 msgstr ""
 
 #: app/_components/confirmation/broadcast.js:38
@@ -1427,6 +1622,10 @@ msgstr ""
 msgid "Thanks, {0} is now confirmed for your account."
 msgstr ""
 
+#: app/_actions/security.js:108
+msgid "That code didn't work. Check the time on your phone is right, and try the newest code."
+msgstr ""
+
 #: app/_components/createFlow.jsx:352
 msgid "The Bitpart bot connects to a Signal account to send and receive messages."
 msgstr ""
@@ -1440,6 +1639,14 @@ msgstr ""
 msgid "The people who will use your chatbot have rights over their data. They have:"
 msgstr ""
 
+#: app/_actions/admin.js:415
+msgid "The reset link couldn't be sent."
+msgstr ""
+
+#: app/_actions/admin.js:560
+msgid "The test couldn't be sent."
+msgstr ""
+
 #: app/_components/drawer/tiplineMyData.js:15
 msgid "The tips you share is recorded & stored [WHERE?]"
 msgstr ""
@@ -1450,6 +1657,12 @@ msgstr ""
 
 #: app/_components/manageDeleteUsers.jsx:82
 msgid "These users and all their bots will be deleted. Their bots are deleted from bitpart too, and this can't be undone."
+msgstr ""
+
+#: app/_actions/admin.js:216
+#: app/_actions/admin.js:250
+#: app/_actions/admin.js:399
+msgid "They don't have an email address."
 msgstr ""
 
 #. placeholder {0}: user.bots
@@ -1469,8 +1682,22 @@ msgstr ""
 msgid "This bot was made from the"
 msgstr ""
 
+#: app/_actions/account.js:412
+#: app/_actions/account.js:438
+#: app/_actions/admin.js:178
+msgid "This email address is already in use."
+msgstr ""
+
 #: app/_components/signup.js:45
 msgid "This field is optional. You may include an email for password recovery. Password recovery will not be possible without an email address."
+msgstr ""
+
+#: app/_actions/admin.js:172
+msgid "This is already their email address."
+msgstr ""
+
+#: app/_actions/account.js:404
+msgid "This is already your email address."
 msgstr ""
 
 #: app/_components/forms/basics.jsx:68
@@ -1490,8 +1717,16 @@ msgstr ""
 msgid "This reset link is incomplete. <0>Request a new one</0>."
 msgstr ""
 
+#: app/_actions/account.js:229
+msgid "This reset link is invalid or has expired. Please request a new one."
+msgstr ""
+
 #: app/_components/drawer/tiplineMyData.js:12
 msgid "This tipline does not ask you for any personal data."
+msgstr ""
+
+#: app/_actions/register.js:63
+msgid "This username isn't available."
 msgstr ""
 
 #: app/_components/forms/basics.jsx:106
@@ -1503,6 +1738,10 @@ msgstr ""
 msgid "To solve it:"
 msgstr ""
 
+#: app/_actions/register.js:74
+msgid "Too many accounts have been created from your network recently. Please try again later."
+msgstr ""
+
 #: app/_components/notAuthenticated.jsx:40
 msgid "Try <0>logging in</0> or <1>signing up</1>."
 msgstr ""
@@ -1511,8 +1750,16 @@ msgstr ""
 msgid "Turn off authenticator app"
 msgstr ""
 
+#: app/_actions/account.js:500
+msgid "Turn off email sign-in codes (under Security) before removing your email address."
+msgstr ""
+
 #: app/_components/securitySettings.jsx:210
 msgid "Turn on"
+msgstr ""
+
+#: app/_actions/security.js:273
+msgid "Turn on an authenticator app or email codes to get backup codes."
 msgstr ""
 
 #: app/_components/manageUsers.jsx:224
@@ -1522,6 +1769,10 @@ msgstr ""
 #: app/_components/manage.jsx:173
 #: app/_components/manageEditUser.jsx:233
 msgid "Two-step verification"
+msgstr ""
+
+#: app/_actions/admin.js:299
+msgid "Two-step verification reset. Passkeys weren't changed."
 msgstr ""
 
 #: app/_components/manageBots.jsx:473
@@ -1541,6 +1792,10 @@ msgstr ""
 msgid "Unlink this bot from Signal? It stops sending and receiving messages. The phone will still list the linked device until it's removed in Signal's settings."
 msgstr ""
 
+#: app/_actions/admin.js:744
+msgid "Unlinked. The phone still lists the linked device until it's removed in Signal's settings."
+msgstr ""
+
 #: app/_components/drawer/privacyPolicy.js:133
 msgid "Update it regularly and inform the people using your service of any changes"
 msgstr ""
@@ -1555,6 +1810,18 @@ msgstr ""
 
 #: app/_components/forms/vpn.jsx:260
 msgid "Upload VPN codes"
+msgstr ""
+
+#: app/_actions/admin.js:707
+msgid "Use 4 to 32 letters and numbers."
+msgstr ""
+
+#: app/_actions/admin.js:793
+msgid "Use a description of at most 500 characters."
+msgstr ""
+
+#: app/_actions/admin.js:788
+msgid "Use a name of at most 100 characters."
 msgstr ""
 
 #: app/_components/drawer/privacyPolicy.js:130
@@ -1575,6 +1842,11 @@ msgstr ""
 
 #: app/_components/languageSelect.jsx:47
 msgid "Used for the dashboard and the emails we send you."
+msgstr ""
+
+#. placeholder {0}: notes.length ? `; ${notes.join(", ")}` : ""
+#: app/_actions/admin.js:1122
+msgid "User {name} created{0}."
 msgstr ""
 
 #: app/_components/manageAddUser.jsx:73
@@ -1605,6 +1877,10 @@ msgstr ""
 msgid "Users"
 msgstr ""
 
+#: app/_actions/admin.js:1001
+msgid "Users saved."
+msgstr ""
+
 #: app/_components/login.js:149
 msgid "Verify"
 msgstr ""
@@ -1633,6 +1909,14 @@ msgstr ""
 
 #: app/_components/challenge.jsx:39
 msgid "We couldn't find that bot."
+msgstr ""
+
+#: app/_actions/linkBot.js:134
+msgid "We couldn't reach the Bitpart server. Please try again in a few minutes."
+msgstr ""
+
+#: app/_actions/account.js:368
+msgid "We couldn't send a confirmation email right now. If you just requested one, wait a couple of minutes and try again."
 msgstr ""
 
 #: app/_components/drawer/tiplineMyData.js:26
@@ -1713,6 +1997,14 @@ msgstr ""
 msgid "You can <0>return to My Bots</0>."
 msgstr ""
 
+#: app/_actions/admin.js:1186
+msgid "You can delete at most {MAX_DELETE} users at once."
+msgstr ""
+
+#: app/_actions/admin.js:569
+msgid "You can email at most {MAX_RECIPIENTS} users at once."
+msgstr ""
+
 #: app/_components/linkInstructions.jsx:45
 msgid "You can find more information or troubleshoot by following <0>this link</0>."
 msgstr ""
@@ -1750,6 +2042,17 @@ msgstr ""
 msgid "You have successfully logged out"
 msgstr ""
 
+#: app/_actions/account.js:143
+#: app/_actions/account.js:328
+#: app/_actions/account.js:470
+#: app/_actions/account.js:586
+msgid "You must be logged in to do this."
+msgstr ""
+
+#: app/_actions/admin.js:543
+msgid "You need a confirmed email address to get a test."
+msgstr ""
+
 #: app/_components/securitySettings.jsx:284
 msgid "You'll get backup codes when you turn on an authenticator app or email codes."
 msgstr ""
@@ -1776,6 +2079,14 @@ msgstr ""
 
 #: app/_components/login.js:235
 msgid "Your account needs a second factor, but none can be used. Contact us at contact@bitp.art."
+msgstr ""
+
+#: app/_actions/security.js:156
+msgid "Your authenticator app is off."
+msgstr ""
+
+#: app/_actions/security.js:116
+msgid "Your authenticator app is on."
 msgstr ""
 
 #: app/_components/securitySettings.jsx:99
@@ -1835,6 +2146,10 @@ msgstr ""
 
 #: app/_components/confirmation/broadcast.js:15
 msgid "Your broadcast channel has now been created!"
+msgstr ""
+
+#: app/_actions/account.js:522
+msgid "Your email address has been removed."
 msgstr ""
 
 #: app/_components/confirmation/esim.js:15

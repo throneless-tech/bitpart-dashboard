@@ -1,4 +1,5 @@
 "use server";
+import { t } from "@lingui/core/macro";
 import { traceAction } from "@/app/_lib/otel";
 import { errorFields, logger } from "@/app/_lib/logger";
 import { recordSignup as countSignup } from "@/app/_lib/events";
@@ -6,7 +7,8 @@ import { isReservedUsername } from "@/app/_lib/admin-list";
 import { headers } from "next/headers";
 import { redirect } from "next/navigation";
 
-import { SignupSchema } from "../_lib/definitions";
+import { signupSchema } from "../_lib/definitions";
+import { getI18n } from "@/app/_i18n/server";
 import { isPlaceholderEmail } from "@/app/_lib/placeholderEmail";
 import {
   accountExists,
@@ -34,7 +36,7 @@ export const register = traceAction(
     try {
       // validate form fields
       try {
-        await SignupSchema.validate({ username, password });
+        await signupSchema(await getI18n()).validate({ username, password });
       } catch (validationError) {
         countSignup({ email, outcome: "invalid" });
         return {
@@ -49,14 +51,18 @@ export const register = traceAction(
         countSignup({ email, outcome: "invalid" });
         return {
           error: {
-            passwordConfirm: "Passwords do not match.",
+            passwordConfirm: t(await getI18n())`Passwords do not match.`,
           },
         };
       }
 
       if (isReservedUsername(username)) {
         countSignup({ email, outcome: "duplicate" });
-        return { error: { username: "This username isn't available." } };
+        return {
+          error: {
+            username: t(await getI18n())`This username isn't available.`,
+          },
+        };
       }
 
       const ip = clientIp(await headers());
@@ -65,8 +71,9 @@ export const register = traceAction(
         countSignup({ email, outcome: "rate_limited" });
         return {
           error: {
-            general:
-              "Too many accounts have been created from your network recently. Please try again later.",
+            general: t(
+              await getI18n(),
+            )`Too many accounts have been created from your network recently. Please try again later.`,
           },
         };
       }
@@ -75,7 +82,9 @@ export const register = traceAction(
         countSignup({ email, outcome: "duplicate" });
         return {
           error: {
-            username: "A user with these credentials already exists.",
+            username: t(
+              await getI18n(),
+            )`A user with these credentials already exists.`,
           },
         };
       }

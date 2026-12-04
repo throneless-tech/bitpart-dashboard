@@ -1,8 +1,10 @@
 "use server";
+import { t } from "@lingui/core/macro";
 import bcrypt from "bcryptjs";
 import { prisma } from "@/lib/prisma";
 import { betterAuthServer } from "@/auth";
 import { traceAction } from "@/app/_lib/otel";
+import { getI18n } from "@/app/_i18n/server";
 import { errorFields, logger } from "@/app/_lib/logger";
 import { recordAdminAction, requireAdmin } from "@/app/_lib/admin";
 import { collectAuthMail, sendAuthMail } from "@/app/_lib/authMail";
@@ -17,8 +19,8 @@ import {
 } from "@/app/_lib/placeholderEmail";
 import {
   MIN_PASSWORD_LENGTH,
-  PASSWORD_LENGTH_MESSAGE,
-  SignupSchema,
+  passwordLengthMessage,
+  signupSchema,
 } from "@/app/_lib/definitions";
 import {
   MAX_RECIPIENTS,
@@ -162,15 +164,19 @@ export const adminChangeEmail = traceAction(
     const email = value?.trim().toLowerCase() || "";
 
     if (!isValidEmail(email) || isPlaceholderEmail(email)) {
-      return { error: "Enter a valid email address." };
+      return { error: t(await getI18n())`Enter a valid email address.` };
     }
 
     if (email === realEmail(user)?.toLowerCase()) {
-      return { error: "This is already their email address." };
+      return {
+        error: t(await getI18n())`This is already their email address.`,
+      };
     }
 
     if (await emailInUse(email, user.id)) {
-      return { error: "This email address is already in use." };
+      return {
+        error: t(await getI18n())`This email address is already in use.`,
+      };
     }
 
     const codesOff = await emailCodesOff(user);
@@ -207,7 +213,7 @@ export const adminRemoveEmail = traceAction(
     }
 
     if (!realEmail(user)) {
-      return { error: "They don't have an email address." };
+      return { error: t(await getI18n())`They don't have an email address.` };
     }
 
     const codesOff = await emailCodesOff(user);
@@ -226,7 +232,7 @@ export const adminRemoveEmail = traceAction(
       emailCodesTurnedOff: codesOff,
     });
 
-    return { success: "Email removed." };
+    return { success: t(await getI18n())`Email removed.` };
   },
 );
 
@@ -241,7 +247,7 @@ export const adminSetEmailConfirmed = traceAction(
     }
 
     if (!realEmail(user)) {
-      return { error: "They don't have an email address." };
+      return { error: t(await getI18n())`They don't have an email address.` };
     }
 
     const codesOff = confirmed ? false : await emailCodesOff(user);
@@ -290,7 +296,9 @@ export const adminResetMfa = traceAction(
     });
 
     return {
-      success: "Two-step verification reset. Passkeys weren't changed.",
+      success: t(
+        await getI18n(),
+      )`Two-step verification reset. Passkeys weren't changed.`,
     };
   },
 );
@@ -333,7 +341,7 @@ export const adminSetPassword = traceAction(
     }
 
     if (typeof password !== "string" || password.length < MIN_PASSWORD_LENGTH) {
-      return { error: PASSWORD_LENGTH_MESSAGE };
+      return { error: passwordLengthMessage(await getI18n()) };
     }
 
     const hash = await bcrypt.hash(password, 10);
@@ -388,7 +396,7 @@ export const adminSendResetLink = traceAction(
     const email = realEmail(user);
 
     if (!email) {
-      return { error: "They don't have an email address." };
+      return { error: t(await getI18n())`They don't have an email address.` };
     }
 
     await clearMailThrottle("reset-password", user.id);
@@ -403,8 +411,8 @@ export const adminSendResetLink = traceAction(
     await audit(admin, "user.send_reset_link", user, { sent });
 
     return sent
-      ? { success: "Password reset link sent." }
-      : { error: "The reset link couldn't be sent." };
+      ? { success: t(await getI18n())`Password reset link sent.` }
+      : { error: t(await getI18n())`The reset link couldn't be sent.` };
   },
 );
 
@@ -424,7 +432,7 @@ export const adminEndSessions = traceAction(
 
     await audit(admin, "user.end_sessions", user, { ended: count });
 
-    return { success: `Logged out of ${count} sessions.` };
+    return { success: t(await getI18n())`Logged out of ${count} sessions.` };
   },
 );
 
@@ -442,7 +450,11 @@ export const adminSetBotLimit = traceAction(
     const maxBots = text === "" ? null : Number(text);
 
     if (maxBots !== null && (!Number.isInteger(maxBots) || maxBots < 0)) {
-      return { error: "Enter a whole number of 0 or more, or leave it blank." };
+      return {
+        error: t(
+          await getI18n(),
+        )`Enter a whole number of 0 or more, or leave it blank.`,
+      };
     }
 
     await prisma.user.update({
@@ -455,7 +467,7 @@ export const adminSetBotLimit = traceAction(
       to: maxBots,
     });
 
-    return { success: "Bot limit saved." };
+    return { success: t(await getI18n())`Bot limit saved.` };
   },
 );
 
@@ -490,7 +502,7 @@ export const adminSetTemplateGrants = traceAction(
 
     await audit(admin, "user.set_template_grants", user, { templateIds: ids });
 
-    return { success: "Templates saved." };
+    return { success: t(await getI18n())`Templates saved.` };
   },
 );
 
@@ -522,12 +534,16 @@ export const adminEmailUsers = traceAction(
     const cleanBody = body?.trim();
 
     if (!cleanSubject || !cleanBody) {
-      return { error: "Enter a subject and a message." };
+      return { error: t(await getI18n())`Enter a subject and a message.` };
     }
 
     if (test) {
       if (!canReceiveAdminEmail(admin)) {
-        return { error: "You need a confirmed email address to get a test." };
+        return {
+          error: t(
+            await getI18n(),
+          )`You need a confirmed email address to get a test.`,
+        };
       }
 
       const sent = await trySend("admin_message", () =>
@@ -540,8 +556,8 @@ export const adminEmailUsers = traceAction(
       );
 
       return sent
-        ? { success: "Test sent to your email address." }
-        : { error: "The test couldn't be sent." };
+        ? { success: t(await getI18n())`Test sent to your email address.` }
+        : { error: t(await getI18n())`The test couldn't be sent.` };
     }
 
     const { recipients, skipped } = splitRecipients(
@@ -550,7 +566,9 @@ export const adminEmailUsers = traceAction(
 
     if (recipients.length > MAX_RECIPIENTS) {
       return {
-        error: `You can email at most ${MAX_RECIPIENTS} users at once.`,
+        error: t(
+          await getI18n(),
+        )`You can email at most ${MAX_RECIPIENTS} users at once.`,
       };
     }
 
@@ -661,7 +679,7 @@ export const adminResaveBot = traceAction(
     });
     await auditBot(admin, "bot.resave", bot);
 
-    return { success: "Bot re-saved to bitpart." };
+    return { success: t(await getI18n())`Bot re-saved to bitpart.` };
   },
 );
 
@@ -686,7 +704,7 @@ export const adminSetPasscode = traceAction(
     const passcode = value?.trim().toUpperCase() ?? "";
 
     if (!/^[A-Z0-9]{4,32}$/.test(passcode)) {
-      return { error: "Use 4 to 32 letters and numbers." };
+      return { error: t(await getI18n())`Use 4 to 32 letters and numbers.` };
     }
 
     try {
@@ -698,7 +716,9 @@ export const adminSetPasscode = traceAction(
     await prisma.bot.update({ where: { id: bot.id }, data: { passcode } });
     await auditBot(admin, "bot.set_passcode", bot);
 
-    return { success: "Admin code changed and the bot re-saved." };
+    return {
+      success: t(await getI18n())`Admin code changed and the bot re-saved.`,
+    };
   },
 );
 
@@ -721,8 +741,9 @@ export const adminUnlinkBot = traceAction(
     await auditBot(admin, "bot.unlink", bot);
 
     return {
-      success:
-        "Unlinked. The phone still lists the linked device until it's removed in Signal's settings.",
+      success: t(
+        await getI18n(),
+      )`Unlinked. The phone still lists the linked device until it's removed in Signal's settings.`,
     };
   },
 );
@@ -760,19 +781,21 @@ const templateInput = ({ name, description, csml } = {}) => ({
 
 const checkTemplate = async (input, templateId) => {
   if (!input.name) {
-    return { error: "Enter a name." };
+    return { error: t(await getI18n())`Enter a name.` };
   }
 
   if (input.name.length > 100) {
-    return { error: "Use a name of at most 100 characters." };
+    return { error: t(await getI18n())`Use a name of at most 100 characters.` };
   }
 
   if (input.description && input.description.length > 500) {
-    return { error: "Use a description of at most 500 characters." };
+    return {
+      error: t(await getI18n())`Use a description of at most 500 characters.`,
+    };
   }
 
   if (!input.csml.trim()) {
-    return { error: "Enter the CSML." };
+    return { error: t(await getI18n())`Enter the CSML.` };
   }
 
   const taken = await prisma.botTemplate.findFirst({
@@ -784,14 +807,20 @@ const checkTemplate = async (input, templateId) => {
   });
 
   if (taken) {
-    return { error: "A template with this name already exists." };
+    return {
+      error: t(await getI18n())`A template with this name already exists.`,
+    };
   }
 
   const validation = await validateTemplate(input.csml);
 
   return validation.ok
     ? null
-    : { error: `Bitpart rejected the CSML: ${validation.error}` };
+    : {
+        error: t(
+          await getI18n(),
+        )`Bitpart rejected the CSML: ${validation.error}`,
+      };
 };
 
 export const adminGetTemplate = traceAction(
@@ -888,7 +917,9 @@ export const adminDeleteTemplate = traceAction(
 
     if (template._count.bots) {
       return {
-        error: `${template._count.bots} bots use this template. Delete them first.`,
+        error: t(
+          await getI18n(),
+        )`${template._count.bots} bots use this template. Delete them first.`,
       };
     }
 
@@ -902,7 +933,7 @@ export const adminDeleteTemplate = traceAction(
       details: { name: template.name },
     });
 
-    return { success: "Template deleted." };
+    return { success: t(await getI18n())`Template deleted.` };
   },
 );
 
@@ -967,7 +998,7 @@ export const adminSetTemplateUsers = traceAction(
       details: { userIds: ids },
     });
 
-    return { success: "Users saved." };
+    return { success: t(await getI18n())`Users saved.` };
   },
 );
 
@@ -995,7 +1026,7 @@ export const adminCreateUser = traceAction(
     const sendLink = passwordMode === "link";
 
     try {
-      await SignupSchema.validate({
+      await signupSchema(await getI18n()).validate({
         username: name,
         password: sendLink ? "x".repeat(MIN_PASSWORD_LENGTH) : password,
       });
@@ -1004,26 +1035,33 @@ export const adminCreateUser = traceAction(
     }
 
     if (address && (!isValidEmail(address) || isPlaceholderEmail(address))) {
-      return { error: { email: "Enter a valid email address." } };
+      return {
+        error: { email: t(await getI18n())`Enter a valid email address.` },
+      };
     }
 
     if (sendLink && !address) {
       return {
         error: {
-          general:
-            "Add an email address to send a reset link, or set a password.",
+          general: t(
+            await getI18n(),
+          )`Add an email address to send a reset link, or set a password.`,
         },
       };
     }
 
     if (!sendLink && password !== passwordConfirm) {
-      return { error: { passwordConfirm: "Passwords do not match." } };
+      return {
+        error: { passwordConfirm: t(await getI18n())`Passwords do not match.` },
+      };
     }
 
     if (await accountExists(name, address)) {
       return {
         error: {
-          username: "A user with this username or email already exists.",
+          username: t(
+            await getI18n(),
+          )`A user with this username or email already exists.`,
         },
       };
     }
@@ -1081,7 +1119,9 @@ export const adminCreateUser = traceAction(
     ].filter(Boolean);
 
     return {
-      success: `User ${name} created${notes.length ? `; ${notes.join(", ")}` : ""}.`,
+      success: t(
+        await getI18n(),
+      )`User ${name} created${notes.length ? `; ${notes.join(", ")}` : ""}.`,
       id: user.id,
     };
   },
@@ -1138,11 +1178,15 @@ export const adminDeleteUsers = traceAction(
     const admin = await requireAdmin();
 
     if (!Array.isArray(userIds) || !userIds.length) {
-      return { error: "Choose some users to delete." };
+      return { error: t(await getI18n())`Choose some users to delete.` };
     }
 
     if (userIds.length > MAX_DELETE) {
-      return { error: `You can delete at most ${MAX_DELETE} users at once.` };
+      return {
+        error: t(
+          await getI18n(),
+        )`You can delete at most ${MAX_DELETE} users at once.`,
+      };
     }
 
     const results = [];
@@ -1437,7 +1481,7 @@ export const adminGrantTemplates = traceAction(
     ]);
 
     if (!users.length) {
-      return { error: "Choose some users." };
+      return { error: t(await getI18n())`Choose some users.` };
     }
 
     await prisma.botTemplateGrant.createMany({
@@ -1458,7 +1502,9 @@ export const adminGrantTemplates = traceAction(
     }
 
     return {
-      success: `Gave ${users.length} users access to ${templates.length} templates.`,
+      success: t(
+        await getI18n(),
+      )`Gave ${users.length} users access to ${templates.length} templates.`,
     };
   },
 );
