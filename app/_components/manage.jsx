@@ -169,8 +169,6 @@ function Status({ status }) {
   );
 }
 
-export const MANAGE_TABS = ["status", "users", "bots", "templates", "audit"];
-
 export default function Manage({
   tab,
   params,

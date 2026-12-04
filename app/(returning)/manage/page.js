@@ -7,7 +7,8 @@ import { listBots } from "@/app/_lib/adminBots";
 import { listTemplates } from "@/app/_lib/adminTemplates";
 
 import AccountPage from "@/app/_components/accountPage";
-import Manage, { MANAGE_TABS } from "@/app/_components/manage";
+import Manage from "@/app/_components/manage";
+import { MANAGE_TABS } from "@/app/_lib/manageTabs";
 import NeedsSecondFactor from "@/app/_components/needsSecondFactor";
 
 export const dynamic = "force-dynamic";
