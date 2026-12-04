@@ -4,6 +4,7 @@ import { pickTranslatable } from "@/app/_lib/translatableFields";
 
 export const LANGUAGE_ENDONYMS = {
   en: "English",
+  es: "Español",
   "ar-XB": "Pseudo RTL",
 };
 
