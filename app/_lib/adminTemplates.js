@@ -1,7 +1,7 @@
 import { prisma } from "@/lib/prisma";
 import { emsUrl, sendBitpartMessage } from "@/app/_lib/bitpart";
 import { bitpartHosts } from "@/app/_lib/adminStatus";
-import { PAGE_SIZE } from "@/app/_lib/adminUsers";
+import { pageCount, paging } from "@/app/_lib/paging";
 import { renderTemplate } from "@/app/_lib/templateCsml";
 
 const param = (params, name) => {
@@ -20,7 +20,7 @@ export const templatesQuery = (params = {}) => {
   const q = param(params, "q");
   const sort = SORTS[param(params, "sort")] ? param(params, "sort") : "name";
   const dir = param(params, "dir") === "desc" ? "desc" : "asc";
-  const page = Math.max(1, Number.parseInt(param(params, "page"), 10) || 1);
+  const { page, size, skip, take } = paging(params);
 
   return {
     where: q
@@ -32,16 +32,17 @@ export const templatesQuery = (params = {}) => {
         }
       : {},
     orderBy: SORTS[sort](dir),
-    skip: (page - 1) * PAGE_SIZE,
-    take: PAGE_SIZE,
+    skip,
+    take,
     page,
+    size,
     sort,
     dir,
   };
 };
 
 export const listTemplates = async (params) => {
-  const { where, orderBy, skip, take, page, sort, dir } =
+  const { where, orderBy, skip, take, page, size, sort, dir } =
     templatesQuery(params);
   const [templates, total] = await Promise.all([
     prisma.botTemplate.findMany({
@@ -68,7 +69,8 @@ export const listTemplates = async (params) => {
     })),
     total,
     page,
-    pages: Math.max(1, Math.ceil(total / PAGE_SIZE)),
+    size,
+    pages: pageCount(total, size),
     sort,
     dir,
   };

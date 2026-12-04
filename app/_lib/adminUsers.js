@@ -1,4 +1,5 @@
 import { prisma } from "@/lib/prisma";
+import { DEFAULT_PAGE_SIZE, pageCount, paging } from "@/app/_lib/paging";
 import { adminUsernames, isAdminUsername } from "@/app/_lib/admin-list";
 import { botLimit } from "@/app/_lib/botLimit";
 import { emailBucket, mfaBucket } from "@/app/_lib/dbGauges";
@@ -8,7 +9,7 @@ import {
   realEmail,
 } from "@/app/_lib/placeholderEmail";
 
-export const PAGE_SIZE = 25;
+export const PAGE_SIZE = DEFAULT_PAGE_SIZE;
 
 export const MAX_RECIPIENTS = 1000;
 
@@ -57,7 +58,7 @@ export const usersQuery = (params = {}) => {
   const q = param(params, "q");
   const sort = SORTS[param(params, "sort")] ? param(params, "sort") : "created";
   const dir = param(params, "dir") === "asc" ? "asc" : "desc";
-  const page = Math.max(1, Number.parseInt(param(params, "page"), 10) || 1);
+  const { page, size, skip, take } = paging(params);
   const and = [];
 
   if (q) {
@@ -93,9 +94,10 @@ export const usersQuery = (params = {}) => {
   return {
     where: and.length ? { AND: and } : {},
     orderBy: SORTS[sort](dir),
-    skip: (page - 1) * PAGE_SIZE,
-    take: PAGE_SIZE,
+    skip,
+    take,
     page,
+    size,
     sort,
     dir,
   };
@@ -130,7 +132,8 @@ export const userRow = (user) => ({
 });
 
 export const listUsers = async (params) => {
-  const { where, orderBy, skip, take, page, sort, dir } = usersQuery(params);
+  const { where, orderBy, skip, take, page, size, sort, dir } =
+    usersQuery(params);
   const [users, total] = await Promise.all([
     prisma.user.findMany({ where, orderBy, skip, take, select: userSelect }),
     prisma.user.count({ where }),
@@ -140,7 +143,8 @@ export const listUsers = async (params) => {
     users: users.map(userRow),
     total,
     page,
-    pages: Math.max(1, Math.ceil(total / PAGE_SIZE)),
+    size,
+    pages: pageCount(total, size),
     sort,
     dir,
   };
@@ -154,10 +158,8 @@ export const splitRecipients = (users) => ({
   skipped: users.filter((user) => !canReceiveAdminEmail(user)).length,
 });
 
-const AUDIT_PAGE_SIZE = PAGE_SIZE;
-
 export const auditQuery = (params = {}) => {
-  const page = Math.max(1, Number.parseInt(param(params, "page"), 10) || 1);
+  const { page, size, skip, take } = paging(params);
   const where = {};
 
   if (param(params, "adminId")) where.adminId = param(params, "adminId");
@@ -172,14 +174,15 @@ export const auditQuery = (params = {}) => {
   return {
     where,
     orderBy: [{ createdAt: "desc" }],
-    skip: (page - 1) * AUDIT_PAGE_SIZE,
-    take: AUDIT_PAGE_SIZE,
+    skip,
+    take,
     page,
+    size,
   };
 };
 
 export const listAudit = async (params) => {
-  const { where, orderBy, skip, take, page } = auditQuery(params);
+  const { where, orderBy, skip, take, page, size } = auditQuery(params);
   const [entries, total, actions, targetTypes, adminIds] = await Promise.all([
     prisma.adminAuditLog.findMany({ where, orderBy, skip, take }),
     prisma.adminAuditLog.count({ where }),
@@ -214,7 +217,8 @@ export const listAudit = async (params) => {
     })),
     total,
     page,
-    pages: Math.max(1, Math.ceil(total / AUDIT_PAGE_SIZE)),
+    size,
+    pages: pageCount(total, size),
     actions: actions.map((a) => a.action),
     targetTypes: targetTypes.map((t) => t.targetType),
     admins,

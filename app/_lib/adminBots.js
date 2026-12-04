@@ -6,7 +6,7 @@ import {
   staleAfterMs,
   statusBucket,
 } from "@/app/_lib/adminStatus";
-import { PAGE_SIZE } from "@/app/_lib/adminUsers";
+import { pageCount, paging } from "@/app/_lib/paging";
 
 const param = (params, name) => {
   const value = params?.[name];
@@ -63,7 +63,7 @@ export const botsQuery = (
   const q = param(params, "q");
   const sort = SORTS[param(params, "sort")] ? param(params, "sort") : "created";
   const dir = param(params, "dir") === "asc" ? "asc" : "desc";
-  const page = Math.max(1, Number.parseInt(param(params, "page"), 10) || 1);
+  const { page, size, skip, take } = paging(params);
   const and = [];
 
   if (q) {
@@ -98,9 +98,10 @@ export const botsQuery = (
   return {
     where: and.length ? { AND: and } : {},
     orderBy: SORTS[sort](dir),
-    skip: (page - 1) * PAGE_SIZE,
-    take: PAGE_SIZE,
+    skip,
+    take,
     page,
+    size,
     sort,
     dir,
     owners,
@@ -148,10 +149,8 @@ export const botRow = (bot, options) => ({
 export const listBots = async (params) => {
   const now = Date.now();
   const staleMs = staleAfterMs();
-  const { where, orderBy, skip, take, page, sort, dir, owners } = botsQuery(
-    params,
-    { now, staleMs },
-  );
+  const { where, orderBy, skip, take, page, size, sort, dir, owners } =
+    botsQuery(params, { now, staleMs });
 
   const [bots, total, hosts, ownerUsers] = await Promise.all([
     prisma.bot.findMany({ where, orderBy, skip, take, select: BOT_ROW_SELECT }),
@@ -174,7 +173,8 @@ export const listBots = async (params) => {
     bots: bots.map((bot) => botRow(bot, { now, staleMs })),
     total,
     page,
-    pages: Math.max(1, Math.ceil(total / PAGE_SIZE)),
+    size,
+    pages: pageCount(total, size),
     sort,
     dir,
     instances: hosts.map((h) => ({

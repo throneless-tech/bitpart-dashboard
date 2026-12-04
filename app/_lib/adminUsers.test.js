@@ -168,6 +168,20 @@ describe("auditQuery", () => {
       skip: PAGE_SIZE,
       take: PAGE_SIZE,
       page: 2,
+      size: PAGE_SIZE,
     });
+  });
+});
+
+describe("page size", () => {
+  it("accepts 10, 25, 50 or 100, else 25", () => {
+    expect(usersQuery({ size: "50", page: "3" })).toMatchObject({
+      take: 50,
+      skip: 100,
+      size: 50,
+    });
+    expect(usersQuery({ size: "100" }).take).toBe(100);
+    expect(usersQuery({ size: "7" }).take).toBe(PAGE_SIZE);
+    expect(auditQuery({ size: "10" }).take).toBe(10);
   });
 });
