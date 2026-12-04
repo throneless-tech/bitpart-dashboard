@@ -51,3 +51,19 @@ describe("csml output before i18n", () => {
     });
   }
 });
+
+describe("csml in another language", () => {
+  it("translates text and keeps English keywords working", async () => {
+    const csml = await formatCsml(
+      escapeSpecials(fixture("tipline")),
+      "AB12CD",
+      "ar-XB",
+    );
+
+    expect(csml).not.toContain("Incorrect passcode.");
+    expect(csml).toMatch(
+      /event\.to_lowercase\(\) == "delete" \|\| event\.to_lowercase\(\) == "[^"]+"/,
+    );
+    expect(csml).toContain('passcode.contains("AB12CD")');
+  });
+});

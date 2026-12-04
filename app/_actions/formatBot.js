@@ -3,6 +3,14 @@ import { errorFields, logger } from "@/app/_lib/logger";
 
 // base imports
 import fs from "node:fs/promises";
+import { localizeCsml } from "@/app/_lib/csmlStrings.mjs";
+import { csmlTranslator } from "@/app/_lib/csmlCatalog.mjs";
+import {
+  FAQ_INTRO,
+  FAQ_OTHER,
+  NO_FAQ,
+  PROBLEMS_INTRO,
+} from "@/app/_lib/csmlFormatStrings.mjs";
 import { prisma } from "@/lib/prisma";
 import { renderTemplate } from "@/app/_lib/templateCsml";
 
@@ -48,7 +56,7 @@ export const formatBotName = async (botName, username) => {
 };
 
 // format the csml string for bitpart
-export const formatCsml = async (data, passcode) => {
+export const formatCsml = async (data, passcode, language = "en") => {
   if (data.botType === "custom") {
     const template = data.templateId
       ? await prisma.botTemplate.findUnique({
@@ -76,7 +84,10 @@ export const formatCsml = async (data, passcode) => {
     return data;
   });
 
-  csml = template;
+  const translate = csmlTranslator(language);
+  const tr = (id) => translate("formatBot", id) ?? id;
+
+  csml = localizeCsml(template, data.botType, translate);
 
   schema.map((field) => {
     // fill in csml template with data
@@ -123,8 +134,7 @@ export const formatCsml = async (data, passcode) => {
           let answers = "";
 
           if (data[field].length) {
-            questions =
-              "FAQ\n\nHere are some frequently asked questions. Does your question fall under one of these?\n";
+            questions = tr(FAQ_INTRO);
 
             data[field].map((f, i) => {
               if (f.question.length) {
@@ -142,13 +152,12 @@ export const formatCsml = async (data, passcode) => {
             });
 
             questions =
-              questions +
-              `${data[field].length + 1}. Other\n\nReply with the number.`;
+              questions + `${data[field].length + 1}. ${tr(FAQ_OTHER)}`;
 
             csml = csml.replace(`[${field}.length]`, length + 1);
             csml = csml.replace(`[${field}.answers]`, answers);
           } else {
-            questions = "Apologies, no FAQ have been entered for this bot.";
+            questions = tr(NO_FAQ);
             csml = csml.replace("[faq.answers]", "");
           }
 
@@ -159,8 +168,7 @@ export const formatCsml = async (data, passcode) => {
           let solutions = "";
 
           if (data[field].length) {
-            problems =
-              "FAQ\n\nHere are some frequently asked questions. Does your question fall under one of these? If so, please enter the number:\n\n";
+            problems = tr(PROBLEMS_INTRO);
 
             data[field].map((f, i) => {
               if (f.problem.length) {
@@ -180,7 +188,7 @@ export const formatCsml = async (data, passcode) => {
             csml = csml.replaceAll(`[${field}.length]`, length + 1);
             csml = csml.replaceAll(`[${field}.solutions]`, solutions);
           } else {
-            problems = "Apologies, no FAQ have been entered for this bot.";
+            problems = tr(NO_FAQ);
             csml = csml.replace("[problems.solutions]", "");
           }
 

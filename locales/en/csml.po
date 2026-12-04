@@ -1,0 +1,1512 @@
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: en\n"
+
+#: csml/broadcast.csml:308
+msgctxt "broadcast"
+msgid "[faq]"
+msgstr ""
+
+#: csml/broadcast.csml:101
+msgctxt "broadcast"
+msgid ""
+"Agree - I want to be added to the broadcast channel and consent to receiving messages\n"
+"\n"
+"Disagree - please remove me from the broadcast channel\n"
+"\n"
+"Reply with 'Agree' or 'Disagree'."
+msgstr ""
+
+#: csml/broadcast.csml:181
+msgctxt "broadcast"
+msgid ""
+"Confirmed, we've added you to the channel.\n"
+"\n"
+"Welcome!"
+msgstr ""
+
+#: csml/broadcast.csml:354
+msgctxt "broadcast"
+msgid ""
+"Did that solve your problem?\n"
+"\n"
+"Reply Yes or No."
+msgstr ""
+
+#: csml/broadcast.csml:93
+msgctxt "broadcast"
+msgid ""
+"Hi. You have found the broadcast channel [name].\n"
+"\n"
+"We use a service called Bitpart to relay messages, which collects the same information as the Signal app does (namely the public key information associated with each account that is needed to encrypt messages between recipients).  \n"
+"\n"
+"You can agree, and receive periodic messages.   \n"
+"\n"
+"You can disagree, and end the conversation."
+msgstr ""
+
+#: csml/broadcast.csml:56
+msgctxt "broadcast"
+msgid "Incorrect passcode."
+msgstr ""
+
+#: csml/broadcast.csml:230
+msgctxt "broadcast"
+msgid ""
+"Menu\n"
+"\n"
+"Reply with the corresponding number:\n"
+"\n"
+"1. About this channel\n"
+"\n"
+"You have the right to be forgotten. At any time, send 'Delete' to stop receiving messages and be removed from this channel.\n"
+"\n"
+"Send 'Menu' at any time to come back to this menu."
+msgstr ""
+
+#: csml/broadcast.csml:208
+msgctxt "broadcast"
+msgid ""
+"Menu\n"
+"\n"
+"Reply with the corresponding number:\n"
+"\n"
+"1. About this channel\n"
+"2. Frequently asked questions (FAQ)\n"
+"\n"
+"You have the right to be forgotten. At any time, send 'Delete' to stop receiving messages and be removed from this channel.\n"
+"\n"
+"Send 'Menu' at any time to come back to this menu."
+msgstr ""
+
+#: csml/broadcast.csml:219
+msgctxt "broadcast"
+msgid ""
+"Menu\n"
+"\n"
+"Reply with the corresponding number:\n"
+"\n"
+"1. About this channel\n"
+"2. Safety tips\n"
+"\n"
+"You have the right to be forgotten. At any time, send 'Delete' to stop receiving messages and be removed from this channel.\n"
+"\n"
+"Send 'Menu' at any time to come back to this menu."
+msgstr ""
+
+#: csml/broadcast.csml:196
+msgctxt "broadcast"
+msgid ""
+"Menu\n"
+"\n"
+"Reply with the corresponding number:\n"
+"\n"
+"1. About this channel\n"
+"2. Safety tips\n"
+"3. Frequently asked questions (FAQ)\n"
+"\n"
+"You have the right to be forgotten. At any time, send 'Delete' to stop receiving messages and be removed from this channel.\n"
+"\n"
+"Send 'Menu' at any time to come back to this menu."
+msgstr ""
+
+#: csml/broadcast.csml:32
+msgctxt "broadcast"
+msgid "Please enter your admin passcode now, or reply with 'Exit' to exit administrator mode."
+msgstr ""
+
+#: csml/broadcast.csml:72
+msgctxt "broadcast"
+msgid "Please send me your message now."
+msgstr ""
+
+#: csml/broadcast.csml:324
+msgctxt "broadcast"
+msgid ""
+"Reply with 'FAQ' to see the list of questions.\n"
+"  \n"
+"Reply with 'Menu' to return home."
+msgstr ""
+
+#: csml/broadcast.csml:360
+msgctxt "broadcast"
+msgid ""
+"Reply with 'FAQ' to see the list of questions.\n"
+"    \n"
+"Reply with 'Menu' to return home."
+msgstr ""
+
+#: csml/broadcast.csml:248
+#: csml/broadcast.csml:282
+msgctxt "broadcast"
+msgid ""
+"Safety tips\n"
+"\n"
+"[safetyTips]"
+msgstr ""
+
+#: csml/broadcast.csml:119
+#: csml/broadcast.csml:141
+#: csml/broadcast.csml:170
+#: csml/broadcast.csml:264
+#: csml/broadcast.csml:298
+#: csml/broadcast.csml:322
+#: csml/broadcast.csml:339
+#: csml/broadcast.csml:375
+#: csml/broadcast.csml:387
+#: csml/broadcast.csml:407
+#: csml/broadcast.csml:87
+msgctxt "broadcast"
+msgid "Sorry, the bot did not understand 🤖"
+msgstr ""
+
+#: csml/broadcast.csml:243
+#: csml/broadcast.csml:277
+msgctxt "broadcast"
+msgid ""
+"This is a way to receive messages without being in a group (which can potentially compromise everyone in the group).\n"
+"    \n"
+"[description]"
+msgstr ""
+
+#: csml/broadcast.csml:393
+msgctxt "broadcast"
+msgid ""
+"We've understood that you have a question not covered by the FAQ. Please reach out to [referral] for support.\n"
+"  \n"
+"At any time, send 'Delete' to stop receiving messages and be removed from this channel."
+msgstr ""
+
+#: csml/broadcast.csml:18
+msgctxt "broadcast"
+msgid "Welcome, you are now set up as a bot administrator for [name]. You can now send broadcast messages."
+msgstr ""
+
+#: csml/broadcast.csml:41
+msgctxt "broadcast"
+msgid "Welcome, you are now set up as a bot administrator who can send broadcast messages."
+msgstr ""
+
+#: csml/broadcast.csml:64
+msgctxt "broadcast"
+msgid ""
+"What would you like to do? Enter a number:\n"
+"\n"
+"1. Broadcast a message\n"
+"2. Exit this conversation and interact as a bot user\n"
+"3. Delete my data"
+msgstr ""
+
+#: csml/broadcast.csml:81
+msgctxt "broadcast"
+msgid "You can send a message that says 'Admin' at any time to return to this menu."
+msgstr ""
+
+#: csml/broadcast.csml:151
+msgctxt "broadcast"
+msgid ""
+"You have asked that you be removed from the channel and all your data be deleted from the system.\n"
+"  \n"
+"Once this happens, you will no longer be able to receive messages from this number, unless you send a message to it again.\n"
+"\n"
+"Reply with 'Delete' to confirm.\n"
+"\n"
+"Reply with 'Back' to go back to the beginning."
+msgstr ""
+
+#: csml/broadcast.csml:125
+msgctxt "broadcast"
+msgid ""
+"You have asked that you be removed from the conversation and all your data be deleted from the system\n"
+"\n"
+"Once this happens, you will no longer be able to receive messages from this number, unless you send a message to it again.\n"
+"\n"
+"Reply with 'Delete' to confirm.\n"
+"\n"
+"Reply with 'Back' to go back to the beginning."
+msgstr ""
+
+#: csml/broadcast.csml:52
+msgctxt "broadcast"
+msgid "You have tried to login too many times. Please contact an administrator for help."
+msgstr ""
+
+#: csml/broadcast.csml:176
+msgctxt "broadcast"
+msgid "Your information has been deleted from the bot's system and you will no longer receive messages."
+msgstr ""
+
+#: csml/broadcast.csml:77
+msgctxt "broadcast"
+msgid "Your message has been sent."
+msgstr ""
+
+#: csml/esim.csml:166
+msgctxt "esim"
+msgid "[description]"
+msgstr ""
+
+#: csml/esim.csml:162
+msgctxt "esim"
+msgid "[privacyPolicy]"
+msgstr ""
+
+#: csml/esim.csml:497
+msgctxt "esim"
+msgid ""
+"A user had a problem not covered in the help section of the eSIM distribution, and provided the following contact information: Via {{contact_preference}}, contact {{contact_number}}.\n"
+"  \n"
+"Here is the problem they experienced: {{problem}}"
+msgstr ""
+
+#: csml/esim.csml:515
+msgctxt "esim"
+msgid ""
+"A user had the following problem not covered in the help section of the eSIM distribution: {{problem}}.\n"
+"    \n"
+"They sent this problem anonymously and did not wish to be contacted."
+msgstr ""
+
+#: csml/esim.csml:378
+msgctxt "esim"
+msgid ""
+"DELETE eSIM\n"
+"\n"
+"Step 1: Open your phone's Settings.\n"
+"2. Tap on 'Connections' (Android)\n"
+"3. Then, choose 'SIM card manager.'\n"
+"4. Pick the eSIM plan you want to delete.\n"
+"5. Turn off the eSIM by toggling the switch. Finally, tap on 'Remove'."
+msgstr ""
+
+#: csml/esim.csml:366
+msgctxt "esim"
+msgid ""
+"eSIM Activation\n"
+"\n"
+"[activationInstructions]"
+msgstr ""
+
+#: csml/esim.csml:372
+msgctxt "esim"
+msgid ""
+"eSIM Troubleshooting\n"
+"\n"
+"[helpInstructions]"
+msgstr ""
+
+#: csml/esim.csml:357
+msgctxt "esim"
+msgid ""
+"Help\n"
+"\n"
+"1. How to activate an eSIM\n"
+"2. My eSIM isn't working\n"
+"3. Delete my eSIM\n"
+"4. Other"
+msgstr ""
+
+#: csml/esim.csml:65
+msgctxt "esim"
+msgid "Incorrect passcode."
+msgstr ""
+
+#: csml/esim.csml:142
+msgctxt "esim"
+msgid ""
+"Menu\n"
+"\n"
+"What would you like to do?\n"
+"\n"
+"1. Get an eSIM\n"
+"2. Get help with my eSIM\n"
+"3. My data rights\n"
+"4. About us\n"
+"\n"
+"Enter the number"
+msgstr ""
+
+#: csml/esim.csml:513
+msgctxt "esim"
+msgid "Ok, we will not contact you."
+msgstr ""
+
+#: csml/esim.csml:208
+#: csml/esim.csml:269
+#: csml/esim.csml:440
+#: csml/esim.csml:483
+msgctxt "esim"
+msgid "Please contact us again if you need us."
+msgstr ""
+
+#: csml/esim.csml:41
+msgctxt "esim"
+msgid "Please enter your admin passcode now, or reply with 'Exit' to exit administrator mode."
+msgstr ""
+
+#: csml/esim.csml:506
+msgctxt "esim"
+msgid ""
+"Reply 'No' to confirm we will not contact you.\n"
+"\n"
+"Reply 'Back' to go to the previous menu of options"
+msgstr ""
+
+#: csml/esim.csml:261
+msgctxt "esim"
+msgid ""
+"Sorry, an eSIM won't work for your device.\n"
+"    \n"
+"Would you like to flag this to our team? Reply with 'Yes' if so, or 'No' to end this conversation."
+msgstr ""
+
+#: csml/esim.csml:127
+#: csml/esim.csml:174
+#: csml/esim.csml:180
+#: csml/esim.csml:212
+#: csml/esim.csml:238
+#: csml/esim.csml:273
+#: csml/esim.csml:283
+#: csml/esim.csml:345
+#: csml/esim.csml:394
+#: csml/esim.csml:422
+#: csml/esim.csml:486
+#: csml/esim.csml:529
+#: csml/esim.csml:90
+msgctxt "esim"
+msgid "Sorry, the bot did not understand 🤖"
+msgstr ""
+
+#: csml/esim.csml:247
+msgctxt "esim"
+msgid ""
+"STEP 1:\n"
+"\n"
+"First, you need to make sure that your phone is compatible.\n"
+"\n"
+"To do this, please go to your phone's Settings > Connections or SIM Manager. If your device is eSIM compatible you should be able to see if you have the option to add an eSIM.\n"
+"\n"
+"Alternatively open your phone app, dial *#06# and press the call button. If your device is eSIM compatible you should be able to see an EID number.\n"
+"\n"
+"Is your device e-sim compatible? Reply with 'Yes' or 'No'."
+msgstr ""
+
+#: csml/esim.csml:323
+msgctxt "esim"
+msgid ""
+"Step 2:\n"
+"\n"
+"Here is a unique eSIM code for you:\n"
+"\n"
+"{{esim}}\n"
+"\n"
+"Here are the instructions for it to work:\n"
+"\n"
+"[activationInstructions]\n"
+"\n"
+"If you can't get it to work, reply with 'Help'."
+msgstr ""
+
+#: csml/esim.csml:100
+msgctxt "esim"
+msgid ""
+"Thank you for contacting [name]. \n"
+"\n"
+"[description]\n"
+"\n"
+"We use a service called Bitpart to relay messages, which collects the same information as the Signal app does (namely the public key information associated with each account that is needed to encrypt messages between recipients).\n"
+"\n"
+"This is an automated messaging system so you can get quicker responses, but you can always reach a human."
+msgstr ""
+
+#: csml/esim.csml:501
+msgctxt "esim"
+msgid "Thank you. An admin will continue this conversation. Please note that it might take some time for them to get in touch."
+msgstr ""
+
+#: csml/esim.csml:451
+msgctxt "esim"
+msgid ""
+"Thank you. When you provide contact information, please note that if we have forwarding set up, it will be forwarded to team members' Signal accounts. \n"
+"\n"
+"How do you prefer we contact you? Please choose the number that corresponds with your preferred method.\n"
+"  \n"
+"1. Signal call\n"
+"2. Signal text message\n"
+"3. Phone call\n"
+"4. Any\n"
+"5. None, don't contact me"
+msgstr ""
+
+#: csml/esim.csml:491
+msgctxt "esim"
+msgid "Thank you. Your preference is noted. Please share your preferred phone number or Signal username, if applicable."
+msgstr ""
+
+#: csml/esim.csml:414
+msgctxt "esim"
+msgid "Thanks for using this service, we hope your eSIM helps."
+msgstr ""
+
+#: csml/esim.csml:428
+msgctxt "esim"
+msgid ""
+"We've understood that you have a question not covered by the help section.\n"
+"\n"
+"Please note that if we have forwarding set up, your question will be forwarded to team members' Signal accounts.\n"
+"\n"
+"Please type your question:"
+msgstr ""
+
+#: csml/esim.csml:26
+#: csml/esim.csml:50
+msgctxt "esim"
+msgid "Welcome, you are now set up as a bot administrator who can receive messages from people who have asked for human support. You will receive messages from bot users as they come in. Otherwise, send a message that says 'Help' at any time to exit the conversation or delete your data."
+msgstr ""
+
+#: csml/esim.csml:400
+msgctxt "esim"
+msgid ""
+"What would you like to do now?\n"
+"\n"
+"Reply with 'Help' to go back to the help menu\n"
+"\n"
+"Reply with 'Human' to get more support\n"
+"\n"
+"Reply with 'End' to end this chat for today."
+msgstr ""
+
+#: csml/esim.csml:184
+msgctxt "esim"
+msgid ""
+"What would you like to do now?\n"
+"\n"
+"Reply with 'Menu' to go back to the main menu.\n"
+"\n"
+"Reply with 'Help' to go back to the help menu.\n"
+"\n"
+"Reply with 'Talk to a human' to get more support.\n"
+"\n"
+"Reply with 'End' to end this chat for today."
+msgstr ""
+
+#: csml/esim.csml:73
+msgctxt "esim"
+msgid ""
+"What would you like to do? Enter a number:\n"
+"\n"
+"1. Exit this conversation and interact as a bot user\n"
+"2. Delete my data\n"
+"\n"
+"You do not need to do anything else to receive messages."
+msgstr ""
+
+#: csml/esim.csml:82
+msgctxt "esim"
+msgid "You can send a message that says 'Admin' at any time to return to this menu."
+msgstr ""
+
+#: csml/esim.csml:111
+msgctxt "esim"
+msgid ""
+"You have asked that you be removed from the conversation and all your data be deleted from the system.\n"
+"  \n"
+"Once this happens, you will no longer be able to receive messages from this number, unless you send a message to it again.\n"
+"\n"
+"Reply with 'Delete' to confirm.\n"
+"\n"
+"Reply with 'Back' to go back to the beginning."
+msgstr ""
+
+#: csml/esim.csml:222
+msgctxt "esim"
+msgid ""
+"You have asked that you be removed from the conversation and all your data be deleted from the system.\n"
+"  \n"
+"Once this happens, you will no longer be able to receive messages from this number, unless you send a message to it again.\n"
+"  \n"
+"Reply with 'Delete' to confirm.\n"
+"  \n"
+"Reply with 'Back' to go back to the beginning."
+msgstr ""
+
+#: csml/esim.csml:61
+msgctxt "esim"
+msgid "You have tried to login too many times. Please contact an administrator for help."
+msgstr ""
+
+#: csml/esim.csml:132
+msgctxt "esim"
+msgid "Your information has been deleted from the bot's system and you will no longer receive messages."
+msgstr ""
+
+#: app/_actions/formatBot.js
+msgctxt "formatBot"
+msgid "Apologies, no FAQ have been entered for this bot."
+msgstr ""
+
+#: app/_actions/formatBot.js
+msgctxt "formatBot"
+msgid ""
+"FAQ\n"
+"\n"
+"Here are some frequently asked questions. Does your question fall under one of these?\n"
+""
+msgstr ""
+
+#: app/_actions/formatBot.js
+msgctxt "formatBot"
+msgid ""
+"FAQ\n"
+"\n"
+"Here are some frequently asked questions. Does your question fall under one of these? If so, please enter the number:\n"
+"\n"
+""
+msgstr ""
+
+#: app/_actions/formatBot.js
+msgctxt "formatBot"
+msgid ""
+"Other\n"
+"\n"
+"Reply with the number."
+msgstr ""
+
+#: csml/helpdesk.csml:205
+msgctxt "helpdesk"
+msgid "[problems]"
+msgstr ""
+
+#: csml/helpdesk.csml:357
+msgctxt "helpdesk"
+msgid ""
+"A user had a problem not covered by the helpdesk, and provided the following contact information: Via {{contact_preference}}, contact {{contact_number}}.\n"
+"  \n"
+"Here is the problem they experienced: {{problem}}"
+msgstr ""
+
+#: csml/helpdesk.csml:375
+msgctxt "helpdesk"
+msgid ""
+"A user had a problem not covered by the helpdesk: {{problem}}.\n"
+"    \n"
+"They sent this problem anonymously and did not wish to be contacted."
+msgstr ""
+
+#: csml/helpdesk.csml:230
+msgctxt "helpdesk"
+msgid ""
+"Did that solve your problem?\n"
+"\n"
+"Reply 'Yes' or 'No'."
+msgstr ""
+
+#: csml/helpdesk.csml:255
+msgctxt "helpdesk"
+msgid ""
+"Glad that helped.\n"
+"  \n"
+"Reply with 'FAQ' to return to ask further questions.\n"
+"\n"
+"Reply with 'Delete' to delete your data from our system.\n"
+"\n"
+"Reply with 'End' to end this conversation.\n"
+"  \n"
+"Remember that if this is a sensitive conversation you can delete the conversation from the Signal app."
+msgstr ""
+
+#: csml/helpdesk.csml:58
+msgctxt "helpdesk"
+msgid "Incorrect passcode."
+msgstr ""
+
+#: csml/helpdesk.csml:154
+msgctxt "helpdesk"
+msgid ""
+"My data\n"
+"  \n"
+"[privacyPolicy]"
+msgstr ""
+
+#: csml/helpdesk.csml:373
+msgctxt "helpdesk"
+msgid "Ok, we will not contact you."
+msgstr ""
+
+#: csml/helpdesk.csml:100
+msgctxt "helpdesk"
+msgid ""
+"Our helpdesk will ask you to select the problem you're experiencing.\n"
+"\n"
+"[storageAccess]\n"
+"\n"
+"We will not ask you for personal information.\n"
+"\n"
+"For more information at any time, including how to delete your data, you can reply with 'My data'.\n"
+"\n"
+"To continue, reply with 'Agree'.\n"
+"\n"
+"To disagree and end the conversation, reply with 'End'."
+msgstr ""
+
+#: csml/helpdesk.csml:273
+#: csml/helpdesk.csml:300
+#: csml/helpdesk.csml:341
+msgctxt "helpdesk"
+msgid "Please contact us again if you need us."
+msgstr ""
+
+#: csml/helpdesk.csml:34
+msgctxt "helpdesk"
+msgid "Please enter your admin passcode now, or reply with 'Exit' to exit administrator mode."
+msgstr ""
+
+#: csml/helpdesk.csml:366
+msgctxt "helpdesk"
+msgid ""
+"Reply 'No' to confirm we will not contact you.\n"
+"\n"
+"Reply 'Back' to go to the previous menu of options"
+msgstr ""
+
+#: csml/helpdesk.csml:157
+msgctxt "helpdesk"
+msgid ""
+"Reply with 'Agree' and continue to the main menu\n"
+"  \n"
+"Reply with 'Delete' to delete your data."
+msgstr ""
+
+#: csml/helpdesk.csml:122
+#: csml/helpdesk.csml:141
+#: csml/helpdesk.csml:170
+#: csml/helpdesk.csml:195
+#: csml/helpdesk.csml:201
+#: csml/helpdesk.csml:221
+#: csml/helpdesk.csml:244
+#: csml/helpdesk.csml:251
+#: csml/helpdesk.csml:278
+#: csml/helpdesk.csml:346
+#: csml/helpdesk.csml:389
+#: csml/helpdesk.csml:83
+msgctxt "helpdesk"
+msgid "Sorry, the bot did not understand 🤖"
+msgstr ""
+
+#: csml/helpdesk.csml:93
+msgctxt "helpdesk"
+msgid ""
+"Thank you for contacting [name]. [description] We use a secure automated messaging system so you can get quicker answers to problems, and our team is on hand to help.\n"
+"\n"
+"We use a service called Bitpart to relay messages, which collects the same information as the Signal app does (namely the public key information associated with each account that is needed to encrypt messages between recipients).  \n"
+"\n"
+"If you are in immediate physical danger contact [referral]."
+msgstr ""
+
+#: csml/helpdesk.csml:361
+msgctxt "helpdesk"
+msgid "Thank you. An admin will continue this conversation. They will aim to be in touch with you within [responseTime]."
+msgstr ""
+
+#: csml/helpdesk.csml:311
+msgctxt "helpdesk"
+msgid ""
+"Thank you. When you provide contact information, please note that if we have forwarding set up, it will be forwarded to team members' Signal accounts. \n"
+"\n"
+"How do you prefer we contact you? Please choose the number that corresponds with your preferred method.\n"
+"  \n"
+"1. Signal call\n"
+"2. Signal text message\n"
+"3. Phone call\n"
+"4. Any\n"
+"5. None, don't contact me"
+msgstr ""
+
+#: csml/helpdesk.csml:351
+msgctxt "helpdesk"
+msgid "Thank you. Your preference is noted. Please share your preferred phone number or Signal username, if applicable."
+msgstr ""
+
+#: csml/helpdesk.csml:284
+msgctxt "helpdesk"
+msgid ""
+"We've understood that you have a question not covered above.\n"
+"  \n"
+"Please note that if we have forwarding set up, your question will be forwarded to team members' Signal accounts.\n"
+"\n"
+"Please type your question:"
+msgstr ""
+
+#: csml/helpdesk.csml:18
+#: csml/helpdesk.csml:43
+msgctxt "helpdesk"
+msgid "Welcome, you are now set up as a bot administrator who can receive helpdesk messages from people who have asked for human support. You will receive messages from bot users as they come in. Otherwise, send a message that says 'Help' at any time to exit the conversation or delete your data."
+msgstr ""
+
+#: csml/helpdesk.csml:66
+msgctxt "helpdesk"
+msgid ""
+"What would you like to do? Enter a number:\n"
+"\n"
+"1. Exit this conversation and interact as a bot user\n"
+"2. Delete my data\n"
+"\n"
+"You do not need to do anything else to receive messages."
+msgstr ""
+
+#: csml/helpdesk.csml:75
+msgctxt "helpdesk"
+msgid "You can send a message that says 'Admin' at any time to return to this menu."
+msgstr ""
+
+#: csml/helpdesk.csml:127
+msgctxt "helpdesk"
+msgid ""
+"You have asked that you be removed from the conversation and all your data be deleted from the system.\n"
+"  \n"
+"Once this happens, you will no longer be able to receive messages from this number, unless you send a message to it again.\n"
+"\n"
+"Reply with 'Delete' to confirm.\n"
+"\n"
+"Reply with 'Back' to go back to the beginning."
+msgstr ""
+
+#: csml/helpdesk.csml:179
+msgctxt "helpdesk"
+msgid ""
+"You have asked that you be removed from the conversation and all your data be deleted from the system.\n"
+"  \n"
+"Once this happens, you will no longer receive messages from this number, unless you send a message to it again.\n"
+"\n"
+"Reply with 'Delete' to confirm.\n"
+"\n"
+"Reply with 'Back' to go back to the menu."
+msgstr ""
+
+#: csml/helpdesk.csml:54
+msgctxt "helpdesk"
+msgid "You have tried to login too many times. Please contact an administrator for help."
+msgstr ""
+
+#: csml/helpdesk.csml:146
+msgctxt "helpdesk"
+msgid "Your information has been deleted from the bot's system and you will no longer receive messages."
+msgstr ""
+
+#: csml/broadcast.csml:115
+#: csml/broadcast.csml:138
+#: csml/broadcast.csml:166
+#: csml/broadcast.csml:21
+#: csml/broadcast.csml:260
+#: csml/broadcast.csml:294
+#: csml/broadcast.csml:318
+#: csml/broadcast.csml:335
+#: csml/broadcast.csml:343
+#: csml/broadcast.csml:371
+#: csml/broadcast.csml:381
+#: csml/broadcast.csml:403
+#: csml/esim.csml:124
+#: csml/esim.csml:169
+#: csml/esim.csml:201
+#: csml/esim.csml:235
+#: csml/esim.csml:280
+#: csml/esim.csml:29
+#: csml/esim.csml:342
+#: csml/esim.csml:391
+#: csml/esim.csml:419
+#: csml/esim.csml:442
+#: csml/esim.csml:480
+#: csml/esim.csml:526
+#: csml/helpdesk.csml:119
+#: csml/helpdesk.csml:167
+#: csml/helpdesk.csml:192
+#: csml/helpdesk.csml:217
+#: csml/helpdesk.csml:22
+#: csml/helpdesk.csml:241
+#: csml/helpdesk.csml:275
+#: csml/helpdesk.csml:302
+#: csml/helpdesk.csml:343
+#: csml/helpdesk.csml:386
+#: csml/tipline.csml:105
+#: csml/tipline.csml:130
+#: csml/tipline.csml:157
+#: csml/tipline.csml:177
+#: csml/tipline.csml:209
+#: csml/tipline.csml:23
+#: csml/tipline.csml:247
+#: csml/tipline.csml:290
+#: csml/vpn.csml:136
+#: csml/vpn.csml:161
+#: csml/vpn.csml:187
+#: csml/vpn.csml:226
+#: csml/vpn.csml:252
+#: csml/vpn.csml:274
+#: csml/vpn.csml:298
+#: csml/vpn.csml:320
+#: csml/vpn.csml:346
+#: csml/vpn.csml:382
+#: csml/vpn.csml:39
+#: csml/vpn.csml:410
+#: csml/vpn.csml:449
+#: csml/vpn.csml:500
+msgctxt "keyword"
+msgid "admin"
+msgstr ""
+
+#: csml/broadcast.csml:109
+#: csml/helpdesk.csml:115
+#: csml/helpdesk.csml:163
+#: csml/tipline.csml:146
+msgctxt "keyword"
+msgid "agree"
+msgstr ""
+
+#: csml/broadcast.csml:136
+#: csml/broadcast.csml:162
+#: csml/esim.csml:122
+#: csml/esim.csml:233
+#: csml/esim.csml:520
+#: csml/helpdesk.csml:138
+#: csml/helpdesk.csml:190
+#: csml/helpdesk.csml:380
+#: csml/tipline.csml:128
+#: csml/tipline.csml:175
+#: csml/tipline.csml:284
+#: csml/vpn.csml:134
+#: csml/vpn.csml:159
+#: csml/vpn.csml:494
+msgctxt "keyword"
+msgid "back"
+msgstr ""
+
+#: csml/broadcast.csml:134
+#: csml/broadcast.csml:160
+#: csml/broadcast.csml:258
+#: csml/broadcast.csml:292
+#: csml/broadcast.csml:316
+#: csml/broadcast.csml:333
+#: csml/broadcast.csml:369
+#: csml/broadcast.csml:383
+#: csml/broadcast.csml:401
+#: csml/esim.csml:120
+#: csml/esim.csml:171
+#: csml/esim.csml:199
+#: csml/esim.csml:231
+#: csml/esim.csml:278
+#: csml/esim.csml:340
+#: csml/esim.csml:389
+#: csml/esim.csml:417
+#: csml/esim.csml:437
+#: csml/esim.csml:478
+#: csml/esim.csml:524
+#: csml/helpdesk.csml:117
+#: csml/helpdesk.csml:136
+#: csml/helpdesk.csml:165
+#: csml/helpdesk.csml:188
+#: csml/helpdesk.csml:215
+#: csml/helpdesk.csml:239
+#: csml/helpdesk.csml:268
+#: csml/helpdesk.csml:295
+#: csml/helpdesk.csml:338
+#: csml/helpdesk.csml:384
+#: csml/tipline.csml:107
+#: csml/tipline.csml:126
+#: csml/tipline.csml:155
+#: csml/tipline.csml:173
+#: csml/tipline.csml:207
+#: csml/tipline.csml:245
+#: csml/tipline.csml:288
+#: csml/vpn.csml:132
+#: csml/vpn.csml:157
+#: csml/vpn.csml:185
+#: csml/vpn.csml:224
+#: csml/vpn.csml:247
+#: csml/vpn.csml:267
+#: csml/vpn.csml:294
+#: csml/vpn.csml:318
+#: csml/vpn.csml:341
+#: csml/vpn.csml:372
+#: csml/vpn.csml:384
+#: csml/vpn.csml:403
+#: csml/vpn.csml:444
+#: csml/vpn.csml:498
+msgctxt "keyword"
+msgid "delete"
+msgstr ""
+
+#: csml/broadcast.csml:111
+msgctxt "keyword"
+msgid "disagree"
+msgstr ""
+
+#: csml/esim.csml:207
+#: csml/esim.csml:413
+#: csml/esim.csml:439
+#: csml/esim.csml:482
+#: csml/helpdesk.csml:117
+#: csml/helpdesk.csml:272
+#: csml/helpdesk.csml:299
+#: csml/helpdesk.csml:340
+#: csml/vpn.csml:271
+#: csml/vpn.csml:343
+#: csml/vpn.csml:369
+#: csml/vpn.csml:407
+#: csml/vpn.csml:446
+msgctxt "keyword"
+msgid "end"
+msgstr ""
+
+#: csml/broadcast.csml:44
+#: csml/esim.csml:53
+#: csml/helpdesk.csml:46
+#: csml/tipline.csml:47
+#: csml/vpn.csml:63
+msgctxt "keyword"
+msgid "exit"
+msgstr ""
+
+#: csml/broadcast.csml:329
+#: csml/broadcast.csml:365
+#: csml/helpdesk.csml:190
+#: csml/helpdesk.csml:211
+#: csml/helpdesk.csml:266
+msgctxt "keyword"
+msgid "faq"
+msgstr ""
+
+#: csml/esim.csml:197
+#: csml/esim.csml:338
+#: csml/esim.csml:409
+#: csml/esim.csml:87
+#: csml/helpdesk.csml:80
+#: csml/tipline.csml:81
+#: csml/vpn.csml:181
+#: csml/vpn.csml:222
+#: csml/vpn.csml:245
+#: csml/vpn.csml:292
+#: csml/vpn.csml:316
+#: csml/vpn.csml:339
+#: csml/vpn.csml:367
+#: csml/vpn.csml:97
+msgctxt "keyword"
+msgid "help"
+msgstr ""
+
+#: csml/esim.csml:205
+#: csml/esim.csml:411
+#: csml/vpn.csml:296
+msgctxt "keyword"
+msgid "human"
+msgstr ""
+
+#: csml/broadcast.csml:331
+#: csml/broadcast.csml:367
+#: csml/broadcast.csml:399
+msgctxt "keyword"
+msgid "main menu"
+msgstr ""
+
+#: csml/broadcast.csml:113
+#: csml/broadcast.csml:164
+#: csml/broadcast.csml:256
+#: csml/broadcast.csml:290
+#: csml/broadcast.csml:314
+#: csml/broadcast.csml:331
+#: csml/broadcast.csml:367
+#: csml/broadcast.csml:399
+#: csml/esim.csml:195
+#: csml/helpdesk.csml:190
+msgctxt "keyword"
+msgid "menu"
+msgstr ""
+
+#: csml/esim.csml:203
+#: csml/esim.csml:522
+#: csml/helpdesk.csml:113
+#: csml/helpdesk.csml:213
+#: csml/helpdesk.csml:270
+#: csml/helpdesk.csml:297
+#: csml/helpdesk.csml:382
+#: csml/tipline.csml:103
+#: csml/tipline.csml:205
+#: csml/tipline.csml:243
+#: csml/tipline.csml:286
+#: csml/vpn.csml:269
+#: csml/vpn.csml:405
+#: csml/vpn.csml:496
+msgctxt "keyword"
+msgid "my data"
+msgstr ""
+
+#: csml/broadcast.csml:379
+#: csml/esim.csml:260
+#: csml/esim.csml:268
+#: csml/esim.csml:512
+#: csml/helpdesk.csml:237
+#: csml/helpdesk.csml:372
+#: csml/tipline.csml:197
+#: csml/tipline.csml:275
+#: csml/vpn.csml:264
+#: csml/vpn.csml:380
+#: csml/vpn.csml:482
+msgctxt "keyword"
+msgid "no"
+msgstr ""
+
+#: csml/vpn.csml:337
+msgctxt "keyword"
+msgid "other"
+msgstr ""
+
+#: csml/esim.csml:205
+msgctxt "keyword"
+msgid "talk to a human"
+msgstr ""
+
+#: csml/broadcast.csml:359
+#: csml/esim.csml:258
+#: csml/esim.csml:266
+#: csml/helpdesk.csml:235
+#: csml/tipline.csml:194
+#: csml/vpn.csml:363
+msgctxt "keyword"
+msgid "yes"
+msgstr ""
+
+#: csml/tipline.csml:262
+msgctxt "tipline"
+msgid ""
+"A user sent a tip and provided the following contact information: Via {{contact_preference}}, contact {{contact_number}}.\n"
+"  \n"
+"Here is the tip they provided: {{tip}}"
+msgstr ""
+
+#: csml/tipline.csml:200
+#: csml/tipline.csml:278
+msgctxt "tipline"
+msgid ""
+"A user sent the following anonymous tip: {{tip}}.\n"
+"    \n"
+"They did not wish to be contacted."
+msgstr ""
+
+#: csml/tipline.csml:59
+msgctxt "tipline"
+msgid "Incorrect passcode."
+msgstr ""
+
+#: csml/tipline.csml:137
+msgctxt "tipline"
+msgid ""
+"My data\n"
+"  \n"
+"[privacyPolicy]"
+msgstr ""
+
+#: csml/tipline.csml:198
+#: csml/tipline.csml:276
+msgctxt "tipline"
+msgid "Ok, we will not contact you. Thanks again for the tip."
+msgstr ""
+
+#: csml/tipline.csml:35
+msgctxt "tipline"
+msgid "Please enter your admin passcode now, or reply with 'Exit' to exit administrator mode."
+msgstr ""
+
+#: csml/tipline.csml:147
+msgctxt "tipline"
+msgid "Please share your tip with us."
+msgstr ""
+
+#: csml/tipline.csml:269
+msgctxt "tipline"
+msgid ""
+"Reply 'No' to confirm we will not contact you.\n"
+"\n"
+"Reply 'Back' to go to the previous menu of options"
+msgstr ""
+
+#: csml/tipline.csml:140
+msgctxt "tipline"
+msgid ""
+"Reply with 'Agree' and continue to the main menu.\n"
+"  \n"
+"Reply with 'Delete' to delete your data."
+msgstr ""
+
+#: csml/tipline.csml:133
+#: csml/tipline.csml:160
+#: csml/tipline.csml:180
+#: csml/tipline.csml:212
+#: csml/tipline.csml:250
+#: csml/tipline.csml:293
+#: csml/tipline.csml:84
+msgctxt "tipline"
+msgid "Sorry, the bot did not understand 🤖"
+msgstr ""
+
+#: csml/tipline.csml:92
+msgctxt "tipline"
+msgid ""
+"Thank you for contacting [name].\n"
+"\n"
+"We use a service called Bitpart to relay messages, which collects the same information as the Signal app does (namely the public key information associated with each account that is needed to encrypt messages between recipients).  \n"
+"    \n"
+"This is a secure tipline. Messages are visible to our staff. Any information you share is stored on our systems.\n"
+"    \n"
+"For more information at any time, including how to delete your data, send a message with the words 'My data'.\n"
+"    \n"
+"Please share your tip with us."
+msgstr ""
+
+#: csml/tipline.csml:189
+msgctxt "tipline"
+msgid ""
+"Thank you. Our team will look into your tip and assess its suitability for our outlet.\n"
+"  \n"
+"We may want to follow up with you. Do you give permission for one of our team to contact you? You can reply with yes or no."
+msgstr ""
+
+#: csml/tipline.csml:217
+msgctxt "tipline"
+msgid ""
+"Thank you. When you provide contact information, please note that if we have forwarding set up, it will be forwarded to team members' Signal accounts. \n"
+"\n"
+"How do you prefer we contact you? Please choose the number that corresponds with your preferred method.\n"
+"  \n"
+"1. Signal call\n"
+"2. Signal text message\n"
+"3. Phone call\n"
+"4. Any\n"
+"5. None, don't contact me"
+msgstr ""
+
+#: csml/tipline.csml:255
+msgctxt "tipline"
+msgid "Thank you. Your preference is noted. Please share your preferred phone number or Signal username, if applicable."
+msgstr ""
+
+#: csml/tipline.csml:260
+msgctxt "tipline"
+msgid "Thanks, we will send your information to our team. Please message us again if you have another tip."
+msgstr ""
+
+#: csml/tipline.csml:19
+#: csml/tipline.csml:44
+msgctxt "tipline"
+msgid "Welcome, you are now set up as a bot administrator who will receive tips. You will receive messages from bot users as they come in. Otherwise, send a message that says 'help' at any time to exit the conversation or delete your data."
+msgstr ""
+
+#: csml/tipline.csml:67
+msgctxt "tipline"
+msgid ""
+"What would you like to do? Enter a number:\n"
+"\n"
+"1. Exit this conversation and interact as a bot user\n"
+"2. Delete my data\n"
+"\n"
+"You do not need to do anything else to receive messages."
+msgstr ""
+
+#: csml/tipline.csml:76
+msgctxt "tipline"
+msgid "You can send a message that says 'Admin' at any time to return to this menu."
+msgstr ""
+
+#: csml/tipline.csml:164
+msgctxt "tipline"
+msgid ""
+"You have asked that all your data be deleted from the system.\n"
+"  \n"
+"Once this happens, you will no longer receive messages from this number, unless you send a message to it again.\n"
+"  \n"
+"Reply with 'Delete' to confirm.\n"
+"  \n"
+"Reply with 'Back' to go back to the data rights."
+msgstr ""
+
+#: csml/tipline.csml:117
+msgctxt "tipline"
+msgid ""
+"You have asked that you be removed from the conversation and all your data be deleted from the system.\n"
+"  \n"
+"Once this happens, you will no longer be able to receive messages from this number, unless you send a message to it again.\n"
+"  \n"
+"Reply with 'Delete' to confirm.\n"
+"  \n"
+"Reply with 'Back' to go back to the beginning."
+msgstr ""
+
+#: csml/tipline.csml:55
+msgctxt "tipline"
+msgid "You have tried to login too many times. Please contact an administrator for help."
+msgstr ""
+
+#: csml/tipline.csml:184
+msgctxt "tipline"
+msgid "Your information has been deleted from the bot's system and you will no longer receive messages."
+msgstr ""
+
+#: csml/vpn.csml:309
+msgctxt "vpn"
+msgid "[faq]"
+msgstr ""
+
+#: csml/vpn.csml:463
+msgctxt "vpn"
+msgid ""
+"A user had a problem not covered by the help section, and provided the following contact information: Via {{contact_preference}}, contact {{contact_number}}.\n"
+"  \n"
+"Here is the information they shared: {{problem}}"
+msgstr ""
+
+#: csml/vpn.csml:485
+msgctxt "vpn"
+msgid ""
+"A user had a problem not covered by the help section: {{problem}}.\n"
+"    \n"
+"They sent this problem anonymously and did not wish to be contacted."
+msgstr ""
+
+#: csml/vpn.csml:358
+msgctxt "vpn"
+msgid ""
+"Did that solve your problem?\n"
+"\n"
+"Reply Yes or No."
+msgstr ""
+
+#: csml/vpn.csml:211
+msgctxt "vpn"
+msgid ""
+"Here are instructions on how to activate the VPN codes.\n"
+"\n"
+"[activationInstructions]"
+msgstr ""
+
+#: csml/vpn.csml:205
+msgctxt "vpn"
+msgid ""
+"Here is the list of VPN codes:\n"
+"  \n"
+"{{codes}}"
+msgstr ""
+
+#: csml/vpn.csml:117
+msgctxt "vpn"
+msgid "How many codes do you need? (Note that admin approval is needed for a request higher than [maxCodes] and will take longer.) Please enter the amount:"
+msgstr ""
+
+#: csml/vpn.csml:215
+msgctxt "vpn"
+msgid ""
+"If you need further support please type 'Help'\n"
+"\n"
+"Otherwise, please wait at least 1 day and message next time you need VPN codes."
+msgstr ""
+
+#: csml/vpn.csml:75
+msgctxt "vpn"
+msgid "Incorrect passcode."
+msgstr ""
+
+#: csml/vpn.csml:483
+msgctxt "vpn"
+msgid "Ok, we will not contact you."
+msgstr ""
+
+#: csml/vpn.csml:272
+#: csml/vpn.csml:344
+#: csml/vpn.csml:370
+#: csml/vpn.csml:408
+#: csml/vpn.csml:447
+msgctxt "vpn"
+msgid "Please contact us again if you need us."
+msgstr ""
+
+#: csml/vpn.csml:51
+msgctxt "vpn"
+msgid "Please enter your admin passcode now, or reply with 'Exit' to exit administrator mode."
+msgstr ""
+
+#: csml/vpn.csml:476
+msgctxt "vpn"
+msgid ""
+"Reply 'No' to confirm we will not contact you.\n"
+"\n"
+"Reply 'Back' to go to the previous menu of options"
+msgstr ""
+
+#: csml/vpn.csml:364
+msgctxt "vpn"
+msgid "Reply with 'help' to see the list of questions again. You can also say 'End' or 'Delete'"
+msgstr ""
+
+#: csml/vpn.csml:100
+#: csml/vpn.csml:139
+#: csml/vpn.csml:164
+#: csml/vpn.csml:323
+#: csml/vpn.csml:349
+#: csml/vpn.csml:376
+#: csml/vpn.csml:388
+#: csml/vpn.csml:452
+#: csml/vpn.csml:503
+msgctxt "vpn"
+msgid "Sorry, the bot did not understand 🤖"
+msgstr ""
+
+#: csml/vpn.csml:287
+msgctxt "vpn"
+msgid ""
+"Sorry, the bot did not understand 🤖\n"
+"\n"
+"If you want to contact the team directly, reply with 'Human'."
+msgstr ""
+
+#: csml/vpn.csml:235
+msgctxt "vpn"
+msgid ""
+"Sorry, your request is higher than the available limit of codes.\n"
+"\n"
+"You can either:\n"
+"Send a number lower than [maxCodes]\n"
+"or\n"
+"Reply with the number of codes you would like to request, for a team member to meet your request manually."
+msgstr ""
+
+#: csml/vpn.csml:108
+msgctxt "vpn"
+msgid ""
+"Thank you for contacting [name].\n"
+"\n"
+"[description]\n"
+"\n"
+"We use a service called Bitpart to relay messages, which collects the same information as the Signal app does (namely the public key information associated with each account that is needed to encrypt messages between recipients)."
+msgstr ""
+
+#: csml/vpn.csml:471
+msgctxt "vpn"
+msgid "Thank you. An admin will continue this conversation. Please note that it might take some time for them to get in touch."
+msgstr ""
+
+#: csml/vpn.csml:417
+msgctxt "vpn"
+msgid ""
+"Thank you. When you provide contact information, please note that if we have forwarding set up, it will be forwarded to team members' Signal accounts. \n"
+"\n"
+"How do you prefer we contact you? Please choose the number that corresponds with your preferred method.\n"
+"  \n"
+"1. Signal call\n"
+"2. Signal text message\n"
+"3. Phone call\n"
+"4. Any\n"
+"5. None, don't contact me"
+msgstr ""
+
+#: csml/vpn.csml:457
+msgctxt "vpn"
+msgid "Thank you. Your preference is noted. Please share your preferred phone number or Signal username, if applicable."
+msgstr ""
+
+#: csml/vpn.csml:468
+#: csml/vpn.csml:490
+msgctxt "vpn"
+msgid "They requested {{request}} VPN codes."
+msgstr ""
+
+#: csml/vpn.csml:328
+msgctxt "vpn"
+msgid ""
+"We hope this answers your question.\n"
+"\n"
+"Reply with 'Other' if your question was not answered.\n"
+"\n"
+"Reply with 'Help' to go back to the list of questions.\n"
+"\n"
+"Reply with 'End' to end the conversation for now."
+msgstr ""
+
+#: csml/vpn.csml:394
+msgctxt "vpn"
+msgid ""
+"We've understood that you have a question not covered by the help section.\n"
+"\n"
+"Please note that if we have forwarding set up, your question will be forwarded to team members' Signal accounts.\n"
+"\n"
+"Please type your question:"
+msgstr ""
+
+#: csml/vpn.csml:35
+#: csml/vpn.csml:60
+msgctxt "vpn"
+msgid "Welcome, you are now set up as a bot administrator who can receive messages from people who have asked for human support. You will receive messages from bot users as they come in. Otherwise, send a message that says 'help' at any time to exit the conversation or delete your data."
+msgstr ""
+
+#: csml/vpn.csml:83
+msgctxt "vpn"
+msgid ""
+"What would you like to do? Enter a number:\n"
+"\n"
+"1. Exit this conversation and interact as a bot user\n"
+"2. Delete my data\n"
+"\n"
+"You do not need to do anything else to receive messages."
+msgstr ""
+
+#: csml/vpn.csml:92
+msgctxt "vpn"
+msgid "You can send a message that says 'Admin' at any time to return to this menu."
+msgstr ""
+
+#: csml/vpn.csml:200
+msgctxt "vpn"
+msgid "You have asked for {{codesNumber}} codes."
+msgstr ""
+
+#: csml/vpn.csml:190
+msgctxt "vpn"
+msgid "You have asked for {{event}} codes. The limit is [maxCodes]. Please enter a lower number."
+msgstr ""
+
+#: csml/vpn.csml:123
+msgctxt "vpn"
+msgid ""
+"You have asked that you be removed from the conversation and all your data be deleted from the system.\n"
+"\n"
+"Once this happens, you will no longer be able to receive messages from this number, unless you send a message to it again.\n"
+"\n"
+"Reply with 'Delete' to confirm.\n"
+"\n"
+"Reply with 'Back' to go back to the beginning."
+msgstr ""
+
+#: csml/vpn.csml:148
+msgctxt "vpn"
+msgid ""
+"You have asked that you be removed from the conversation and all your data be deleted from the system.\n"
+"  \n"
+"Once this happens, you will no longer be able to receive messages from this number, unless you send a message to it again.\n"
+"  \n"
+"Reply with 'Delete' to confirm.\n"
+"  \n"
+"Reply with 'Back' to go back to the beginning."
+msgstr ""
+
+#: csml/vpn.csml:71
+msgctxt "vpn"
+msgid "You have tried to login too many times. Please contact an administrator for help."
+msgstr ""
+
+#: csml/vpn.csml:169
+msgctxt "vpn"
+msgid "Your information has been deleted from the bot's system and you will no longer receive messages."
+msgstr ""
+
+#: csml/vpn.csml:260
+msgctxt "vpn"
+msgid "Your request will be flagged with the team, who will be in touch as soon as possible (this may take up to [responseTime]) through another Signal account. Is there any additional information you would like to share? Please share now, or reply with 'No' if not."
+msgstr ""
+

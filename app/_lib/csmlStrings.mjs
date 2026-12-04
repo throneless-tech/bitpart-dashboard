@@ -1,0 +1,75 @@
+const KEYWORD_BEFORE = /([A-Za-z_][\w.]*\.to_lowercase\(\))\s*==\s*$/;
+const TEXT_BEFORE = /(^|[\s(])(say|whisper|shout)\s*\(?\s*$|Text\(\s*$/;
+
+export const KEYWORD_CONTEXT = "keyword";
+
+export const scanCsml = (source) => {
+  const found = [];
+  let i = 0;
+
+  while (i < source.length) {
+    const c = source[i];
+
+    if (c === "/" && source[i + 1] === "/") {
+      const end = source.indexOf("\n", i);
+      i = end < 0 ? source.length : end;
+      continue;
+    }
+
+    if (c !== '"') {
+      i++;
+      continue;
+    }
+
+    let j = i + 1;
+    while (j < source.length && source[j] !== '"') {
+      if (source[j] === "\\") j++;
+      j++;
+    }
+
+    const lineStart = source.lastIndexOf("\n", i) + 1;
+    const before = source.slice(lineStart, i);
+    const value = source.slice(i + 1, j);
+    const keyword = before.match(KEYWORD_BEFORE);
+
+    if (keyword) {
+      found.push({
+        kind: "keyword",
+        value,
+        start: lineStart + keyword.index,
+        end: j + 1,
+        subject: keyword[1],
+      });
+    } else if (TEXT_BEFORE.test(before.trim()) || TEXT_BEFORE.test(before)) {
+      found.push({ kind: "text", value, start: i, end: j + 1 });
+    }
+
+    i = j + 1;
+  }
+
+  return found;
+};
+
+const escape = (text) => text.replace(/\\/g, "\\\\").replace(/"/g, '\\"');
+
+export const localizeCsml = (source, context, translate) => {
+  let out = "";
+  let last = 0;
+
+  for (const item of scanCsml(source)) {
+    if (item.kind === "text") {
+      const translated = translate(context, item.value);
+      if (!translated || translated === item.value) continue;
+      out += source.slice(last, item.start) + `"${escape(translated)}"`;
+    } else {
+      const translated = translate(KEYWORD_CONTEXT, item.value)?.toLowerCase();
+      if (!translated || translated === item.value) continue;
+      out +=
+        source.slice(last, item.start) +
+        `(${item.subject} == "${item.value}" || ${item.subject} == "${escape(translated)}")`;
+    }
+    last = item.end;
+  }
+
+  return out + source.slice(last);
+};
