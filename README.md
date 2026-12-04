@@ -112,3 +112,27 @@ Ensure your Bitpart, Bitpart EMS and Bitpart dashboard images are all running on
 ```
 podman run -d --name bitpart-dashboard -e AUTH_DEBUG=true -e BITPART_SERVER_HOSTS=127.0.0.1:5000,127.0.0.1:5005,127.0.0.1:5010 -e BITPART_SERVER_TOKEN="YOURLONGSECRETHERE" -e DATABASE_URL="postgresql://postgres:password@bitpart-dashboard-postgres:5432/bitpart-dashboard?schema=public" -e EMS_SERVER_HOST=127.0.0.1:3005 -e AUTH_TRUST_HOST=true -e AUTH_SECRET="thisisarandomsecret0123456789=" -e APP_URL="https://dashboard.example.com" -e SMTP_HOST="smtp.example.com" -e SMTP_PORT=465 -e SMTP_SECURE=true -e SMTP_USER="mailer" -e SMTP_PASSWORD="YOURSMTPPASSWORD" -e MAIL_FROM="no-reply@bitp.art" -p 4000:3000 --network bitpart bitpart-dashboard:latest
 ```
+
+### Docker Compose
+
+`docker-compose.yml` runs the whole stack on one machine: the dashboard, the Bitpart server,
+Bitpart EMS and PostgreSQL (with a database each for the dashboard and EMS).
+
+```sh
+cp .env.compose.example .env   # fill in the secrets and URLs
+docker compose up -d           # dashboard on http://localhost:3000
+docker compose --profile https up -d   # or with Caddy and automatic HTTPS on DASHBOARD_DOMAIN
+```
+
+- `BITPART_AUTH` is the Bitpart server's API token; the dashboard uses it as
+  `BITPART_SERVER_TOKEN`. `BITPART_KEY` encrypts Bitpart's SQLite database: keep it safe, the
+  data can't be read without it.
+- The dashboard runs its database migrations on start.
+- Bitpart's data is in the `bitpart-data` volume and PostgreSQL's in `postgres-data`. Back them
+  up.
+- `ABOUT_URL`, `FAQ_URL`, `TERMS_URL` and `PRIVACY_URL` point at your own website pages (they
+  default to bitp.art; set one to an empty value to hide it). `DONATE_URL` adds a Donate button.
+- `PASSKEY_RP_ID` sets the domain passkeys are registered for (default: the host of `APP_URL`).
+  Set it to the parent domain if the dashboard used to run there, so existing passkeys keep
+  working.
+- Pin `DASHBOARD_VERSION`, `BITPART_VERSION` and `EMS_VERSION` to release tags in production.

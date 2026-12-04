@@ -1,0 +1,83 @@
+name: bitpart
+
+services:
+  dashboard:
+    image: ghcr.io/throneless-tech/bitpart-dashboard:${DASHBOARD_VERSION:-latest}
+    build: .
+    command: ["sh", "-c", "npx prisma migrate deploy && npm start"]
+    restart: unless-stopped
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql://bitpart:${POSTGRES_PASSWORD}@postgres:5432/dashboard
+      BITPART_SERVER_HOSTS: bitpart:3000
+      BITPART_SERVER_TOKEN: ${BITPART_AUTH}
+      EMS_SERVER_HOST: ems:3000
+      AUTH_TRUST_HOST: "true"
+    ports:
+      - "${DASHBOARD_PORT:-3000}:3000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+      bitpart:
+        condition: service_started
+      ems:
+        condition: service_started
+
+  bitpart:
+    image: ghcr.io/throneless-tech/bitpart:${BITPART_VERSION:-latest}
+    restart: unless-stopped
+    environment:
+      BITPART_BIND: 0.0.0.0:3000
+      BITPART_DATABASE: /var/db/bitpart/bitpart.sqlite
+      BITPART_AUTH: ${BITPART_AUTH}
+      BITPART_KEY: ${BITPART_KEY}
+    volumes:
+      - bitpart-data:/var/db/bitpart
+
+  ems:
+    image: ghcr.io/throneless-tech/bitpart-ems:${EMS_VERSION:-latest}
+    restart: unless-stopped
+    environment:
+      EMS_BIND: 0.0.0.0:3000
+      EMS_DB: postgresql://bitpart:${POSTGRES_PASSWORD}@postgres:5432/ems
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  postgres:
+    image: postgres:17-alpine
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: bitpart
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD}
+      POSTGRES_DB: dashboard
+    volumes:
+      - postgres-data:/var/lib/postgresql/data
+      - ./deploy/postgres-init.sql:/docker-entrypoint-initdb.d/ems.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U bitpart -d dashboard"]
+      interval: 5s
+      timeout: 5s
+      retries: 10
+
+  caddy:
+    image: caddy:2-alpine
+    profiles: ["https"]
+    restart: unless-stopped
+    environment:
+      DASHBOARD_DOMAIN: ${DASHBOARD_DOMAIN:-}
+    ports:
+      - "80:80"
+      - "443:443"
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy-data:/data
+      - caddy-config:/config
+    depends_on:
+      - dashboard
+
+volumes:
+  bitpart-data:
+  postgres-data:
+  caddy-data:
+  caddy-config:
