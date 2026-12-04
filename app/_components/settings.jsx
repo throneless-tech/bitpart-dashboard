@@ -30,6 +30,7 @@ import {
 // components
 import { Button } from "@/app/_components/ui/button";
 import SecuritySettings from "@/app/_components/securitySettings";
+import LanguageSelect from "@/app/_components/languageSelect";
 
 // fonts
 import { geistMono } from "@/app/fonts";
@@ -225,6 +226,12 @@ export default function Settings({ account }) {
           </form>
         ) : null}
       </Section>
+
+      {account.locales?.length > 1 ? (
+        <Section title="Language">
+          <LanguageSelect account={account} />
+        </Section>
+      ) : null}
 
       <Section title="Notifications">
         <Switch.Root

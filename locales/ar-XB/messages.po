@@ -26,6 +26,10 @@ msgstr ""
 msgid "FAQ"
 msgstr ""
 
+#: app/_components/languageSelect.jsx:34
+msgid "Language"
+msgstr ""
+
 #: app/_components/header.js:164
 #: app/_components/header.js:238
 msgid "Login"
@@ -51,6 +55,10 @@ msgstr ""
 msgid "My Bots"
 msgstr ""
 
+#: app/_components/languageSelect.jsx:38
+msgid "Same as my browser"
+msgstr ""
+
 #: app/_components/header.js:142
 #: app/_components/header.js:202
 msgid "Settings"
@@ -58,4 +66,8 @@ msgstr ""
 
 #: app/_components/header.js:52
 msgid "Terms of Use and Privacy"
+msgstr ""
+
+#: app/_components/languageSelect.jsx:47
+msgid "Used for the dashboard and the emails we send you."
 msgstr ""

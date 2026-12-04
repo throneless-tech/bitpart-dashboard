@@ -10,6 +10,8 @@ import { betterAuthServer } from "@/auth";
 import { getUser } from "./getUser";
 import { getVerifiedUser } from "@/app/_lib/verifiedUser";
 import { emailInUse, emailIs } from "@/app/_lib/emailInUse";
+import { LOCALE_NAMES, availableLocales } from "@/app/_i18n/locales";
+import { cookies } from "next/headers";
 import { canUseEmailCodes } from "@/app/_lib/mfa";
 import { collectAuthMail, sendAuthMail } from "@/app/_lib/authMail";
 import { clearMailThrottle, clearResetTokens } from "@/app/_lib/mailThrottle";
@@ -85,6 +87,11 @@ export const getAccountSettings = async (username) => {
     emailVerified: !!realEmail(user) && !!user.emailVerified,
     pendingEmail: user.pendingEmail,
     notifyBotIssues: user.notifyBotIssues,
+    locale: user.locale ?? "",
+    locales: availableLocales().map((code) => ({
+      code,
+      name: LOCALE_NAMES[code] ?? code,
+    })),
     security: await securitySettings(user),
   };
 };
@@ -533,5 +540,33 @@ export const changePassword = traceAction(
     }
 
     redirect("/login?message=PasswordChangeSuccess");
+  },
+);
+
+export const setLocale = traceAction(
+  "action.setLocale",
+  async (username, value) => {
+    const user = await getUser(username);
+
+    if (!user) {
+      return { error: "You must be logged in to do this." };
+    }
+
+    const locale = value && availableLocales().includes(value) ? value : null;
+
+    await prisma.user.update({ where: { id: user.id }, data: { locale } });
+
+    const jar = await cookies();
+    if (locale) {
+      jar.set("locale", locale, {
+        path: "/",
+        sameSite: "lax",
+        maxAge: 31536000,
+      });
+    } else {
+      jar.delete("locale");
+    }
+
+    return { success: true };
   },
 );

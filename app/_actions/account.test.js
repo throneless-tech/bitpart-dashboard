@@ -610,3 +610,17 @@ describe("setBotIssueNotifications", () => {
     );
   });
 });
+
+describe("language setting", () => {
+  it("only offers locales with a catalog, so production has none to choose", async () => {
+    vi.stubEnv("NODE_ENV", "production");
+    expect((await getAccountSettings("alice")).locales).toEqual([
+      { code: "en", name: "English" },
+    ]);
+    vi.stubEnv("NODE_ENV", "development");
+    expect(
+      (await getAccountSettings("alice")).locales.map((l) => l.code),
+    ).toEqual(["en", "ar-XB"]);
+    vi.unstubAllEnvs();
+  });
+});
