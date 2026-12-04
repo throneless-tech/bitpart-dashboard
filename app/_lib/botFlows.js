@@ -1,4 +1,6 @@
 import { csmlTranslator } from "@/app/_lib/csmlCatalog.mjs";
+import { escapeSpecials } from "@/app/_utils/escapeSpecials";
+import { pickTranslatable } from "@/app/_lib/translatableFields";
 
 export const LANGUAGE_ENDONYMS = {
   en: "English",
@@ -82,7 +84,9 @@ export const buildFlows = async (data, passcode, format) => {
 
   for (const code of languages) {
     const fields =
-      code === languages[0] ? {} : (data.translations?.[code] ?? {});
+      code === languages[0]
+        ? {}
+        : escapeSpecials(pickTranslatable(data.translations?.[code] ?? {}));
     const csml = await format({ ...data, ...fields }, passcode, code);
     flows.push(flow(flowId(code), withLanguageKeyword(csml, code)));
   }

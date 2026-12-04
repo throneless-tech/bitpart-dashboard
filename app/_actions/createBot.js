@@ -9,6 +9,7 @@ import { prisma } from "@/lib/prisma";
 // actions
 import { formatCsml } from "./formatBot";
 import { buildFlows } from "@/app/_lib/botFlows";
+import { cleanLanguages } from "@/app/_lib/botLanguages";
 import { getUser } from "./getUser";
 
 // utils
@@ -121,6 +122,7 @@ export const createBot = traceAction(
               data = customBotData(data);
             } else {
               delete data.templateId;
+              data = cleanLanguages(data);
             }
 
             const expireTimer = expireTimerSeconds(data);

@@ -11,6 +11,9 @@ const skipKeys = [
   "phone",
   "qrLink",
   "updatedAt",
+  "languages",
+  "defaultLanguage",
+  "translations",
 ];
 
 const arrayKeys = ["faq", "locations", "plans", "problems"];

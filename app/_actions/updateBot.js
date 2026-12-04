@@ -9,6 +9,7 @@ import { prisma } from "@/lib/prisma";
 // actions
 import { formatCsml } from "./formatBot";
 import { buildFlows } from "@/app/_lib/botFlows";
+import { cleanLanguages } from "@/app/_lib/botLanguages";
 import { findBotForUser } from "@/app/_lib/botAccess";
 import { recordAdminAction } from "@/app/_lib/admin";
 
@@ -54,6 +55,7 @@ export const updateBot = traceAction(
       };
     } else {
       delete data.templateId;
+      data = cleanLanguages(data);
     }
     const MAX_RETRIES = 5;
     let retries = 0;
