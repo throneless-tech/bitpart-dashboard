@@ -1,8 +1,6 @@
 "use client";
 
-import { useState } from "react";
-
-import { Box, Input, Stack, Table, Text } from "@chakra-ui/react";
+import { Box, Stack, Table, Text } from "@chakra-ui/react";
 
 import {
   NativeSelectField,
@@ -10,6 +8,7 @@ import {
 } from "@/app/_components/ui/native-select";
 import Pager from "@/app/_components/managePager";
 import { useParamUpdater } from "@/app/_components/manageParams";
+import SearchBox from "@/app/_components/manageSearch";
 import { geistMono } from "@/app/fonts";
 
 export const detailLines = (details) =>
@@ -39,25 +38,16 @@ const Select = ({ label, name, onChange, options, value }) => (
 
 export default function AuditTab({ audit, params }) {
   const update = useParamUpdater();
-  const [q, setQ] = useState(params.q ?? "");
 
   return (
     <Box marginTop={6}>
       <Stack direction="row" gap={3} wrap="wrap">
-        <form
-          onSubmit={(event) => {
-            event.preventDefault();
-            update({ q: q.trim() });
-          }}
-        >
-          <Input
-            onChange={(e) => setQ(e.target.value)}
-            placeholder="Search target id"
-            size="sm"
-            value={q}
-            width="56"
-          />
-        </form>
+        <SearchBox
+          initial={params.q ?? ""}
+          onSearch={(q) => update({ q })}
+          placeholder="Search target id"
+          width="56"
+        />
         <Select
           label="Admin"
           name="adminId"
@@ -127,7 +117,12 @@ export default function AuditTab({ audit, params }) {
         </Text>
       )}
 
-      <Pager page={audit.page} pages={audit.pages} total={audit.total} />
+      <Pager
+        page={audit.page}
+        pages={audit.pages}
+        size={audit.size}
+        total={audit.total}
+      />
     </Box>
   );
 }

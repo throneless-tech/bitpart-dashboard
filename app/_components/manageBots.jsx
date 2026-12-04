@@ -29,6 +29,7 @@ import {
 import LinkInstructions from "@/app/_components/linkInstructions";
 import Pager from "@/app/_components/managePager";
 import { useParamUpdater } from "@/app/_components/manageParams";
+import SearchBox from "@/app/_components/manageSearch";
 import { geistMono } from "@/app/fonts";
 
 const STATUS = {
@@ -69,7 +70,6 @@ const Result = ({ result }) =>
 
 function Filters({ bots, params }) {
   const update = useParamUpdater();
-  const [q, setQ] = useState(params.q ?? "");
 
   const select = (name, label, options) => (
     <NativeSelectRoot size="sm" width="44">
@@ -90,20 +90,12 @@ function Filters({ bots, params }) {
 
   return (
     <Stack direction="row" gap={3} wrap="wrap">
-      <form
-        onSubmit={(event) => {
-          event.preventDefault();
-          update({ q: q.trim() });
-        }}
-      >
-        <Input
-          onChange={(e) => setQ(e.target.value)}
-          placeholder="Search bot, public name, id or owner"
-          size="sm"
-          value={q}
-          width="72"
-        />
-      </form>
+      <SearchBox
+        initial={params.q ?? ""}
+        onSearch={(q) => update({ q })}
+        placeholder="Search bot, public name, id or owner"
+        width="72"
+      />
       {select(
         "type",
         "Type",
@@ -445,7 +437,12 @@ export default function BotsTab({ bots, params }) {
         </Text>
       )}
 
-      <Pager page={bots.page} pages={bots.pages} total={bots.total} />
+      <Pager
+        page={bots.page}
+        pages={bots.pages}
+        size={bots.size}
+        total={bots.total}
+      />
 
       {open ? (
         <BotDialog

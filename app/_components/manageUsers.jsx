@@ -3,15 +3,7 @@
 import { useState } from "react";
 import { useRouter } from "next/navigation";
 
-import {
-  Badge,
-  Box,
-  IconButton,
-  Input,
-  Stack,
-  Table,
-  Text,
-} from "@chakra-ui/react";
+import { Badge, Box, IconButton, Stack, Table, Text } from "@chakra-ui/react";
 import { LuPencil, LuTrash2 } from "react-icons/lu";
 
 import { Button } from "@/app/_components/ui/button";
@@ -26,6 +18,7 @@ import DeleteUsersDialog from "@/app/_components/manageDeleteUsers";
 import EditUserDialog from "@/app/_components/manageEditUser";
 import Pager from "@/app/_components/managePager";
 import { useParamUpdater } from "@/app/_components/manageParams";
+import SearchBox from "@/app/_components/manageSearch";
 import { geistMono } from "@/app/fonts";
 
 const EMAIL_COLORS = {
@@ -64,24 +57,15 @@ const formatDate = (value) =>
 
 function Filters({ params }) {
   const update = useParamUpdater();
-  const [q, setQ] = useState(params.q ?? "");
 
   return (
     <Stack direction="row" gap={3} wrap="wrap">
-      <form
-        onSubmit={(event) => {
-          event.preventDefault();
-          update({ q: q.trim() });
-        }}
-      >
-        <Input
-          onChange={(e) => setQ(e.target.value)}
-          placeholder="Search username or email"
-          size="sm"
-          value={q}
-          width="64"
-        />
-      </form>
+      <SearchBox
+        initial={params.q ?? ""}
+        onSearch={(q) => update({ q })}
+        placeholder="Search username or email"
+        width="64"
+      />
       {FILTERS.map(([name, label, options]) => (
         <NativeSelectRoot key={name} size="sm" width="40">
           <NativeSelectField
@@ -302,7 +286,12 @@ export default function UsersTab({ params, users }) {
         </Text>
       )}
 
-      <Pager page={users.page} pages={users.pages} total={users.total} />
+      <Pager
+        page={users.page}
+        pages={users.pages}
+        size={users.size}
+        total={users.total}
+      />
 
       {editing ? (
         <EditUserDialog

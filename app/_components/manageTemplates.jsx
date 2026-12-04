@@ -33,6 +33,7 @@ import {
 } from "@/app/_components/ui/dialog";
 import Pager from "@/app/_components/managePager";
 import { useParamUpdater } from "@/app/_components/manageParams";
+import SearchBox, { SearchInput } from "@/app/_components/manageSearch";
 import { geistMono } from "@/app/fonts";
 
 const SORTABLE = {
@@ -111,13 +112,14 @@ function UserPicker({ selected, onChange }) {
           <Text fontSize="sm">Nobody can use this template yet.</Text>
         )}
       </Stack>
-      <Input
-        marginTop={3}
-        onChange={(e) => setQ(e.target.value)}
-        placeholder="Search users to add"
-        size="sm"
-        value={q}
-      />
+      <Box marginTop={3}>
+        <SearchInput
+          onChange={setQ}
+          onClear={() => setQ("")}
+          placeholder="Search users to add"
+          value={q}
+        />
+      </Box>
       {found
         .filter((user) => !ids.includes(user.id))
         .map((user) => (
@@ -359,26 +361,17 @@ function TemplateDialog({ onClose, templateId }) {
 export default function TemplatesTab({ params, templates }) {
   const router = useRouter();
   const update = useParamUpdater();
-  const [q, setQ] = useState(params.q ?? "");
   const [open, setOpen] = useState(null);
 
   return (
     <Box marginTop={6}>
       <Stack direction="row" gap={3} justifyContent="space-between" wrap="wrap">
-        <form
-          onSubmit={(event) => {
-            event.preventDefault();
-            update({ q: q.trim() });
-          }}
-        >
-          <Input
-            onChange={(e) => setQ(e.target.value)}
-            placeholder="Search name or description"
-            size="sm"
-            value={q}
-            width="64"
-          />
-        </form>
+        <SearchBox
+          initial={params.q ?? ""}
+          onSearch={(q) => update({ q })}
+          placeholder="Search name or description"
+          width="64"
+        />
         <Button
           color="white"
           colorPalette="purple"
@@ -445,6 +438,7 @@ export default function TemplatesTab({ params, templates }) {
       <Pager
         page={templates.page}
         pages={templates.pages}
+        size={templates.size}
         total={templates.total}
       />
 
