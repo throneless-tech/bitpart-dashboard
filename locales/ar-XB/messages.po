@@ -66,12 +66,32 @@ msgstr ""
 msgid "<0>Your data policy<1/></0>If you are part of an organization that has a privacy policy or data policy, include a <2> brief </2> few lines summarising it in <3> plain language </3> and link to the full policy."
 msgstr ""
 
+#: app/_lib/forms.js:106
+msgid "A length of time is required"
+msgstr ""
+
+#: app/_lib/forms.js:91
+msgid "A location is required"
+msgstr ""
+
+#: app/_lib/forms.js:144
+msgid "A problem is required"
+msgstr ""
+
+#: app/_lib/forms.js:117
+msgid "A referral or emergency contact person or place is required"
+msgstr ""
+
 #: app/_components/drawer/privacyPolicy.js:22
 msgid "a right to edit and access their own information;"
 msgstr ""
 
 #: app/_components/drawer/privacyPolicy.js:19
 msgid "a right to privacy;"
+msgstr ""
+
+#: app/_lib/forms.js:145
+msgid "A solution is required"
 msgstr ""
 
 #: app/_actions/admin.js:811
@@ -184,6 +204,10 @@ msgstr ""
 msgid "Agree to Terms of Use and Privacy Policy here"
 msgstr ""
 
+#: app/_lib/forms.js:103
+msgid "An amount is required"
+msgstr ""
+
 #: app/_actions/security.js:53
 msgid "An authenticator app is already set up."
 msgstr ""
@@ -202,6 +226,10 @@ msgstr ""
 msgid "Answer"
 msgstr ""
 
+#: app/_lib/forms.js:67
+msgid "Answer is required"
+msgstr ""
+
 #: app/_components/forms/esim.jsx:85
 #: app/_components/forms/helpdesk.jsx:95
 #: app/_components/forms/tipline.jsx:30
@@ -212,14 +240,14 @@ msgstr ""
 msgid "Anyone who has consented to receive messages from your bot will be able to request to see a menu, which offers them the option to learn about the bot. Fill out these sections below to customize the text."
 msgstr ""
 
-#: app/_components/edit.jsx:228
+#: app/_components/edit.jsx:229
 msgid "Anyone who has signed up to receive messages from your bot will be able to request to see a menu, which offers them the option to learn about the bot. Fill out these sections below to customize the text."
 msgstr ""
 
-#: app/_components/edit.jsx:240
-#: app/_components/edit.jsx:252
-#: app/_components/edit.jsx:264
-#: app/_components/edit.jsx:276
+#: app/_components/edit.jsx:241
+#: app/_components/edit.jsx:253
+#: app/_components/edit.jsx:265
+#: app/_components/edit.jsx:277
 msgid "Anyone who has started a conversation with your bot will be able to request to see a menu, which offers them the option to learn about the bot. Fill out these sections below to customize the text."
 msgstr ""
 
@@ -270,9 +298,9 @@ msgstr ""
 msgid "Bitpart"
 msgstr ""
 
-#: app/(new)/layout.js:28
-#: app/(returning)/layout.js:28
-#: app/layout.js:21
+#: app/(new)/layout.js:29
+#: app/(returning)/layout.js:29
+#: app/layout.js:22
 msgid "Bitpart is a one-to-many messaging tool that plugs into Signal. It was designed with rights defenders, activists and journalists operating in risky or repressive environments, and is intended for anyone needing to communicate with a large network safely over Signal."
 msgstr ""
 
@@ -305,11 +333,15 @@ msgstr ""
 msgid "Bot name"
 msgstr ""
 
+#: app/_lib/forms.js:14
+msgid "Bot name is required"
+msgstr ""
+
 #: app/_actions/admin.js:682
 msgid "Bot re-saved to bitpart."
 msgstr ""
 
-#: app/_components/edit.jsx:221
+#: app/_components/edit.jsx:222
 msgid "Bot specifics"
 msgstr ""
 
@@ -335,7 +367,7 @@ msgstr ""
 msgid "Broadcast channel"
 msgstr ""
 
-#: app/_components/edit.jsx:296
+#: app/_components/edit.jsx:297
 #: app/_components/manageBots.jsx:299
 #: app/_components/manageBulk.jsx:144
 #: app/_components/manageDeleteUsers.jsx:123
@@ -374,6 +406,10 @@ msgstr ""
 
 #: app/_components/botLinkStatus.jsx:97
 msgid "Checking Signal status..."
+msgstr ""
+
+#: app/_lib/forms.js:13
+msgid "Choose a bot type"
 msgstr ""
 
 #: app/_components/resetPassword.jsx:54
@@ -563,6 +599,10 @@ msgstr ""
 msgid "Description"
 msgstr ""
 
+#: app/_lib/forms.js:39
+msgid "Description is required"
+msgstr ""
+
 #: app/_components/manageAudit.jsx:96
 msgid "Details"
 msgstr ""
@@ -618,7 +658,7 @@ msgid "Edit"
 msgstr ""
 
 #. placeholder {0}: bot?.botName
-#: app/_components/edit.jsx:209
+#: app/_components/edit.jsx:210
 msgid "Edit {0}"
 msgstr ""
 
@@ -693,6 +733,11 @@ msgstr ""
 msgid "End all sessions"
 msgstr ""
 
+#: app/_lib/forms.js:123
+#: app/_lib/forms.js:129
+msgid "Enter a length of time, in hours, days or weeks etc."
+msgstr ""
+
 #: app/_actions/admin.js:784
 #: app/_actions/security.js:311
 msgid "Enter a name."
@@ -702,10 +747,18 @@ msgstr ""
 msgid "Enter a subject and a message."
 msgstr ""
 
+#: app/_lib/forms.js:21
+msgid "Enter a time"
+msgstr ""
+
 #: app/_actions/account.js:395
 #: app/_actions/admin.js:167
 #: app/_actions/admin.js:1039
 msgid "Enter a valid email address."
+msgstr ""
+
+#: app/_lib/forms.js:24
+msgid "Enter a whole number greater than 0, up to about 68 years"
 msgstr ""
 
 #: app/_actions/admin.js:454
@@ -1058,6 +1111,10 @@ msgstr ""
 msgid "Name"
 msgstr ""
 
+#: app/_lib/forms.js:36
+msgid "Name is required"
+msgstr ""
+
 #: app/_components/forms/broadcast.jsx:57
 msgid "Name your channel. This is the name that is visible to your users. It can mirror the bot name, organization name, or be different."
 msgstr ""
@@ -1248,6 +1305,10 @@ msgstr ""
 msgid "Previous"
 msgstr ""
 
+#: app/_lib/forms.js:74
+msgid "Privacy policy is required"
+msgstr ""
+
 #: app/_components/customCreate.jsx:128
 #: app/_components/forms/broadcast.jsx:59
 #: app/_components/forms/custom.jsx:29
@@ -1267,6 +1328,10 @@ msgstr ""
 #: app/_components/forms/helpdesk.jsx:142
 #: app/_components/forms/vpn.jsx:216
 msgid "Question"
+msgstr ""
+
+#: app/_lib/forms.js:66
+msgid "Question is required"
 msgstr ""
 
 #. placeholder {0}: bot.botName
@@ -1409,6 +1474,10 @@ msgstr ""
 
 #: app/_components/settings.jsx:269
 msgid "Security"
+msgstr ""
+
+#: app/_components/forms/countryCodes.jsx:280
+msgid "Select a country code"
 msgstr ""
 
 #: app/_components/manageBots.jsx:464
@@ -1574,7 +1643,7 @@ msgstr ""
 msgid "Subject"
 msgstr ""
 
-#: app/_components/edit.jsx:310
+#: app/_components/edit.jsx:311
 msgid "Submit"
 msgstr ""
 
@@ -1806,7 +1875,7 @@ msgstr ""
 msgid "Update it regularly and inform the people using your service of any changes"
 msgstr ""
 
-#: app/_components/edit.jsx:333
+#: app/_components/edit.jsx:334
 msgid "Updating your bot..."
 msgstr ""
 
@@ -1998,7 +2067,7 @@ msgstr ""
 msgid "You are not authorized to view this page."
 msgstr ""
 
-#: app/_components/edit.jsx:194
+#: app/_components/edit.jsx:195
 #: app/_components/forms/summary.jsx:106
 msgid "You can <0>return to My Bots</0>."
 msgstr ""
@@ -2027,7 +2096,7 @@ msgstr ""
 msgid "You can send the word \"Admin\" to your bot at any time to enter the passcode and view your bot as an administrator in Signal."
 msgstr ""
 
-#: app/_components/edit.jsx:189
+#: app/_components/edit.jsx:190
 #: app/_components/forms/summary.jsx:101
 msgid "You do not have access rights to view or edit this bot."
 msgstr ""
@@ -2064,7 +2133,7 @@ msgid "You'll get backup codes when you turn on an authenticator app or email co
 msgstr ""
 
 #. placeholder {0}: bot.ownerUsername
-#: app/_components/edit.jsx:213
+#: app/_components/edit.jsx:214
 msgid "You're editing {0}'s bot as an admin."
 msgstr ""
 

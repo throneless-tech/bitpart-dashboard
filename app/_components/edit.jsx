@@ -1,5 +1,5 @@
 "use client";
-import { Trans } from "@lingui/react/macro";
+import { Trans, useLingui } from "@lingui/react/macro";
 
 // base imports
 import { useCallback, useEffect, useState } from "react";
@@ -8,7 +8,7 @@ import { useRouter } from "next/navigation";
 // form validation imports
 import { FormProvider, useForm } from "react-hook-form";
 import { yupResolver } from "@hookform/resolvers/yup";
-import { schema } from "../_lib/forms";
+import { botSchema } from "@/app/_lib/forms";
 
 // chakra ui imports
 import {
@@ -69,6 +69,7 @@ const valuesToUnregister = [
 ];
 
 export default function EditBotFlow({ botId, username }) {
+  const { i18n } = useLingui();
   const router = useRouter();
   const [notAllowed, setNotAllowed] = useState(false);
   const [open, setOpen] = useState(false);
@@ -78,7 +79,7 @@ export default function EditBotFlow({ botId, username }) {
 
   const methods = useForm({
     mode: "onBlur",
-    resolver: yupResolver(schema),
+    resolver: yupResolver(botSchema(i18n)),
   });
 
   const values = methods.getValues();

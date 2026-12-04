@@ -9,7 +9,7 @@ import { useRouter, useSearchParams } from "next/navigation";
 // form validation imports
 import { FormProvider, useForm } from "react-hook-form";
 import { yupResolver } from "@hookform/resolvers/yup";
-import { schema } from "../_lib/forms";
+import { botSchema } from "@/app/_lib/forms";
 
 // chakra ui imports
 import {
@@ -144,7 +144,7 @@ const valuesToUnregister = [
 ];
 
 export default function CreateBotFlow({ username }) {
-  const { t } = useLingui();
+  const { i18n, t } = useLingui();
 
   const links = useSiteLinks();
   const router = useRouter();
@@ -210,7 +210,7 @@ export default function CreateBotFlow({ username }) {
   const methods = useForm({
     defaultValues: { botType: "broadcast" },
     mode: "onBlur",
-    resolver: yupResolver(schema),
+    resolver: yupResolver(botSchema(i18n)),
   });
 
   const values = methods.getValues();

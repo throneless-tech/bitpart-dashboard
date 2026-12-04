@@ -38,6 +38,7 @@
     "/zP+q/": [
       "How is it processed? <0>(What will you do with the data you collect? How will you be storing it or using it?)</0>"
     ],
+    "0/64oy": ["A solution is required"],
     "00ogDx": ["eSIM Distributor"],
     "07wOr3": ["BITPART_SERVER_HOSTS is not set."],
     "0CJc9P": [
@@ -68,6 +69,7 @@
     "1lZAFu": [
       "Anyone who has consented to receive messages from your bot will be able to request to see a menu, which offers them the option to learn about the bot. Fill out these sections below to customize the text."
     ],
+    "1n4yHR": ["An amount is required"],
     "1yZ1JX": [
       "You'll get backup codes when you turn on an authenticator app or email codes."
     ],
@@ -101,6 +103,7 @@
     "5Hpr/3": [
       "Log in with your device's fingerprint, face or screen lock instead of your password. Logging in with a passkey doesn't ask for a code."
     ],
+    "5b1PT3": ["Enter a time"],
     "5eBRjn": ["Enter your username or email address."],
     "5lWFkC": ["Sign in"],
     "628R14": ["This username isn't available."],
@@ -129,6 +132,7 @@
     "7iyff+": [" The bot will try again after ", ["time"], "."],
     "7sNhEz": ["Username"],
     "8+xXUn": ["Send password reset link"],
+    "8/brI5": ["Name is required"],
     "89T8K3": ["(Uploaded)"],
     "8SHrg0": [
       "Your bot \"",
@@ -155,6 +159,7 @@
     "AUeQhR": [
       "Unlink this bot from Signal? It stops sending and receiving messages. The phone will still list the linked device until it's removed in Signal's settings."
     ],
+    "AZNY1w": ["Privacy policy is required"],
     "AeXO77": ["Account"],
     "AsX5am": [
       "Please <0>return to My Bots</0> and either complete the privacy consent form, or delete a bot if you would like to create a new one."
@@ -176,6 +181,7 @@
     "BmWXal": ["a right to edit and access their own information;"],
     "Bu9d3t": ["signalcaptcha://..."],
     "C0LCKN": ["About Us"],
+    "C2MHqJ": ["Bot name is required"],
     "C37Zkt": ["Send to"],
     "CCoDaF": ["CSML"],
     "CMk9KM": ["Public name"],
@@ -305,6 +311,7 @@
     "Jg/43L": [
       "Your account has no email address. Without one, you won't be able to reset your password if you forget it."
     ],
+    "JuxVG8": ["A problem is required"],
     "Jvx5tW": [
       "If you need Frequently Asked Questions, we recommend four (4) or fewer question/answer combos. Start with your most asked question at the top. Keep in mind Bitpart will automatically add an 'other' question for a freeform ask from a user."
     ],
@@ -312,6 +319,7 @@
       "Anyone interacting or using your bot will be able to send the bot 'My data' to access this information. Customize the above text to reflect your organization's data rights policy."
     ],
     "KaOlFn": ["Email sign-in codes are already on."],
+    "Kaymhv": ["A location is required"],
     "KmFagX": ["Enter a name."],
     "KqLvxg": ["Email codes"],
     "KzXe9R": ["Usernames can't be changed: they're part of each bot's id."],
@@ -357,6 +365,7 @@
     ],
     "Nu4oKW": ["Description"],
     "O3oNi5": ["Email"],
+    "OTHEOs": ["Select a country code"],
     "Oa4IM+": ["Add a passkey"],
     "OenGwo": ["New email address"],
     "OzkaJp": [
@@ -413,6 +422,7 @@
     "TKe+DJ": ["Your helpdesk bot has now been created!"],
     "TWr1GK": ["Invalid Fields"],
     "TX2dp/": ["Custom bot templates"],
+    "Tjq7Wj": ["Answer is required"],
     "TxaGxh": [
       "You either have not consented to the privacy policy, or have reached the limit on how many bots a user may create."
     ],
@@ -457,6 +467,7 @@
       "\" is no longer linked to Signal"
     ],
     "XF58Js": ["Email sign-in codes are already off."],
+    "XKt7ZI": ["Question is required"],
     "XNJ+rq": ["Bot limit"],
     "XwR7nm": ["Your eSIM distribution bot has now been created!"],
     "Xxhrrr": ["Or start from a custom bot made for you:"],
@@ -473,6 +484,7 @@
     "Yrrg+y": ["Target"],
     "Yz9kRU": ["Logged out of ", ["count"], " sessions."],
     "ZE9Anq": ["You do not have any bots. Click below to create one."],
+    "ZHxAMR": ["Enter a length of time, in hours, days or weeks etc."],
     "ZObjGi": ["Confirm your Bitpart email address"],
     "ZYCQZA": ["Remove all passkeys"],
     "ZhwGu6": ["Choose some users to delete."],
@@ -540,6 +552,7 @@
     "dj0NMc": [["0"], " unused backup codes left."],
     "dy091a": ["Your Bitpart sign-in code"],
     "e+RpCP": ["Sign up"],
+    "e2w4WZ": ["A length of time is required"],
     "e7jXM0": [
       "Waiting for you to confirm ",
       ["0"],
@@ -547,6 +560,7 @@
     ],
     "eF/BzH": ["Bitpart rejected the CSML: ", ["0"]],
     "ePK91l": ["Edit"],
+    "eQ4O9e": ["Description is required"],
     "eSh9qD": ["Search target id"],
     "eaUTwS": ["Send reset link"],
     "efEPns": ["This is already your email address."],
@@ -607,6 +621,7 @@
     "jGrTH0": ["Not authenticated"],
     "jNOZTW": ["Use your bot"],
     "jVtEAs": ["Resetting your password logs you out on every device."],
+    "jdRvcv": ["A referral or emergency contact person or place is required"],
     "jfC/xh": ["Contact"],
     "jogQNT": ["Choose a new password"],
     "jpctdh": ["View"],
@@ -666,6 +681,7 @@
     "oarUY5": ["We delete tips every [TIMEFRAME?]"],
     "ostdp6": ["No, take me back"],
     "p307gt": ["Your Bitpart bot \"", ["name"], "\" couldn't send a message"],
+    "p9QKHX": ["Choose a bot type"],
     "pIocUE": [
       "Signal is temporarily limiting how many messages your bot \"",
       ["name"],
@@ -780,6 +796,7 @@
     "xpgPPI": ["My Bots"],
     "xtV8y3": ["Nothing has been logged yet."],
     "xxCtZv": ["Rows per page"],
+    "y/NCrb": ["Enter a whole number greater than 0, up to about 68 years"],
     "yEPv9S": [
       "Something went wrong. Please contact a system administrator: no bot type selected."
     ],

@@ -1,260 +1,289 @@
-export const CountryCodes = () => (
-  <>
-    <option defaultValue="0" value="0">
-      Select a country code
-    </option>
-    <option value="93">Afghanistan +93</option>
-    <option value="358">Aland Islands +358</option>
-    <option value="355">Albania +355</option>
-    <option value="213">Algeria +213</option>
-    <option value="1684">American Samoa +1684</option>
-    <option value="376">Andorra +376</option>
-    <option value="244">Angola +244</option>
-    <option value="1264">Anguilla +1264</option>
-    <option value="672">Antarctica +672</option>
-    <option value="1268">Antigua and Barbuda +1268</option>
-    <option value="54">Argentina +54</option>
-    <option value="374">Armenia +374</option>
-    <option value="297">Aruba +297</option>
-    <option value="61">Australia +61</option>
-    <option value="43">Austria +43</option>
-    <option value="994">Azerbaijan +994</option>
-    <option value="1242">Bahamas +1242</option>
-    <option value="973">Bahrain +973</option>
-    <option value="880">Bangladesh +880</option>
-    <option value="1246">Barbados +1246</option>
-    <option value="375">Belarus +375</option>
-    <option value="32">Belgium +32</option>
-    <option value="501">Belize +501</option>
-    <option value="229">Benin +229</option>
-    <option value="1441">Bermuda +1441</option>
-    <option value="975">Bhutan +975</option>
-    <option value="591">Bolivia +591</option>
-    <option value="599">Bonaire, Sint Eustatius and Saba +599</option>
-    <option value="387">Bosnia and Herzegovina +387</option>
-    <option value="267">Botswana +267</option>
-    <option value="55">Bouvet Island +55</option>
-    <option value="55">Brazil +55</option>
-    <option value="246">British Indian Ocean Territory +246</option>
-    <option value="673">Brunei Darussalam +673</option>
-    <option value="359">Bulgaria +359</option>
-    <option value="226">Burkina Faso +226</option>
-    <option value="257">Burundi +257</option>
-    <option value="855">Cambodia +855</option>
-    <option value="237">Cameroon +237</option>
-    <option value="1">Canada +1</option>
-    <option value="238">Cape Verde +238</option>
-    <option value="1345">Cayman Islands +1345</option>
-    <option value="236">Central African Republic +236</option>
-    <option value="235">Chad +235</option>
-    <option value="56">Chile +56</option>
-    <option value="86">China +86</option>
-    <option value="61">Christmas Island +61</option>
-    <option value="672">Cocos (Keeling) Islands +672</option>
-    <option value="57">Colombia +57</option>
-    <option value="269">Comoros +269</option>
-    <option value="242">Congo +242</option>
-    <option value="242">Congo, Democratic Republic of the Congo +242</option>
-    <option value="682">Cook Islands +682</option>
-    <option value="506">Costa Rica +506</option>
-    <option value="225">Cote D'Ivoire +225</option>
-    <option value="385">Croatia +385</option>
-    <option value="53">Cuba +53</option>
-    <option value="599">Curacao +599</option>
-    <option value="357">Cyprus +357</option>
-    <option value="420">Czech Republic +420</option>
-    <option value="45">Denmark +45</option>
-    <option value="253">Djibouti +253</option>
-    <option value="1767">Dominica +1767</option>
-    <option value="1809">Dominican Republic +1809</option>
-    <option value="593">Ecuador +593</option>
-    <option value="20">Egypt +20</option>
-    <option value="503">El Salvador +503</option>
-    <option value="240">Equatorial Guinea +240</option>
-    <option value="291">Eritrea +291</option>
-    <option value="372">Estonia +372</option>
-    <option value="251">Ethiopia +251</option>
-    <option value="500">Falkland Islands (Malvinas) +500</option>
-    <option value="298">Faroe Islands +298</option>
-    <option value="679">Fiji +679</option>
-    <option value="358">Finland +358</option>
-    <option value="33">France +33</option>
-    <option value="594">French Guiana +594</option>
-    <option value="689">French Polynesia +689</option>
-    <option value="262">French Southern Territories +262</option>
-    <option value="241">Gabon +241</option>
-    <option value="220">Gambia +220</option>
-    <option value="995">Georgia +995</option>
-    <option value="49">Germany +49</option>
-    <option value="233">Ghana +233</option>
-    <option value="350">Gibraltar +350</option>
-    <option value="30">Greece +30</option>
-    <option value="299">Greenland +299</option>
-    <option value="1473">Grenada +1473</option>
-    <option value="590">Guadeloupe +590</option>
-    <option value="1671">Guam +1671</option>
-    <option value="502">Guatemala +502</option>
-    <option value="44">Guernsey +44</option>
-    <option value="224">Guinea +224</option>
-    <option value="245">Guinea-Bissau +245</option>
-    <option value="592">Guyana +592</option>
-    <option value="509">Haiti +509</option>
-    <option value="39">Holy See (Vatican City State) +39</option>
-    <option value="504">Honduras +504</option>
-    <option value="852">Hong Kong +852</option>
-    <option value="36">Hungary +36</option>
-    <option value="354">Iceland +354</option>
-    <option value="91">India +91</option>
-    <option value="62">Indonesia +62</option>
-    <option value="98">Iran, Islamic Republic of +98</option>
-    <option value="964">Iraq +964</option>
-    <option value="353">Ireland +353</option>
-    <option value="44">Isle of Man +44</option>
-    <option value="972">Israel +972</option>
-    <option value="39">Italy +39</option>
-    <option value="1876">Jamaica +1876</option>
-    <option value="81">Japan +81</option>
-    <option value="44">Jersey +44</option>
-    <option value="962">Jordan +962</option>
-    <option value="7">Kazakhstan +7</option>
-    <option value="254">Kenya +254</option>
-    <option value="686">Kiribati +686</option>
-    <option value="850">Korea, Democratic People's Republic of +850</option>
-    <option value="82">Korea, Republic of +82</option>
-    <option value="381">Kosovo +381</option>
-    <option value="965">Kuwait +965</option>
-    <option value="996">Kyrgyzstan +996</option>
-    <option value="856">Lao People's Democratic Republic +856</option>
-    <option value="371">Latvia +371</option>
-    <option value="961">Lebanon +961</option>
-    <option value="266">Lesotho +266</option>
-    <option value="231">Liberia +231</option>
-    <option value="218">Libyan Arab Jamahiriya +218</option>
-    <option value="423">Liechtenstein +423</option>
-    <option value="370">Lithuania +370</option>
-    <option value="352">Luxembourg +352</option>
-    <option value="853">Macao +853</option>
-    <option value="389">Macedonia, the Former Yugoslav Republic of +389</option>
-    <option value="261">Madagascar +261</option>
-    <option value="265">Malawi +265</option>
-    <option value="60">Malaysia +60</option>
-    <option value="960">Maldives +960</option>
-    <option value="223">Mali +223</option>
-    <option value="356">Malta +356</option>
-    <option value="692">Marshall Islands +692</option>
-    <option value="596">Martinique +596</option>
-    <option value="222">Mauritania +222</option>
-    <option value="230">Mauritius +230</option>
-    <option value="262">Mayotte +262</option>
-    <option value="52">Mexico +52</option>
-    <option value="691">Micronesia, Federated States of +691</option>
-    <option value="373">Moldova, Republic of +373</option>
-    <option value="377">Monaco +377</option>
-    <option value="976">Mongolia +976</option>
-    <option value="382">Montenegro +382</option>
-    <option value="1664">Montserrat +1664</option>
-    <option value="212">Morocco +212</option>
-    <option value="258">Mozambique +258</option>
-    <option value="95">Myanmar +95</option>
-    <option value="264">Namibia +264</option>
-    <option value="674">Nauru +674</option>
-    <option value="977">Nepal +977</option>
-    <option value="31">Netherlands +31</option>
-    <option value="599">Netherlands Antilles +599</option>
-    <option value="687">New Caledonia +687</option>
-    <option value="64">New Zealand +64</option>
-    <option value="505">Nicaragua +505</option>
-    <option value="227">Niger +227</option>
-    <option value="234">Nigeria +234</option>
-    <option value="683">Niue +683</option>
-    <option value="672">Norfolk Island +672</option>
-    <option value="1670">Northern Mariana Islands +1670</option>
-    <option value="47">Norway +47</option>
-    <option value="968">Oman +968</option>
-    <option value="92">Pakistan +92</option>
-    <option value="680">Palau +680</option>
-    <option value="970">Palestinian Territory, Occupied +970</option>
-    <option value="507">Panama +507</option>
-    <option value="675">Papua New Guinea +675</option>
-    <option value="595">Paraguay +595</option>
-    <option value="51">Peru +51</option>
-    <option value="63">Philippines +63</option>
-    <option value="64">Pitcairn +64</option>
-    <option value="48">Poland +48</option>
-    <option value="351">Portugal +351</option>
-    <option value="1787">Puerto Rico +1787</option>
-    <option value="974">Qatar +974</option>
-    <option value="262">Reunion +262</option>
-    <option value="40">Romania +40</option>
-    <option value="7">Russian Federation +7</option>
-    <option value="250">Rwanda +250</option>
-    <option value="590">Saint Barthelemy +590</option>
-    <option value="290">Saint Helena +290</option>
-    <option value="1869">Saint Kitts and Nevis +1869</option>
-    <option value="1758">Saint Lucia +1758</option>
-    <option value="590">Saint Martin +590</option>
-    <option value="508">Saint Pierre and Miquelon +508</option>
-    <option value="1784">Saint Vincent and the Grenadines +1784</option>
-    <option value="684">Samoa +684</option>
-    <option value="378">San Marino +378</option>
-    <option value="239">Sao Tome and Principe +239</option>
-    <option value="966">Saudi Arabia +966</option>
-    <option value="221">Senegal +221</option>
-    <option value="381">Serbia +381</option>
-    <option value="381">Serbia and Montenegro +381</option>
-    <option value="248">Seychelles +248</option>
-    <option value="232">Sierra Leone +232</option>
-    <option value="65">Singapore +65</option>
-    <option value="721">Sint Maarten +721</option>
-    <option value="421">Slovakia +421</option>
-    <option value="386">Slovenia +386</option>
-    <option value="677">Solomon Islands +677</option>
-    <option value="252">Somalia +252</option>
-    <option value="27">South Africa +27</option>
-    <option value="500">
-      South Georgia and the South Sandwich Islands +500
-    </option>
-    <option value="211">South Sudan +211</option>
-    <option value="34">Spain +34</option>
-    <option value="94">Sri Lanka +94</option>
-    <option value="249">Sudan +249</option>
-    <option value="597">Suriname +597</option>
-    <option value="47">Svalbard and Jan Mayen +47</option>
-    <option value="268">Swaziland +268</option>
-    <option value="46">Sweden +46</option>
-    <option value="41">Switzerland +41</option>
-    <option value="963">Syrian Arab Republic +963</option>
-    <option value="886">Taiwan +886</option>
-    <option value="992">Tajikistan +992</option>
-    <option value="255">Tanzania, United Republic of +255</option>
-    <option value="66">Thailand +66</option>
-    <option value="670">Timor-Leste +670</option>
-    <option value="228">Togo +228</option>
-    <option value="690">Tokelau +690</option>
-    <option value="676">Tonga +676</option>
-    <option value="1868">Trinidad and Tobago +1868</option>
-    <option value="216">Tunisia +216</option>
-    <option value="90">Turkey +90</option>
-    <option value="7370">Turkmenistan +7370</option>
-    <option value="1649">Turks and Caicos Islands +1649</option>
-    <option value="688">Tuvalu +688</option>
-    <option value="256">Uganda +256</option>
-    <option value="380">Ukraine +380</option>
-    <option value="971">United Arab Emirates +971</option>
-    <option value="44">United Kingdom +44</option>
-    <option value="1">United States +1</option>
-    <option value="1">United States Minor Outlying Islands +1</option>
-    <option value="598">Uruguay +598</option>
-    <option value="998">Uzbekistan +998</option>
-    <option value="678">Vanuatu +678</option>
-    <option value="58">Venezuela +58</option>
-    <option value="84">Viet Nam +84</option>
-    <option value="1284">Virgin Islands, British +1284</option>
-    <option value="1340">Virgin Islands, U.s. +1340</option>
-    <option value="681">Wallis and Futuna +681</option>
-    <option value="212">Western Sahara +212</option>
-    <option value="967">Yemen +967</option>
-    <option value="260">Zambia +260</option>
-    <option value="263">Zimbabwe +263</option>
-  </>
-);
+"use client";
+
+import { useLingui } from "@lingui/react/macro";
+
+const COUNTRIES = [
+  ["AF", "93", "Afghanistan"],
+  ["AX", "358", "Aland Islands"],
+  ["AL", "355", "Albania"],
+  ["DZ", "213", "Algeria"],
+  ["AS", "1684", "American Samoa"],
+  ["AD", "376", "Andorra"],
+  ["AO", "244", "Angola"],
+  ["AI", "1264", "Anguilla"],
+  ["AQ", "672", "Antarctica"],
+  ["AG", "1268", "Antigua and Barbuda"],
+  ["AR", "54", "Argentina"],
+  ["AM", "374", "Armenia"],
+  ["AW", "297", "Aruba"],
+  ["AU", "61", "Australia"],
+  ["AT", "43", "Austria"],
+  ["AZ", "994", "Azerbaijan"],
+  ["BS", "1242", "Bahamas"],
+  ["BH", "973", "Bahrain"],
+  ["BD", "880", "Bangladesh"],
+  ["BB", "1246", "Barbados"],
+  ["BY", "375", "Belarus"],
+  ["BE", "32", "Belgium"],
+  ["BZ", "501", "Belize"],
+  ["DY", "229", "Benin"],
+  ["BM", "1441", "Bermuda"],
+  ["BT", "975", "Bhutan"],
+  ["BO", "591", "Bolivia"],
+  ["BQ", "599", "Bonaire, Sint Eustatius and Saba"],
+  ["BA", "387", "Bosnia and Herzegovina"],
+  ["BW", "267", "Botswana"],
+  ["BV", "55", "Bouvet Island"],
+  ["BR", "55", "Brazil"],
+  ["IO", "246", "British Indian Ocean Territory"],
+  ["BN", "673", "Brunei Darussalam"],
+  ["BG", "359", "Bulgaria"],
+  ["HV", "226", "Burkina Faso"],
+  ["BI", "257", "Burundi"],
+  ["KH", "855", "Cambodia"],
+  ["CM", "237", "Cameroon"],
+  ["CA", "1", "Canada"],
+  ["CV", "238", "Cape Verde"],
+  ["KY", "1345", "Cayman Islands"],
+  ["CF", "236", "Central African Republic"],
+  ["TD", "235", "Chad"],
+  ["CL", "56", "Chile"],
+  ["CN", "86", "China"],
+  ["CX", "61", "Christmas Island"],
+  ["CC", "672", "Cocos (Keeling) Islands"],
+  ["CO", "57", "Colombia"],
+  ["KM", "269", "Comoros"],
+  ["CG", "242", "Congo"],
+  ["CD", "242", "Congo, Democratic Republic of the Congo"],
+  ["CK", "682", "Cook Islands"],
+  ["CR", "506", "Costa Rica"],
+  ["CI", "225", "Cote D'Ivoire"],
+  ["HR", "385", "Croatia"],
+  ["CU", "53", "Cuba"],
+  ["CW", "599", "Curacao"],
+  ["CY", "357", "Cyprus"],
+  ["CZ", "420", "Czech Republic"],
+  ["DK", "45", "Denmark"],
+  ["DJ", "253", "Djibouti"],
+  ["DM", "1767", "Dominica"],
+  ["DO", "1809", "Dominican Republic"],
+  ["EC", "593", "Ecuador"],
+  ["EG", "20", "Egypt"],
+  ["SV", "503", "El Salvador"],
+  ["GQ", "240", "Equatorial Guinea"],
+  ["ER", "291", "Eritrea"],
+  ["EE", "372", "Estonia"],
+  ["ET", "251", "Ethiopia"],
+  ["FK", "500", "Falkland Islands (Malvinas)"],
+  ["FO", "298", "Faroe Islands"],
+  ["FJ", "679", "Fiji"],
+  ["FI", "358", "Finland"],
+  ["FX", "33", "France"],
+  ["GF", "594", "French Guiana"],
+  ["PF", "689", "French Polynesia"],
+  ["TF", "262", "French Southern Territories"],
+  ["GA", "241", "Gabon"],
+  ["GM", "220", "Gambia"],
+  ["GE", "995", "Georgia"],
+  ["DE", "49", "Germany"],
+  ["GH", "233", "Ghana"],
+  ["GI", "350", "Gibraltar"],
+  ["GR", "30", "Greece"],
+  ["GL", "299", "Greenland"],
+  ["GD", "1473", "Grenada"],
+  ["GP", "590", "Guadeloupe"],
+  ["GU", "1671", "Guam"],
+  ["GT", "502", "Guatemala"],
+  ["GG", "44", "Guernsey"],
+  ["GN", "224", "Guinea"],
+  ["GW", "245", "Guinea-Bissau"],
+  ["GY", "592", "Guyana"],
+  ["HT", "509", "Haiti"],
+  ["VA", "39", "Holy See (Vatican City State)"],
+  ["HN", "504", "Honduras"],
+  ["HK", "852", "Hong Kong"],
+  ["HU", "36", "Hungary"],
+  ["IS", "354", "Iceland"],
+  ["IN", "91", "India"],
+  ["ID", "62", "Indonesia"],
+  ["IR", "98", "Iran, Islamic Republic of"],
+  ["IQ", "964", "Iraq"],
+  ["IE", "353", "Ireland"],
+  ["IM", "44", "Isle of Man"],
+  ["IL", "972", "Israel"],
+  ["IT", "39", "Italy"],
+  ["JM", "1876", "Jamaica"],
+  ["JP", "81", "Japan"],
+  ["JE", "44", "Jersey"],
+  ["JO", "962", "Jordan"],
+  ["KZ", "7", "Kazakhstan"],
+  ["KE", "254", "Kenya"],
+  ["KI", "686", "Kiribati"],
+  ["KP", "850", "Korea, Democratic People's Republic of"],
+  ["KR", "82", "Korea, Republic of"],
+  ["XK", "381", "Kosovo"],
+  ["KW", "965", "Kuwait"],
+  ["KG", "996", "Kyrgyzstan"],
+  ["LA", "856", "Lao People's Democratic Republic"],
+  ["LV", "371", "Latvia"],
+  ["LB", "961", "Lebanon"],
+  ["LS", "266", "Lesotho"],
+  ["LR", "231", "Liberia"],
+  ["LY", "218", "Libyan Arab Jamahiriya"],
+  ["LI", "423", "Liechtenstein"],
+  ["LT", "370", "Lithuania"],
+  ["LU", "352", "Luxembourg"],
+  ["MO", "853", "Macao"],
+  ["MK", "389", "Macedonia, the Former Yugoslav Republic of"],
+  ["MG", "261", "Madagascar"],
+  ["MW", "265", "Malawi"],
+  ["MY", "60", "Malaysia"],
+  ["MV", "960", "Maldives"],
+  ["ML", "223", "Mali"],
+  ["MT", "356", "Malta"],
+  ["MH", "692", "Marshall Islands"],
+  ["MQ", "596", "Martinique"],
+  ["MR", "222", "Mauritania"],
+  ["MU", "230", "Mauritius"],
+  ["YT", "262", "Mayotte"],
+  ["MX", "52", "Mexico"],
+  ["FM", "691", "Micronesia, Federated States of"],
+  ["MD", "373", "Moldova, Republic of"],
+  ["MC", "377", "Monaco"],
+  ["MN", "976", "Mongolia"],
+  ["ME", "382", "Montenegro"],
+  ["MS", "1664", "Montserrat"],
+  ["MA", "212", "Morocco"],
+  ["MZ", "258", "Mozambique"],
+  ["MM", "95", "Myanmar"],
+  ["NA", "264", "Namibia"],
+  ["NR", "674", "Nauru"],
+  ["NP", "977", "Nepal"],
+  ["NL", "31", "Netherlands"],
+  [null, "599", "Netherlands Antilles"],
+  ["NC", "687", "New Caledonia"],
+  ["NZ", "64", "New Zealand"],
+  ["NI", "505", "Nicaragua"],
+  ["NE", "227", "Niger"],
+  ["NG", "234", "Nigeria"],
+  ["NU", "683", "Niue"],
+  ["NF", "672", "Norfolk Island"],
+  ["MP", "1670", "Northern Mariana Islands"],
+  ["NO", "47", "Norway"],
+  ["OM", "968", "Oman"],
+  ["PK", "92", "Pakistan"],
+  ["PW", "680", "Palau"],
+  ["PS", "970", "Palestinian Territory, Occupied"],
+  ["PA", "507", "Panama"],
+  ["PG", "675", "Papua New Guinea"],
+  ["PY", "595", "Paraguay"],
+  ["PE", "51", "Peru"],
+  ["PH", "63", "Philippines"],
+  ["PN", "64", "Pitcairn"],
+  ["PL", "48", "Poland"],
+  ["PT", "351", "Portugal"],
+  ["PR", "1787", "Puerto Rico"],
+  ["QA", "974", "Qatar"],
+  ["RE", "262", "Reunion"],
+  ["RO", "40", "Romania"],
+  ["RU", "7", "Russian Federation"],
+  ["RW", "250", "Rwanda"],
+  ["BL", "590", "Saint Barthelemy"],
+  ["SH", "290", "Saint Helena"],
+  ["KN", "1869", "Saint Kitts and Nevis"],
+  ["LC", "1758", "Saint Lucia"],
+  ["MF", "590", "Saint Martin"],
+  ["PM", "508", "Saint Pierre and Miquelon"],
+  ["VC", "1784", "Saint Vincent and the Grenadines"],
+  ["WS", "684", "Samoa"],
+  ["SM", "378", "San Marino"],
+  ["ST", "239", "Sao Tome and Principe"],
+  ["SA", "966", "Saudi Arabia"],
+  ["SN", "221", "Senegal"],
+  ["YU", "381", "Serbia"],
+  [null, "381", "Serbia and Montenegro"],
+  ["SC", "248", "Seychelles"],
+  ["SL", "232", "Sierra Leone"],
+  ["SG", "65", "Singapore"],
+  ["SX", "721", "Sint Maarten"],
+  ["SK", "421", "Slovakia"],
+  ["SI", "386", "Slovenia"],
+  ["SB", "677", "Solomon Islands"],
+  ["SO", "252", "Somalia"],
+  ["ZA", "27", "South Africa"],
+  ["SS", "211", "South Sudan"],
+  ["ES", "34", "Spain"],
+  ["LK", "94", "Sri Lanka"],
+  ["SD", "249", "Sudan"],
+  ["SR", "597", "Suriname"],
+  ["SJ", "47", "Svalbard and Jan Mayen"],
+  ["SZ", "268", "Swaziland"],
+  ["SE", "46", "Sweden"],
+  ["CH", "41", "Switzerland"],
+  ["SY", "963", "Syrian Arab Republic"],
+  ["TW", "886", "Taiwan"],
+  ["TJ", "992", "Tajikistan"],
+  ["TZ", "255", "Tanzania, United Republic of"],
+  ["TH", "66", "Thailand"],
+  ["TP", "670", "Timor-Leste"],
+  ["TG", "228", "Togo"],
+  ["TK", "690", "Tokelau"],
+  ["TO", "676", "Tonga"],
+  ["TT", "1868", "Trinidad and Tobago"],
+  ["TN", "216", "Tunisia"],
+  ["TR", "90", "Turkey"],
+  ["TM", "7370", "Turkmenistan"],
+  ["TC", "1649", "Turks and Caicos Islands"],
+  ["TV", "688", "Tuvalu"],
+  ["UG", "256", "Uganda"],
+  ["UA", "380", "Ukraine"],
+  ["AE", "971", "United Arab Emirates"],
+  ["UK", "44", "United Kingdom"],
+  ["US", "1", "United States"],
+  ["UM", "1", "United States Minor Outlying Islands"],
+  ["UY", "598", "Uruguay"],
+  ["UZ", "998", "Uzbekistan"],
+  ["VU", "678", "Vanuatu"],
+  ["VE", "58", "Venezuela"],
+  ["VN", "84", "Viet Nam"],
+  ["VG", "1284", "Virgin Islands, British"],
+  ["VI", "1340", "Virgin Islands, U.s."],
+  ["WF", "681", "Wallis and Futuna"],
+  ["EH", "212", "Western Sahara"],
+  ["YE", "967", "Yemen"],
+  ["ZM", "260", "Zambia"],
+  ["ZW", "263", "Zimbabwe"],
+];
+
+export const countryName = (region, fallback, locale) => {
+  if (!region) return fallback;
+  try {
+    const name = new Intl.DisplayNames([locale], { type: "region" }).of(region);
+    return name && name !== region ? name : fallback;
+  } catch {
+    return fallback;
+  }
+};
+
+export const countryOptions = (locale) =>
+  COUNTRIES.map(([region, dial, english]) => ({
+    dial,
+    label: `${countryName(region, english, locale)} +${dial}`,
+  }));
+
+export const CountryCodes = () => {
+  const { i18n, t } = useLingui();
+
+  return (
+    <>
+      <option defaultValue="0" value="0">
+        {t`Select a country code`}
+      </option>
+      {countryOptions(i18n.locale).map(({ dial, label }, index) => (
+        <option key={`${dial}-${index}`} value={dial}>
+          {label}
+        </option>
+      ))}
+    </>
+  );
+};

@@ -22,11 +22,11 @@ import Header from "@/app/_components/header";
 import LinkInstructions from "@/app/_components/linkInstructions";
 import { Button } from "@/app/_components/ui/button";
 import { Field } from "@/app/_components/ui/field";
-import { schema } from "@/app/_lib/forms";
+import { botSchema } from "@/app/_lib/forms";
 import { geistMono } from "@/app/fonts";
 
 export default function CustomCreate({ session, template }) {
-  const { t } = useLingui();
+  const { i18n, t } = useLingui();
 
   const username = session?.user?.name;
   const [pending, setPending] = useState(false);
@@ -40,7 +40,7 @@ export default function CustomCreate({ session, template }) {
       expireTimer: "0",
     },
     mode: "onBlur",
-    resolver: yupResolver(schema),
+    resolver: yupResolver(botSchema(i18n)),
   });
   const { errors } = methods.formState;
 
