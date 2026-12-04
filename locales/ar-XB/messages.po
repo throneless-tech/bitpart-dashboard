@@ -245,17 +245,6 @@ msgstr ""
 msgid "Anyone who has consented to receive messages from your bot will be able to request to see a menu, which offers them the option to learn about the bot. Fill out these sections below to customize the text."
 msgstr ""
 
-#: app/_components/edit.jsx:229
-#~ msgid "Anyone who has signed up to receive messages from your bot will be able to request to see a menu, which offers them the option to learn about the bot. Fill out these sections below to customize the text."
-#~ msgstr ""
-
-#: app/_components/edit.jsx:241
-#: app/_components/edit.jsx:253
-#: app/_components/edit.jsx:265
-#: app/_components/edit.jsx:277
-#~ msgid "Anyone who has started a conversation with your bot will be able to request to see a menu, which offers them the option to learn about the bot. Fill out these sections below to customize the text."
-#~ msgstr ""
-
 #: app/_components/securitySettings.jsx:450
 msgid "Ask for a code as well as your password when you log in. You can use an authenticator app, codes sent to your email, or both."
 msgstr ""
