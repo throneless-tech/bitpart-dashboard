@@ -5,6 +5,7 @@ import { Provider } from "@/app/_components/ui/provider";
 import { SiteLinksProvider } from "@/app/_components/siteLinks";
 import { siteLinks } from "@/app/_lib/siteLinks";
 import { appBaseUrl } from "@/app/_lib/appUrl";
+import { t } from "@lingui/core/macro";
 import LinguiProvider from "@/app/_i18n/provider";
 import { getLocale } from "@/app/_i18n/server";
 import { loadMessages } from "@/app/_i18n/catalogs";
@@ -12,11 +13,15 @@ import { localeDir } from "@/app/_i18n/locales";
 
 import { geist } from "./fonts";
 
-export const metadata = {
-  metadataBase: appBaseUrl(),
-  title: "Bitpart",
-  description:
-    "Bitpart is a one-to-many messaging tool that plugs into Signal. It was designed with rights defenders, activists and journalists operating in risky or repressive environments, and is intended for anyone needing to communicate with a large network safely over Signal.",
+export const generateMetadata = async () => {
+  const i18n = await getI18n();
+  return {
+    metadataBase: appBaseUrl(),
+    title: "Bitpart",
+    description: t(
+      i18n,
+    )`Bitpart is a one-to-many messaging tool that plugs into Signal. It was designed with rights defenders, activists and journalists operating in risky or repressive environments, and is intended for anyone needing to communicate with a large network safely over Signal.`,
+  };
 };
 
 export default async function RootLayout({ children }) {

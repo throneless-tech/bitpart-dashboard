@@ -270,6 +270,12 @@ msgstr ""
 msgid "Bitpart"
 msgstr ""
 
+#: app/(new)/layout.js:28
+#: app/(returning)/layout.js:28
+#: app/layout.js:21
+msgid "Bitpart is a one-to-many messaging tool that plugs into Signal. It was designed with rights defenders, activists and journalists operating in risky or repressive environments, and is intended for anyone needing to communicate with a large network safely over Signal."
+msgstr ""
+
 #. placeholder {0}: validation.error
 #: app/_actions/admin.js:820
 msgid "Bitpart rejected the CSML: {0}"
