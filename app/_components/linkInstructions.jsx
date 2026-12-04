@@ -22,7 +22,7 @@ export default function LinkInstructions({ color, qrLink }) {
           </QrCode.Root>
         </Box>
       </LightMode>
-      <List.Root marginLeft={4} marginTop={4}>
+      <List.Root marginInlineStart={4} marginTop={4}>
         <List.Item>
           On your phone, open Signal and navigate to Signal Settings {">"}{" "}
           Linked devices.

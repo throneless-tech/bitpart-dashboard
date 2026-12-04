@@ -137,7 +137,7 @@ export const BasicsForm = ({ bot }) => {
             Signal profile information will be linked to this account.
           </Fieldset.HelperText>
         </Stack>
-        <Stack marginLeft={4}>
+        <Stack marginInlineStart={4}>
           <Field label="Country code" marginBottom={2} width={320}>
             <NativeSelectRoot>
               <NativeSelectField {...register("countryCode")}>

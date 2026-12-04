@@ -15,7 +15,7 @@ export const BroadcastConfirmation = (props) => {
         <Text className={geistMono.className} fontWeight={700} marginTop={4}>
           What should I do now?
         </Text>
-        <List.Root as="ol" marginLeft={4} marginTop={2}>
+        <List.Root as="ol" marginInlineStart={4} marginTop={2}>
           <List.Item>
             Message your bot with the following passcode to establish you as a
             broadcaster:{" "}

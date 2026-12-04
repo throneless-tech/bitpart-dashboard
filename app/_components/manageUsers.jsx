@@ -229,7 +229,7 @@ export default function UsersTab({ params, users }) {
                 <Table.Cell className={geistMono.className}>
                   {user.username}
                   {user.isAdmin ? (
-                    <Badge colorPalette="purple" marginLeft={2}>
+                    <Badge colorPalette="purple" marginInlineStart={2}>
                       admin
                     </Badge>
                   ) : null}

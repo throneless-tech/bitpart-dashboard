@@ -27,7 +27,7 @@ export function SignupForm() {
 
   return (
     <form action={formAction}>
-      <Container marginLeft="auto" marginRight="auto" maxW="lg">
+      <Container marginInlineStart="auto" marginInlineEnd="auto" maxW="lg">
         {state?.error?.general ? (
           <Text color="red.500" marginBottom={8} role="alert">
             {state.error.general}

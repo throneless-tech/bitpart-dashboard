@@ -134,7 +134,7 @@ function UserPicker({
           <Button
             color="fg"
             key={user.id}
-            marginRight={2}
+            marginInlineEnd={2}
             marginTop={2}
             onClick={() => onChange([...selected, user])}
             size="xs"

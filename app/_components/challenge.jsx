@@ -57,7 +57,7 @@ export function ChallengeForm({ botId, challenge, username }) {
             : `We couldn't check your bot "${challenge.botName}" right now. If you were asked to solve a captcha, you can still do it here.`}
       </Text>
       <Text fontWeight="bold">To solve it:</Text>
-      <List.Root as="ol" marginLeft={6} marginTop={2}>
+      <List.Root as="ol" marginInlineStart={6} marginTop={2}>
         <List.Item>
           Open{" "}
           <Link

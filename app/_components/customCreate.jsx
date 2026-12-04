@@ -136,7 +136,7 @@ export default function CustomCreate({ session, template }) {
               >
                 Create bot
               </Button>
-              {pending ? <Spinner marginLeft={3} /> : null}
+              {pending ? <Spinner marginInlineStart={3} /> : null}
             </form>
           </FormProvider>
         )}

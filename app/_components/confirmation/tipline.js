@@ -17,7 +17,7 @@ export const TiplineConfirmation = (props) => {
         <Text className={geistMono.className} fontWeight={700} marginTop={4}>
           What should I do now?
         </Text>
-        <List.Root as="ol" lineHeight={2} marginLeft={4} marginTop={2}>
+        <List.Root as="ol" lineHeight={2} marginInlineStart={4} marginTop={2}>
           <List.Item>
             Optional: If you would like the tips forwarded to a different number
             than the one to which your bot is connected, send the following

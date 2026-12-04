@@ -42,7 +42,7 @@ export default function AuthErrorPage() {
           </Text>
           <Text as="div" marginTop={2}>
             <HStack alignItems="flex-start">
-              <Box as="span" marginTop="2px">
+              <Box as="span" _rtl={{ transform: "scaleX(-1)" }} marginTop="2px">
                 <FaArrowLeftLong />
               </Box>
               <Link href="/login" variant="underline">

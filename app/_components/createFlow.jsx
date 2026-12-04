@@ -333,8 +333,8 @@ export default function CreateBotFlow({ username }) {
             </StepsList>
             <StepsContent
               index={0}
-              marginLeft="auto"
-              marginRight="auto"
+              marginInlineStart="auto"
+              marginInlineEnd="auto"
               maxW={"2xl"}
             >
               <Box borderColor={color} borderWidth={1} margin={8} padding={4}>
@@ -477,8 +477,8 @@ export default function CreateBotFlow({ username }) {
             </StepsContent>
             <StepsContent
               index={1}
-              marginLeft="auto"
-              marginRight="auto"
+              marginInlineStart="auto"
+              marginInlineEnd="auto"
               maxW={"2xl"}
             >
               {/* <Heading
@@ -522,8 +522,8 @@ export default function CreateBotFlow({ username }) {
             </StepsContent>
             <StepsContent
               index={2}
-              marginLeft="auto"
-              marginRight="auto"
+              marginInlineStart="auto"
+              marginInlineEnd="auto"
               maxW={"2xl"}
             >
               <Text marginTop={10}>Here is your new bot summary:</Text>
@@ -541,8 +541,8 @@ export default function CreateBotFlow({ username }) {
             </StepsContent>
             <StepsContent
               index={3}
-              marginLeft="auto"
-              marginRight="auto"
+              marginInlineStart="auto"
+              marginInlineEnd="auto"
               maxW={"2xl"}
             >
               <Heading
@@ -557,8 +557,8 @@ export default function CreateBotFlow({ username }) {
               <LinkInstructions color={color} qrLink={qrLink} />
             </StepsContent>
             <StepsCompletedContent
-              marginLeft="auto"
-              marginRight="auto"
+              marginInlineStart="auto"
+              marginInlineEnd="auto"
               maxW={"2xl"}
             >
               {botType == "broadcast" ? (

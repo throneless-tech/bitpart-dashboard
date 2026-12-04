@@ -222,7 +222,7 @@ export function LoginForm() {
 
   return (
     <ClientOnly>
-      <Box marginLeft="auto" marginRight="auto" maxW={400}>
+      <Box marginInlineStart="auto" marginInlineEnd="auto" maxW={400}>
         <ToastSignUp />
         {methods ? (
           methods.length ? (
@@ -289,7 +289,7 @@ export function LoginForm() {
           </form>
         )}
       </Box>
-      <Box marginLeft="auto" marginRight="auto" maxW={500}>
+      <Box marginInlineStart="auto" marginInlineEnd="auto" maxW={500}>
         <Text fontStyle="italic" marginTop={8}>
           Don't have an account?{" "}
           <Link color={color} href="/signup" variant="plain">

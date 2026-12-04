@@ -11,7 +11,7 @@ export default function PrivacyPolicyText() {
         The people who will use your chatbot have rights over their data. They
         have:
       </Text>
-      <List.Root marginLeft={4}>
+      <List.Root marginInlineStart={4}>
         <List.Item>a right to privacy;</List.Item>
         <List.Item>a right to edit and access their own information;</List.Item>
         <List.Item>
@@ -48,7 +48,7 @@ export default function PrivacyPolicyText() {
             If you do not have a privacy policy, now is the time to think about
             data for the chatbot you are building.
           </Text>
-          <List.Root as="ol" marginLeft={4} marginTop={4}>
+          <List.Root as="ol" marginInlineStart={4} marginTop={4}>
             <List.Item>
               What information is being collected?{" "}
               <Text as="span" fontStyle="italic">
@@ -96,7 +96,7 @@ export default function PrivacyPolicyText() {
             </List.Item>
           </List.Root>
           <Text marginTop={4}>Some top tips:</Text>
-          <List.Root marginLeft={4} marginTop={2}>
+          <List.Root marginInlineStart={4} marginTop={2}>
             <List.Item>Use simple language</List.Item>
             <List.Item>
               Update it regularly and inform the people using your service of
@@ -116,7 +116,7 @@ export default function PrivacyPolicyText() {
           <Text fontWeight={700} marginTop={4}>
             Bitpart's data policy
           </Text>
-          <List.Root marginLeft={4} marginTop={2}>
+          <List.Root marginInlineStart={4} marginTop={2}>
             <List.Item>
               This bot or automated messaging system is built using a tool
               called Bitpart.
