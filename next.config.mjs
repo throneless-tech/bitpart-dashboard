@@ -3,6 +3,7 @@ const nextConfig = {
   experimental: {
     optimizePackageImports: ["@chakra-ui/react"],
     taint: true,
+    swcPlugins: [["@lingui/swc-plugin", {}]],
   },
   productionBrowserSourceMaps: true,
   // loaded by node, not bundled: the instrumentations patch modules as

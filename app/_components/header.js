@@ -33,6 +33,7 @@ import {
 import { toaster } from "@/app/_components/ui/toaster";
 import { useSiteLinks } from "@/app/_components/siteLinks";
 import { headerPages } from "@/app/_lib/headerPages";
+import { useLingui } from "@lingui/react/macro";
 
 // icons imports
 import LogoWordmark from "@/app/_icons/logo-wordmark";
@@ -43,11 +44,16 @@ export default function Header(props) {
   const color = useColorModeValue("black", "white");
   const textColor = useColorModeValue("purple.600", "purple.400");
   const { session } = props;
+  const { t } = useLingui();
   const links = useSiteLinks();
-  const sitePages = headerPages(links);
+  const sitePages = headerPages(links, {
+    about: t`About Us`,
+    faq: t`FAQ`,
+    terms: t`Terms of Use and Privacy`,
+  });
   const siteMenu = [
     ...sitePages,
-    ...(links.donate ? [["donate", links.donate, "Donate"]] : []),
+    ...(links.donate ? [["donate", links.donate, t`Donate`]] : []),
   ];
 
   useEffect(() => {}, [session]);
@@ -62,13 +68,13 @@ export default function Header(props) {
         router.push("/login");
       } else {
         toaster.create({
-          title: "Logout not successful. Contact an administrator.",
+          title: t`Logout not successful. Contact an administrator.`,
           type: "error",
         });
       }
     } catch (error) {
       toaster.create({
-        title: "Logout not successful. Contact an administrator.",
+        title: t`Logout not successful. Contact an administrator.`,
         type: "error",
       });
     }
@@ -113,7 +119,7 @@ export default function Header(props) {
                                 href="/my-bots"
                                 variant="plain"
                               >
-                                My Bots
+                                {t`My Bots`}
                               </Link>
                             </Menu.Item>
                             {session.user?.isAdmin ? (
@@ -123,7 +129,7 @@ export default function Header(props) {
                                   href="/manage"
                                   variant="plain"
                                 >
-                                  Manage
+                                  {t`Manage`}
                                 </Link>
                               </Menu.Item>
                             ) : null}
@@ -133,7 +139,7 @@ export default function Header(props) {
                                 href="/settings"
                                 variant="plain"
                               >
-                                Settings
+                                {t`Settings`}
                               </Link>
                             </Menu.Item>
                             <Menu.Item>
@@ -143,7 +149,7 @@ export default function Header(props) {
                                   type="submit"
                                   variant="none"
                                 >
-                                  Logout
+                                  {t`Logout`}
                                 </Button>
                               </form>
                             </Menu.Item>
@@ -155,7 +161,7 @@ export default function Header(props) {
                               href="/login"
                               variant="plain"
                             >
-                              Login
+                              {t`Login`}
                             </Link>
                           </Menu.Item>
                         )}
@@ -185,15 +191,15 @@ export default function Header(props) {
                   {session && (
                     <>
                       <Link color={textColor} href="/my-bots" variant="plain">
-                        My Bots
+                        {t`My Bots`}
                       </Link>
                       {session.user?.isAdmin ? (
                         <Link color={textColor} href="/manage" variant="plain">
-                          Manage
+                          {t`Manage`}
                         </Link>
                       ) : null}
                       <Link color={textColor} href="/settings" variant="plain">
-                        Settings
+                        {t`Settings`}
                       </Link>
                     </>
                   )}
@@ -217,19 +223,19 @@ export default function Header(props) {
                     href={links.donate}
                     target="_blank"
                   >
-                    Donate
+                    {t`Donate`}
                   </Button>
                 ) : null}
                 <ClientOnly>
                   {session ? (
                     <form action={onSubmit}>
                       <Button color={textColor} type="submit" variant="none">
-                        Logout
+                        {t`Logout`}
                       </Button>
                     </form>
                   ) : (
                     <Link color={textColor} href="/login" variant="plain">
-                      Login
+                      {t`Login`}
                     </Link>
                   )}
                 </ClientOnly>

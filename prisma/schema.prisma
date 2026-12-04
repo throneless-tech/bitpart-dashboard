@@ -35,6 +35,7 @@ model User {
   bots             Bot[]
   consent_agree    Boolean            @default(false)
   maxBots          Int?
+  locale           String?
   lastLoginAt      DateTime?
   templateGrants   BotTemplateGrant[]
   createdAt        DateTime           @default(now())

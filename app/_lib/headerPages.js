@@ -4,9 +4,9 @@ const PAGES = [
   ["terms", "Terms of Use and Privacy"],
 ];
 
-export const headerPages = (links = {}) =>
+export const headerPages = (links = {}, labels = {}) =>
   PAGES.filter(([key]) => links[key]).map(([key, label]) => [
     key,
     links[key],
-    label,
+    labels[key] ?? label,
   ]);

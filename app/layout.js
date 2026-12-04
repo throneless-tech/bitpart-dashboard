@@ -2,9 +2,13 @@ import React from "react";
 import { connection } from "next/server";
 
 import { Provider } from "@/app/_components/ui/provider";
-import { appBaseUrl } from "@/app/_lib/appUrl";
 import { SiteLinksProvider } from "@/app/_components/siteLinks";
 import { siteLinks } from "@/app/_lib/siteLinks";
+import { appBaseUrl } from "@/app/_lib/appUrl";
+import LinguiProvider from "@/app/_i18n/provider";
+import { getLocale } from "@/app/_i18n/server";
+import { loadMessages } from "@/app/_i18n/catalogs";
+import { localeDir } from "@/app/_i18n/locales";
 
 import { geist } from "./fonts";
 
@@ -17,13 +21,24 @@ export const metadata = {
 
 export default async function RootLayout({ children }) {
   await connection();
+  const locale = await getLocale();
+  const dir = localeDir(locale);
 
   return (
-    <html lang="en" className={geist.className} suppressHydrationWarning>
+    <html
+      className={geist.className}
+      dir={dir}
+      lang={locale}
+      suppressHydrationWarning
+    >
       <body>
-        <SiteLinksProvider links={siteLinks()}>
-          <Provider>{children}</Provider>
-        </SiteLinksProvider>
+        <LinguiProvider locale={locale} messages={loadMessages(locale)}>
+          <SiteLinksProvider links={siteLinks()}>
+            <Provider dir={dir} locale={locale}>
+              {children}
+            </Provider>
+          </SiteLinksProvider>
+        </LinguiProvider>
       </body>
     </html>
   );
