@@ -7,6 +7,9 @@ import { Badge, Box, Input, Link, Stack, Table, Text } from "@chakra-ui/react";
 
 import {
   adminCheckBot,
+  adminCheckBots,
+  adminDeleteBots,
+  adminResaveBots,
   adminGeneratePasscode,
   adminRelinkBot,
   adminResaveBot,
@@ -28,6 +31,10 @@ import {
 } from "@/app/_components/ui/native-select";
 import LinkInstructions from "@/app/_components/linkInstructions";
 import Pager from "@/app/_components/managePager";
+import BulkDialog, {
+  SelectCell,
+  useSelection,
+} from "@/app/_components/manageBulk";
 import { useParamUpdater } from "@/app/_components/manageParams";
 import SearchBox from "@/app/_components/manageSearch";
 import { geistMono } from "@/app/fonts";
@@ -323,6 +330,24 @@ export default function BotsTab({ bots, params }) {
   const [rows, setRows] = useState({});
   const [checking, setChecking] = useState(null);
   const [open, setOpen] = useState(null);
+  const [bulk, setBulk] = useState(null);
+  const [checkingMany, setCheckingMany] = useState(false);
+  const selection = useSelection(bots.bots.map((bot) => bot.id));
+
+  const checkSelected = async () => {
+    setCheckingMany(true);
+    try {
+      const result = await adminCheckBots(selection.selected);
+      if (result.bots) {
+        setRows((current) => ({
+          ...current,
+          ...Object.fromEntries(result.bots.map((bot) => [bot.id, bot])),
+        }));
+      }
+    } finally {
+      setCheckingMany(false);
+    }
+  };
 
   const check = async (id) => {
     setChecking(id);
@@ -335,6 +360,17 @@ export default function BotsTab({ bots, params }) {
   };
 
   const list = bots.bots.map((bot) => rows[bot.id] ?? bot);
+  const names = Object.fromEntries(list.map((bot) => [bot.id, bot.botName]));
+  const selectedItems = selection.selected.map((id) => ({
+    id,
+    label: names[id] ?? id,
+  }));
+  const labelled = (outcome) =>
+    outcome?.results
+      ? {
+          results: outcome.results.map((r) => ({ ...r, label: r.botName })),
+        }
+      : outcome;
 
   return (
     <Box marginTop={6}>
@@ -354,10 +390,64 @@ export default function BotsTab({ bots, params }) {
         </Stack>
       ) : null}
 
+      <Stack
+        alignItems="center"
+        direction="row"
+        gap={3}
+        marginTop={4}
+        wrap="wrap"
+      >
+        <Text fontSize="sm">{selection.selected.length} selected</Text>
+        <Button
+          color="fg"
+          disabled={!selection.selected.length || checkingMany}
+          onClick={checkSelected}
+          size="sm"
+          variant="outline"
+        >
+          {checkingMany ? "Checking…" : "Check selected"}
+        </Button>
+        <Button
+          color="fg"
+          disabled={!selection.selected.length}
+          onClick={() => setBulk("resave")}
+          size="sm"
+          variant="outline"
+        >
+          Re-save selected
+        </Button>
+        <Button
+          color="fg"
+          disabled={!selection.selected.length}
+          onClick={() => setBulk("delete")}
+          size="sm"
+          variant="outline"
+        >
+          Delete selected
+        </Button>
+        {selection.selected.length ? (
+          <Button
+            color="fg"
+            onClick={selection.clear}
+            size="sm"
+            variant="ghost"
+          >
+            Clear selection
+          </Button>
+        ) : null}
+      </Stack>
+
       <Box marginTop={4} overflowX="auto">
         <Table.Root size="sm">
           <Table.Header>
             <Table.Row>
+              <Table.ColumnHeader>
+                <SelectCell
+                  checked={selection.allOnPage}
+                  label="Select all on this page"
+                  onChange={selection.togglePage}
+                />
+              </Table.ColumnHeader>
               <SortHeader bots={bots} field="name" />
               <Table.ColumnHeader>Public name</Table.ColumnHeader>
               <Table.ColumnHeader>Type</Table.ColumnHeader>
@@ -374,6 +464,13 @@ export default function BotsTab({ bots, params }) {
 
               return (
                 <Table.Row key={bot.id}>
+                  <Table.Cell>
+                    <SelectCell
+                      checked={selection.selected.includes(bot.id)}
+                      label={`Select ${bot.botName}`}
+                      onChange={(on) => selection.toggle(bot.id, on)}
+                    />
+                  </Table.Cell>
                   <Table.Cell className={geistMono.className}>
                     {bot.botName}
                   </Table.Cell>
@@ -444,6 +541,37 @@ export default function BotsTab({ bots, params }) {
         total={bots.total}
       />
 
+      {bulk ? (
+        <BulkDialog
+          confirmLabel={
+            bulk === "delete"
+              ? `Delete ${selection.selected.length} bots`
+              : `Re-save ${selection.selected.length} bots`
+          }
+          description={
+            bulk === "delete"
+              ? "These bots will be deleted from bitpart and the dashboard. This can't be undone."
+              : "These bots will be re-saved to bitpart one at a time."
+          }
+          destructive={bulk === "delete"}
+          items={selectedItems}
+          onClose={(changed) => {
+            if (changed) {
+              if (bulk === "delete") selection.clear();
+              router.refresh();
+            }
+            setBulk(null);
+          }}
+          run={async () =>
+            labelled(
+              bulk === "delete"
+                ? await adminDeleteBots(selection.selected)
+                : await adminResaveBots(selection.selected),
+            )
+          }
+          title={bulk === "delete" ? "Delete bots" : "Re-save bots"}
+        />
+      ) : null}
       {open ? (
         <BotDialog
           bot={open}

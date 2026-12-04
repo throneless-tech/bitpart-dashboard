@@ -1223,3 +1223,242 @@ export const adminDeleteUsers = traceAction(
     return { results };
   },
 );
+
+const MAX_BULK = 100;
+
+const bulkIds = (ids) =>
+  Array.isArray(ids)
+    ? [...new Set(ids.filter((id) => typeof id === "string" && id))]
+    : [];
+
+const bulkLimit = (ids) =>
+  !ids.length
+    ? { error: "Choose some first." }
+    : ids.length > MAX_BULK
+      ? { error: `You can do at most ${MAX_BULK} at once.` }
+      : null;
+
+const inBatches = async (items, size, run) => {
+  const results = [];
+  for (let i = 0; i < items.length; i += size) {
+    results.push(...(await Promise.all(items.slice(i, i + size).map(run))));
+  }
+  return results;
+};
+
+export const adminDeleteBots = traceAction(
+  "action.adminDeleteBots",
+  async (botIds) => {
+    const admin = await requireAdmin();
+    const ids = bulkIds(botIds);
+    const refused = bulkLimit(ids);
+
+    if (refused) {
+      return refused;
+    }
+
+    const bots = await prisma.bot.findMany({ where: { id: { in: ids } } });
+    const results = [];
+
+    for (const bot of bots) {
+      const event = {
+        event: "deleted",
+        botType: bot.botType,
+        botId: bot.bitpartId,
+        userId: bot.creatorId,
+      };
+
+      try {
+        await removeBot(bot);
+      } catch (error) {
+        recordBotEvent({ ...event, outcome: "error" });
+        results.push({
+          id: bot.id,
+          botName: bot.botName,
+          ok: false,
+          error: failed(error).error,
+        });
+        continue;
+      }
+
+      recordBotEvent(event);
+      await auditBot(admin, "bot.delete", bot);
+      results.push({ id: bot.id, botName: bot.botName, ok: true });
+    }
+
+    return { results };
+  },
+);
+
+export const adminCheckBots = traceAction(
+  "action.adminCheckBots",
+  async (botIds) => {
+    await requireAdmin();
+    const ids = bulkIds(botIds);
+    const refused = bulkLimit(ids);
+
+    if (refused) {
+      return refused;
+    }
+
+    const bots = await prisma.bot.findMany({
+      where: { id: { in: ids } },
+      select: CHECK_BOT_SELECT,
+    });
+    const { cooldownMs } = pollerSettings();
+
+    await inBatches(bots, 4, async (bot) => {
+      try {
+        await checkBot(bot, { cooldownMs });
+      } catch (error) {
+        logger.error(
+          { bot_id: bot.bitpartId, ...errorFields(error) },
+          "admin check failed",
+        );
+      }
+    });
+
+    const updated = await prisma.bot.findMany({
+      where: { id: { in: bots.map((b) => b.id) } },
+      select: BOT_ROW_SELECT,
+    });
+
+    return { bots: updated.map((bot) => botRow(bot)) };
+  },
+);
+
+export const adminResaveBots = traceAction(
+  "action.adminResaveBots",
+  async (botIds) => {
+    const admin = await requireAdmin();
+    const ids = bulkIds(botIds);
+    const refused = bulkLimit(ids);
+
+    if (refused) {
+      return refused;
+    }
+
+    const bots = await prisma.bot.findMany({ where: { id: { in: ids } } });
+    const results = [];
+
+    for (const bot of bots) {
+      try {
+        await resaveBot(bot);
+        recordBotEvent({
+          event: "resaved",
+          botType: bot.botType,
+          botId: bot.bitpartId,
+        });
+        await auditBot(admin, "bot.resave", bot);
+        results.push({ id: bot.id, botName: bot.botName, ok: true });
+      } catch (error) {
+        recordBotEvent({
+          event: "resaved",
+          botType: bot.botType,
+          botId: bot.bitpartId,
+          outcome: "error",
+        });
+        results.push({
+          id: bot.id,
+          botName: bot.botName,
+          ok: false,
+          error: failed(error).error,
+        });
+      }
+    }
+
+    return { results };
+  },
+);
+
+export const adminDeleteTemplates = traceAction(
+  "action.adminDeleteTemplates",
+  async (templateIds) => {
+    const admin = await requireAdmin();
+    const ids = bulkIds(templateIds);
+    const refused = bulkLimit(ids);
+
+    if (refused) {
+      return refused;
+    }
+
+    const templates = await prisma.botTemplate.findMany({
+      where: { id: { in: ids } },
+      select: { id: true, name: true, _count: { select: { bots: true } } },
+    });
+    const results = [];
+
+    for (const template of templates) {
+      if (template._count.bots) {
+        results.push({
+          id: template.id,
+          name: template.name,
+          ok: false,
+          error: `${template._count.bots} bots use it`,
+        });
+        continue;
+      }
+
+      await prisma.botTemplate.delete({ where: { id: template.id } });
+      await recordAdminAction({
+        admin,
+        action: "template.delete",
+        targetType: "template",
+        targetId: template.id,
+        details: { name: template.name },
+      });
+      results.push({ id: template.id, name: template.name, ok: true });
+    }
+
+    return { results };
+  },
+);
+
+export const adminGrantTemplates = traceAction(
+  "action.adminGrantTemplates",
+  async (templateIds, userIds) => {
+    const admin = await requireAdmin();
+    const ids = bulkIds(templateIds);
+    const refused = bulkLimit(ids);
+
+    if (refused) {
+      return refused;
+    }
+
+    const [templates, users] = await Promise.all([
+      prisma.botTemplate.findMany({
+        where: { id: { in: ids } },
+        select: { id: true },
+      }),
+      prisma.user.findMany({
+        where: { id: { in: bulkIds(userIds) } },
+        select: { id: true },
+      }),
+    ]);
+
+    if (!users.length) {
+      return { error: "Choose some users." };
+    }
+
+    await prisma.botTemplateGrant.createMany({
+      data: templates.flatMap((t) =>
+        users.map((u) => ({ templateId: t.id, userId: u.id })),
+      ),
+      skipDuplicates: true,
+    });
+
+    for (const template of templates) {
+      await recordAdminAction({
+        admin,
+        action: "template.grant_users",
+        targetType: "template",
+        targetId: template.id,
+        details: { userIds: users.map((u) => u.id) },
+      });
+    }
+
+    return {
+      success: `Gave ${users.length} users access to ${templates.length} templates.`,
+    };
+  },
+);

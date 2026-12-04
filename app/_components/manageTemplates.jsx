@@ -17,6 +17,8 @@ import {
 
 import {
   adminDeleteTemplate,
+  adminDeleteTemplates,
+  adminGrantTemplates,
   adminFindUsers,
   adminGetTemplate,
   adminSaveTemplate,
@@ -32,6 +34,10 @@ import {
   DialogTitle,
 } from "@/app/_components/ui/dialog";
 import Pager from "@/app/_components/managePager";
+import BulkDialog, {
+  SelectCell,
+  useSelection,
+} from "@/app/_components/manageBulk";
 import { useParamUpdater } from "@/app/_components/manageParams";
 import SearchBox, { SearchInput } from "@/app/_components/manageSearch";
 import { geistMono } from "@/app/fonts";
@@ -78,7 +84,11 @@ function SortHeader({ field, templates, textAlign }) {
   );
 }
 
-function UserPicker({ selected, onChange }) {
+function UserPicker({
+  selected,
+  onChange,
+  emptyText = "Nobody can use this template yet.",
+}) {
   const [q, setQ] = useState("");
   const [found, setFound] = useState([]);
 
@@ -108,9 +118,7 @@ function UserPicker({ selected, onChange }) {
             </Button>
           </Badge>
         ))}
-        {selected.length ? null : (
-          <Text fontSize="sm">Nobody can use this template yet.</Text>
-        )}
+        {selected.length ? null : <Text fontSize="sm">{emptyText}</Text>}
       </Stack>
       <Box marginTop={3}>
         <SearchInput
@@ -362,6 +370,16 @@ export default function TemplatesTab({ params, templates }) {
   const router = useRouter();
   const update = useParamUpdater();
   const [open, setOpen] = useState(null);
+  const [bulk, setBulk] = useState(null);
+  const [grantUsers, setGrantUsers] = useState([]);
+  const selection = useSelection(templates.templates.map((t) => t.id));
+  const names = Object.fromEntries(
+    templates.templates.map((t) => [t.id, t.name]),
+  );
+  const selectedItems = selection.selected.map((id) => ({
+    id,
+    label: names[id] ?? id,
+  }));
 
   return (
     <Box marginTop={6}>
@@ -382,10 +400,58 @@ export default function TemplatesTab({ params, templates }) {
         </Button>
       </Stack>
 
+      <Stack
+        alignItems="center"
+        direction="row"
+        gap={3}
+        marginTop={4}
+        wrap="wrap"
+      >
+        <Text fontSize="sm">{selection.selected.length} selected</Text>
+        <Button
+          color="fg"
+          disabled={!selection.selected.length}
+          onClick={() => {
+            setGrantUsers([]);
+            setBulk("grant");
+          }}
+          size="sm"
+          variant="outline"
+        >
+          Assign to users
+        </Button>
+        <Button
+          color="fg"
+          disabled={!selection.selected.length}
+          onClick={() => setBulk("delete")}
+          size="sm"
+          variant="outline"
+        >
+          Delete selected
+        </Button>
+        {selection.selected.length ? (
+          <Button
+            color="fg"
+            onClick={selection.clear}
+            size="sm"
+            variant="ghost"
+          >
+            Clear selection
+          </Button>
+        ) : null}
+      </Stack>
+
       <Box marginTop={4} overflowX="auto">
         <Table.Root size="sm">
           <Table.Header>
             <Table.Row>
+              <Table.ColumnHeader>
+                <SelectCell
+                  checked={selection.allOnPage}
+                  label="Select all on this page"
+                  onChange={selection.togglePage}
+                />
+              </Table.ColumnHeader>
               <SortHeader field="name" templates={templates} />
               <Table.ColumnHeader>Description</Table.ColumnHeader>
               <SortHeader
@@ -401,6 +467,13 @@ export default function TemplatesTab({ params, templates }) {
           <Table.Body>
             {templates.templates.map((template) => (
               <Table.Row key={template.id}>
+                <Table.Cell>
+                  <SelectCell
+                    checked={selection.selected.includes(template.id)}
+                    label={`Select ${template.name}`}
+                    onChange={(on) => selection.toggle(template.id, on)}
+                  />
+                </Table.Cell>
                 <Table.Cell className={geistMono.className}>
                   {template.name}
                 </Table.Cell>
@@ -442,6 +515,58 @@ export default function TemplatesTab({ params, templates }) {
         total={templates.total}
       />
 
+      {bulk ? (
+        <BulkDialog
+          confirmLabel={
+            bulk === "delete"
+              ? `Delete ${selection.selected.length} templates`
+              : "Give access"
+          }
+          description={
+            bulk === "delete"
+              ? "These templates will be deleted. Templates that bots still use are skipped."
+              : "These users will be able to create bots from these templates. Existing access isn't removed."
+          }
+          destructive={bulk === "delete"}
+          items={selectedItems}
+          onClose={(changed) => {
+            if (changed) {
+              if (bulk === "delete") selection.clear();
+              router.refresh();
+            }
+            setBulk(null);
+          }}
+          ready={bulk === "delete" || grantUsers.length > 0}
+          run={async () => {
+            if (bulk === "grant") {
+              return adminGrantTemplates(
+                selection.selected,
+                grantUsers.map((u) => u.id),
+              );
+            }
+            const outcome = await adminDeleteTemplates(selection.selected);
+            return outcome.results
+              ? {
+                  results: outcome.results.map((r) => ({
+                    ...r,
+                    label: r.name,
+                  })),
+                }
+              : outcome;
+          }}
+          title={bulk === "delete" ? "Delete templates" : "Assign to users"}
+        >
+          {bulk === "grant" ? (
+            <Box marginTop={4}>
+              <UserPicker
+                emptyText="No users chosen yet."
+                onChange={setGrantUsers}
+                selected={grantUsers}
+              />
+            </Box>
+          ) : null}
+        </BulkDialog>
+      ) : null}
       {open ? (
         <TemplateDialog
           onClose={() => {
