@@ -1,0 +1,521 @@
+// This is a template. It will not work before being processed by the system
+
+fn parse_codes(c) {
+  do codes_string = ""
+
+  if (!c || c.length < 1) {
+    do codes_string = "Apologies, we have run out of codes. Please contact an administrator."
+  }
+  else
+    foreach (item) in c {
+      do codes_string = codes_string + "Provider: {{item.provider}}
+Code: {{item.secret}}
+=====
+"
+    }
+
+  return codes_string
+}
+
+start:
+  // if bitpart receives passcode, set admin
+  remember attempt = 0
+  remember count = 0
+  do passcode = event.to_uppercase()
+
+  // if _whisperable is set, user is already an admin
+  if (_whisperable == true) {
+    goto admin_interface_step
+  }
+
+  if (passcode.contains("AB12CD")) {
+    // set _whisperable var in memory
+    remember _whisperable = true
+
+    say "Welcome, you are now set up as a bot administrator who can receive messages from people who have asked for human support. You will receive messages from bot users as they come in. Otherwise, send a message that says 'help' at any time to exit the conversation or delete your data."
+    
+    goto admin_interface_step
+
+  } else if (event.to_lowercase() == "admin") {
+    goto admin_passcode_step
+  }
+
+  else
+    if (count >= 3) {
+      goto submit_question_step
+    }
+
+    goto user_welcome_step
+
+admin_passcode_step:
+  say "Please enter your admin passcode now, or reply with 'Exit' to exit administrator mode."
+  
+  hold
+  
+  do passcode = event.to_uppercase()
+
+  if (passcode.contains("AB12CD")) {
+    remember _whisperable = true
+
+    say "Welcome, you are now set up as a bot administrator who can receive messages from people who have asked for human support. You will receive messages from bot users as they come in. Otherwise, send a message that says 'help' at any time to exit the conversation or delete your data."
+    
+    goto admin_interface_step
+  } else if (event.to_lowercase() == "exit") {
+      remember _whisperable = false
+      
+      goto user_welcome_step
+  } else if (attempt >= 3) {
+    // TODO set flagged on bitpart server
+    remember _whisperable = false
+    
+    say "You have tried to login too many times. Please contact an administrator for help."
+
+    goto user_welcome_step
+  } else {
+    say "Incorrect passcode."
+    
+    remember attempt = attempt + 1
+
+    goto admin_passcode_step
+  }
+
+admin_interface_step:
+  say Text("What would you like to do? Enter a number:
+
+1. Exit this conversation and interact as a bot user
+2. Delete my data
+
+You do not need to do anything else to receive messages.")
+  hold
+
+  if (event == 1) {
+    say "You can send a message that says 'Admin' at any time to return to this menu."
+    remember _whisperable = false
+    goto user_welcome_step
+  } else if (event == 2) {
+    goto delete_me_confirm_step
+  } else if (event.to_lowercase() == "help") {
+    goto admin_interface_step
+  } else {
+    say "Sorry, the bot did not understand 🤖"
+
+    goto admin_interface_step
+  }
+
+user_welcome_step:
+    // conversation is triggered by a message from a user who says they need a vpn code
+    // TODO Bitpart interprets incoming language. Response is in the same language
+    say "Thank you for contacting Acme \"Helpers\" \ Co.
+
+We help with \"things\" & stuff.
+Second line \ backslash.
+
+We use a service called Bitpart to relay messages, which collects the same information as the Signal app does (namely the public key information associated with each account that is needed to encrypt messages between recipients)."
+
+goto menu_step
+
+menu_step:
+    say "How many codes do you need? (Note that admin approval is needed for a request higher than 3 and will take longer.) Please enter the amount:"
+    hold
+
+    goto request_step
+
+delete_me_confirm_step: // admins
+  say Text("You have asked that you be removed from the conversation and all your data be deleted from the system.
+
+Once this happens, you will no longer be able to receive messages from this number, unless you send a message to it again.
+
+Reply with 'Delete' to confirm.
+
+Reply with 'Back' to go back to the beginning.")
+  hold
+
+  if (event.to_lowercase() == "delete") {
+    goto confirm_delete_step
+  } else if (event.to_lowercase() == "back") {
+    goto admin_interface_step
+  } else if (event.to_lowercase() == "admin") {
+    goto admin_passcode_step
+  } else
+    say "Sorry, the bot did not understand 🤖"
+    remember count = count + 1
+    goto delete_me_confirm_step
+
+delete_data_step: // end users
+  if (count >= 3) {
+    goto human_support_step
+  }
+
+  say Text("You have asked that you be removed from the conversation and all your data be deleted from the system.
+  
+Once this happens, you will no longer be able to receive messages from this number, unless you send a message to it again.
+  
+Reply with 'Delete' to confirm.
+  
+Reply with 'Back' to go back to the beginning.")
+  hold
+
+  if (event.to_lowercase() == "delete") {
+    goto confirm_delete_step
+  } else if (event.to_lowercase() == "back") {
+    goto menu_step
+  } else if (event.to_lowercase() == "admin") {
+    goto admin_passcode_step
+  } else
+    say "Sorry, the bot did not understand 🤖"
+    remember count = count + 1
+    goto delete_data_step
+
+confirm_delete_step:
+  say "Your information has been deleted from the bot's system and you will no longer receive messages."
+  delete
+  goto end
+
+request_step:
+  if (count >= 3) {
+    goto human_support_step
+  }
+
+  if (event <= 3) {
+    remember codesNumber = event
+    goto share_codes_step
+  } else if (event.to_lowercase() == "help") {
+    goto help_step
+  }  else if (event > 3) {
+    goto over_limit_step
+  } else if (event.to_lowercase() == "delete") {
+    goto delete_data_step
+  } else if (event.to_lowercase() == "admin") {
+    goto admin_passcode_step
+  } else {
+    say "You have asked for {{event}} codes. The limit is 3. Please enter a lower number."
+
+    remember count = count + 1
+
+    hold
+
+    goto request_step
+  }
+
+share_codes_step:
+  say "You have asked for {{codesNumber}} codes."
+  // get the codes from bitpart with external function call to EMS
+  do unfilteredCodes = App("ems", method_id="VpnData", quantity=codesNumber.to_int() )
+  do codes = parse_codes(unfilteredCodes)
+
+  say "Here is the list of VPN codes:
+  
+{{codes}}"
+
+
+  // TODO parse the bitpart data to list the codes if needed
+  say "Here are instructions on how to activate the VPN codes.
+
+Open Settings → \"Mobile data\" → Add eSIM."
+
+  say "If you need further support please type 'Help'
+
+Otherwise, please wait at least 1 day and message next time you need VPN codes."
+  hold
+
+  // TODO figure out how to timeout wait for reply OR update response list to end convo
+
+  if (event.to_lowercase() == "help") {
+    goto help_step
+  } else if (event.to_lowercase() == "delete") {
+    goto delete_data_step
+  } else if (event.to_lowercase() == "admin") {
+    goto admin_passcode_step
+  } else {
+    goto i_dont_understand_step
+  }
+
+  goto end
+
+over_limit_step:
+  say "Sorry, your request is higher than the available limit of codes.
+
+You can either:
+Send a number lower than 3
+or
+Reply with the number of codes you would like to request, for a team member to meet your request manually."
+  hold
+
+  if (event <= 3) {
+    goto request_step
+  } else if (event.to_lowercase() == "help") {
+    goto help_step
+  } else if (event.to_lowercase() == "delete") {
+    goto delete_data_step
+  } else if (event > 3) {
+    remember request = event
+    goto human_support_step
+  } else if (event.to_lowercase() == "admin") {
+    goto admin_passcode_step
+  } else {
+    goto i_dont_understand_step
+  }
+
+human_support_step:
+  // send request to admin
+  say "Your request will be flagged with the team, who will be in touch as soon as possible (this may take up to Within 2 days) through another Signal account. Is there any additional information you would like to share? Please share now, or reply with 'No' if not."
+
+  hold
+
+  if (event.to_lowercase() == "no") {
+    remember problem = "No additional data was shared"
+    goto contact_method_step
+  } else if (event.to_lowercase() == "delete") {
+    goto delete_data_step
+  } else if (event.to_lowercase() == "my data") {
+    goto privacy_policy_step
+  } else if (event.to_lowercase() == "end") {
+    say "Please contact us again if you need us."
+    goto end
+  } else if (event.to_lowercase() == "admin") {
+    goto admin_passcode_step
+  } else {
+    remember problem = event
+
+    goto contact_method_step
+  }
+
+i_dont_understand_step:
+  if (count >= 3) {
+    goto human_support_step
+  }
+
+  say "Sorry, the bot did not understand 🤖
+
+If you want to contact the team directly, reply with 'Human'."
+  hold
+
+  if (event.to_lowercase() == "help") {
+    goto help_step
+  } else if (event.to_lowercase() == "delete") {
+    goto delete_data_step
+  } else if (event.to_lowercase() == "human" ) {
+    goto human_support_step
+  } else if (event.to_lowercase() == "admin") {
+    goto admin_passcode_step
+  } else {
+    goto i_dont_understand_step
+  }
+
+help_step:
+  if (count >= 3) {
+    goto human_support_step
+  }
+
+  say Text("FAQ
+
+Here are some frequently asked questions. Does your question fall under one of these?
+1. What is \"Acme\"?
+2. How do I join?
+3. Other
+
+Reply with the number.")
+
+  hold
+
+  if (event == 1) {
+                say "A \ helpful bot."
+                goto check_if_solved_step
+              } else if (event == 2) {
+                say "Say \"join\"."
+                goto check_if_solved_step
+              } else  if (event == 3) {
+  goto other_help_step
+  }
+  else if (event.to_lowercase() == "help" ) {
+    goto human_support_step
+  } else if (event.to_lowercase() == "delete") {
+    goto delete_data_step
+  } else if (event.to_lowercase() == "admin") {
+    goto admin_passcode_step
+  } else {
+    say "Sorry, the bot did not understand 🤖"
+    remember count = count + 1
+    goto help_step
+  }
+
+  say "We hope this answers your question.
+
+Reply with 'Other' if your question was not answered.
+
+Reply with 'Help' to go back to the list of questions.
+
+Reply with 'End' to end the conversation for now."
+  hold
+
+  if (event.to_lowercase() == "other") {
+    goto other_help_step
+  } else if (event.to_lowercase() == "help") {
+    goto help_step
+  } else if (event.to_lowercase() == "delete") {
+    goto delete_data_step
+  } else if (event.to_lowercase() == "end") {
+    say "Please contact us again if you need us."
+    goto end
+  } else if (event.to_lowercase() == "admin") {
+    goto admin_passcode_step
+  } else {
+    say "Sorry, the bot did not understand 🤖"
+    goto help_step
+  }
+
+check_if_solved_step:
+  if (count >= 3) {
+    goto other_help_step
+  }
+
+  say "Did that solve your problem?
+
+Reply Yes or No."
+  hold
+
+  if (event.to_lowercase() == "yes") {
+    say Text("Reply with 'help' to see the list of questions again. You can also say 'End' or 'Delete'")
+    hold
+
+    if (event.to_lowercase() == "help") {
+      goto help_step
+    } else if (event.to_lowercase() == "end") {
+      say "Please contact us again if you need us."
+      goto end
+    } else if (event.to_lowercase() == "delete") {
+      goto consent_disagree_step
+    } 
+    else
+      say "Sorry, the bot did not understand 🤖"
+      hold
+      remember count = count + 1
+      goto check_if_solved_step
+  } else if (event.to_lowercase() == "no") {
+    goto other_help_step
+  } else if (event.to_lowercase() == "admin") {
+    goto admin_passcode_step
+  } else if (event.to_lowercase() == "delete") {
+    goto consent_disagree_step
+  } 
+  else
+    say "Sorry, the bot did not understand 🤖"
+    hold
+    remember count = count + 1
+    goto check_if_solved_step
+
+other_help_step:
+  say "We've understood that you have a question not covered by the help section.
+
+Please note that if we have forwarding set up, your question will be forwarded to team members' Signal accounts.
+
+Please type your question:"
+  hold
+
+  remember problem = event
+
+  if (event.to_lowercase() == "delete") {
+    goto delete_data_step
+  } else if (event.to_lowercase() == "my data") {
+    goto privacy_policy_step
+  } else if (event.to_lowercase() == "end") {
+    say "Please contact us again if you need us."
+    goto end
+  } else if (event.to_lowercase() == "admin") {
+    goto admin_passcode_step
+  } else {
+    goto contact_method_step
+  }
+
+contact_method_step:
+  say ("Thank you. When you provide contact information, please note that if we have forwarding set up, it will be forwarded to team members' Signal accounts. 
+
+How do you prefer we contact you? Please choose the number that corresponds with your preferred method.
+  
+1. Signal call
+2. Signal text message
+3. Phone call
+4. Any
+5. None, don't contact me")
+
+  hold
+
+  if (event == 1) {
+    remember contact_preference = "signal call"
+    goto record_number_step    
+  } else if (event == 2) {
+    remember contact_preference = "signal text message"
+    goto record_number_step    
+  } else if (event == 3) {
+    remember contact_preference = "phone call"
+    goto record_number_step    
+  } else if (event == 4) {
+    remember contact_preference = "any method"
+    goto record_number_step
+  } else if (event == 5) {
+    remember contact_preference = event
+    goto confirm_no_contact_step
+  } else if (event.to_lowercase() == "delete") {
+    goto delete_data_step
+  } else if (event.to_lowercase() == "end") {
+    say "Please contact us again if you need us."
+    goto end
+  } else if (event.to_lowercase() == "admin") {
+    goto admin_passcode_step
+  } else {
+    say "Sorry, the bot did not understand 🤖"
+    goto contact_method_step
+  }
+
+record_number_step:
+  say "Thank you. Your preference is noted. Please share your preferred phone number or Signal username, if applicable."
+  hold
+
+  remember contact_number = event
+
+  // flag relevant data to bitpart
+  whisper "A user had a problem not covered by the help section, and provided the following contact information: Via {{contact_preference}}, contact {{contact_number}}.
+  
+Here is the information they shared: {{problem}}"
+
+  if (Exists("request")) {
+    whisper "They requested {{request}} VPN codes."
+  } 
+
+  say "Thank you. An admin will continue this conversation. Please note that it might take some time for them to get in touch."
+
+  goto end
+
+confirm_no_contact_step:
+  say Text("Reply 'No' to confirm we will not contact you.
+
+Reply 'Back' to go to the previous menu of options")
+
+  hold
+
+if (event.to_lowercase() == "no") {
+    say "Ok, we will not contact you."
+
+    whisper "A user had a problem not covered by the help section: {{problem}}.
+    
+They sent this problem anonymously and did not wish to be contacted."
+
+  if (Exists("request")) {
+    whisper "They requested {{request}} VPN codes."
+  } 
+
+    goto end
+  } else if (event.to_lowercase() == "back") {
+    goto contact_method_step
+  } else if (event.to_lowercase() == "my data") {
+    goto privacy_policy_step
+  } else if (event.to_lowercase() == "delete") {
+    goto delete_data_step
+  } else if (event.to_lowercase() == "admin") {
+    goto admin_passcode_step
+  } else {
+    say "Sorry, the bot did not understand 🤖"
+    goto confirm_contact_method_step
+  }
+
+  // goto end // we are not ending the conversation, uncomment if that changes
