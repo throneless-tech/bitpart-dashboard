@@ -163,6 +163,9 @@ model Bot {
   lastCheckedAt          DateTime?
   lastCheckOutcome       String?
   templateId             String?
+  languages              String[]     @default(["en"])
+  defaultLanguage        String       @default("en")
+  translations           Json?
   template               BotTemplate? @relation(fields: [templateId], references: [id], onDelete: SetNull)
   alerts                 BotAlert[]
   creatorId              String
