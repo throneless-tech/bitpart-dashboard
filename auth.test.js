@@ -440,3 +440,15 @@ describe("session.user.isAdmin", () => {
     delete process.env.BITPART_ADMINS;
   });
 });
+
+describe("passkey rp id", () => {
+  it("is PASSKEY_RP_ID, else the app url's hostname", async () => {
+    const { passkeyRpId } = await import("./auth");
+    const url = new URL("https://dashboard.bitp.art");
+
+    expect(passkeyRpId({ PASSKEY_RP_ID: "bitp.art" }, url)).toBe("bitp.art");
+    expect(passkeyRpId({ PASSKEY_RP_ID: " " }, url)).toBe("dashboard.bitp.art");
+    expect(passkeyRpId({}, url)).toBe("dashboard.bitp.art");
+    expect(passkeyRpId({}, null)).toBeUndefined();
+  });
+});

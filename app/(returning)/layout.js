@@ -3,6 +3,7 @@ import React from "react";
 
 // chakra provider
 import { Provider } from "@/app/_components/ui/provider";
+import { appBaseUrl } from "@/app/_lib/appUrl";
 
 // import localFont from "next/font/local";
 // import "./globals.css";
@@ -19,7 +20,7 @@ import { Provider } from "@/app/_components/ui/provider";
 // });
 
 export const metadata = {
-  metadataBase: new URL("https://bitp.art"),
+  metadataBase: appBaseUrl(),
   title: "Bitpart",
   description:
     "Bitpart is a one-to-many messaging tool that plugs into Signal. It was designed with rights defenders, activists and journalists operating in risky or repressive environments, and is intended for anyone needing to communicate with a large network safely over Signal.",

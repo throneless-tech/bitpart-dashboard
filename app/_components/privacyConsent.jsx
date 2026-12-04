@@ -8,6 +8,7 @@ import { Box, Button, Dialog, Portal, Link, Text } from "@chakra-ui/react";
 
 // components imports
 import { useColorModeValue } from "@/app/_components/ui/color-mode";
+import { useSiteLinks } from "@/app/_components/siteLinks";
 import { updateUserConsent } from "../_actions/getUser";
 
 export default function PrivacyConsent({ setConsentAgree, username }) {
@@ -15,6 +16,7 @@ export default function PrivacyConsent({ setConsentAgree, username }) {
 
   // color mode
   const color = useColorModeValue("purple.600", "purple.400");
+  const links = useSiteLinks();
 
   // submit form
   async function updateConsent() {
@@ -53,18 +55,20 @@ export default function PrivacyConsent({ setConsentAgree, username }) {
                 In order to use Bitpart, we require active consent to our Terms
                 of Use and Privacy Policy.
               </Text>
-              <Text marginTop={4}>
-                You can read the{" "}
-                <Link
-                  color={color}
-                  href="/tou-and-privacy"
-                  target="_blank"
-                  variant="underline"
-                >
-                  Terms of Use and Privacy Policy
-                </Link>{" "}
-                here.
-              </Text>
+              {links.terms ? (
+                <Text marginTop={4}>
+                  You can read the{" "}
+                  <Link
+                    color={color}
+                    href={links.terms}
+                    target="_blank"
+                    variant="underline"
+                  >
+                    Terms of Use and Privacy Policy
+                  </Link>{" "}
+                  here.
+                </Text>
+              ) : null}
               <Text marginTop={4}>
                 In addition, we store login and logout information through
                 cookies, which includes your username. This is necessary for us

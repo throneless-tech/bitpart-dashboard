@@ -6,8 +6,10 @@ import { Box, Link, List, Text } from "@chakra-ui/react";
 
 // fonts
 import { geistMono } from "@/app/fonts";
+import { useSiteLinks } from "@/app/_components/siteLinks";
 
 export const TiplineConfirmation = (props) => {
+  const links = useSiteLinks();
   return (
     <>
       <Text marginTop={12}>Your tipline bot has now been created!</Text>
@@ -46,20 +48,22 @@ export const TiplineConfirmation = (props) => {
               find the passcode there.
             </Text>
           </List.Item>
-          <List.Item>
-            <Text>
-              Review the{" "}
-              <Link
-                color={props?.color}
-                href="/faq"
-                target="_blank"
-                variant="underline"
-              >
-                FAQ
-              </Link>{" "}
-              for more information on next steps.
-            </Text>
-          </List.Item>
+          {links.faq ? (
+            <List.Item>
+              <Text>
+                Review the{" "}
+                <Link
+                  color={props?.color}
+                  href={links.faq}
+                  target="_blank"
+                  variant="underline"
+                >
+                  FAQ
+                </Link>{" "}
+                for more information on next steps.
+              </Text>
+            </List.Item>
+          ) : null}
         </List.Root>
       </Box>
     </>

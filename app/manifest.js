@@ -4,7 +4,7 @@ export default function manifest() {
     short_name: "A dashboard for interfacing with Bitpart.",
     description:
       "Bitpart is a messaging tool designed for human rights organizations, activists, journalists and human rights defenders working in repressive political environments at risk of surveillance.",
-    start_url: "/",
+    start_url: "/my-bots",
     display: "standalone",
     icons: [
       {

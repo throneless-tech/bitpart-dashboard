@@ -31,6 +31,8 @@ import {
   useColorModeValue,
 } from "@/app/_components/ui/color-mode";
 import { toaster } from "@/app/_components/ui/toaster";
+import { useSiteLinks } from "@/app/_components/siteLinks";
+import { headerPages } from "@/app/_lib/headerPages";
 
 // icons imports
 import LogoWordmark from "@/app/_icons/logo-wordmark";
@@ -41,6 +43,12 @@ export default function Header(props) {
   const color = useColorModeValue("black", "white");
   const textColor = useColorModeValue("purple.600", "purple.400");
   const { session } = props;
+  const links = useSiteLinks();
+  const sitePages = headerPages(links);
+  const siteMenu = [
+    ...sitePages,
+    ...(links.donate ? [["donate", links.donate, "Donate"]] : []),
+  ];
 
   useEffect(() => {}, [session]);
 
@@ -51,7 +59,7 @@ export default function Header(props) {
 
       if (res.success) {
         refreshSession();
-        router.push("/");
+        router.push("/login");
       } else {
         toaster.create({
           title: "Logout not successful. Contact an administrator.",
@@ -151,35 +159,18 @@ export default function Header(props) {
                             </Link>
                           </Menu.Item>
                         )}
-                        <Menu.Item paddingY={2}>
-                          <Link color={textColor} href="/about" variant="plain">
-                            About Us
-                          </Link>
-                        </Menu.Item>
-                        <Menu.Item paddingY={2}>
-                          <Link color={textColor} href="/faq" variant="plain">
-                            FAQ
-                          </Link>
-                        </Menu.Item>
-                        <Menu.Item paddingY={2}>
-                          <Link
-                            color={textColor}
-                            href="/tou-and-privacy"
-                            variant="plain"
-                          >
-                            Terms of Use and Privacy
-                          </Link>
-                        </Menu.Item>
-                        <Menu.Item>
-                          <Link
-                            color={textColor}
-                            href="https://www.paypal.com/donate/?hosted_button_id=757LCPWH64A6N"
-                            target="_blank"
-                            variant="plain"
-                          >
-                            Donate
-                          </Link>
-                        </Menu.Item>
+                        {siteMenu.map(([key, href, label]) => (
+                          <Menu.Item key={key} paddingY={2} value={key}>
+                            <Link
+                              color={textColor}
+                              href={href}
+                              target={key === "donate" ? "_blank" : undefined}
+                              variant="plain"
+                            >
+                              {label}
+                            </Link>
+                          </Menu.Item>
+                        ))}
                       </Menu.Content>
                     </Menu.Positioner>
                   </Portal>
@@ -206,30 +197,29 @@ export default function Header(props) {
                       </Link>
                     </>
                   )}
-                  <Link color={textColor} href="/about" variant="plain">
-                    About Us
-                  </Link>
-                  <Link color={textColor} href="/faq" variant="plain">
-                    FAQ
-                  </Link>
-                  <Link
-                    color={textColor}
-                    href="/tou-and-privacy"
-                    variant="plain"
-                  >
-                    Terms of Use and Privacy
-                  </Link>
+                  {sitePages.map(([key, href, label]) => (
+                    <Link
+                      color={textColor}
+                      href={href}
+                      key={key}
+                      variant="plain"
+                    >
+                      {label}
+                    </Link>
+                  ))}
                 </ClientOnly>
               </Flex>
               <Flex gap={4}>
-                <Button
-                  as="a"
-                  colorPalette="purple"
-                  href="https://www.paypal.com/donate/?hosted_button_id=757LCPWH64A6N"
-                  target="_blank"
-                >
-                  Donate
-                </Button>
+                {links.donate ? (
+                  <Button
+                    as="a"
+                    colorPalette="purple"
+                    href={links.donate}
+                    target="_blank"
+                  >
+                    Donate
+                  </Button>
+                ) : null}
                 <ClientOnly>
                   {session ? (
                     <form action={onSubmit}>

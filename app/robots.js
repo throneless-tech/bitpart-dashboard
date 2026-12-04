@@ -2,9 +2,7 @@ export default function robots() {
   return {
     rules: {
       userAgent: "*",
-      // allow: "/",
-      disallow: ["/", "/create/", "/my-bots/"],
+      disallow: "/",
     },
-    sitemap: "https://bitp.art/sitemap.xml",
   };
 }

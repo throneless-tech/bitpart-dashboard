@@ -83,6 +83,7 @@ import { parseCSV } from "@/app/_actions/csv";
 
 // constants
 import { MAX_BOTS } from "@/app/constants";
+import { useSiteLinks } from "@/app/_components/siteLinks";
 
 // fonts
 import { funnel, geistMono } from "../fonts";
@@ -142,6 +143,7 @@ const valuesToUnregister = [
 ];
 
 export default function CreateBotFlow({ username }) {
+  const links = useSiteLinks();
   const router = useRouter();
   const searchParams = useSearchParams();
   const [open, setOpen] = useState(false);
@@ -341,17 +343,22 @@ export default function CreateBotFlow({ username }) {
                 </Box>
                 <Text>
                   The Bitpart bot connects to a Signal account to send and
-                  receive messages. (Learn more about{" "}
-                  <Link
-                    href="/faq#how-does-bitpart-work"
-                    color={color}
-                    textDecoration="underline"
-                    target="_blank"
-                    variant="underline"
-                  >
-                    how Bitpart works
-                  </Link>
-                  .)
+                  receive messages.{" "}
+                  {links.faq ? (
+                    <>
+                      (Learn more about{" "}
+                      <Link
+                        href={`${links.faq}#how-does-bitpart-work`}
+                        color={color}
+                        textDecoration="underline"
+                        target="_blank"
+                        variant="underline"
+                      >
+                        how Bitpart works
+                      </Link>
+                      .)
+                    </>
+                  ) : null}
                 </Text>
                 <Text marginTop={4}>
                   Set up a{" "}

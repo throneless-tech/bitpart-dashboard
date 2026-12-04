@@ -22,6 +22,9 @@ const baseURL = process.env.BETTER_AUTH_URL ?? process.env.APP_URL;
 // passkeys are bound to the site's hostname (dev and prod differ)
 const siteURL = baseURL ? new URL(baseURL) : null;
 
+export const passkeyRpId = (env = process.env, url = siteURL) =>
+  env.PASSKEY_RP_ID?.trim() || url?.hostname;
+
 export const authOptions = {
   secret:
     process.env.BETTER_AUTH_SECRET ??
@@ -141,7 +144,7 @@ export const authOptions = {
     // after twoFactorMethods, to see the final response
     loginTelemetry(),
     passkey({
-      rpID: siteURL?.hostname,
+      rpID: passkeyRpId(),
       rpName: "Bitpart",
       origin: siteURL?.origin,
     }),
