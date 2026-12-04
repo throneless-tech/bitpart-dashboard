@@ -136,3 +136,32 @@ docker compose --profile https up -d   # or with Caddy and automatic HTTPS on DA
   Set it to the parent domain if the dashboard used to run there, so existing passkeys keep
   working.
 - Pin `DASHBOARD_VERSION`, `BITPART_VERSION` and `EMS_VERSION` to release tags in production.
+
+## Translating
+
+The dashboard's text (pages, messages and emails) is translated with
+[Lingui](https://lingui.dev) and gettext catalogs in `locales/<language>/messages.po`. English
+(`locales/en/messages.po`) is the source.
+
+Translations are managed on [Hosted Weblate](https://hosted.weblate.org). Component settings:
+
+| Setting | Value |
+| --- | --- |
+| File format | gettext PO file |
+| File mask | `locales/*/messages.po` |
+| Monolingual base / template | `locales/en/messages.po` |
+| Repository branch / push branch | `develop` |
+
+To add a language, add it in Weblate (or add its code to `locales` in `lingui.config.js` and run
+`npm run i18n:extract`), then add it to `SHIPPED_LOCALES` and `LOCALE_NAMES` in
+`app/_i18n/locales.js` once the translation is complete. Right-to-left languages (Arabic, Persian,
+Hebrew, Urdu, …) switch the layout direction automatically.
+
+For developers:
+
+- Wrap user-visible text with the Lingui macros (`t` from `@lingui/core/macro` on the server,
+  `useLingui` / `<Trans>` from `@lingui/react/macro` in components).
+- `npm run i18n:extract` updates the catalogs; `npm run i18n:compile` builds them (the build does
+  this too). CI runs `npm run i18n:check`, which fails if the catalogs are out of date.
+- Outside production, a pseudo-localized right-to-left test language (`ar-XB`) can be picked in
+  Settings to check layouts.

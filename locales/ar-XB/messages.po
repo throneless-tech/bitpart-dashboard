@@ -13,7 +13,7 @@ msgstr ""
 "Language-Team: \n"
 "Plural-Forms: \n"
 
-#: app/_lib/accountEmails.js:175
+#: app/_lib/accountEmails.js:185
 msgid " The bot will try again after {time}."
 msgstr ""
 
@@ -34,7 +34,7 @@ msgstr ""
 msgid "FAQ"
 msgstr ""
 
-#: app/_lib/accountEmails.js:197
+#: app/_lib/accountEmails.js:211
 msgid ""
 "Hi {username},\n"
 "\n"
@@ -74,7 +74,7 @@ msgid ""
 "If you didn't make this change, please contact us at contact@bitp.art."
 msgstr ""
 
-#: app/_lib/accountEmails.js:213
+#: app/_lib/accountEmails.js:227
 msgid ""
 "Hi {username},\n"
 "\n"
@@ -134,7 +134,7 @@ msgstr ""
 msgid "Settings"
 msgstr ""
 
-#: app/_lib/accountEmails.js:165
+#: app/_lib/accountEmails.js:173
 msgid ""
 "Signal is asking your bot \"{name}\" to solve a captcha before it can send more messages. Until it's solved, the bot can't send messages.\n"
 "\n"
@@ -143,7 +143,7 @@ msgid ""
 "{link}"
 msgstr ""
 
-#: app/_lib/accountEmails.js:178
+#: app/_lib/accountEmails.js:190
 msgid ""
 "Signal is temporarily limiting how many messages your bot \"{name}\" can send.{retry}\n"
 "\n"
@@ -165,19 +165,19 @@ msgid ""
 "{link}"
 msgstr ""
 
-#: app/_lib/accountEmails.js:152
+#: app/_lib/accountEmails.js:158
 msgid "Your Bitpart bot \"{name}\" couldn't send a message"
 msgstr ""
 
-#: app/_lib/accountEmails.js:177
+#: app/_lib/accountEmails.js:187
 msgid "Your Bitpart bot \"{name}\" is being rate limited by Signal"
 msgstr ""
 
-#: app/_lib/accountEmails.js:140
+#: app/_lib/accountEmails.js:142
 msgid "Your Bitpart bot \"{name}\" is no longer linked to Signal"
 msgstr ""
 
-#: app/_lib/accountEmails.js:164
+#: app/_lib/accountEmails.js:172
 msgid "Your Bitpart bot \"{name}\" needs a captcha solved"
 msgstr ""
 
@@ -185,7 +185,7 @@ msgstr ""
 msgid "Your Bitpart email address was changed"
 msgstr ""
 
-#: app/_lib/accountEmails.js:212
+#: app/_lib/accountEmails.js:226
 msgid "Your Bitpart password was changed"
 msgstr ""
 
@@ -193,7 +193,7 @@ msgstr ""
 msgid "Your Bitpart sign-in code"
 msgstr ""
 
-#: app/_lib/accountEmails.js:153
+#: app/_lib/accountEmails.js:159
 msgid ""
 "Your bot \"{name}\" failed the last time it tried to send a message on Signal.\n"
 "\n"
@@ -202,7 +202,7 @@ msgid ""
 "{link}"
 msgstr ""
 
-#: app/_lib/accountEmails.js:141
+#: app/_lib/accountEmails.js:145
 msgid ""
 "Your bot \"{name}\" has stopped being linked to its Signal account, so it can't send or receive messages.\n"
 "\n"
