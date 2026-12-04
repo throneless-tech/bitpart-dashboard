@@ -6,6 +6,7 @@ import { SiteLinksProvider } from "@/app/_components/siteLinks";
 import { siteLinks } from "@/app/_lib/siteLinks";
 import { appBaseUrl } from "@/app/_lib/appUrl";
 import { t } from "@lingui/core/macro";
+import { getI18n } from "@/app/_i18n/server";
 import LinguiProvider from "@/app/_i18n/provider";
 import { getLocale } from "@/app/_i18n/server";
 import { loadMessages } from "@/app/_i18n/catalogs";

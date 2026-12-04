@@ -5,6 +5,7 @@ import React from "react";
 import { Provider } from "@/app/_components/ui/provider";
 import { appBaseUrl } from "@/app/_lib/appUrl";
 import { t } from "@lingui/core/macro";
+import { getI18n } from "@/app/_i18n/server";
 
 // import localFont from "next/font/local";
 // import "./globals.css";
