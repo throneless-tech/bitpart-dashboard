@@ -1,4 +1,5 @@
 "use client";
+import { Trans } from "@lingui/react/macro";
 
 import { useEffect, useState } from "react";
 
@@ -54,7 +55,7 @@ export default function DeleteUsersDialog({ onClose, userIds }) {
       <DialogContent>
         <DialogHeader>
           <DialogTitle className={geistMono.className}>
-            Delete users
+            <Trans>Delete users</Trans>
           </DialogTitle>
         </DialogHeader>
         <DialogCloseTrigger />
@@ -78,8 +79,10 @@ export default function DeleteUsersDialog({ onClose, userIds }) {
           ) : (
             <>
               <Text fontSize="sm">
-                These users and all their bots will be deleted. Their bots are
-                deleted from bitpart too, and this can&apos;t be undone.
+                <Trans>
+                  These users and all their bots will be deleted. Their bots are
+                  deleted from bitpart too, and this can&apos;t be undone.
+                </Trans>
               </Text>
               <List.Root gap={1} marginTop={3}>
                 {preview.map((user) => (
@@ -107,7 +110,7 @@ export default function DeleteUsersDialog({ onClose, userIds }) {
               size="sm"
               variant="outline"
             >
-              Close
+              <Trans>Close</Trans>
             </Button>
           ) : (
             <>
@@ -117,7 +120,7 @@ export default function DeleteUsersDialog({ onClose, userIds }) {
                 size="sm"
                 variant="outline"
               >
-                Cancel
+                <Trans>Cancel</Trans>
               </Button>
               <Button
                 color="white"

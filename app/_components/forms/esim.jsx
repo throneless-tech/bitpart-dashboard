@@ -1,3 +1,4 @@
+import { Trans, useLingui } from "@lingui/react/macro";
 // base imports
 import { useEffect } from "react";
 import { useFieldArray, useFormContext } from "react-hook-form";
@@ -25,6 +26,8 @@ import Download from "@/app/_icons/download";
 import { geistMono } from "@/app/fonts";
 
 export const EsimForm = ({ bot }) => {
+  const { t } = useLingui();
+
   // color mode
   const color = useColorModeValue("purple.600", "purple.400");
 
@@ -56,33 +59,33 @@ export const EsimForm = ({ bot }) => {
     <>
       <Field
         errorText={!!errors?.name && errors.name.message}
-        helperText="This is the name that is visible to your users. It can mirror the bot name, organization name, or be different."
+        helperText={t`This is the name that is visible to your users. It can mirror the bot name, organization name, or be different.`}
         invalid={!!errors?.name}
-        label="Public name"
+        label={t`Public name`}
         required
       >
-        <Input placeholder="eSIM Distributor" {...register("name")} />
+        <Input placeholder={t`eSIM Distributor`} {...register("name")} />
       </Field>
       <Field
         errorText={!!errors?.description && errors.description.message}
-        helperText="Enter one sentence describing your group or organization, why you distribute eSIMs or who the eSIM distribution is for. Also include locations where the eSIMs work."
+        helperText={t`Enter one sentence describing your group or organization, why you distribute eSIMs or who the eSIM distribution is for. Also include locations where the eSIMs work.`}
         invalid={!!errors?.description}
-        label="About"
+        label={t`About`}
         marginTop={4}
         required
       >
         <Textarea
           autoresize
-          placeholder="Start typing..."
+          placeholder={t`Start typing...`}
           {...register("description")}
         />
       </Field>
       <Field
         errorText={!!errors?.privacyPolicy && errors.privacyPolicy.message}
-        helperText="Anyone interacting or using your bot will be able to send the bot 'My data' to access this information. Customize the above text to reflect your organization's data rights policy."
+        helperText={t`Anyone interacting or using your bot will be able to send the bot 'My data' to access this information. Customize the above text to reflect your organization's data rights policy.`}
         info="privacyPolicy"
         invalid={!!errors?.privacyPolicy}
-        label="Data rights"
+        label={t`Data rights`}
         marginTop={4}
         required
       >
@@ -101,9 +104,9 @@ export const EsimForm = ({ bot }) => {
           !!errors?.activationInstructions &&
           errors.activationInstructions.message
         }
-        helperText="Please add instructions for the steps people should take in order to activate their eSIM. The eSIM provider may have instructions you can copy and paste here. If the text is long you could link to a web page, but remember that people in low connectivity settings may be more able to receive a message on Signal than open a web page."
+        helperText={t`Please add instructions for the steps people should take in order to activate their eSIM. The eSIM provider may have instructions you can copy and paste here. If the text is long you could link to a web page, but remember that people in low connectivity settings may be more able to receive a message on Signal than open a web page.`}
         invalid={!!errors?.activationInstructions}
-        label="Activation instructions"
+        label={t`Activation instructions`}
         marginTop={4}
       >
         <Textarea autoresize {...register("activationInstructions")} />
@@ -112,9 +115,9 @@ export const EsimForm = ({ bot }) => {
         errorText={
           !!errors?.helpInstructions && errors.helpInstructions.message
         }
-        helperText="Include helpful instructions for what a user should do if their eSIM is not working."
+        helperText={t`Include helpful instructions for what a user should do if their eSIM is not working.`}
         invalid={!!errors?.helpInstructions}
-        label="Help section"
+        label={t`Help section`}
         marginTop={4}
       >
         <Textarea autoresize {...register("helpInstructions")} />
@@ -245,16 +248,20 @@ export const EsimForm = ({ bot }) => {
       <Fieldset.Root marginTop={6}>
         <Stack>
           <Fieldset.Legend className={geistMono.className} fontSize={18}>
-            Upload eSIM codes
+            <Trans>Upload eSIM codes</Trans>
           </Fieldset.Legend>
           <Fieldset.HelperText>
-            Please provide a CSV file of your eSIM codes for use. Note that the
-            list should only include the mobile network and the code. You must
-            download the following template, save and export as a .csv, and
-            upload it here. Do not make any changes to the header row.
+            <Trans>
+              Please provide a CSV file of your eSIM codes for use. Note that
+              the list should only include the mobile network and the code. You
+              must download the following template, save and export as a .csv,
+              and upload it here. Do not make any changes to the header row.
+            </Trans>
           </Fieldset.HelperText>
           <Link color={color} href="/esim-template.csv" fontSize="sm">
-            <Text as="span">Download template</Text>
+            <Text as="span">
+              <Trans>Download template</Trans>
+            </Text>
             <Box as="span" width={6}>
               <Download />
             </Box>

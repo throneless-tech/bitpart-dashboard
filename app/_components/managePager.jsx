@@ -1,4 +1,5 @@
 "use client";
+import { Trans, useLingui } from "@lingui/react/macro";
 
 import { useEffect } from "react";
 import { useSearchParams } from "next/navigation";
@@ -21,6 +22,8 @@ export default function Pager({
   total,
   size = DEFAULT_PAGE_SIZE,
 }) {
+  const { t } = useLingui();
+
   const update = useParamUpdater();
   const searchParams = useSearchParams();
 
@@ -53,10 +56,12 @@ export default function Pager({
         size="sm"
         variant="outline"
       >
-        Previous
+        <Trans>Previous</Trans>
       </Button>
       <Text fontSize="sm">
-        Page {page} of {pages} ({total} total)
+        <Trans>
+          Page {page} of {pages} ({total} total)
+        </Trans>
       </Text>
       <Button
         color="fg"
@@ -65,17 +70,17 @@ export default function Pager({
         size="sm"
         variant="outline"
       >
-        Next
+        <Trans>Next</Trans>
       </Button>
       <NativeSelectRoot size="sm" width="32">
         <NativeSelectField
-          aria-label="Rows per page"
+          aria-label={t`Rows per page`}
           onChange={(e) => changeSize(e.target.value)}
           value={String(size)}
         >
           {PAGE_SIZES.map((option) => (
             <option key={option} value={option}>
-              {option} per page
+              <Trans>{option} per page</Trans>
             </option>
           ))}
         </NativeSelectField>

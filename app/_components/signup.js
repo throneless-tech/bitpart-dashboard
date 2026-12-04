@@ -1,4 +1,5 @@
 "use client";
+import { Trans, useLingui } from "@lingui/react/macro";
 
 // react imports
 import React, { useActionState } from "react";
@@ -23,6 +24,8 @@ const initialState = {
 };
 
 export function SignupForm() {
+  const { t } = useLingui();
+
   const [state, formAction, pending] = useActionState(register, initialState);
 
   return (
@@ -35,13 +38,15 @@ export function SignupForm() {
         ) : null}
         <Field.Root invalid={state?.error?.email}>
           <Field.Label className={geistMono.className}>
-            Enter your email address
+            <Trans>Enter your email address</Trans>
           </Field.Label>
-          <Input name="email" placeholder="email@mail.org" size="lg" />
+          <Input name="email" placeholder={t`email@mail.org`} size="lg" />
           <Field.HelperText>
-            This field is optional. You may include an email for password
-            recovery. Password recovery will not be possible without an email
-            address.
+            <Trans>
+              This field is optional. You may include an email for password
+              recovery. Password recovery will not be possible without an email
+              address.
+            </Trans>
           </Field.HelperText>
           {state?.error?.email ? (
             <Field.ErrorText>{state.error.email}</Field.ErrorText>
@@ -49,25 +54,27 @@ export function SignupForm() {
         </Field.Root>
         <Field.Root invalid={state?.error?.username} marginTop={12} required>
           <Field.Label className={geistMono.className}>
-            Choose a username
+            <Trans>Choose a username</Trans>
           </Field.Label>
-          <Input name="username" placeholder="username.here" size="lg" />
+          <Input name="username" placeholder={t`username.here`} size="lg" />
           {state?.error?.username ? (
             <Field.ErrorText>{state.error.username}</Field.ErrorText>
           ) : null}
         </Field.Root>
         <Field.Root invalid={state?.error?.password} marginTop={4} required>
           <Field.Label className={geistMono.className}>
-            Choose a password
+            <Trans>Choose a password</Trans>
           </Field.Label>
           <PasswordInput
             name="password"
-            placeholder="AVeryGoodPassword"
+            placeholder={t`AVeryGoodPassword`}
             size="lg"
           />
           <Field.HelperText>
-            At least {MIN_PASSWORD_LENGTH} characters. A few random words strung
-            together make a strong password that's easy to remember.
+            <Trans>
+              At least {MIN_PASSWORD_LENGTH} characters. A few random words
+              strung together make a strong password that's easy to remember.
+            </Trans>
           </Field.HelperText>
           {state?.error?.password ? (
             <Field.ErrorText>{state.error.password}</Field.ErrorText>
@@ -79,11 +86,11 @@ export function SignupForm() {
           required
         >
           <Field.Label className={geistMono.className}>
-            Confirm password
+            <Trans>Confirm password</Trans>
           </Field.Label>
           <PasswordInput
             name="passwordConfirm"
-            placeholder="AVeryGoodPassword"
+            placeholder={t`AVeryGoodPassword`}
             size="lg"
           />
           {state?.error?.passwordConfirm ? (
@@ -98,7 +105,7 @@ export function SignupForm() {
           type="submit"
           width={120}
         >
-          Sign up
+          <Trans>Sign up</Trans>
         </Button>
       </Container>
     </form>

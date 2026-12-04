@@ -1,3 +1,4 @@
+import { Trans, useLingui } from "@lingui/react/macro";
 // base imports
 import { useFieldArray, useFormContext, useWatch } from "react-hook-form";
 
@@ -23,6 +24,8 @@ import {
 } from "@/app/_lib/expireTimer";
 
 export const BasicsForm = ({ bot }) => {
+  const { t } = useLingui();
+
   const {
     register,
     control,
@@ -50,9 +53,9 @@ export const BasicsForm = ({ bot }) => {
     <>
       <Field
         errorText={!!errors?.botName && errors.botName.message}
-        helperText="Give your bot a name. This is also the bot's Signal profile name, which is only set when the bot is linked, so changing it later won't update Signal until the bot is re-linked. (Note that special characters are not allowed.)"
+        helperText={t`Give your bot a name. This is also the bot's Signal profile name, which is only set when the bot is linked, so changing it later won't update Signal until the bot is re-linked. (Note that special characters are not allowed.)`}
         invalid={!!errors?.botName}
-        label="Bot name"
+        label={t`Bot name`}
         marginBottom={6}
         marginTop={8}
         required
@@ -62,8 +65,8 @@ export const BasicsForm = ({ bot }) => {
       </Field>
       {bot ? (
         <Field
-          helperText="This is set when the bot is created and applies to new conversations."
-          label="Disappearing messages"
+          helperText={t`This is set when the bot is created and applies to new conversations.`}
+          label={t`Disappearing messages`}
           marginBottom={6}
           width="320px"
         >
@@ -73,9 +76,9 @@ export const BasicsForm = ({ bot }) => {
         <>
           <Field
             errorText={!!errors?.expireTimer && errors.expireTimer.message}
-            helperText="Messages in new conversations with the bot will disappear after this amount of time."
+            helperText={t`Messages in new conversations with the bot will disappear after this amount of time.`}
             invalid={!!errors?.expireTimer}
-            label="Disappearing messages"
+            label={t`Disappearing messages`}
             marginBottom={6}
             width="320px"
           >
@@ -86,7 +89,9 @@ export const BasicsForm = ({ bot }) => {
                     {option.label}
                   </option>
                 ))}
-                <option value="custom">Custom</option>
+                <option value="custom">
+                  <Trans>Custom</Trans>
+                </option>
               </NativeSelectField>
             </NativeSelectRoot>
           </Field>
@@ -98,7 +103,7 @@ export const BasicsForm = ({ bot }) => {
                   errors.expireTimerCustomValue.message
                 }
                 invalid={!!errors?.expireTimerCustomValue}
-                label="Time"
+                label={t`Time`}
                 required
               >
                 <Input
@@ -108,7 +113,7 @@ export const BasicsForm = ({ bot }) => {
                   {...register("expireTimerCustomValue")}
                 />
               </Field>
-              <Field label="Unit">
+              <Field label={t`Unit`}>
                 <NativeSelectRoot>
                   <NativeSelectField
                     {...register("expireTimerCustomUnit")}

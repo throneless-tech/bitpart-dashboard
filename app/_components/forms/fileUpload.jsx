@@ -1,4 +1,5 @@
 "use client";
+import { Trans } from "@lingui/react/macro";
 
 // base imports
 import { useEffect, useState } from "react";
@@ -74,8 +75,12 @@ export const FileUploader = (props) => {
           <Upload />
         </Box>
         <FileUpload.DropzoneContent>
-          <Box>Drag and drop files or click here to upload</Box>
-          <Box color="fg.muted">.csv files only accepted</Box>
+          <Box>
+            <Trans>Drag and drop files or click here to upload</Trans>
+          </Box>
+          <Box color="fg.muted">
+            <Trans>.csv files only accepted</Trans>
+          </Box>
         </FileUpload.DropzoneContent>
       </FileUpload.Dropzone>
       <FileUpload.Trigger />

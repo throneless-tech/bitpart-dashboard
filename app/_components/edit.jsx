@@ -1,4 +1,5 @@
 "use client";
+import { Trans } from "@lingui/react/macro";
 
 // base imports
 import { useCallback, useEffect, useState } from "react";
@@ -184,13 +185,19 @@ export default function EditBotFlow({ botId, username }) {
     return (
       <Box>
         <Container marginTop={8} maxWidth="lg">
-          <Text>You do not have access rights to view or edit this bot.</Text>
+          <Text>
+            <Trans>
+              You do not have access rights to view or edit this bot.
+            </Trans>
+          </Text>
           <Text marginTop={4}>
-            You can{" "}
-            <Link color={color} href="/my-bots" variant="underline">
-              return to My Bots
-            </Link>
-            .
+            <Trans>
+              You can{" "}
+              <Link color={color} href="/my-bots" variant="underline">
+                return to My Bots
+              </Link>
+              .
+            </Trans>
           </Text>
         </Container>
       </Box>
@@ -199,67 +206,79 @@ export default function EditBotFlow({ botId, username }) {
     return (
       <Container marginBottom={6} maxW="3xl">
         <Heading as="h1" marginBottom={4} size="xl">
-          Edit{` ${bot?.botName}`}
+          <Trans>Edit{` ${bot?.botName}`}</Trans>
         </Heading>
         {bot?.editingAsAdmin ? (
           <Text color="orange.500" fontSize="sm" marginBottom={4}>
-            You&apos;re editing {bot.ownerUsername}&apos;s bot as an admin.
+            <Trans>
+              You&apos;re editing {bot.ownerUsername}&apos;s bot as an admin.
+            </Trans>
           </Text>
         ) : null}
         <FormProvider {...methods}>
           {bot?.botType === "custom" ? null : <BasicsForm bot={bot} />}
           <Heading as="h2" marginBottom={4} size="md">
-            Bot specifics
+            <Trans>Bot specifics</Trans>
           </Heading>
           {bot?.botType === "custom" ? (
             <CustomForm bot={bot} />
           ) : bot?.botType == "broadcast" ? (
             <>
               <Text fontSize="sm" marginBottom={8}>
-                Anyone who has signed up to receive messages from your bot will
-                be able to request to see a menu, which offers them the option
-                to learn about the bot. Fill out these sections below to
-                customize the text.
+                <Trans>
+                  Anyone who has signed up to receive messages from your bot
+                  will be able to request to see a menu, which offers them the
+                  option to learn about the bot. Fill out these sections below
+                  to customize the text.
+                </Trans>
               </Text>
               <BroadcastForm bot={bot} />
             </>
           ) : bot?.botType == "esim" ? (
             <>
               <Text fontSize="sm" marginBottom={8}>
-                Anyone who has started a conversation with your bot will be able
-                to request to see a menu, which offers them the option to learn
-                about the bot. Fill out these sections below to customize the
-                text.
+                <Trans>
+                  Anyone who has started a conversation with your bot will be
+                  able to request to see a menu, which offers them the option to
+                  learn about the bot. Fill out these sections below to
+                  customize the text.
+                </Trans>
               </Text>
               <EsimForm bot={bot} />
             </>
           ) : bot?.botType == "helpdesk" ? (
             <>
               <Text fontSize="sm" marginBottom={8}>
-                Anyone who has started a conversation with your bot will be able
-                to request to see a menu, which offers them the option to learn
-                about the bot. Fill out these sections below to customize the
-                text.
+                <Trans>
+                  Anyone who has started a conversation with your bot will be
+                  able to request to see a menu, which offers them the option to
+                  learn about the bot. Fill out these sections below to
+                  customize the text.
+                </Trans>
               </Text>
               <HelpdeskForm bot={bot} />
             </>
           ) : bot?.botType == "tipline" ? (
             <>
               <Text fontSize="sm" marginBottom={8}>
-                Anyone who has started a conversation with your bot will be able
-                to request to see a menu, which offers them the option to learn
-                about the bot. Fill out these sections below to customize the
-                text.
+                <Trans>
+                  Anyone who has started a conversation with your bot will be
+                  able to request to see a menu, which offers them the option to
+                  learn about the bot. Fill out these sections below to
+                  customize the text.
+                </Trans>
               </Text>
               <TiplineForm bot={bot} />
             </>
           ) : bot?.botType == "vpn" ? (
             <>
               <Text fontSize="sm" marginBottom={8}>
-                Anyone who has started a conversation with your bot will be able
-                to request to see a menu, which offers them the option to learn
-                about the bot. Fill out these sections below to customize the
-                text.
+                <Trans>
+                  Anyone who has started a conversation with your bot will be
+                  able to request to see a menu, which offers them the option to
+                  learn about the bot. Fill out these sections below to
+                  customize the text.
+                </Trans>
               </Text>
               <VpnForm bot={bot} />
             </>
@@ -274,7 +293,7 @@ export default function EditBotFlow({ botId, username }) {
               size="sm"
               variant="outline"
             >
-              Cancel
+              <Trans>Cancel</Trans>
             </Button>
             <Button
               color={colorSubmit}
@@ -288,7 +307,7 @@ export default function EditBotFlow({ botId, username }) {
               }}
               size="sm"
             >
-              Submit
+              <Trans>Submit</Trans>
             </Button>
           </HStack>
           <Dialog.Root
@@ -310,7 +329,9 @@ export default function EditBotFlow({ botId, username }) {
                     <AbsoluteCenter>
                       <VStack>
                         <Spinner size="xl" />
-                        <Text>Updating your bot...</Text>
+                        <Text>
+                          <Trans>Updating your bot...</Trans>
+                        </Text>
                       </VStack>
                     </AbsoluteCenter>
                   </Dialog.Body>

@@ -1,4 +1,5 @@
 "use client";
+import { Trans } from "@lingui/react/macro";
 
 // chakra ui imports
 import { Box, Flex, Link, List, QrCode, Text } from "@chakra-ui/react";
@@ -24,28 +25,36 @@ export default function LinkInstructions({ color, qrLink }) {
       </LightMode>
       <List.Root marginInlineStart={4} marginTop={4}>
         <List.Item>
-          On your phone, open Signal and navigate to Signal Settings {">"}{" "}
-          Linked devices.
+          <Trans>
+            On your phone, open Signal and navigate to Signal Settings {">"}{" "}
+            Linked devices.
+          </Trans>
         </List.Item>
-        <List.Item>Tap the blue button: "Link a new device"</List.Item>
-        <List.Item>Use your phone to scan the QR code.</List.Item>
+        <List.Item>
+          <Trans>Tap the blue button: "Link a new device"</Trans>
+        </List.Item>
+        <List.Item>
+          <Trans>Use your phone to scan the QR code.</Trans>
+        </List.Item>
       </List.Root>
       <Flex alignItems="center" direction="row" gap={2} marginTop={10}>
         <Box width={6}>
           <Info />
         </Box>
         <Text fontStyle="italic">
-          You can find more information or troubleshoot by following{" "}
-          <Link
-            href="https://support.signal.org/hc/en-us/articles/360007320551-Linked-Devices"
-            color={color}
-            textDecoration="underline"
-            target="_blank"
-            variant="underline"
-          >
-            this link
-          </Link>
-          .
+          <Trans>
+            You can find more information or troubleshoot by following{" "}
+            <Link
+              href="https://support.signal.org/hc/en-us/articles/360007320551-Linked-Devices"
+              color={color}
+              textDecoration="underline"
+              target="_blank"
+              variant="underline"
+            >
+              this link
+            </Link>
+            .
+          </Trans>
         </Text>
       </Flex>
     </>

@@ -1,4 +1,5 @@
 "use client";
+import { Trans, useLingui } from "@lingui/react/macro";
 
 import { useActionState, useState } from "react";
 import { useRouter } from "next/navigation";
@@ -60,7 +61,9 @@ const Message = ({ state }) =>
 
 const CurrentPassword = ({ state }) => (
   <Field.Root invalid={!!state?.error?.currentPassword} marginTop={4} required>
-    <Field.Label className={geistMono.className}>Current password</Field.Label>
+    <Field.Label className={geistMono.className}>
+      <Trans>Current password</Trans>
+    </Field.Label>
     <PasswordInput name="currentPassword" size="lg" />
     {state?.error?.currentPassword ? (
       <Field.ErrorText>{state.error.currentPassword}</Field.ErrorText>
@@ -69,6 +72,8 @@ const CurrentPassword = ({ state }) => (
 );
 
 export default function Settings({ account }) {
+  const { t } = useLingui();
+
   const router = useRouter();
   const [notice, setNotice] = useState(null);
   const [notify, setNotify] = useState(account.notifyBotIssues);
@@ -120,14 +125,14 @@ export default function Settings({ account }) {
 
   return (
     <>
-      <Section title="Account">
+      <Section title={t`Account`}>
         <Text className={geistMono.className} fontSize="sm" fontWeight="bold">
-          Username
+          <Trans>Username</Trans>
         </Text>
         <Text fontSize="sm">{account.username}</Text>
       </Section>
 
-      <Section title="Email">
+      <Section title={t`Email`}>
         {account.email ? (
           <Stack alignItems="center" direction="row">
             <Text fontSize="sm">{account.email}</Text>
@@ -137,14 +142,18 @@ export default function Settings({ account }) {
           </Stack>
         ) : (
           <Text fontSize="sm">
-            Your account has no email address. Without one, you won't be able to
-            reset your password if you forget it.
+            <Trans>
+              Your account has no email address. Without one, you won't be able
+              to reset your password if you forget it.
+            </Trans>
           </Text>
         )}
         {account.pendingEmail ? (
           <Text fontSize="sm" marginTop={4}>
-            Waiting for you to confirm {account.pendingEmail}. Until then, your
-            current email address stays in use.
+            <Trans>
+              Waiting for you to confirm {account.pendingEmail}. Until then,
+              your current email address stays in use.
+            </Trans>
           </Text>
         ) : null}
         {account.pendingEmail || (account.email && !account.emailVerified) ? (
@@ -155,7 +164,7 @@ export default function Settings({ account }) {
               size="sm"
               variant="outline"
             >
-              Resend confirmation email
+              <Trans>Resend confirmation email</Trans>
             </Button>
             {account.pendingEmail ? (
               <Button
@@ -164,7 +173,7 @@ export default function Settings({ account }) {
                 size="sm"
                 variant="outline"
               >
-                Cancel email change
+                <Trans>Cancel email change</Trans>
               </Button>
             ) : null}
           </Stack>
@@ -181,9 +190,9 @@ export default function Settings({ account }) {
             <Field.Label className={geistMono.className}>
               {account.email ? "New email address" : "Add an email address"}
             </Field.Label>
-            <Input name="email" placeholder="email@mail.org" size="lg" />
+            <Input name="email" placeholder={t`email@mail.org`} size="lg" />
             <Field.HelperText>
-              We'll send a confirmation link to the new address.
+              <Trans>We'll send a confirmation link to the new address.</Trans>
               {account.email
                 ? " Your current address stays in use until you confirm the new one."
                 : ""}
@@ -209,8 +218,10 @@ export default function Settings({ account }) {
           <form action={removeAction}>
             <input name="username" type="hidden" value={account.username} />
             <Text fontSize="sm" marginTop={10}>
-              Remove your email address. You won't be able to reset your
-              password if you forget it.
+              <Trans>
+                Remove your email address. You won't be able to reset your
+                password if you forget it.
+              </Trans>
             </Text>
             <CurrentPassword state={removeState} />
             <Button
@@ -220,7 +231,7 @@ export default function Settings({ account }) {
               type="submit"
               variant="outline"
             >
-              Remove email
+              <Trans>Remove email</Trans>
             </Button>
             <Message state={removeState} />
           </form>
@@ -228,12 +239,12 @@ export default function Settings({ account }) {
       </Section>
 
       {account.locales?.length > 1 ? (
-        <Section title="Language">
+        <Section title={t`Language`}>
           <LanguageSelect account={account} />
         </Section>
       ) : null}
 
-      <Section title="Notifications">
+      <Section title={t`Notifications`}>
         <Switch.Root
           checked={!!account.email && notify}
           disabled={!account.email}
@@ -244,7 +255,7 @@ export default function Settings({ account }) {
             <Switch.Thumb />
           </Switch.Control>
           <Switch.Label>
-            Email me when one of my bots has a problem
+            <Trans>Email me when one of my bots has a problem</Trans>
           </Switch.Label>
         </Switch.Root>
         <Text color="fg.muted" fontSize="sm" marginTop={2}>
@@ -255,11 +266,11 @@ export default function Settings({ account }) {
         <Message state={notifyNotice} />
       </Section>
 
-      <Section title="Security">
+      <Section title={t`Security`}>
         <SecuritySettings account={account} />
       </Section>
 
-      <Section title="Password">
+      <Section title={t`Password`}>
         <form action={passwordAction}>
           <input name="username" type="hidden" value={account.username} />
           <CurrentPassword state={passwordState} />
@@ -269,11 +280,11 @@ export default function Settings({ account }) {
             required
           >
             <Field.Label className={geistMono.className}>
-              New password
+              <Trans>New password</Trans>
             </Field.Label>
             <PasswordInput name="password" size="lg" />
             <Field.HelperText>
-              At least {MIN_PASSWORD_LENGTH} characters.
+              <Trans>At least {MIN_PASSWORD_LENGTH} characters.</Trans>
             </Field.HelperText>
             {passwordState?.error?.password ? (
               <Field.ErrorText>{passwordState.error.password}</Field.ErrorText>
@@ -281,13 +292,15 @@ export default function Settings({ account }) {
           </Field.Root>
           <Field.Root marginTop={4} required>
             <Field.Label className={geistMono.className}>
-              Confirm new password
+              <Trans>Confirm new password</Trans>
             </Field.Label>
             <PasswordInput name="passwordConfirm" size="lg" />
           </Field.Root>
           <Text fontSize="sm" fontStyle="italic" marginTop={4}>
-            Changing your password logs you out on every device, including this
-            one.
+            <Trans>
+              Changing your password logs you out on every device, including
+              this one.
+            </Trans>
           </Text>
           <Button
             color="white"
@@ -296,7 +309,7 @@ export default function Settings({ account }) {
             marginTop={6}
             type="submit"
           >
-            Change password
+            <Trans>Change password</Trans>
           </Button>
           <Message state={passwordState} />
         </form>

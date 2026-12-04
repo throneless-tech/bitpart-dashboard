@@ -1,4 +1,5 @@
 "use client";
+import { Trans } from "@lingui/react/macro";
 
 import { useActionState } from "react";
 
@@ -25,11 +26,13 @@ export function ResetPasswordForm({ token }) {
   if (!token) {
     return (
       <Text>
-        This reset link is incomplete.{" "}
-        <Link color={color} href="/forgot-password" variant="underline">
-          Request a new one
-        </Link>
-        .
+        <Trans>
+          This reset link is incomplete.{" "}
+          <Link color={color} href="/forgot-password" variant="underline">
+            Request a new one
+          </Link>
+          .
+        </Trans>
       </Text>
     );
   }
@@ -41,18 +44,18 @@ export function ResetPasswordForm({ token }) {
         <Text color="red.500" marginBottom={6}>
           {state.error.general}{" "}
           <Link color={color} href="/forgot-password" variant="underline">
-            Request a new link
+            <Trans>Request a new link</Trans>
           </Link>
           .
         </Text>
       ) : null}
       <Field.Root invalid={!!state?.error?.password} required>
         <Field.Label className={geistMono.className}>
-          Choose a new password
+          <Trans>Choose a new password</Trans>
         </Field.Label>
         <PasswordInput name="password" size="lg" />
         <Field.HelperText>
-          At least {MIN_PASSWORD_LENGTH} characters.
+          <Trans>At least {MIN_PASSWORD_LENGTH} characters.</Trans>
         </Field.HelperText>
         {state?.error?.password ? (
           <Field.ErrorText>{state.error.password}</Field.ErrorText>
@@ -60,12 +63,12 @@ export function ResetPasswordForm({ token }) {
       </Field.Root>
       <Field.Root marginTop={4} required>
         <Field.Label className={geistMono.className}>
-          Confirm new password
+          <Trans>Confirm new password</Trans>
         </Field.Label>
         <PasswordInput name="passwordConfirm" size="lg" />
       </Field.Root>
       <Text fontStyle="italic" marginTop={4}>
-        Resetting your password logs you out on every device.
+        <Trans>Resetting your password logs you out on every device.</Trans>
       </Text>
       <Button
         color="white"
@@ -74,7 +77,7 @@ export function ResetPasswordForm({ token }) {
         marginTop={8}
         type="submit"
       >
-        Reset password
+        <Trans>Reset password</Trans>
       </Button>
     </form>
   );

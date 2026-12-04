@@ -1,3 +1,4 @@
+import { Trans, useLingui } from "@lingui/react/macro";
 // base imports
 import { useEffect } from "react";
 import { useFieldArray, useFormContext } from "react-hook-form";
@@ -16,6 +17,8 @@ import {
 import { useColorModeValue } from "@/app/_components/ui/color-mode";
 
 export const HelpdeskForm = ({ bot }) => {
+  const { t } = useLingui();
+
   const {
     control,
     formState: { defaultValues, errors },
@@ -40,18 +43,18 @@ export const HelpdeskForm = ({ bot }) => {
     <>
       <Field
         errorText={!!errors?.name && errors.name.message}
-        helperText="Name your helpdesk. This is the name that is visible to your users. It can mirror the bot name, organization name, or be different."
+        helperText={t`Name your helpdesk. This is the name that is visible to your users. It can mirror the bot name, organization name, or be different.`}
         invalid={!!errors?.name}
-        label="Public name"
+        label={t`Public name`}
         required
       >
         <Input {...register("name")} />
       </Field>
       <Field
         errorText={!!errors?.referral && errors.referral.message}
-        helperText="Add a phone number, Signal username, or link to a service that a person should contact if they need emergency assistance. For example, this could be emergency services or your work phone. It depends on your helpdesk as to what is appropriate."
+        helperText={t`Add a phone number, Signal username, or link to a service that a person should contact if they need emergency assistance. For example, this could be emergency services or your work phone. It depends on your helpdesk as to what is appropriate.`}
         invalid={!!errors?.referral}
-        label="Emergency support contact"
+        label={t`Emergency support contact`}
         marginTop={4}
         required
       >
@@ -59,9 +62,9 @@ export const HelpdeskForm = ({ bot }) => {
       </Field>
       <Field
         errorText={!!errors?.description && errors.description.message}
-        helperText="Enter one sentence about who you are and what this helpline offers. This information will be shared in the first message, after the name of the helpdesk. "
+        helperText={t`Enter one sentence about who you are and what this helpline offers. This information will be shared in the first message, after the name of the helpdesk. `}
         invalid={!!errors?.description}
-        label="About"
+        label={t`About`}
         marginTop={4}
         required
       >
@@ -71,7 +74,7 @@ export const HelpdeskForm = ({ bot }) => {
         errorText={!!errors?.responseTime && errors.responseTime.message}
         helperText={`How long your users can expect to have to wait for a reply from a human, eg., "24 hours" or "2 days" or "1 week."`}
         invalid={!!errors?.responseTime}
-        label="Response time"
+        label={t`Response time`}
         marginTop={4}
         required
       >
@@ -79,9 +82,9 @@ export const HelpdeskForm = ({ bot }) => {
       </Field>
       <Field
         errorText={!!errors?.storageAccess && errors.storageAccess.message}
-        helperText="How long the users' information will be stored by your team, and who will have access to the information stored."
+        helperText={t`How long the users' information will be stored by your team, and who will have access to the information stored.`}
         invalid={!!errors?.storageAccess}
-        label="Data retention policy"
+        label={t`Data retention policy`}
         marginTop={4}
         required
       >
@@ -89,10 +92,10 @@ export const HelpdeskForm = ({ bot }) => {
       </Field>
       <Field
         errorText={!!errors?.privacyPolicy && errors.privacyPolicy.message}
-        helperText="Anyone interacting or using your bot will be able to send the bot 'My data' to access this information. Customize the above text to reflect your organization's data rights policy."
+        helperText={t`Anyone interacting or using your bot will be able to send the bot 'My data' to access this information. Customize the above text to reflect your organization's data rights policy.`}
         invalid={!!errors?.privacyPolicy}
         info="privacyPolicy"
-        label="Data rights"
+        label={t`Data rights`}
         marginTop={4}
         required
       >
@@ -108,11 +111,15 @@ export const HelpdeskForm = ({ bot }) => {
       </Field>
       <Fieldset.Root marginTop={4}>
         <Stack>
-          <Fieldset.Legend>What do people need help with?</Fieldset.Legend>
+          <Fieldset.Legend>
+            <Trans>What do people need help with?</Trans>
+          </Fieldset.Legend>
           <Fieldset.HelperText>
-            This is what your helpdesk will help people with. Keep in mind this
-            will appear as a text message, so we recommend four (4) or fewer
-            question/answer combos.
+            <Trans>
+              This is what your helpdesk will help people with. Keep in mind
+              this will appear as a text message, so we recommend four (4) or
+              fewer question/answer combos.
+            </Trans>
           </Fieldset.HelperText>
         </Stack>
         {fields.map((f, i) => {
@@ -132,7 +139,7 @@ export const HelpdeskForm = ({ bot }) => {
                   errorText={errors.problems?.problem}
                 >
                   <Input
-                    placeholder="Question"
+                    placeholder={t`Question`}
                     {...register(`problems.${i}.problem`)}
                   />
                 </Field>
@@ -142,7 +149,7 @@ export const HelpdeskForm = ({ bot }) => {
                 >
                   <Textarea
                     autoresize
-                    placeholder="Answer"
+                    placeholder={t`Answer`}
                     {...register(`problems.${i}.solution`)}
                   />
                 </Field>
@@ -174,7 +181,7 @@ export const HelpdeskForm = ({ bot }) => {
           variant="subtle"
           width={40}
         >
-          Add FAQ
+          <Trans>Add FAQ</Trans>
         </Button>
       </Fieldset.Root>
     </>

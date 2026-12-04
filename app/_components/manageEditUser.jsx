@@ -1,4 +1,5 @@
 "use client";
+import { Trans, useLingui } from "@lingui/react/macro";
 
 import { useEffect, useState } from "react";
 
@@ -66,6 +67,8 @@ const ActionButton = (props) => (
 );
 
 export default function EditUserDialog({ onClose, userId }) {
+  const { t } = useLingui();
+
   const [data, setData] = useState(null);
   const [result, setResult] = useState(null);
   const [confirming, setConfirming] = useState(null);
@@ -127,8 +130,10 @@ export default function EditUserDialog({ onClose, userId }) {
           ) : (
             <>
               <Text color="fg.muted" fontSize="sm">
-                Usernames can&apos;t be changed: they&apos;re part of each
-                bot&apos;s id.
+                <Trans>
+                  Usernames can&apos;t be changed: they&apos;re part of each
+                  bot&apos;s id.
+                </Trans>
               </Text>
 
               {confirming ? (
@@ -147,17 +152,17 @@ export default function EditUserDialog({ onClose, userId }) {
                       onClick={() => run(confirming.action)}
                       size="sm"
                     >
-                      Yes, do it
+                      <Trans>Yes, do it</Trans>
                     </Button>
                     <ActionButton onClick={() => setConfirming(null)}>
-                      Cancel
+                      <Trans>Cancel</Trans>
                     </ActionButton>
                   </Stack>
                 </Box>
               ) : null}
               <Result result={result} />
 
-              <Section title="Email">
+              <Section title={t`Email`}>
                 <Stack alignItems="center" direction="row" gap={2}>
                   <Text fontSize="sm">{user.email ?? "No email address"}</Text>
                   {user.email ? (
@@ -173,7 +178,7 @@ export default function EditUserDialog({ onClose, userId }) {
                 <Stack direction="row" marginTop={3}>
                   <Input
                     onChange={(e) => setEmail(e.target.value)}
-                    placeholder="New email address"
+                    placeholder={t`New email address`}
                     size="sm"
                     value={email}
                   />
@@ -190,7 +195,7 @@ export default function EditUserDialog({ onClose, userId }) {
                       )
                     }
                   >
-                    Change
+                    <Trans>Change</Trans>
                   </ActionButton>
                 </Stack>
                 {user.email ? (
@@ -219,13 +224,13 @@ export default function EditUserDialog({ onClose, userId }) {
                         )
                       }
                     >
-                      Remove email
+                      <Trans>Remove email</Trans>
                     </ActionButton>
                   </Stack>
                 ) : null}
               </Section>
 
-              <Section title="Two-step verification">
+              <Section title={t`Two-step verification`}>
                 <Text fontSize="sm">
                   {
                     {
@@ -246,11 +251,11 @@ export default function EditUserDialog({ onClose, userId }) {
                     )
                   }
                 >
-                  Reset two-step verification
+                  <Trans>Reset two-step verification</Trans>
                 </ActionButton>
               </Section>
 
-              <Section title="Passkeys">
+              <Section title={t`Passkeys`}>
                 {data.passkeys.length ? (
                   <Stack gap={2}>
                     {data.passkeys.map((passkey) => (
@@ -277,7 +282,7 @@ export default function EditUserDialog({ onClose, userId }) {
                           size="xs"
                           variant="outline"
                         >
-                          Remove
+                          <Trans>Remove</Trans>
                         </Button>
                       </Stack>
                     ))}
@@ -290,15 +295,17 @@ export default function EditUserDialog({ onClose, userId }) {
                       }
                       width="fit-content"
                     >
-                      Remove all passkeys
+                      <Trans>Remove all passkeys</Trans>
                     </ActionButton>
                   </Stack>
                 ) : (
-                  <Text fontSize="sm">No passkeys.</Text>
+                  <Text fontSize="sm">
+                    <Trans>No passkeys.</Trans>
+                  </Text>
                 )}
               </Section>
 
-              <Section title="Password and sessions">
+              <Section title={t`Password and sessions`}>
                 <Stack direction="row">
                   <PasswordInput
                     autoComplete="new-password"
@@ -320,7 +327,7 @@ export default function EditUserDialog({ onClose, userId }) {
                       )
                     }
                   >
-                    Set password
+                    <Trans>Set password</Trans>
                   </ActionButton>
                 </Stack>
                 <Stack direction="row" marginTop={3} wrap="wrap">
@@ -328,7 +335,7 @@ export default function EditUserDialog({ onClose, userId }) {
                     disabled={pending || !user.email}
                     onClick={() => run(() => adminSendResetLink(userId))}
                   >
-                    Send password reset link
+                    <Trans>Send password reset link</Trans>
                   </ActionButton>
                   <ActionButton
                     disabled={pending}
@@ -338,12 +345,12 @@ export default function EditUserDialog({ onClose, userId }) {
                       )
                     }
                   >
-                    End all sessions
+                    <Trans>End all sessions</Trans>
                   </ActionButton>
                 </Stack>
               </Section>
 
-              <Section title="Bot limit">
+              <Section title={t`Bot limit`}>
                 <Stack direction="row">
                   <Input
                     min={0}
@@ -359,15 +366,17 @@ export default function EditUserDialog({ onClose, userId }) {
                     disabled={pending}
                     onClick={() => run(() => adminSetBotLimit(userId, limit))}
                   >
-                    Save limit
+                    <Trans>Save limit</Trans>
                   </ActionButton>
                 </Stack>
                 <Text color="fg.muted" fontSize="sm" marginTop={2}>
-                  They have {user.bots} bots. Leave blank for the default.
+                  <Trans>
+                    They have {user.bots} bots. Leave blank for the default.
+                  </Trans>
                 </Text>
               </Section>
 
-              <Section title="Custom bot templates">
+              <Section title={t`Custom bot templates`}>
                 {data.templates.length ? (
                   <>
                     <Stack gap={2}>
@@ -394,11 +403,13 @@ export default function EditUserDialog({ onClose, userId }) {
                         run(() => adminSetTemplateGrants(userId, grants))
                       }
                     >
-                      Save templates
+                      <Trans>Save templates</Trans>
                     </ActionButton>
                   </>
                 ) : (
-                  <Text fontSize="sm">No templates yet.</Text>
+                  <Text fontSize="sm">
+                    <Trans>No templates yet.</Trans>
+                  </Text>
                 )}
               </Section>
             </>

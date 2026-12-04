@@ -1,4 +1,5 @@
 "use client";
+import { Trans, useLingui } from "@lingui/react/macro";
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
@@ -76,6 +77,8 @@ const Result = ({ result }) =>
   ) : null;
 
 function Filters({ bots, params }) {
+  const { t } = useLingui();
+
   const update = useParamUpdater();
 
   const select = (name, label, options) => (
@@ -85,7 +88,9 @@ function Filters({ bots, params }) {
         onChange={(e) => update({ [name]: e.target.value })}
         value={params[name] ?? ""}
       >
-        <option value="">{label}: any</option>
+        <option value="">
+          <Trans>{label}: any</Trans>
+        </option>
         {options.map(([value, text]) => (
           <option key={value} value={value}>
             {text}
@@ -100,7 +105,7 @@ function Filters({ bots, params }) {
       <SearchBox
         initial={params.q ?? ""}
         onSearch={(q) => update({ q })}
-        placeholder="Search bot, public name, id or owner"
+        placeholder={t`Search bot, public name, id or owner`}
         width="72"
       />
       {select(
@@ -147,6 +152,8 @@ function SortHeader({ bots, field }) {
 }
 
 function BotDialog({ bot, onClose }) {
+  const { t } = useLingui();
+
   const [result, setResult] = useState(null);
   const [pending, setPending] = useState(false);
   const [confirmUnlink, setConfirmUnlink] = useState(false);
@@ -181,7 +188,9 @@ function BotDialog({ bot, onClose }) {
         <DialogCloseTrigger />
         <DialogBody paddingBottom={6}>
           <Text fontSize="sm">
-            Owned by {bot.owner}, on {bot.instance}.
+            <Trans>
+              Owned by {bot.owner}, on {bot.instance}.
+            </Trans>
           </Text>
 
           <Stack direction="row" marginTop={4} wrap="wrap">
@@ -192,7 +201,7 @@ function BotDialog({ bot, onClose }) {
               size="sm"
               variant="outline"
             >
-              View
+              <Trans>View</Trans>
             </Button>
             <Button
               as="a"
@@ -201,7 +210,7 @@ function BotDialog({ bot, onClose }) {
               size="sm"
               variant="outline"
             >
-              Edit fields
+              <Trans>Edit fields</Trans>
             </Button>
             <Button
               color="fg"
@@ -210,7 +219,7 @@ function BotDialog({ bot, onClose }) {
               size="sm"
               variant="outline"
             >
-              Re-save to bitpart
+              <Trans>Re-save to bitpart</Trans>
             </Button>
           </Stack>
 
@@ -220,12 +229,12 @@ function BotDialog({ bot, onClose }) {
             fontWeight="bold"
             marginTop={6}
           >
-            Admin code
+            <Trans>Admin code</Trans>
           </Text>
           <Stack direction="row" marginTop={2}>
             <Input
               onChange={(e) => setPasscode(e.target.value)}
-              placeholder="New admin code"
+              placeholder={t`New admin code`}
               size="sm"
               value={passcode}
             />
@@ -238,7 +247,7 @@ function BotDialog({ bot, onClose }) {
               size="sm"
               variant="outline"
             >
-              Generate
+              <Trans>Generate</Trans>
             </Button>
             <Button
               color="fg"
@@ -247,7 +256,7 @@ function BotDialog({ bot, onClose }) {
               size="sm"
               variant="outline"
             >
-              Save
+              <Trans>Save</Trans>
             </Button>
           </Stack>
 
@@ -257,14 +266,16 @@ function BotDialog({ bot, onClose }) {
             fontWeight="bold"
             marginTop={6}
           >
-            Signal
+            <Trans>Signal</Trans>
           </Text>
           {confirmUnlink ? (
             <Box borderRadius="md" borderWidth="1px" marginTop={2} padding={4}>
               <Text fontSize="sm">
-                Unlink this bot from Signal? It stops sending and receiving
-                messages. The phone will still list the linked device until
-                it&apos;s removed in Signal&apos;s settings.
+                <Trans>
+                  Unlink this bot from Signal? It stops sending and receiving
+                  messages. The phone will still list the linked device until
+                  it&apos;s removed in Signal&apos;s settings.
+                </Trans>
               </Text>
               <Stack direction="row" marginTop={3}>
                 <Button
@@ -277,7 +288,7 @@ function BotDialog({ bot, onClose }) {
                   }}
                   size="sm"
                 >
-                  Unlink
+                  <Trans>Unlink</Trans>
                 </Button>
                 <Button
                   color="fg"
@@ -285,7 +296,7 @@ function BotDialog({ bot, onClose }) {
                   size="sm"
                   variant="outline"
                 >
-                  Cancel
+                  <Trans>Cancel</Trans>
                 </Button>
               </Stack>
             </Box>
@@ -298,7 +309,7 @@ function BotDialog({ bot, onClose }) {
                 size="sm"
                 variant="outline"
               >
-                Unlink
+                <Trans>Unlink</Trans>
               </Button>
               <Button
                 color="fg"
@@ -307,7 +318,7 @@ function BotDialog({ bot, onClose }) {
                 size="sm"
                 variant="outline"
               >
-                Relink
+                <Trans>Relink</Trans>
               </Button>
             </Stack>
           )}
@@ -325,6 +336,8 @@ function BotDialog({ bot, onClose }) {
 }
 
 export default function BotsTab({ bots, params }) {
+  const { t } = useLingui();
+
   const router = useRouter();
   const update = useParamUpdater();
   const [rows, setRows] = useState({});
@@ -378,14 +391,16 @@ export default function BotsTab({ bots, params }) {
 
       {bots.owners.length ? (
         <Stack alignItems="center" direction="row" gap={3} marginTop={4}>
-          <Text fontSize="sm">Bots owned by {bots.owners.join(", ")}</Text>
+          <Text fontSize="sm">
+            <Trans>Bots owned by {bots.owners.join(", ")}</Trans>
+          </Text>
           <Button
             color="fg"
             onClick={() => update({ owners: "" })}
             size="xs"
             variant="ghost"
           >
-            Show all owners
+            <Trans>Show all owners</Trans>
           </Button>
         </Stack>
       ) : null}
@@ -397,7 +412,9 @@ export default function BotsTab({ bots, params }) {
         marginTop={4}
         wrap="wrap"
       >
-        <Text fontSize="sm">{selection.selected.length} selected</Text>
+        <Text fontSize="sm">
+          <Trans>{selection.selected.length} selected</Trans>
+        </Text>
         <Button
           color="fg"
           disabled={!selection.selected.length || checkingMany}
@@ -414,7 +431,7 @@ export default function BotsTab({ bots, params }) {
           size="sm"
           variant="outline"
         >
-          Re-save selected
+          <Trans>Re-save selected</Trans>
         </Button>
         <Button
           color="fg"
@@ -423,7 +440,7 @@ export default function BotsTab({ bots, params }) {
           size="sm"
           variant="outline"
         >
-          Delete selected
+          <Trans>Delete selected</Trans>
         </Button>
         {selection.selected.length ? (
           <Button
@@ -432,7 +449,7 @@ export default function BotsTab({ bots, params }) {
             size="sm"
             variant="ghost"
           >
-            Clear selection
+            <Trans>Clear selection</Trans>
           </Button>
         ) : null}
       </Stack>
@@ -444,15 +461,21 @@ export default function BotsTab({ bots, params }) {
               <Table.ColumnHeader>
                 <SelectCell
                   checked={selection.allOnPage}
-                  label="Select all on this page"
+                  label={t`Select all on this page`}
                   onChange={selection.togglePage}
                 />
               </Table.ColumnHeader>
               <SortHeader bots={bots} field="name" />
-              <Table.ColumnHeader>Public name</Table.ColumnHeader>
-              <Table.ColumnHeader>Type</Table.ColumnHeader>
+              <Table.ColumnHeader>
+                <Trans>Public name</Trans>
+              </Table.ColumnHeader>
+              <Table.ColumnHeader>
+                <Trans>Type</Trans>
+              </Table.ColumnHeader>
               <SortHeader bots={bots} field="owner" />
-              <Table.ColumnHeader>Server</Table.ColumnHeader>
+              <Table.ColumnHeader>
+                <Trans>Server</Trans>
+              </Table.ColumnHeader>
               <SortHeader bots={bots} field="status" />
               <SortHeader bots={bots} field="created" />
               <Table.ColumnHeader />
@@ -518,7 +541,7 @@ export default function BotsTab({ bots, params }) {
                         size="xs"
                         variant="outline"
                       >
-                        Manage
+                        <Trans>Manage</Trans>
                       </Button>
                     </Stack>
                   </Table.Cell>
@@ -530,7 +553,7 @@ export default function BotsTab({ bots, params }) {
       </Box>
       {list.length ? null : (
         <Text fontSize="sm" marginTop={4}>
-          No bots match.
+          <Trans>No bots match.</Trans>
         </Text>
       )}
 

@@ -1,4 +1,5 @@
 "use client";
+import { Trans, useLingui } from "@lingui/react/macro";
 
 // base imports
 import { useCallback, useEffect, useState } from "react";
@@ -40,6 +41,8 @@ const HIDDEN = [
 ];
 
 export const Summary = ({ data, errors, botId, username }) => {
+  const { t } = useLingui();
+
   const [bot, setBot] = useState(null);
   const [isFetching, setIsFetching] = useState(true);
   const [notAllowed, setNotAllowed] = useState(false);
@@ -94,13 +97,19 @@ export const Summary = ({ data, errors, botId, username }) => {
     return (
       <Box>
         <Container marginTop={8} maxWidth="lg">
-          <Text>You do not have access rights to view or edit this bot.</Text>
+          <Text>
+            <Trans>
+              You do not have access rights to view or edit this bot.
+            </Trans>
+          </Text>
           <Text marginTop={4}>
-            You can{" "}
-            <Link color={color} href="/my-bots" variant="underline">
-              return to My Bots
-            </Link>
-            .
+            <Trans>
+              You can{" "}
+              <Link color={color} href="/my-bots" variant="underline">
+                return to My Bots
+              </Link>
+              .
+            </Trans>
           </Text>
         </Container>
       </Box>
@@ -126,7 +135,9 @@ export const Summary = ({ data, errors, botId, username }) => {
                 href={`/my-bots/edit/${botId}`}
                 variant="outline"
               >
-                <Text as="span">Edit</Text>
+                <Text as="span">
+                  <Trans>Edit</Trans>
+                </Text>
               </Button>
               <Button
                 as="a"
@@ -134,7 +145,7 @@ export const Summary = ({ data, errors, botId, username }) => {
                 href={`/my-bots`}
                 variant="solid"
               >
-                Done
+                <Trans>Done</Trans>
               </Button>
             </Stack>
           </Stack>
@@ -142,10 +153,12 @@ export const Summary = ({ data, errors, botId, username }) => {
         {errors && Object.keys(errors).length !== 0 ? (
           <>
             <Box marginY={6}>
-              <Alert status="error" title="Invalid Fields">
+              <Alert status="error" title={t`Invalid Fields`}>
                 <Text>
-                  Your form has some errors. Please go back and fix the
-                  following fields before submitting this form:
+                  <Trans>
+                    Your form has some errors. Please go back and fix the
+                    following fields before submitting this form:
+                  </Trans>
                 </Text>
                 <List.Root marginTop={2} variant="plain">
                   {Object.keys(errors).map((key) => (
@@ -238,7 +251,9 @@ export const Summary = ({ data, errors, botId, username }) => {
                   ))
                 ) : bot[key] && key === "csv" ? (
                   Array.from(bot[key]).map((f, i) => (
-                    <Box key={`csv-${i}`}>(Uploaded)</Box>
+                    <Box key={`csv-${i}`}>
+                      <Trans>(Uploaded)</Trans>
+                    </Box>
                   ))
                 ) : (
                   <Text as="div" className="display-linebreak" marginBottom={4}>

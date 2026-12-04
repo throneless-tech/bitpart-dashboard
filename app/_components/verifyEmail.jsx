@@ -1,4 +1,5 @@
 "use client";
+import { Trans } from "@lingui/react/macro";
 
 import { useActionState } from "react";
 
@@ -23,18 +24,22 @@ export function VerifyEmailForm({ loggedIn, token }) {
 
   const next = loggedIn ? (
     <Link color={color} href="/settings" variant="underline">
-      Go to your settings
+      <Trans>Go to your settings</Trans>
     </Link>
   ) : (
     <Link color={color} href="/login" variant="underline">
-      Login
+      <Trans>Login</Trans>
     </Link>
   );
 
   if (state?.email) {
     return (
       <>
-        <Text>Thanks, {state.email} is now confirmed for your account.</Text>
+        <Text>
+          <Trans>
+            Thanks, {state.email} is now confirmed for your account.
+          </Trans>
+        </Text>
         <Text marginTop={4}>{next}</Text>
       </>
     );
@@ -44,8 +49,8 @@ export function VerifyEmailForm({ loggedIn, token }) {
     return (
       <>
         <Text>
-          {state?.error ?? "This confirmation link is incomplete."} You can
-          request a new link from your settings page.
+          {state?.error ?? "This confirmation link is incomplete."}{" "}
+          <Trans>You can request a new link from your settings page.</Trans>
         </Text>
         <Text marginTop={4}>{next}</Text>
       </>
@@ -54,7 +59,9 @@ export function VerifyEmailForm({ loggedIn, token }) {
 
   return (
     <form action={formAction}>
-      <Text>Press the button below to confirm your email address.</Text>
+      <Text>
+        <Trans>Press the button below to confirm your email address.</Trans>
+      </Text>
       <Button
         color="white"
         colorPalette="purple"
@@ -62,7 +69,7 @@ export function VerifyEmailForm({ loggedIn, token }) {
         marginTop={8}
         type="submit"
       >
-        Confirm email address
+        <Trans>Confirm email address</Trans>
       </Button>
     </form>
   );

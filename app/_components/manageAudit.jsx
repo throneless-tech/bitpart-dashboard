@@ -1,4 +1,5 @@
 "use client";
+import { Trans, useLingui } from "@lingui/react/macro";
 
 import { Box, Stack, Table, Text } from "@chakra-ui/react";
 
@@ -26,7 +27,9 @@ const Select = ({ label, name, onChange, options, value }) => (
       onChange={(e) => onChange({ [name]: e.target.value })}
       value={value ?? ""}
     >
-      <option value="">{label}: any</option>
+      <option value="">
+        <Trans>{label}: any</Trans>
+      </option>
       {options.map(([optionValue, text]) => (
         <option key={optionValue} value={optionValue}>
           {text}
@@ -37,6 +40,8 @@ const Select = ({ label, name, onChange, options, value }) => (
 );
 
 export default function AuditTab({ audit, params }) {
+  const { t } = useLingui();
+
   const update = useParamUpdater();
 
   return (
@@ -45,25 +50,25 @@ export default function AuditTab({ audit, params }) {
         <SearchBox
           initial={params.q ?? ""}
           onSearch={(q) => update({ q })}
-          placeholder="Search target id"
+          placeholder={t`Search target id`}
           width="56"
         />
         <Select
-          label="Admin"
+          label={t`Admin`}
           name="adminId"
           onChange={update}
           options={audit.admins.map((a) => [a.id, a.username])}
           value={params.adminId}
         />
         <Select
-          label="Action"
+          label={t`Action`}
           name="action"
           onChange={update}
           options={audit.actions.map((a) => [a, a])}
           value={params.action}
         />
         <Select
-          label="Target"
+          label={t`Target`}
           name="targetType"
           onChange={update}
           options={audit.targetTypes.map((t) => [t, t])}
@@ -75,11 +80,21 @@ export default function AuditTab({ audit, params }) {
         <Table.Root size="sm">
           <Table.Header>
             <Table.Row>
-              <Table.ColumnHeader>Time</Table.ColumnHeader>
-              <Table.ColumnHeader>Admin</Table.ColumnHeader>
-              <Table.ColumnHeader>Action</Table.ColumnHeader>
-              <Table.ColumnHeader>Target</Table.ColumnHeader>
-              <Table.ColumnHeader>Details</Table.ColumnHeader>
+              <Table.ColumnHeader>
+                <Trans>Time</Trans>
+              </Table.ColumnHeader>
+              <Table.ColumnHeader>
+                <Trans>Admin</Trans>
+              </Table.ColumnHeader>
+              <Table.ColumnHeader>
+                <Trans>Action</Trans>
+              </Table.ColumnHeader>
+              <Table.ColumnHeader>
+                <Trans>Target</Trans>
+              </Table.ColumnHeader>
+              <Table.ColumnHeader>
+                <Trans>Details</Trans>
+              </Table.ColumnHeader>
             </Table.Row>
           </Table.Header>
           <Table.Body>
@@ -113,7 +128,7 @@ export default function AuditTab({ audit, params }) {
       </Box>
       {audit.entries.length ? null : (
         <Text fontSize="sm" marginTop={4}>
-          Nothing has been logged yet.
+          <Trans>Nothing has been logged yet.</Trans>
         </Text>
       )}
 

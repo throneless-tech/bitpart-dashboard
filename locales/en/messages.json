@@ -1,6 +1,80 @@
 {
   "messages": {
+    "++tTXH": [
+      "If you do not have a privacy policy, now is the time to think about data for the chatbot you are building."
+    ],
+    "+8g4R2": [
+      "template. Saving re-sends the template's current flow to the bot."
+    ],
+    "+DfBjl": [
+      "Ask for a code as well as your password when you log in. You can use an authenticator app, codes sent to your email, or both."
+    ],
+    "+REhtR": [
+      "Save these somewhere safe. Each one works once, if you can't use your other sign-in method. You won't be able to see them again."
+    ],
+    "+Tb89g": [
+      "Bitpart seeks to minimize the amount of personal information that is collected from you and works to promptly delete that data once it is no longer required. For instance, after you finish a conversation <0> [after X days] </0> we will delete your data from our system."
+    ],
+    "+WltLB": ["Choose a password"],
+    "+b63Gd": ["Use simple language"],
+    "+ea/0l": ["AVeryGoodPassword"],
+    "+n7qKG": [
+      "The people who will use your chatbot have rights over their data. They have:"
+    ],
+    "+rAg73": ["Re-link ", ["0"], " to Signal"],
+    "+zBvQc": ["Agree to Terms of Use and Privacy Policy here"],
+    "+zy2Nq": ["Type"],
+    "/7VNKg": [
+      "Your form has some errors. Please go back and fix the following fields before submitting this form:"
+    ],
+    "/EsjyQ": ["Use this"],
+    "/NXWPw": ["Customize your bot"],
+    "/QNdfw": ["Bots owned by ", ["0"]],
     "/lDBHm": ["FAQ"],
+    "/nT6AE": ["New password"],
+    "/zP+q/": [
+      "How is it processed? <0>(What will you do with the data you collect? How will you be storing it or using it?)</0>"
+    ],
+    "00ogDx": ["eSIM Distributor"],
+    "07wOr3": ["BITPART_SERVER_HOSTS is not set."],
+    "0CJc9P": [
+      "How long will information be stored and used? <0>(What if someone accesses the information you are collecting, who isn't meant to? It's better to minimise what you have, and one way to do this is to regularly delete data.)</0>"
+    ],
+    "0Npa5k": [
+      "This is set when the bot is created and applies to new conversations."
+    ],
+    "0SDiJN": ["You're editing ", ["0"], "'s bot as an admin."],
+    "0jsjAr": ["e.g. My laptop"],
+    "0qtBwr": [
+      "In order to use Bitpart, we require active consent to our Terms of Use and Privacy Policy."
+    ],
+    "13joF3": [
+      "Include safety tips for the recipients, such as what to do in an emergency or best practices for digital security hygiene."
+    ],
+    "1DspqM": [
+      "Personal data attached to your tip is any information that is visible on your Signal profile (e.g. your profile name, your phone number if you choose to share or username if visible). Remember, you can adjust your Signal profile settings to give you more anonymity."
+    ],
+    "1LIeGT": ["Search username or email"],
+    "1TbrzP": ["To solve it:"],
+    "1UWtOr": ["Help section"],
+    "1jhVEt": [
+      "This field is optional. You may include an email for password recovery. Password recovery will not be possible without an email address."
+    ],
+    "1lZAFu": [
+      "Anyone who has consented to receive messages from your bot will be able to request to see a menu, which offers them the option to learn about the bot. Fill out these sections below to customize the text."
+    ],
+    "1yZ1JX": [
+      "You'll get backup codes when you turn on an authenticator app or email codes."
+    ],
+    "2rcYGA": ["Download template"],
+    "2tOJhP": ["Data retention policy"],
+    "2wxgft": ["Rename"],
+    "2y3n4h": ["Paste the link below. It starts with"],
+    "30OlB/": [
+      "Give your bot a name. This is also the bot's Signal profile name, which is only set when the bot is linked, so changing it later won't update Signal until the bot is re-linked. (Note that special characters are not allowed.)"
+    ],
+    "355cha": ["Connect your bot"],
+    "4Jvw4q": ["Servers"],
     "4cCpR3": [
       "Hi ",
       ["username"],
@@ -8,23 +82,154 @@
       ["newEmail"],
       ". This address will no longer be used for your account.\n\nIf you didn't make this change, please contact us at contact@bitp.art."
     ],
+    "4k+DkU": ["Edit fields"],
+    "4kHJqE": ["Set up authenticator app"],
+    "4xBHUg": ["Answer"],
+    "5E4MzW": ["Username or email"],
+    "5Hpr/3": [
+      "Log in with your device's fingerprint, face or screen lock instead of your password. Logging in with a passkey doesn't ask for a code."
+    ],
+    "5lWFkC": ["Sign in"],
+    "69rimn": [
+      "Message your bot with the following passcode from a Signal account you'd like to use to provide human support: <0>",
+      ["0"],
+      "</0>"
+    ],
+    "6MDj8K": ["Start typing..."],
+    "6YtxFj": ["Name"],
+    "6dvIbw": ["Unlink"],
+    "6rwPTz": ["No bots match."],
+    "7Oc3Lo": ["Generating a new QR code..."],
+    "7a+heq": [
+      "Open <0>signalcaptchas.org</0> on a computer and complete the captcha."
+    ],
+    "7bW0SR": ["Disappearing messages"],
+    "7fAqZs": [
+      "What is the minimum data needed in order for us to provide the service <0>(Such as helpdesk support or to send an eSIM?)</0>"
+    ],
+    "7hhxV9": [
+      "Message your bot with the following passcode to establish you as a broadcaster: <0>",
+      ["0"],
+      "</0>"
+    ],
     "7iyff+": [" The bot will try again after ", ["time"], "."],
+    "7sNhEz": ["Username"],
+    "8+xXUn": ["Send password reset link"],
+    "89T8K3": ["(Uploaded)"],
     "8SHrg0": [
       "Your bot \"",
       ["name"],
       "\" failed the last time it tried to send a message on Signal.\n\nIf this keeps happening, check the bot's status on My Bots, and try re-linking it:\n\n",
       ["link"]
     ],
+    "8Tg/JR": ["Custom"],
+    "8ZsakT": ["Password"],
+    "8bu9AE": [
+      "Does the above information look correct? If not, go back and update it. If so, click \"Submit\" to create your bot. You will be able to edit your bot again later if needed."
+    ],
+    "8gQ68u": ["You can <0>return to My Bots</0>."],
+    "9WQ6Ym": [
+      "If you have a full privacy policy, we recommend linking to it at the end of your message"
+    ],
     "9zLVe1": ["Your Bitpart email address was changed"],
+    "A01WVJ": [
+      "In addition, we store login and logout information through cookies, which includes your username. This is necessary for us to deliver login and logout functionality."
+    ],
+    "APYEUg": ["Mark the email as confirmed"],
+    "AUeQhR": [
+      "Unlink this bot from Signal? It stops sending and receiving messages. The phone will still list the linked device until it's removed in Signal's settings."
+    ],
+    "AeXO77": ["Account"],
+    "AsX5am": [
+      "Please <0>return to My Bots</0> and either complete the privacy consent form, or delete a bot if you would like to create a new one."
+    ],
+    "AvmCge": ["The tips you share is recorded & stored [WHERE?]"],
+    "B9I+6+": ["Search bot, public name, id or owner"],
+    "BBJ34f": ["Submit captcha"],
+    "BCqFZJ": [
+      "Name your channel. This is the name that is visible to your users. It can mirror the bot name, organization name, or be different."
+    ],
+    "BIDT9R": ["Bots"],
+    "BPBLPY": [
+      "Name your helpdesk. This is the name that is visible to your users. It can mirror the bot name, organization name, or be different."
+    ],
+    "Bb3+NK": [
+      "How long the users' information will be stored by your team, and who will have access to the information stored."
+    ],
     "Bc9NwP": ["Terms of Use and Privacy"],
+    "BmWXal": ["a right to edit and access their own information;"],
+    "Bu9d3t": ["signalcaptcha://..."],
     "C0LCKN": ["About Us"],
+    "C37Zkt": ["Send to"],
+    "CCoDaF": ["CSML"],
+    "CMk9KM": ["Public name"],
+    "CP0Ut/": ["VPN Distributor"],
+    "CT4HOn": ["Broadcast channel"],
     "CVXUIc": [
       "Signal is asking your bot \"",
       ["name"],
       "\" to solve a captcha before it can send more messages. Until it's solved, the bot can't send messages.\n\nOpen the link below for instructions:\n\n",
       ["link"]
     ],
+    "CaVbwB": [
+      "Add a phone number, Signal username, or email that a person should contact if they need assistance with an issue not covered in the menu or FAQ."
+    ],
+    "Cdcioq": ["Search users to add"],
+    "Ce+QqS": ["They'll choose their own password from the link."],
+    "CpauHc": ["Some top tips:"],
+    "CrAjEy": ["What do people need help with?"],
+    "DFjdv0": ["Delete template"],
+    "DHhJ7s": ["Previous"],
+    "DPfwMq": ["Done"],
+    "Dk0a1d": ["My bots"],
+    "Dnb7aI": ["What kind of bot do you want to create?"],
+    "Dvc6it": [
+      "For our full terms of use and privacy policy, see <0>here</0>."
+    ],
+    "EEeTLL": [
+      "Enter one sentence about who you are and what this helpline offers. This information will be shared in the first message, after the name of the helpdesk. "
+    ],
+    "EGm34e": ["Resend confirmation email"],
+    "EIv0t6": ["From the alert poller's last check of each bot."],
     "EJ8FSd": ["Reset your Bitpart password"],
+    "ELnO/Z": ["Your broadcast channel has now been created!"],
+    "EWPtMO": ["Code"],
+    "F0v9J3": ["Do you agree to the Terms of Use and Privacy Policy?"],
+    "FBIuPX": ["Clear selection"],
+    "FFP3kS": ["Welcome, ", ["0"]],
+    "Ffg+nG": ["Activation instructions"],
+    "Fhb7hr": [
+      "What information is being collected? <0>(For instance are your recording usernames and phone numbers? What are you doing with the contents of messages?)</0>"
+    ],
+    "FiCv/m": ["Max downloads"],
+    "FlF/L8": [
+      "Go to <0>My Bots</0> to see your bots and create a new one. You will also be able to find the passcode there."
+    ],
+    "Frc1XB": [
+      "This bot or automated messaging system is built using a tool called Bitpart."
+    ],
+    "Fsg6e0": ["Choose your bot type:"],
+    "G0xn4O": [
+      "Add a phone number, Signal username, or link to a service that a person should contact if they need emergency assistance. For example, this could be emergency services or your work phone. It depends on your helpdesk as to what is appropriate."
+    ],
+    "GjGDuB": ["View passcode"],
+    "Gjt/py": ["Cancel email change"],
+    "GmyiDI": [
+      "You can find more information or troubleshoot by following <0>this link</0>."
+    ],
+    "GptGxg": ["Change password"],
+    "Gz3Xk+": ["how Bitpart works"],
+    "H7qgYQ": ["Authenticator app"],
+    "HbYMUm": [
+      "If your channel needs Frequently Asked Questions, we recommend four (4) or fewer question/answer combos. Start with your most asked question at the top. Keep in mind Bitpart will automatically add an 'other' question for a freeform ask from a user."
+    ],
+    "HvOWW4": [
+      "This is what your helpdesk will help people with. Keep in mind this will appear as a text message, so we recommend four (4) or fewer question/answer combos."
+    ],
+    "I2KcHx": ["Email selected users"],
+    "IQ73p6": [
+      "Name your tipline. This is the name that is visible to your users. It can mirror the bot name, organization name, or be different."
+    ],
     "IU+70d": [
       "Hi ",
       ["username"],
@@ -32,6 +237,14 @@
       ["link"],
       "\n\nIf you didn't ask for this, you can ignore this email. Your password won't change."
     ],
+    "IlQs2I": ["username.here"],
+    "ImK9tj": [
+      "Your account has two-factor authentication on. Enter a code to finish signing in."
+    ],
+    "IvtqQH": [
+      "Include helpful instructions for what a user should do if their eSIM is not working."
+    ],
+    "JEPMXN": ["Request a new link"],
     "JRLn+d": [
       "Hi ",
       ["username"],
@@ -41,23 +254,168 @@
       ["minutes"],
       " minutes.\n\nIf you didn't just try to log in, someone else may know your password. Change it from your settings page."
     ],
+    "JRQitQ": ["Confirm new password"],
     "JYFDF7": ["Your Bitpart bot \"", ["name"], "\" needs a captcha solved"],
+    "Jb6/SB": ["Delete…"],
+    "JdpRBC": [
+      "Please provide a CSV file of your eSIM codes for use. Note that the list should only include the mobile network and the code. You must download the following template, save and export as a .csv, and upload it here. Do not make any changes to the header row."
+    ],
+    "JfXrgu": ["Shown to users when they create a bot."],
+    "Jg/43L": [
+      "Your account has no email address. Without one, you won't be able to reset your password if you forget it."
+    ],
+    "Jvx5tW": [
+      "If you need Frequently Asked Questions, we recommend four (4) or fewer question/answer combos. Start with your most asked question at the top. Keep in mind Bitpart will automatically add an 'other' question for a freeform ask from a user."
+    ],
+    "KOu+H0": [
+      "Anyone interacting or using your bot will be able to send the bot 'My data' to access this information. Customize the above text to reflect your organization's data rights policy."
+    ],
+    "KqLvxg": ["Email codes"],
+    "KzXe9R": ["Usernames can't be changed: they're part of each bot's id."],
+    "L6XSjX": ["Yes, I agree"],
+    "LG2Q9w": ["Thanks, ", ["0"], " is now confirmed for your account."],
+    "LIBb0P": ["added ", ["0"]],
+    "LUUMfp": ["They have ", ["0"], " bots. Leave blank for the default."],
+    "LbIbgd": ["Add template"],
+    "Lfpy5Y": [
+      "Choose a unique username and password, and store this somewhere safe. If you need to change your password, email us: <0>contact@bitp.art</0>"
+    ],
+    "LhMjLm": ["Time"],
+    "LjZVak": [
+      "Admin tools need two-step verification. Set up an authenticator app, email codes or a passkey first."
+    ],
+    "M2cci0": ["Backup codes"],
+    "MPLIit": [
+      "Set up a <0>separate Signal account</0>. You may need a separate SIM card and device or an online number. Once the bot is activated, the bot responds to all messages sent to that Signal account. <1>Learn more about why</1> we don't recommend using your personal account."
+    ],
+    "Mh7khZ": ["Yes, do it"],
+    "Mpa2eG": ["We couldn't find that bot."],
+    "Mw/LeG": [
+      "Add and confirm an email address above to use email sign-in codes."
+    ],
+    "MxF0wr": ["Bitpart's data policy"],
+    "N66xs4": ["QR code for your authenticator app"],
+    "N6j2JH": ["Edit ", ["0"]],
+    "NOA+UE": ["Remove email"],
     "Ng063n": ["Donate"],
+    "Nj1hzT": [
+      "Sent ",
+      ["0"],
+      ". Failed ",
+      ["1"],
+      ". Skipped ",
+      ["2"],
+      " without a confirmed email address."
+    ],
+    "Nu4oKW": ["Description"],
+    "O3oNi5": ["Email"],
+    "Oa4IM+": ["Add a passkey"],
+    "OenGwo": ["New email address"],
+    "OzkaJp": [
+      "Captchas expire quickly, so paste the link straight away. If Signal rejects it, solve a new one."
+    ],
+    "P5rpzP": ["Signal:"],
+    "PJZYQm": [
+      "What is the maximum number of codes a user can request at a time?"
+    ],
+    "Pdw5fh": ["This tipline does not ask you for any personal data."],
     "Pfh6/f": ["Your Bitpart password was changed"],
+    "Pn2B7/": ["Current password"],
+    "PqZx8z": [
+      "These users and all their bots will be deleted. Their bots are deleted from bitpart too, and this can't be undone."
+    ],
+    "Pv6Z7r": ["Owned by ", ["0"], ", on ", ["1"], "."],
+    "PvprFB": ["Prev"],
+    "QEazml": ["Delete selected"],
+    "QchA/G": ["Email (optional)"],
+    "Qf00Gv": ["Updating your bot..."],
+    "QlBjyu": [
+      "You have reached the limit on how many bots a user may create. Please delete a bot if you would like to create a new one."
+    ],
+    "R1Nv4j": ["Connect Bitpart to Signal"],
+    "RFtRvq": ["Bot name"],
+    "RNWeR+": [
+      "You can send the word \"Admin\" to your bot at any time to enter the passcode and view your bot as an administrator in Signal."
+    ],
+    "RfwZxd": ["Reset password"],
+    "RkM9ZJ": ["Signal"],
+    "S0vg55": ["Choose your bot type"],
+    "S9jp7f": ["Don't have an account? <0>Create one here</0>."],
+    "SONh5v": ["You have successfully logged out"],
+    "SPP1FB": ["Save templates"],
     "SYK+J2": [
       "Your bot \"",
       ["name"],
       "\" has stopped being linked to its Signal account, so it can't send or receive messages.\n\nTo fix this, open My Bots and choose \"Re-link this bot\" on the bot's card, then scan the QR code with Signal:\n\n",
       ["link"]
     ],
+    "Sw8AMu": ["View bots"],
+    "Sxm8rQ": ["Users"],
+    "TCy5IE": [
+      "Please add instructions for the steps people should take in order to activate their eSIM. The eSIM provider may have instructions you can copy and paste here. If the text is long you could link to a web page, but remember that people in low connectivity settings may be more able to receive a message on Signal than open a web page."
+    ],
+    "TKe+DJ": ["Your helpdesk bot has now been created!"],
+    "TWr1GK": ["Invalid Fields"],
+    "TX2dp/": ["Custom bot templates"],
+    "TxaGxh": [
+      "You either have not consented to the privacy policy, or have reached the limit on how many bots a user may create."
+    ],
     "Tz0i8g": ["Settings"],
+    "U3pytU": ["Admin"],
+    "U8kF5B": [["0"], " ms"],
+    "UJmAAK": ["Subject"],
+    "URmyfc": ["Details"],
+    "UZKLEA": ["Passkeys"],
+    "UbwSmF": ["Add user"],
+    "UyJYzV": ["Go to My Bots"],
+    "V8yTm6": ["Clear search"],
+    "VCoEm+": ["Back to login"],
+    "VFwxvj": [
+      "Anyone who has started a conversation with your bot will be able to request to see a menu, which offers them the option to learn about the bot. Fill out these sections below to customize the text."
+    ],
+    "VH3MTN": ["Back to My Bots"],
+    "VLl4F3": ["No passkeys."],
+    "VN4OKi": ["New admin code"],
+    "VW+LvB": [
+      "Anyone who has signed up to receive messages from your bot will be able to request to see a menu, which offers them the option to learn about the bot. Fill out these sections below to customize the text."
+    ],
+    "VnTb2l": [["bots"], " bots use this template, so it can't be deleted."],
+    "WaqaCM": ["Sign in with a passkey"],
+    "Wo/X51": [
+      "When it's done, the page shows an \"Open Signal\" link. Don't click it. Instead, right-click it and choose \"Copy link\" (or \"Copy link address\")."
+    ],
+    "WtxyJh": ["Save limit"],
+    "X0ZoAH": ["Usernames can't be changed later."],
     "X42+2n": [
       "Your Bitpart bot \"",
       ["name"],
       "\" is no longer linked to Signal"
     ],
+    "XNJ+rq": ["Bot limit"],
+    "XwR7nm": ["Your eSIM distribution bot has now been created!"],
+    "Xxhrrr": ["Or start from a custom bot made for you:"],
+    "YCRwUh": ["Your backup codes"],
+    "YKvT3U": [
+      "At least ",
+      ["MIN_PASSWORD_LENGTH"],
+      " characters. A few random words strung together make a strong password that's easy to remember."
+    ],
+    "YnnEPT": [
+      "Test your bot by using a different number to send a Signal message to your bot."
+    ],
+    "Yrrg+y": ["Target"],
+    "ZE9Anq": ["You do not have any bots. Click below to create one."],
     "ZObjGi": ["Confirm your Bitpart email address"],
+    "ZYCQZA": ["Remove all passkeys"],
+    "ZtNIH2": ["Relink"],
+    "a3LDKx": ["Security"],
     "a6Gh2O": ["Hi ", ["username"], ",\n\n", ["text"], "\n\n", ["footer"]],
+    "aAlLcs": ["Use your phone to scan the QR code."],
+    "aM5TiL": ["At least ", ["MIN_PASSWORD_LENGTH"], " characters."],
+    "aOWA7S": ["Emergency support contact"],
+    "aSwfbR": ["Unit"],
+    "allrsB": ["Press the button below to confirm your email address."],
+    "b07+Sm": ["Bot specifics"],
     "b3SOFQ": [
       "Hi ",
       ["username"],
@@ -65,9 +423,161 @@
       ["link"],
       "\n\nIf you didn't ask for this, you can ignore this email."
     ],
+    "b5DFtH": ["Set password"],
+    "b5sWju": ["Contact us at <0>contact@bitp.art</0> with any questions"],
+    "bfgr/e": ["Question"],
+    "bgsEAD": ["You do not have access rights to view or edit this bot."],
+    "bwRvnp": ["Action"],
+    "c0ZCsv": ["Password and sessions"],
+    "c1u9IY": [
+      "There was a problem when trying to authenticate. Please contact us if this error persists. Unique error code:"
+    ],
+    "c2dWI3": [
+      "Here, you might want to encourage best digital safety practices that are best for your situation, context, and audience."
+    ],
+    "cNhFwk": ["Email selected"],
+    "cTn1t1": [
+      "Enter one sentence describing your group or organization, why you distribute eSIMs or who the eSIM distribution is for. Also include locations where the eSIMs work."
+    ],
+    "cmWQ/E": [
+      "Your account needs a second factor, but none can be used. Contact us at contact@bitp.art."
+    ],
+    "cnGeoo": ["Delete"],
+    "cpDyUd": ["This reset link is incomplete. <0>Request a new one</0>."],
+    "cvlRmv": [
+      "If you are planning an upcoming action, you may want to remind people to leave their phone at home if possible. If they must bring their phone, to delete photos you do not want others to see, delete messages and chats; delete apps; and set disappearing message times to 1 hour."
+    ],
+    "cyFpA+": ["Go to your settings"],
+    "cyLJM2": ["admin"],
+    "d1DWsb": ["No templates yet."],
+    "d4qJ7A": [
+      "Your bot's admin code is <0>",
+      ["0"],
+      "</0>. You can also find it in My Bots."
+    ],
+    "d52cRN": [
+      "Remove your email address. You won't be able to reset your password if you forget it."
+    ],
+    "dEgA5A": ["Cancel"],
+    "dLRg2w": ["Create a new bot"],
+    "dj0NMc": [["0"], " unused backup codes left."],
     "dy091a": ["Your Bitpart sign-in code"],
+    "e+RpCP": ["Sign up"],
+    "e7jXM0": [
+      "Waiting for you to confirm ",
+      ["0"],
+      ". Until then, your current email address stays in use."
+    ],
+    "ePK91l": ["Edit"],
+    "eSh9qD": ["Search target id"],
+    "eaUTwS": ["Send reset link"],
+    "ei4v6L": ["Turn off authenticator app"],
+    "etvYt8": ["Email a reset link"],
+    "fE9efX": ["You are not authorized to view this page."],
+    "fI1ImV": ["Data rights"],
+    "fO3h/e": ["Re-save to bitpart"],
+    "fjVzBk": [
+      "Message your bot with the following passcode to establish you as a provider of human support: <0>",
+      ["0"],
+      "</0>"
+    ],
+    "fvImQM": [["0"], " selected"],
+    "gHGfqo": ["Show all owners"],
+    "gTZrLQ": [
+      "<0>Your data policy<1/></0>If you are part of an organization that has a privacy policy or data policy, include a <2> brief </2> few lines summarising it in <3> plain language </3> and link to the full policy."
+    ],
+    "gaI/5W": ["Set it now"],
+    "glx6on": ["Forgot your password?"],
+    "h7bAIy": [
+      "Scan this QR code with your authenticator app, or enter the key by hand. Then enter the 6-digit code it shows."
+    ],
+    "hFr8Dp": ["Here is your new bot summary:"],
+    "hQRttt": ["Submit"],
+    "hXzOVo": ["Next"],
+    "heIJjk": [
+      "Offer a short description of why you set up this broadcast channel, who manages it, and why messages will be sent."
+    ],
+    "iD0dl0": [
+      "Optional: If you would like the tips forwarded to a different number than the one to which your bot is connected, send the following passcode from that number: <0>",
+      ["0"],
+      "</0>"
+    ],
+    "iDNBZe": ["Notifications"],
+    "iMkWoF": ["Turn on"],
+    "iTylMl": ["Templates"],
+    "iWqaIS": [
+      "Messages in new conversations with the bot will disappear after this amount of time."
+    ],
+    "ierYlt": [
+      "Signal offers' end-to-end encryption and it is important you know that Bitpart acts as an \"end.\" Bitpart works by relaying messages between senders and receivers. In order for that to happen, message content is visible to our server momentarily, but we <0> do not store it</0>."
+    ],
+    "imu2E6": ["Short description"],
+    "ioj1mb": [
+      "If you would like your data deleted from our systems, please contact [ADD CONTACT METHOD]."
+    ],
+    "iuosd9": ["signalcaptcha://"],
+    "ivKAuh": ["Reset two-step verification"],
+    "jDMmxS": ["Confirmed email"],
+    "jGrTH0": ["Not authenticated"],
+    "jNOZTW": ["Use your bot"],
+    "jVtEAs": ["Resetting your password logs you out on every device."],
+    "jfC/xh": ["Contact"],
+    "jogQNT": ["Choose a new password"],
+    "jpctdh": ["View"],
+    "jzDJqZ": ["and a right to be forgotten (i.e. to erase their data)."],
+    "khEQ02": ["Choose a username"],
+    "kna7e0": ["No users chosen yet."],
+    "ksFbun": ["Assign to users"],
+    "lUocpm": ["Checking Signal status..."],
+    "ldTa/H": ["Try <0>logging in</0> or <1>signing up</1>."],
+    "letWWU": [["label"], ": any"],
+    "lfdhoS": [
+      "Page ",
+      ["page"],
+      " of ",
+      ["pages"],
+      " (",
+      ["total"],
+      " total)"
+    ],
+    "lnutYM": ["The name people see when they message your bot."],
+    "lv/O11": [".csv files only accepted"],
+    "mT57+Q": ["Go to Settings"],
+    "mg1w/8": ["Bots by type"],
+    "mh3tiF": [
+      "Enter the username or email address for your account. If the account has an email address, we'll send it a link to reset your password. Accounts without an email address can't reset their password."
+    ],
+    "mqTB+Z": ["You can read the <0>Terms of Use and Privacy Policy</0> here."],
+    "ms/Cu8": ["No users match."],
+    "n63NBz": ["Admin code"],
+    "n992Ne": ["Upload VPN codes"],
+    "nAUTg5": [
+      "This is the name that is visible to your users. It can mirror the bot name, organization name, or be different."
+    ],
+    "nCrniI": ["Search name or description"],
+    "nG3FJ7": ["Two-step"],
+    "nJfuf2": ["Creating your bot..."],
     "nLtonA": ["Logout not successful. Contact an administrator."],
     "nOhz3x": ["Logout"],
+    "njPNPY": ["What should I do now?"],
+    "nq+TeX": ["Two-step verification"],
+    "nrb+R5": ["Each person gets their own email, starting \"Hi username,\"."],
+    "nwtY4N": ["Something went wrong"],
+    "o+XJ9D": ["Change"],
+    "o3zg7K": ["Bitpart"],
+    "o5RVi4": [
+      "If possible, provide a way for people to contact you, like an email or phone number"
+    ],
+    "oIJ1mv": [
+      "An explanation of why collecting any personal data is required."
+    ],
+    "oLbYlG": [
+      "Message your bot with the word \"Admin\" at any time to enter your passcode."
+    ],
+    "oOiiHe": ["Review the <0>FAQ</0> for more information on next steps."],
+    "oXCtAC": ["Response time"],
+    "oarUY5": ["We delete tips every [TIMEFRAME?]"],
+    "ostdp6": ["No, take me back"],
     "p307gt": ["Your Bitpart bot \"", ["name"], "\" couldn't send a message"],
     "pIocUE": [
       "Signal is temporarily limiting how many messages your bot \"",
@@ -76,25 +586,123 @@
       ["retry"],
       "\n\nYou don't need to do anything; this usually clears up by itself. If it keeps happening, the bot may be sending too many messages too quickly."
     ],
+    "pV4KKD": ["Select all on this page"],
     "pVGjjU": ["Same as my browser"],
+    "ph79Bz": ["Create user"],
     "pjW70h": [
       "Hi ",
       ["username"],
       ",\n\nThe password for your Bitpart account was just changed, and you've been logged out everywhere.\n\nIf you didn't make this change, reset your password straight away from the login page, or contact us at contact@bitp.art."
     ],
+    "plVisn": ["Re-save selected"],
+    "qBGnhE": [
+      "Please provide a CSV file of your VPN codes for use. Note that the list should only include the provider and the code. You must download the following template, save and export as a .csv, and upload it here. Do not make any changes to the header row."
+    ],
+    "qJXwwy": ["Captcha link"],
+    "qYD3uH": ["You can request a new link from your settings page."],
+    "quXw+K": [
+      "Share your bot's Signal contact information with your target audience."
+    ],
+    "qz7mwn": ["Passkey name"],
+    "r/WaEo": ["email@mail.org"],
+    "r2Qodc": ["Confirm email address"],
+    "rCdS1H": [
+      "The Bitpart bot connects to a Signal account to send and receive messages."
+    ],
+    "rCgdKn": [
+      "Message your bot the following passcode from a Signal account you'd like to use to provide human support: <0>",
+      ["0"],
+      "</0>"
+    ],
+    "rDch4V": ["Your VPN code distribution bot has now been created!"],
     "rFqdNr": [
       "Your Bitpart bot \"",
       ["name"],
       "\" is being rate limited by Signal"
     ],
+    "rVz/Lk": ["Email me when one of my bots has a problem"],
+    "rnp0Mj": ["Solve captcha"],
+    "rwb0vL": [
+      "Changing your password logs you out on every device, including this one."
+    ],
+    "sE1vzV": ["Consent to Terms of Use and Privacy Policy"],
+    "sGH11W": ["Server"],
+    "sHzXML": [
+      "Write [passcode] where the bot's admin code goes; each bot gets its own. The CSML is checked with bitpart before it's saved."
+    ],
+    "spW1L9": [
+      "For instance, you might want to remind people that they can set a short disappearing message timer in Signal on the messages from this conversation, and direct them to how to do it: <0>https://support.signal.org/hc/en-us/articles/360007320771-Set-and-manage-disappearing-messages</0> Or, that they can use a pseudonym as their profile name on Signal."
+    ],
+    "t/YqKh": ["Remove"],
+    "tV9ZWO": ["We've emailed you a code."],
+    "tYo7XI": ["Delete users"],
+    "tfDRzk": ["Save"],
+    "tjRzN2": ["End all sessions"],
+    "tkLsRh": ["Return to login"],
+    "tzcKcd": ["Confirm your data"],
+    "u41YBL": [
+      "On your phone, open Signal and navigate to Signal Settings > Linked devices."
+    ],
+    "uAQUqI": ["Status"],
+    "uCoA0b": ["Your tipline bot has now been created!"],
+    "uSMfoN": ["Verify"],
     "unqx8n": ["Used for the dashboard and the emails we send you."],
+    "uttLk8": [
+      "Please add instructions for the steps people should take in order to use their VPN code. The  VPN provider may have instructions you can copy and paste here. If the text is long you could link to a web page, but remember that people in low connectivity settings may be more able to receive a message on Signal than open a web page."
+    ],
+    "uyJsf6": ["About"],
     "v1kxui": [
       "You're getting this because bot problem emails are turned on for your Bitpart account. You can turn them off on your settings page:\n\n",
       ["link"]
     ],
+    "vLjdYg": ["Send test to me"],
+    "vT57gL": [
+      "What happens after this period? <0>(For instance you may wish to delete data that is more than 6 months old; and set reminders so that you actually do so.)</0>"
+    ],
     "vXIe7J": ["Language"],
+    "vcVVFM": [["option"], " per page"],
+    "wRz9E/": ["Safety tips"],
+    "wTcjQo": ["Audit log"],
+    "wX4nEr": [
+      "Enter one sentence describing your group or organization, why you distribute VPNs or who the VPN distribution is for. Also include locations where the VPN codes work."
+    ],
+    "wXzNSD": ["Upload eSIM codes"],
     "wckWOP": ["Manage"],
+    "wiN3yv": ["Tap the blue button: \"Link a new device\""],
+    "wsf/GR": ["Save users"],
+    "wwLgkC": ["a right to privacy;"],
+    "x/ujuP": ["Create bot"],
+    "xDAtGP": ["Message"],
+    "xJui+A": ["Re-link this bot"],
+    "xQThjm": ["Add FAQ"],
+    "xRPn3U": ["Enter your email address"],
+    "xb3lR2": ["We'll send a confirmation link to the new address."],
+    "xnWESi": ["Confirm password"],
     "xpgPPI": ["My Bots"],
-    "z0t9bb": ["Login"]
+    "xtV8y3": ["Nothing has been logged yet."],
+    "xxCtZv": ["Rows per page"],
+    "yEPv9S": [
+      "Something went wrong. Please contact a system administrator: no bot type selected."
+    ],
+    "yMmkKG": [
+      "How long your users can expect to have to wait for a reply, eg., '24 hours' or '2 days' or '1 week'."
+    ],
+    "yWGcVI": ["Bot status"],
+    "yXFXoT": ["Who can use it"],
+    "ytnlvt": ["Make new backup codes"],
+    "yz7wBu": ["Close"],
+    "z0t9bb": ["Login"],
+    "zLIsUs": [
+      "Everyone who uses Bitpart will have access to this data rights policy by messaging the bot with \"My data.\" This message contains 2 sections: space for your data policy, and information about Bitpart's Privacy policy. See below for our recommendations:"
+    ],
+    "zZC5fu": ["This bot was made from the"],
+    "zfwjEJ": [
+      "How can someone using your bot edit or delete their data? <0>(For instance this may be asking you to delete it.)</0>"
+    ],
+    "zhwvdE": [
+      "Update it regularly and inform the people using your service of any changes"
+    ],
+    "ziAjHi": ["Generate"],
+    "zmLqaj": ["Drag and drop files or click here to upload"]
   }
 }

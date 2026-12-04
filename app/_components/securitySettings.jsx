@@ -1,4 +1,5 @@
 "use client";
+import { Trans, useLingui } from "@lingui/react/macro";
 
 import { useActionState, useState } from "react";
 import { useRouter } from "next/navigation";
@@ -64,7 +65,7 @@ const PasswordForm = ({
       required
     >
       <Field.Label className={geistMono.className}>
-        Current password
+        <Trans>Current password</Trans>
       </Field.Label>
       <Input
         autoComplete="current-password"
@@ -95,11 +96,13 @@ const BackupCodes = ({ codes }) =>
   codes?.length ? (
     <Box borderWidth="1px" borderRadius="md" marginTop={4} padding={4}>
       <Text fontSize="sm" fontWeight="bold">
-        Your backup codes
+        <Trans>Your backup codes</Trans>
       </Text>
       <Text fontSize="sm" marginTop={2}>
-        Save these somewhere safe. Each one works once, if you can't use your
-        other sign-in method. You won't be able to see them again.
+        <Trans>
+          Save these somewhere safe. Each one works once, if you can't use your
+          other sign-in method. You won't be able to see them again.
+        </Trans>
       </Text>
       <Stack
         className={geistMono.className}
@@ -122,6 +125,8 @@ const withRefresh = (router, action) => async (prevState, formData) => {
 };
 
 function Totp({ security, username }) {
+  const { t } = useLingui();
+
   const router = useRouter();
   const [startState, startAction, startPending] = useActionState(
     startTotpSetup,
@@ -149,7 +154,7 @@ function Totp({ security, username }) {
     return (
       <PasswordForm
         action={offAction}
-        label="Turn off authenticator app"
+        label={t`Turn off authenticator app`}
         pending={offPending}
         state={offState}
         username={username}
@@ -162,12 +167,14 @@ function Totp({ security, username }) {
       <form action={confirmAction}>
         <input name="username" type="hidden" value={username} />
         <Text fontSize="sm" marginTop={4}>
-          Scan this QR code with your authenticator app, or enter the key by
-          hand. Then enter the 6-digit code it shows.
+          <Trans>
+            Scan this QR code with your authenticator app, or enter the key by
+            hand. Then enter the 6-digit code it shows.
+          </Trans>
         </Text>
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
-          alt="QR code for your authenticator app"
+          alt={t`QR code for your authenticator app`}
           src={startState.totp.qr}
           style={{ marginTop: 16, width: 200 }}
         />
@@ -179,7 +186,9 @@ function Totp({ security, username }) {
           marginTop={4}
           required
         >
-          <Field.Label className={geistMono.className}>Code</Field.Label>
+          <Field.Label className={geistMono.className}>
+            <Trans>Code</Trans>
+          </Field.Label>
           <Input
             autoComplete="one-time-code"
             inputMode="numeric"
@@ -198,7 +207,7 @@ function Totp({ security, username }) {
           size="sm"
           type="submit"
         >
-          Turn on
+          <Trans>Turn on</Trans>
         </Button>
         <Message state={confirmState} />
       </form>
@@ -208,7 +217,7 @@ function Totp({ security, username }) {
   return (
     <PasswordForm
       action={startAction}
-      label="Set up authenticator app"
+      label={t`Set up authenticator app`}
       pending={startPending}
       state={startState}
       username={username}
@@ -231,7 +240,9 @@ function EmailCodes({ security, username }) {
   if (!security.emailCodes && !security.canUseEmailCodes) {
     return (
       <Text color="fg.muted" fontSize="sm" marginTop={2}>
-        Add and confirm an email address above to use email sign-in codes.
+        <Trans>
+          Add and confirm an email address above to use email sign-in codes.
+        </Trans>
       </Text>
     );
   }
@@ -259,6 +270,8 @@ function EmailCodes({ security, username }) {
 }
 
 function Backup({ security, username }) {
+  const { t } = useLingui();
+
   const router = useRouter();
   const [state, action, pending] = useActionState(
     withRefresh(router, regenerateBackupCodes),
@@ -268,8 +281,10 @@ function Backup({ security, username }) {
   if (!security.hasBackupCodes) {
     return (
       <Text color="fg.muted" fontSize="sm" marginTop={2}>
-        You'll get backup codes when you turn on an authenticator app or email
-        codes.
+        <Trans>
+          You'll get backup codes when you turn on an authenticator app or email
+          codes.
+        </Trans>
       </Text>
     );
   }
@@ -277,11 +292,11 @@ function Backup({ security, username }) {
   return (
     <>
       <Text fontSize="sm" marginTop={2}>
-        {security.backupCodesRemaining} unused backup codes left.
+        <Trans>{security.backupCodesRemaining} unused backup codes left.</Trans>
       </Text>
       <PasswordForm
         action={action}
-        label="Make new backup codes"
+        label={t`Make new backup codes`}
         pending={pending}
         state={state}
         username={username}
@@ -312,7 +327,9 @@ function Passkey({ passkey, username }) {
         <Text fontSize="sm">{passkey.name || "Passkey"}</Text>
         {passkey.createdAt ? (
           <Text color="fg.muted" fontSize="sm">
-            added {new Date(passkey.createdAt).toLocaleDateString()}
+            <Trans>
+              added {new Date(passkey.createdAt).toLocaleDateString()}
+            </Trans>
           </Text>
         ) : null}
         <Button
@@ -321,10 +338,10 @@ function Passkey({ passkey, username }) {
           size="xs"
           variant="outline"
         >
-          Rename
+          <Trans>Rename</Trans>
         </Button>
         <Button color="fg" onClick={remove} size="xs" variant="outline">
-          Remove
+          <Trans>Remove</Trans>
         </Button>
       </Stack>
       {renaming && !state?.success ? (
@@ -345,7 +362,7 @@ function Passkey({ passkey, username }) {
               type="submit"
               variant="outline"
             >
-              Save
+              <Trans>Save</Trans>
             </Button>
           </Stack>
         </form>
@@ -361,6 +378,8 @@ function Passkey({ passkey, username }) {
 }
 
 function Passkeys({ security, username }) {
+  const { t } = useLingui();
+
   const router = useRouter();
   const [name, setName] = useState("");
   const [notice, setNotice] = useState(null);
@@ -388,18 +407,22 @@ function Passkeys({ security, username }) {
   return (
     <>
       <Text fontSize="sm" marginTop={2}>
-        Log in with your device's fingerprint, face or screen lock instead of
-        your password. Logging in with a passkey doesn't ask for a code.
+        <Trans>
+          Log in with your device's fingerprint, face or screen lock instead of
+          your password. Logging in with a passkey doesn't ask for a code.
+        </Trans>
       </Text>
       {security.passkeys.map((passkey) => (
         <Passkey key={passkey.id} passkey={passkey} username={username} />
       ))}
       <Field.Root marginTop={6}>
-        <Field.Label className={geistMono.className}>Passkey name</Field.Label>
+        <Field.Label className={geistMono.className}>
+          <Trans>Passkey name</Trans>
+        </Field.Label>
         <Input
           maxLength={100}
           onChange={(e) => setName(e.target.value)}
-          placeholder="e.g. My laptop"
+          placeholder={t`e.g. My laptop`}
           size="lg"
           value={name}
         />
@@ -411,7 +434,7 @@ function Passkeys({ security, username }) {
         size="sm"
         variant="outline"
       >
-        Add a passkey
+        <Trans>Add a passkey</Trans>
       </Button>
       <Message state={notice} />
     </>
@@ -424,13 +447,17 @@ export default function SecuritySettings({ account }) {
   return (
     <>
       <Text fontSize="sm">
-        Ask for a code as well as your password when you log in. You can use an
-        authenticator app, codes sent to your email, or both.
+        <Trans>
+          Ask for a code as well as your password when you log in. You can use
+          an authenticator app, codes sent to your email, or both.
+        </Trans>
       </Text>
 
       <Box marginTop={6}>
         <Stack alignItems="center" direction="row">
-          <Label>Authenticator app</Label>
+          <Label>
+            <Trans>Authenticator app</Trans>
+          </Label>
           <OnOff on={security.totp} />
         </Stack>
         <Totp security={security} username={username} />
@@ -438,19 +465,25 @@ export default function SecuritySettings({ account }) {
 
       <Box marginTop={8}>
         <Stack alignItems="center" direction="row">
-          <Label>Email codes</Label>
+          <Label>
+            <Trans>Email codes</Trans>
+          </Label>
           <OnOff on={security.emailCodes} />
         </Stack>
         <EmailCodes security={security} username={username} />
       </Box>
 
       <Box marginTop={8}>
-        <Label>Backup codes</Label>
+        <Label>
+          <Trans>Backup codes</Trans>
+        </Label>
         <Backup security={security} username={username} />
       </Box>
 
       <Box marginTop={8}>
-        <Label>Passkeys</Label>
+        <Label>
+          <Trans>Passkeys</Trans>
+        </Label>
         <Passkeys security={security} username={username} />
       </Box>
     </>

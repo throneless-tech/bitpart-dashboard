@@ -1,4 +1,5 @@
 "use client";
+import { Trans, useLingui } from "@lingui/react/macro";
 
 // base imports
 import { useEffect } from "react";
@@ -22,6 +23,8 @@ import { Field } from "@/app/_components/ui/field";
 import { useColorModeValue } from "@/app/_components/ui/color-mode";
 
 export const BroadcastForm = ({ bot }) => {
+  const { t } = useLingui();
+
   const {
     control,
     formState: { errors },
@@ -51,18 +54,18 @@ export const BroadcastForm = ({ bot }) => {
     <>
       <Field
         errorText={!!errors?.name && errors.name.message}
-        helperText="Name your channel. This is the name that is visible to your users. It can mirror the bot name, organization name, or be different."
+        helperText={t`Name your channel. This is the name that is visible to your users. It can mirror the bot name, organization name, or be different.`}
         invalid={!!errors?.name}
-        label="Public name"
+        label={t`Public name`}
         required
       >
-        <Input placeholder="Broadcast channel" {...register("name")} />
+        <Input placeholder={t`Broadcast channel`} {...register("name")} />
       </Field>
       <Field
         errorText={!!errors?.description && errors.description.message}
-        helperText="Offer a short description of why you set up this broadcast channel, who manages it, and why messages will be sent."
+        helperText={t`Offer a short description of why you set up this broadcast channel, who manages it, and why messages will be sent.`}
         invalid={!!errors?.description}
-        label="About"
+        label={t`About`}
         marginTop={4}
         required
       >
@@ -78,9 +81,9 @@ export const BroadcastForm = ({ bot }) => {
       </Field>
       <Field
         errorText={!!errors?.referral && errors.referral.message}
-        helperText="Add a phone number, Signal username, or email that a person should contact if they need assistance with an issue not covered in the menu or FAQ."
+        helperText={t`Add a phone number, Signal username, or email that a person should contact if they need assistance with an issue not covered in the menu or FAQ.`}
         invalid={!!errors?.referral}
-        label="Contact"
+        label={t`Contact`}
         marginTop={4}
         required
       >
@@ -88,22 +91,26 @@ export const BroadcastForm = ({ bot }) => {
       </Field>
       <Field
         errorText={!!errors?.safetyTips && errors.safetyTips.message}
-        helperText="Include safety tips for the recipients, such as what to do in an emergency or best practices for digital security hygiene."
+        helperText={t`Include safety tips for the recipients, such as what to do in an emergency or best practices for digital security hygiene.`}
         info="safetyTips"
         invalid={!!errors?.safetyTips}
-        label="Safety tips"
+        label={t`Safety tips`}
         marginTop={4}
       >
         <Textarea autoresize {...register("safetyTips")} />
       </Field>
-      <Fieldset.Root label="FAQ" marginTop={4}>
+      <Fieldset.Root label={t`FAQ`} marginTop={4}>
         <Stack>
-          <Fieldset.Legend>FAQ</Fieldset.Legend>
+          <Fieldset.Legend>
+            <Trans>FAQ</Trans>
+          </Fieldset.Legend>
           <Fieldset.HelperText>
-            If your channel needs Frequently Asked Questions, we recommend four
-            (4) or fewer question/answer combos. Start with your most asked
-            question at the top. Keep in mind Bitpart will automatically add an
-            'other' question for a freeform ask from a user.
+            <Trans>
+              If your channel needs Frequently Asked Questions, we recommend
+              four (4) or fewer question/answer combos. Start with your most
+              asked question at the top. Keep in mind Bitpart will automatically
+              add an 'other' question for a freeform ask from a user.
+            </Trans>
           </Fieldset.HelperText>
         </Stack>
         {faqFields.map((f, i) => {
@@ -120,13 +127,13 @@ export const BroadcastForm = ({ bot }) => {
               <Stack width="100%">
                 <Field invalid={!!errors?.faq} errorText={errors.faq?.question}>
                   <Input
-                    placeholder="Question"
+                    placeholder={t`Question`}
                     {...register(`faq.${i}.question`)}
                   />
                 </Field>
                 <Field invalid={!!errors?.faq} errorText={errors.faq?.answer}>
                   <Input
-                    placeholder="Answer"
+                    placeholder={t`Answer`}
                     {...register(`faq.${i}.answer`)}
                   />
                 </Field>
@@ -158,7 +165,7 @@ export const BroadcastForm = ({ bot }) => {
           variant="subtle"
           width={40}
         >
-          Add FAQ
+          <Trans>Add FAQ</Trans>
         </Button>
       </Fieldset.Root>
     </>

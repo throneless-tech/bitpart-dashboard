@@ -1,4 +1,5 @@
 "use client";
+import { Trans } from "@lingui/react/macro";
 
 // chakra ui imports
 import { Box, Container, Heading, Spinner, Text } from "@chakra-ui/react";
@@ -20,7 +21,7 @@ export default function Dashboard({ session }) {
       <Container py={6}>
         <Header session={session} />
         <Heading as="h1" className={funnel.className} marginY={8} size="3xl">
-          Welcome, {session?.user?.name}
+          <Trans>Welcome, {session?.user?.name}</Trans>
         </Heading>
 
         <Box marginTop={12}>

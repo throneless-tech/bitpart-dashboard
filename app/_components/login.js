@@ -1,4 +1,5 @@
 "use client";
+import { Trans } from "@lingui/react/macro";
 
 // react imports
 import React, { useEffect, useState } from "react";
@@ -79,8 +80,10 @@ function SecondFactor({ methods, onDone }) {
   return (
     <form onSubmit={verify}>
       <Text fontSize="sm">
-        Your account has two-factor authentication on. Enter a code to finish
-        signing in.
+        <Trans>
+          Your account has two-factor authentication on. Enter a code to finish
+          signing in.
+        </Trans>
       </Text>
       {methods.length > 1 ? (
         <Stack direction="row" marginTop={4} wrap="wrap">
@@ -114,7 +117,7 @@ function SecondFactor({ methods, onDone }) {
           </Button>
           {sent ? (
             <Text fontSize="sm" marginTop={2}>
-              We've emailed you a code.
+              <Trans>We've emailed you a code.</Trans>
             </Text>
           ) : null}
         </Box>
@@ -143,7 +146,7 @@ function SecondFactor({ methods, onDone }) {
         type="submit"
         width={120}
       >
-        Verify
+        <Trans>Verify</Trans>
       </Button>
       {pending ? <Spinner /> : null}
     </form>
@@ -229,15 +232,17 @@ export function LoginForm() {
             <SecondFactor methods={methods} onDone={loggedIn} />
           ) : (
             <Text fontSize="sm">
-              Your account needs a second factor, but none can be used. Contact
-              us at contact@bitp.art.
+              <Trans>
+                Your account needs a second factor, but none can be used.
+                Contact us at contact@bitp.art.
+              </Trans>
             </Text>
           )
         ) : (
           <form onSubmit={onSubmit}>
             <Field.Root required>
               <Field.Label className={geistMono.className}>
-                Username or email
+                <Trans>Username or email</Trans>
               </Field.Label>
               <Input
                 autoComplete="username webauthn"
@@ -247,7 +252,7 @@ export function LoginForm() {
             </Field.Root>
             <Field.Root marginTop={4} required>
               <Field.Label className={geistMono.className}>
-                Password
+                <Trans>Password</Trans>
               </Field.Label>
               <PasswordInput
                 autoComplete="current-password webauthn"
@@ -257,7 +262,7 @@ export function LoginForm() {
             </Field.Root>
             <Text marginTop={2}>
               <Link color={color} href="/forgot-password" variant="plain">
-                Forgot your password?
+                <Trans>Forgot your password?</Trans>
               </Link>
             </Text>
             <Stack
@@ -274,7 +279,7 @@ export function LoginForm() {
                 type="submit"
                 width={120}
               >
-                Sign in
+                <Trans>Sign in</Trans>
               </Button>
               <Button
                 color="fg"
@@ -282,7 +287,7 @@ export function LoginForm() {
                 onClick={signInWithPasskey}
                 variant="outline"
               >
-                Sign in with a passkey
+                <Trans>Sign in with a passkey</Trans>
               </Button>
               {pending ? <Spinner /> : null}
             </Stack>
@@ -291,11 +296,13 @@ export function LoginForm() {
       </Box>
       <Box marginInlineStart="auto" marginInlineEnd="auto" maxW={500}>
         <Text fontStyle="italic" marginTop={8}>
-          Don't have an account?{" "}
-          <Link color={color} href="/signup" variant="plain">
-            Create one here
-          </Link>
-          .
+          <Trans>
+            Don't have an account?{" "}
+            <Link color={color} href="/signup" variant="plain">
+              Create one here
+            </Link>
+            .
+          </Trans>
         </Text>
       </Box>
     </ClientOnly>

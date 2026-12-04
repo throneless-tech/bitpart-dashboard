@@ -1,4 +1,5 @@
 "use client";
+import { Trans } from "@lingui/react/macro";
 
 // base imports
 import { useCallback, useEffect, useState } from "react";
@@ -96,7 +97,7 @@ export default function BotsList({ username }) {
               size="xl"
               textTransform="uppercase"
             >
-              My bots
+              <Trans>My bots</Trans>
             </Heading>
             <Stack
               direction={["column", "column", "row"]}
@@ -118,13 +119,17 @@ export default function BotsList({ username }) {
                 <Info color={color} />
               </Box>
               <Text fontStyle="italic">
-                You can send the word "Admin" to your bot at any time to enter
-                the passcode and view your bot as an administrator in Signal.
+                <Trans>
+                  You can send the word "Admin" to your bot at any time to enter
+                  the passcode and view your bot as an administrator in Signal.
+                </Trans>
               </Text>
             </Flex>
           </>
         ) : (
-          <Text>You do not have any bots. Click below to create one.</Text>
+          <Text>
+            <Trans>You do not have any bots. Click below to create one.</Trans>
+          </Text>
         )}
         <Button
           as="a"
@@ -143,12 +148,14 @@ export default function BotsList({ username }) {
           }}
           marginTop={10}
         >
-          Create a new bot
+          <Trans>Create a new bot</Trans>
         </Button>
         {bots && bots.length >= maxBots ? (
           <Text fontSize="sm" marginTop={2} style={{ fontStyle: "italic" }}>
-            You have reached the limit on how many bots a user may create.
-            Please delete a bot if you would like to create a new one.
+            <Trans>
+              You have reached the limit on how many bots a user may create.
+              Please delete a bot if you would like to create a new one.
+            </Trans>
           </Text>
         ) : null}
       </>

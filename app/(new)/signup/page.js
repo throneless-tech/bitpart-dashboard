@@ -1,4 +1,5 @@
 "use client";
+import { Trans } from "@lingui/react/macro";
 
 // base imports
 import React from "react";
@@ -22,11 +23,13 @@ export default function Signup() {
       </Container>
       <Container py={12} maxW="lg">
         <Text marginBottom={12}>
-          Choose a unique username and password, and store this somewhere safe.
-          If you need to change your password, email us:{" "}
-          <Link color={color} href="mailto:contact@bitp.art">
-            contact@bitp.art
-          </Link>
+          <Trans>
+            Choose a unique username and password, and store this somewhere
+            safe. If you need to change your password, email us:{" "}
+            <Link color={color} href="mailto:contact@bitp.art">
+              contact@bitp.art
+            </Link>
+          </Trans>
         </Text>
         <SignupForm />
       </Container>

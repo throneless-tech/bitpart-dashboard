@@ -1,4 +1,5 @@
 "use client";
+import { Trans, useLingui } from "@lingui/react/macro";
 
 import { useState } from "react";
 import { FormProvider, useForm } from "react-hook-form";
@@ -25,6 +26,8 @@ import { schema } from "@/app/_lib/forms";
 import { geistMono } from "@/app/fonts";
 
 export default function CustomCreate({ session, template }) {
+  const { t } = useLingui();
+
   const username = session?.user?.name;
   const [pending, setPending] = useState(false);
   const [error, setError] = useState(null);
@@ -87,15 +90,21 @@ export default function CustomCreate({ session, template }) {
               marginBottom={4}
               size="md"
             >
-              Connect Bitpart to Signal
+              <Trans>Connect Bitpart to Signal</Trans>
             </Heading>
             <LinkInstructions color="purple.500" qrLink={created.qr} />
             <Text fontSize="sm" marginTop={6}>
-              Your bot&apos;s admin code is{" "}
-              <Text as="span" className={geistMono.className} fontWeight="bold">
-                {created.passcode}
-              </Text>
-              . You can also find it in My Bots.
+              <Trans>
+                Your bot&apos;s admin code is{" "}
+                <Text
+                  as="span"
+                  className={geistMono.className}
+                  fontWeight="bold"
+                >
+                  {created.passcode}
+                </Text>
+                . You can also find it in My Bots.
+              </Trans>
             </Text>
             <Button
               as="a"
@@ -105,7 +114,7 @@ export default function CustomCreate({ session, template }) {
               size="sm"
               variant="outline"
             >
-              Go to My Bots
+              <Trans>Go to My Bots</Trans>
             </Button>
           </Box>
         ) : (
@@ -114,9 +123,9 @@ export default function CustomCreate({ session, template }) {
               <BasicsForm />
               <Field
                 errorText={errors?.name?.message}
-                helperText="The name people see when they message your bot."
+                helperText={t`The name people see when they message your bot.`}
                 invalid={!!errors?.name}
-                label="Public name"
+                label={t`Public name`}
                 marginBottom={6}
                 required
                 width="320px"
@@ -134,7 +143,7 @@ export default function CustomCreate({ session, template }) {
                 disabled={pending}
                 type="submit"
               >
-                Create bot
+                <Trans>Create bot</Trans>
               </Button>
               {pending ? <Spinner marginInlineStart={3} /> : null}
             </form>

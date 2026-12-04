@@ -33,7 +33,7 @@ import {
 import { toaster } from "@/app/_components/ui/toaster";
 import { useSiteLinks } from "@/app/_components/siteLinks";
 import { headerPages } from "@/app/_lib/headerPages";
-import { useLingui } from "@lingui/react/macro";
+import { Trans, useLingui } from "@lingui/react/macro";
 
 // icons imports
 import LogoWordmark from "@/app/_icons/logo-wordmark";
@@ -91,7 +91,9 @@ export default function Header(props) {
           <Flex gap={8} justify="space-between" width="100%">
             <Box>
               <Link as="a" href="/" width={200}>
-                <VisuallyHidden>Bitpart</VisuallyHidden>
+                <VisuallyHidden>
+                  <Trans>Bitpart</Trans>
+                </VisuallyHidden>
                 <LogoWordmark color={color} />
               </Link>
             </Box>

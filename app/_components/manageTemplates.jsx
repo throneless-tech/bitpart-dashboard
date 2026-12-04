@@ -1,4 +1,5 @@
 "use client";
+import { Trans, useLingui } from "@lingui/react/macro";
 
 import { useEffect, useState } from "react";
 import { useRouter } from "next/navigation";
@@ -89,6 +90,8 @@ function UserPicker({
   onChange,
   emptyText = "Nobody can use this template yet.",
 }) {
+  const { t } = useLingui();
+
   const [q, setQ] = useState("");
   const [found, setFound] = useState([]);
 
@@ -124,7 +127,7 @@ function UserPicker({
         <SearchInput
           onChange={setQ}
           onClear={() => setQ("")}
-          placeholder="Search users to add"
+          placeholder={t`Search users to add`}
           value={q}
         />
       </Box>
@@ -209,7 +212,9 @@ function TemplateDialog({ onClose, templateId }) {
           ) : (
             <>
               <Field.Root required>
-                <Field.Label>Name</Field.Label>
+                <Field.Label>
+                  <Trans>Name</Trans>
+                </Field.Label>
                 <Input
                   maxLength={100}
                   onChange={set("name")}
@@ -218,7 +223,9 @@ function TemplateDialog({ onClose, templateId }) {
                 />
               </Field.Root>
               <Field.Root marginTop={4}>
-                <Field.Label>Short description</Field.Label>
+                <Field.Label>
+                  <Trans>Short description</Trans>
+                </Field.Label>
                 <Input
                   maxLength={500}
                   onChange={set("description")}
@@ -226,7 +233,7 @@ function TemplateDialog({ onClose, templateId }) {
                   value={values.description}
                 />
                 <Field.HelperText>
-                  Shown to users when they create a bot.
+                  <Trans>Shown to users when they create a bot.</Trans>
                 </Field.HelperText>
               </Field.Root>
               <Field.Root marginTop={4} required>
@@ -236,7 +243,9 @@ function TemplateDialog({ onClose, templateId }) {
                   justifyContent="space-between"
                   width="100%"
                 >
-                  <Field.Label>CSML</Field.Label>
+                  <Field.Label>
+                    <Trans>CSML</Trans>
+                  </Field.Label>
                   <Button
                     color="fg"
                     onClick={() => setExpanded(!expanded)}
@@ -256,9 +265,11 @@ function TemplateDialog({ onClose, templateId }) {
                   value={values.csml}
                 />
                 <Field.HelperText>
-                  Write [passcode] where the bot&apos;s admin code goes; each
-                  bot gets its own. The CSML is checked with bitpart before
-                  it&apos;s saved.
+                  <Trans>
+                    Write [passcode] where the bot&apos;s admin code goes; each
+                    bot gets its own. The CSML is checked with bitpart before
+                    it&apos;s saved.
+                  </Trans>
                   {id
                     ? " Existing bots keep their current flow until they're re-saved."
                     : ""}
@@ -284,7 +295,7 @@ function TemplateDialog({ onClose, templateId }) {
                     fontWeight="bold"
                     marginTop={8}
                   >
-                    Who can use it
+                    <Trans>Who can use it</Trans>
                   </Text>
                   <Box marginTop={2}>
                     <UserPicker onChange={setUsers} selected={users} />
@@ -304,7 +315,7 @@ function TemplateDialog({ onClose, templateId }) {
                     size="sm"
                     variant="outline"
                   >
-                    Save users
+                    <Trans>Save users</Trans>
                   </Button>
 
                   <Text
@@ -313,12 +324,14 @@ function TemplateDialog({ onClose, templateId }) {
                     fontWeight="bold"
                     marginTop={8}
                   >
-                    Delete
+                    <Trans>Delete</Trans>
                   </Text>
                   {bots ? (
                     <Text fontSize="sm" marginTop={2}>
-                      {bots} bots use this template, so it can&apos;t be
-                      deleted.
+                      <Trans>
+                        {bots} bots use this template, so it can&apos;t be
+                        deleted.
+                      </Trans>
                     </Text>
                   ) : confirmDelete ? (
                     <Stack direction="row" marginTop={2}>
@@ -334,7 +347,7 @@ function TemplateDialog({ onClose, templateId }) {
                         }}
                         size="sm"
                       >
-                        Delete template
+                        <Trans>Delete template</Trans>
                       </Button>
                       <Button
                         color="fg"
@@ -342,7 +355,7 @@ function TemplateDialog({ onClose, templateId }) {
                         size="sm"
                         variant="outline"
                       >
-                        Cancel
+                        <Trans>Cancel</Trans>
                       </Button>
                     </Stack>
                   ) : (
@@ -353,7 +366,7 @@ function TemplateDialog({ onClose, templateId }) {
                       size="sm"
                       variant="outline"
                     >
-                      Delete…
+                      <Trans>Delete…</Trans>
                     </Button>
                   )}
                 </>
@@ -367,6 +380,8 @@ function TemplateDialog({ onClose, templateId }) {
 }
 
 export default function TemplatesTab({ params, templates }) {
+  const { t } = useLingui();
+
   const router = useRouter();
   const update = useParamUpdater();
   const [open, setOpen] = useState(null);
@@ -387,7 +402,7 @@ export default function TemplatesTab({ params, templates }) {
         <SearchBox
           initial={params.q ?? ""}
           onSearch={(q) => update({ q })}
-          placeholder="Search name or description"
+          placeholder={t`Search name or description`}
           width="64"
         />
         <Button
@@ -396,7 +411,7 @@ export default function TemplatesTab({ params, templates }) {
           onClick={() => setOpen("new")}
           size="sm"
         >
-          Add template
+          <Trans>Add template</Trans>
         </Button>
       </Stack>
 
@@ -407,7 +422,9 @@ export default function TemplatesTab({ params, templates }) {
         marginTop={4}
         wrap="wrap"
       >
-        <Text fontSize="sm">{selection.selected.length} selected</Text>
+        <Text fontSize="sm">
+          <Trans>{selection.selected.length} selected</Trans>
+        </Text>
         <Button
           color="fg"
           disabled={!selection.selected.length}
@@ -418,7 +435,7 @@ export default function TemplatesTab({ params, templates }) {
           size="sm"
           variant="outline"
         >
-          Assign to users
+          <Trans>Assign to users</Trans>
         </Button>
         <Button
           color="fg"
@@ -427,7 +444,7 @@ export default function TemplatesTab({ params, templates }) {
           size="sm"
           variant="outline"
         >
-          Delete selected
+          <Trans>Delete selected</Trans>
         </Button>
         {selection.selected.length ? (
           <Button
@@ -436,7 +453,7 @@ export default function TemplatesTab({ params, templates }) {
             size="sm"
             variant="ghost"
           >
-            Clear selection
+            <Trans>Clear selection</Trans>
           </Button>
         ) : null}
       </Stack>
@@ -448,12 +465,14 @@ export default function TemplatesTab({ params, templates }) {
               <Table.ColumnHeader>
                 <SelectCell
                   checked={selection.allOnPage}
-                  label="Select all on this page"
+                  label={t`Select all on this page`}
                   onChange={selection.togglePage}
                 />
               </Table.ColumnHeader>
               <SortHeader field="name" templates={templates} />
-              <Table.ColumnHeader>Description</Table.ColumnHeader>
+              <Table.ColumnHeader>
+                <Trans>Description</Trans>
+              </Table.ColumnHeader>
               <SortHeader
                 field="grants"
                 templates={templates}
@@ -494,7 +513,7 @@ export default function TemplatesTab({ params, templates }) {
                     size="xs"
                     variant="outline"
                   >
-                    Edit
+                    <Trans>Edit</Trans>
                   </Button>
                 </Table.Cell>
               </Table.Row>
@@ -504,7 +523,7 @@ export default function TemplatesTab({ params, templates }) {
       </Box>
       {templates.templates.length ? null : (
         <Text fontSize="sm" marginTop={4}>
-          No templates yet.
+          <Trans>No templates yet.</Trans>
         </Text>
       )}
 
@@ -559,7 +578,7 @@ export default function TemplatesTab({ params, templates }) {
           {bulk === "grant" ? (
             <Box marginTop={4}>
               <UserPicker
-                emptyText="No users chosen yet."
+                emptyText={t`No users chosen yet.`}
                 onChange={setGrantUsers}
                 selected={grantUsers}
               />

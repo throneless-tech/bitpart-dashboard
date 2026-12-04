@@ -1,4 +1,5 @@
 "use client";
+import { Trans } from "@lingui/react/macro";
 
 import { useCallback, useEffect, useState } from "react";
 
@@ -87,12 +88,14 @@ export default function BotLinkStatus({ bot, username }) {
             colorPalette={current.color}
           >
             <Status.Indicator />
-            Signal: {current.label}
+            <Trans>Signal:</Trans> {current.label}
           </Status.Root>
         ) : (
           <>
             <Spinner size="xs" />
-            <Text>Checking Signal status...</Text>
+            <Text>
+              <Trans>Checking Signal status...</Trans>
+            </Text>
           </>
         )}
       </Stack>
@@ -105,7 +108,7 @@ export default function BotLinkStatus({ bot, username }) {
           variant="outline"
           width="fit-content"
         >
-          Re-link this bot
+          <Trans>Re-link this bot</Trans>
         </Button>
       ) : null}
       {bot.lastSendStatus === "challenge_required" ? (
@@ -118,7 +121,7 @@ export default function BotLinkStatus({ bot, username }) {
           variant="outline"
           width="fit-content"
         >
-          Solve captcha
+          <Trans>Solve captcha</Trans>
         </Button>
       ) : null}
       <Dialog.Root lazyMount open={open} onOpenChange={handleOpenChange}>
@@ -127,13 +130,17 @@ export default function BotLinkStatus({ bot, username }) {
           <Dialog.Positioner>
             <Dialog.Content>
               <Dialog.Header>
-                <Dialog.Title>Re-link {bot.botName} to Signal</Dialog.Title>
+                <Dialog.Title>
+                  <Trans>Re-link {bot.botName} to Signal</Trans>
+                </Dialog.Title>
               </Dialog.Header>
               <Dialog.Body>
                 {isLinking ? (
                   <Stack alignItems="center">
                     <Spinner size="xl" />
-                    <Text>Generating a new QR code...</Text>
+                    <Text>
+                      <Trans>Generating a new QR code...</Trans>
+                    </Text>
                   </Stack>
                 ) : linkError ? (
                   <Text>{linkError}</Text>
@@ -144,7 +151,7 @@ export default function BotLinkStatus({ bot, username }) {
               <Dialog.Footer>
                 <Dialog.ActionTrigger asChild>
                   <Button color="fg" variant="outline">
-                    Done
+                    <Trans>Done</Trans>
                   </Button>
                 </Dialog.ActionTrigger>
               </Dialog.Footer>

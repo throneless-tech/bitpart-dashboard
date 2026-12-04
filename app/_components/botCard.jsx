@@ -1,4 +1,5 @@
 "use client";
+import { Trans } from "@lingui/react/macro";
 
 import { useEffect, useState } from "react";
 
@@ -84,7 +85,9 @@ export default function BotCard(props) {
           <Box>
             {botPhone ? <Text>{botPhone}</Text> : null}
             <Stack alignItems="flex-start" direction="row" marginTop={2}>
-              <Text>View passcode </Text>
+              <Text>
+                <Trans>View passcode</Trans>{" "}
+              </Text>
               <Switch.Root
                 checked={checked}
                 onCheckedChange={(e) => setChecked(e.checked)}
@@ -109,7 +112,7 @@ export default function BotCard(props) {
           href={`/my-bots/view/${bot.id}`}
           variant="outline"
         >
-          View
+          <Trans>View</Trans>
         </Button>
         <Button
           as="a"
@@ -117,7 +120,7 @@ export default function BotCard(props) {
           href={`/my-bots/edit/${bot.id}`}
           variant="outline"
         >
-          Edit
+          <Trans>Edit</Trans>
         </Button>
         <form
           action={async () =>
@@ -125,7 +128,7 @@ export default function BotCard(props) {
           }
         >
           <Button color={colorSubmit} type="submit" variant="solid">
-            Delete
+            <Trans>Delete</Trans>
           </Button>
         </form>
       </Card.Footer>

@@ -1,4 +1,5 @@
 "use client";
+import { Trans } from "@lingui/react/macro";
 
 // chakra ui imports
 import {
@@ -30,19 +31,23 @@ export default function NotAuthenticated() {
           <Center>
             <Stack>
               <Heading as="h1" className={geistMono.className}>
-                Not authenticated
+                <Trans>Not authenticated</Trans>
               </Heading>
-              <Text as="div">You are not authorized to view this page.</Text>
+              <Text as="div">
+                <Trans>You are not authorized to view this page.</Trans>
+              </Text>
               <Text>
-                Try{" "}
-                <Link color={color} href="/login" variant="underline">
-                  logging in
-                </Link>{" "}
-                or{" "}
-                <Link color={color} href="/" variant="underline">
-                  signing up
-                </Link>
-                .
+                <Trans>
+                  Try{" "}
+                  <Link color={color} href="/login" variant="underline">
+                    logging in
+                  </Link>{" "}
+                  or{" "}
+                  <Link color={color} href="/" variant="underline">
+                    signing up
+                  </Link>
+                  .
+                </Trans>
               </Text>
             </Stack>
           </Center>

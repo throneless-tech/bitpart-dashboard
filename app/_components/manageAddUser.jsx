@@ -1,4 +1,5 @@
 "use client";
+import { Trans } from "@lingui/react/macro";
 
 import { useState } from "react";
 
@@ -55,7 +56,9 @@ export default function AddUserDialog({ onClose }) {
     <DialogRoot onOpenChange={(e) => !e.open && onClose()} open size="md">
       <DialogContent>
         <DialogHeader>
-          <DialogTitle className={geistMono.className}>Add user</DialogTitle>
+          <DialogTitle className={geistMono.className}>
+            <Trans>Add user</Trans>
+          </DialogTitle>
         </DialogHeader>
         <DialogCloseTrigger />
         <DialogBody>
@@ -66,14 +69,16 @@ export default function AddUserDialog({ onClose }) {
           ) : (
             <>
               <Field.Root invalid={!!errors.username} required>
-                <Field.Label>Username</Field.Label>
+                <Field.Label>
+                  <Trans>Username</Trans>
+                </Field.Label>
                 <Input
                   onChange={(e) => set("username", e.target.value)}
                   size="sm"
                   value={values.username}
                 />
                 <Field.HelperText>
-                  Usernames can&apos;t be changed later.
+                  <Trans>Usernames can&apos;t be changed later.</Trans>
                 </Field.HelperText>
                 {errors.username ? (
                   <Field.ErrorText>{errors.username}</Field.ErrorText>
@@ -81,7 +86,9 @@ export default function AddUserDialog({ onClose }) {
               </Field.Root>
 
               <Field.Root invalid={!!errors.email} marginTop={4}>
-                <Field.Label>Email (optional)</Field.Label>
+                <Field.Label>
+                  <Trans>Email (optional)</Trans>
+                </Field.Label>
                 <Input
                   onChange={(e) => set("email", e.target.value)}
                   size="sm"
@@ -98,12 +105,12 @@ export default function AddUserDialog({ onClose }) {
                   marginTop={3}
                   onCheckedChange={(e) => set("emailConfirmed", !!e.checked)}
                 >
-                  Mark the email as confirmed
+                  <Trans>Mark the email as confirmed</Trans>
                 </Checkbox>
               ) : null}
 
               <Text fontSize="sm" fontWeight="bold" marginTop={6}>
-                Password
+                <Trans>Password</Trans>
               </Text>
               <Stack direction="row" marginTop={2}>
                 <Button
@@ -123,7 +130,7 @@ export default function AddUserDialog({ onClose }) {
                       : "outline"
                   }
                 >
-                  Set it now
+                  <Trans>Set it now</Trans>
                 </Button>
                 <Button
                   color={
@@ -143,12 +150,14 @@ export default function AddUserDialog({ onClose }) {
                       : "outline"
                   }
                 >
-                  Email a reset link
+                  <Trans>Email a reset link</Trans>
                 </Button>
               </Stack>
               {values.passwordMode === "link" && hasEmail ? (
                 <Text color="fg.muted" fontSize="sm" marginTop={2}>
-                  They&apos;ll choose their own password from the link.
+                  <Trans>
+                    They&apos;ll choose their own password from the link.
+                  </Trans>
                 </Text>
               ) : (
                 <>
@@ -157,7 +166,9 @@ export default function AddUserDialog({ onClose }) {
                     marginTop={3}
                     required
                   >
-                    <Field.Label>Password</Field.Label>
+                    <Field.Label>
+                      <Trans>Password</Trans>
+                    </Field.Label>
                     <PasswordInput
                       autoComplete="new-password"
                       onChange={(e) => set("password", e.target.value)}
@@ -165,7 +176,7 @@ export default function AddUserDialog({ onClose }) {
                       value={values.password}
                     />
                     <Field.HelperText>
-                      At least {MIN_PASSWORD_LENGTH} characters.
+                      <Trans>At least {MIN_PASSWORD_LENGTH} characters.</Trans>
                     </Field.HelperText>
                     {errors.password ? (
                       <Field.ErrorText>{errors.password}</Field.ErrorText>
@@ -176,7 +187,9 @@ export default function AddUserDialog({ onClose }) {
                     marginTop={3}
                     required
                   >
-                    <Field.Label>Confirm password</Field.Label>
+                    <Field.Label>
+                      <Trans>Confirm password</Trans>
+                    </Field.Label>
                     <PasswordInput
                       autoComplete="new-password"
                       onChange={(e) => set("passwordConfirm", e.target.value)}
@@ -202,7 +215,7 @@ export default function AddUserDialog({ onClose }) {
         <DialogFooter>
           {result?.success ? (
             <Button color="fg" onClick={onClose} size="sm" variant="outline">
-              Close
+              <Trans>Close</Trans>
             </Button>
           ) : (
             <Button
@@ -212,7 +225,7 @@ export default function AddUserDialog({ onClose }) {
               onClick={submit}
               size="sm"
             >
-              Create user
+              <Trans>Create user</Trans>
             </Button>
           )}
         </DialogFooter>

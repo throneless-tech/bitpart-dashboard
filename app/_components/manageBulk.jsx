@@ -1,4 +1,5 @@
 "use client";
+import { Trans } from "@lingui/react/macro";
 
 import { useState } from "react";
 
@@ -130,7 +131,7 @@ export default function BulkDialog({
               size="sm"
               variant="outline"
             >
-              Close
+              <Trans>Close</Trans>
             </Button>
           ) : (
             <>
@@ -140,7 +141,7 @@ export default function BulkDialog({
                 size="sm"
                 variant="outline"
               >
-                Cancel
+                <Trans>Cancel</Trans>
               </Button>
               <Button
                 color="white"

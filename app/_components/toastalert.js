@@ -1,4 +1,5 @@
 "use client";
+import { useLingui } from "@lingui/react/macro";
 
 // base imports
 import { useSearchParams } from "next/navigation";
@@ -8,6 +9,8 @@ import { useEffect, useState } from "react";
 import { toaster, Toaster } from "@/app/_components/ui/toaster";
 
 export const ToastSignOut = () => {
+  const { t } = useLingui();
+
   const params = useSearchParams();
   const [show, setShow] = useState(false);
 
@@ -21,11 +24,11 @@ export const ToastSignOut = () => {
     if (show) {
       toaster.create({
         duration: 10000,
-        title: "You have successfully logged out",
+        title: t`You have successfully logged out`,
         type: "success",
       });
     }
-  }, [show]);
+  }, [show, t]);
 
   return (
     <>

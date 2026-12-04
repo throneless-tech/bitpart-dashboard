@@ -1,4 +1,5 @@
 "use client";
+import { Trans } from "@lingui/react/macro";
 
 import { useActionState } from "react";
 
@@ -25,7 +26,7 @@ export function ForgotPasswordForm() {
         <Text>{state.success}</Text>
         <Text marginTop={4}>
           <Link color={color} href="/login" variant="underline">
-            Back to login
+            <Trans>Back to login</Trans>
           </Link>
         </Text>
       </>
@@ -35,13 +36,15 @@ export function ForgotPasswordForm() {
   return (
     <form action={formAction}>
       <Text marginBottom={8}>
-        Enter the username or email address for your account. If the account has
-        an email address, we'll send it a link to reset your password. Accounts
-        without an email address can't reset their password.
+        <Trans>
+          Enter the username or email address for your account. If the account
+          has an email address, we'll send it a link to reset your password.
+          Accounts without an email address can't reset their password.
+        </Trans>
       </Text>
       <Field.Root invalid={!!state?.error?.identifier} required>
         <Field.Label className={geistMono.className}>
-          Username or email
+          <Trans>Username or email</Trans>
         </Field.Label>
         <Input name="identifier" size="lg" />
         {state?.error?.identifier ? (
@@ -55,7 +58,7 @@ export function ForgotPasswordForm() {
         marginTop={8}
         type="submit"
       >
-        Send reset link
+        <Trans>Send reset link</Trans>
       </Button>
     </form>
   );

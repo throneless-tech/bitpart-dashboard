@@ -1,3 +1,4 @@
+import { Trans, useLingui } from "@lingui/react/macro";
 // base imports
 import { useEffect } from "react";
 import { useFieldArray, useFormContext } from "react-hook-form";
@@ -20,6 +21,8 @@ import { useColorModeValue } from "@/app/_components/ui/color-mode";
 import { FiDownload } from "react-icons/fi";
 
 export const VpnForm = ({ bot }) => {
+  const { t } = useLingui();
+
   // color mode
   const color = useColorModeValue("purple.600", "purple.400");
 
@@ -63,32 +66,32 @@ export const VpnForm = ({ bot }) => {
     <>
       <Field
         errorText={!!errors?.name && errors.name.message}
-        helperText="This is the name that is visible to your users. It can mirror the bot name, organization name, or be different."
+        helperText={t`This is the name that is visible to your users. It can mirror the bot name, organization name, or be different.`}
         invalid={!!errors?.name}
-        label="Public name"
+        label={t`Public name`}
         required
       >
-        <Input placeholder="VPN Distributor" {...register("name")} />
+        <Input placeholder={t`VPN Distributor`} {...register("name")} />
       </Field>
       <Field
         errorText={!!errors?.description && errors.description.message}
-        helperText="Enter one sentence describing your group or organization, why you distribute VPNs or who the VPN distribution is for. Also include locations where the VPN codes work."
+        helperText={t`Enter one sentence describing your group or organization, why you distribute VPNs or who the VPN distribution is for. Also include locations where the VPN codes work.`}
         invalid={!!errors?.description}
-        label="About"
+        label={t`About`}
         marginTop={4}
         required
       >
         <Textarea
           autoresize
-          placeholder="Start typing..."
+          placeholder={t`Start typing...`}
           {...register("description")}
         />
       </Field>
       <Field
         errorText={!!errors?.maxCodes && errors.maxCodes.message}
-        helperText="What is the maximum number of codes a user can request at a time?"
+        helperText={t`What is the maximum number of codes a user can request at a time?`}
         invalid={!!errors?.maxCodes}
-        label="Max downloads"
+        label={t`Max downloads`}
         marginTop={4}
         required
       >
@@ -105,9 +108,9 @@ export const VpnForm = ({ bot }) => {
       </Field>
       <Field
         errorText={!!errors?.responseTime && errors.responseTime.message}
-        helperText="How long your users can expect to have to wait for a reply, eg., '24 hours' or '2 days' or '1 week'."
+        helperText={t`How long your users can expect to have to wait for a reply, eg., '24 hours' or '2 days' or '1 week'.`}
         invalid={!!errors?.responseTime}
-        label="Response time"
+        label={t`Response time`}
         marginTop={4}
         required
       >
@@ -118,9 +121,9 @@ export const VpnForm = ({ bot }) => {
           !!errors?.activationInstructions &&
           errors.activationInstructions.message
         }
-        helperText="Please add instructions for the steps people should take in order to use their VPN code. The  VPN provider may have instructions you can copy and paste here. If the text is long you could link to a web page, but remember that people in low connectivity settings may be more able to receive a message on Signal than open a web page."
+        helperText={t`Please add instructions for the steps people should take in order to use their VPN code. The  VPN provider may have instructions you can copy and paste here. If the text is long you could link to a web page, but remember that people in low connectivity settings may be more able to receive a message on Signal than open a web page.`}
         invalid={!!errors?.activationInstructions}
-        label="Activation instructions"
+        label={t`Activation instructions`}
         marginTop={4}
       >
         <Textarea autoresize {...register("activationInstructions")} />
@@ -182,14 +185,18 @@ export const VpnForm = ({ bot }) => {
           Add provider
         </Button>
       </Fieldset.Root> */}
-      <Fieldset.Root label="FAQ" marginTop={4}>
+      <Fieldset.Root label={t`FAQ`} marginTop={4}>
         <Stack>
-          <Fieldset.Legend>FAQ</Fieldset.Legend>
+          <Fieldset.Legend>
+            <Trans>FAQ</Trans>
+          </Fieldset.Legend>
           <Fieldset.HelperText>
-            If you need Frequently Asked Questions, we recommend four (4) or
-            fewer question/answer combos. Start with your most asked question at
-            the top. Keep in mind Bitpart will automatically add an 'other'
-            question for a freeform ask from a user.
+            <Trans>
+              If you need Frequently Asked Questions, we recommend four (4) or
+              fewer question/answer combos. Start with your most asked question
+              at the top. Keep in mind Bitpart will automatically add an 'other'
+              question for a freeform ask from a user.
+            </Trans>
           </Fieldset.HelperText>
         </Stack>
         {faqFields.map((f, i) => {
@@ -206,13 +213,13 @@ export const VpnForm = ({ bot }) => {
               <Stack width="100%">
                 <Field invalid={!!errors?.faq} errorText={errors.faq?.question}>
                   <Input
-                    placeholder="Question"
+                    placeholder={t`Question`}
                     {...register(`faq.${i}.question`)}
                   />
                 </Field>
                 <Field invalid={!!errors?.faq} errorText={errors.faq?.answer}>
                   <Input
-                    placeholder="Answer"
+                    placeholder={t`Answer`}
                     {...register(`faq.${i}.answer`)}
                   />
                 </Field>
@@ -244,20 +251,24 @@ export const VpnForm = ({ bot }) => {
           variant="subtle"
           width={40}
         >
-          Add FAQ
+          <Trans>Add FAQ</Trans>
         </Button>
       </Fieldset.Root>
       <Fieldset.Root marginTop={6}>
         <Stack>
-          <Fieldset.Legend>Upload VPN codes</Fieldset.Legend>
+          <Fieldset.Legend>
+            <Trans>Upload VPN codes</Trans>
+          </Fieldset.Legend>
           <Fieldset.HelperText>
-            Please provide a CSV file of your VPN codes for use. Note that the
-            list should only include the provider and the code. You must
-            download the following template, save and export as a .csv, and
-            upload it here. Do not make any changes to the header row.
+            <Trans>
+              Please provide a CSV file of your VPN codes for use. Note that the
+              list should only include the provider and the code. You must
+              download the following template, save and export as a .csv, and
+              upload it here. Do not make any changes to the header row.
+            </Trans>
           </Fieldset.HelperText>
           <Link color={color} href="/vpn-template.csv" fontSize="sm">
-            Download template
+            <Trans>Download template</Trans>
             <FiDownload />
           </Link>
         </Stack>

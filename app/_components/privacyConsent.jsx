@@ -1,4 +1,5 @@
 "use client";
+import { Trans } from "@lingui/react/macro";
 
 // base imports
 import { useState } from "react";
@@ -38,7 +39,7 @@ export default function PrivacyConsent({ setConsentAgree, username }) {
     >
       <Dialog.Trigger asChild>
         <Button variant="outline" size="sm">
-          Agree to Terms of Use and Privacy Policy here
+          <Trans>Agree to Terms of Use and Privacy Policy here</Trans>
         </Button>
       </Dialog.Trigger>
       <Portal>
@@ -47,43 +48,55 @@ export default function PrivacyConsent({ setConsentAgree, username }) {
           <Dialog.Content>
             <Dialog.Header>
               <Dialog.Title>
-                Consent to Terms of Use and Privacy Policy
+                <Trans>Consent to Terms of Use and Privacy Policy</Trans>
               </Dialog.Title>
             </Dialog.Header>
             <Dialog.Body>
               <Text marginTop={4}>
-                In order to use Bitpart, we require active consent to our Terms
-                of Use and Privacy Policy.
+                <Trans>
+                  In order to use Bitpart, we require active consent to our
+                  Terms of Use and Privacy Policy.
+                </Trans>
               </Text>
               {links.terms ? (
                 <Text marginTop={4}>
-                  You can read the{" "}
-                  <Link
-                    color={color}
-                    href={links.terms}
-                    target="_blank"
-                    variant="underline"
-                  >
-                    Terms of Use and Privacy Policy
-                  </Link>{" "}
-                  here.
+                  <Trans>
+                    You can read the{" "}
+                    <Link
+                      color={color}
+                      href={links.terms}
+                      target="_blank"
+                      variant="underline"
+                    >
+                      Terms of Use and Privacy Policy
+                    </Link>{" "}
+                    here.
+                  </Trans>
                 </Text>
               ) : null}
               <Text marginTop={4}>
-                In addition, we store login and logout information through
-                cookies, which includes your username. This is necessary for us
-                to deliver login and logout functionality.
+                <Trans>
+                  In addition, we store login and logout information through
+                  cookies, which includes your username. This is necessary for
+                  us to deliver login and logout functionality.
+                </Trans>
               </Text>
               <Text fontWeight={700} marginTop={12}>
-                Do you agree to the Terms of Use and Privacy Policy?
+                <Trans>
+                  Do you agree to the Terms of Use and Privacy Policy?
+                </Trans>
               </Text>
             </Dialog.Body>
             <Dialog.Footer>
               <Dialog.ActionTrigger asChild>
-                <Button variant="outline">No, take me back</Button>
+                <Button variant="outline">
+                  <Trans>No, take me back</Trans>
+                </Button>
               </Dialog.ActionTrigger>
               <form action={updateConsent}>
-                <Button type="submit">Yes, I agree</Button>
+                <Button type="submit">
+                  <Trans>Yes, I agree</Trans>
+                </Button>
               </form>
             </Dialog.Footer>
           </Dialog.Content>

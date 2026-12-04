@@ -1,4 +1,5 @@
 "use client";
+import { Trans, useLingui } from "@lingui/react/macro";
 
 import { useActionState } from "react";
 
@@ -18,13 +19,15 @@ import { geistMono } from "@/app/fonts";
 const CAPTCHA_URL = "https://signalcaptchas.org/challenge/generate.html";
 
 export function ChallengeForm({ botId, challenge, username }) {
+  const { t } = useLingui();
+
   const [state, formAction, pending] = useActionState(submitBotChallenge, {});
   const color = useColorModeValue("purple.600", "purple.400");
 
   const back = (
     <Text marginTop={6}>
       <Link color={color} href="/my-bots" variant="underline">
-        Back to My Bots
+        <Trans>Back to My Bots</Trans>
       </Link>
     </Text>
   );
@@ -32,7 +35,9 @@ export function ChallengeForm({ botId, challenge, username }) {
   if (!challenge) {
     return (
       <>
-        <Text>We couldn't find that bot.</Text>
+        <Text>
+          <Trans>We couldn't find that bot.</Trans>
+        </Text>
         {back}
       </>
     );
@@ -56,45 +61,56 @@ export function ChallengeForm({ botId, challenge, username }) {
             ? `Your bot "${challenge.botName}" doesn't currently need a captcha. You only need this page if you've been asked to solve one.`
             : `We couldn't check your bot "${challenge.botName}" right now. If you were asked to solve a captcha, you can still do it here.`}
       </Text>
-      <Text fontWeight="bold">To solve it:</Text>
+      <Text fontWeight="bold">
+        <Trans>To solve it:</Trans>
+      </Text>
       <List.Root as="ol" marginInlineStart={6} marginTop={2}>
         <List.Item>
-          Open{" "}
-          <Link
-            color={color}
-            href={CAPTCHA_URL}
-            rel="noopener noreferrer"
-            target="_blank"
-            variant="underline"
-          >
-            signalcaptchas.org
-          </Link>{" "}
-          on a computer and complete the captcha.
+          <Trans>
+            Open{" "}
+            <Link
+              color={color}
+              href={CAPTCHA_URL}
+              rel="noopener noreferrer"
+              target="_blank"
+              variant="underline"
+            >
+              signalcaptchas.org
+            </Link>{" "}
+            on a computer and complete the captcha.
+          </Trans>
         </List.Item>
         <List.Item>
-          When it's done, the page shows an "Open Signal" link. Don't click it.
-          Instead, right-click it and choose "Copy link" (or "Copy link
-          address").
+          <Trans>
+            When it's done, the page shows an "Open Signal" link. Don't click
+            it. Instead, right-click it and choose "Copy link" (or "Copy link
+            address").
+          </Trans>
         </List.Item>
         <List.Item>
-          Paste the link below. It starts with <code>signalcaptcha://</code>
+          <Trans>Paste the link below. It starts with</Trans>{" "}
+          <code>
+            <Trans>signalcaptcha://</Trans>
+          </code>
         </List.Item>
       </List.Root>
       <Text color="fg.muted" fontSize="sm" marginTop={2}>
-        Captchas expire quickly, so paste the link straight away. If Signal
-        rejects it, solve a new one.
+        <Trans>
+          Captchas expire quickly, so paste the link straight away. If Signal
+          rejects it, solve a new one.
+        </Trans>
       </Text>
       <form action={formAction}>
         <input name="botId" type="hidden" value={botId} />
         <input name="username" type="hidden" value={username} />
         <Field.Root invalid={!!state?.error} marginTop={8} required>
           <Field.Label className={geistMono.className}>
-            Captcha link
+            <Trans>Captcha link</Trans>
           </Field.Label>
           <Input
             autoComplete="off"
             name="captcha"
-            placeholder="signalcaptcha://..."
+            placeholder={t`signalcaptcha://...`}
             size="lg"
           />
           {state?.error ? (
@@ -108,7 +124,7 @@ export function ChallengeForm({ botId, challenge, username }) {
           marginTop={6}
           type="submit"
         >
-          Submit captcha
+          <Trans>Submit captcha</Trans>
         </Button>
       </form>
       {back}

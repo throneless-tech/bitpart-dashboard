@@ -1,4 +1,5 @@
 "use client";
+import { Trans, useLingui } from "@lingui/react/macro";
 
 // base imports
 import dynamic from "next/dynamic";
@@ -143,6 +144,8 @@ const valuesToUnregister = [
 ];
 
 export default function CreateBotFlow({ username }) {
+  const { t } = useLingui();
+
   const links = useSiteLinks();
   const router = useRouter();
   const searchParams = useSearchParams();
@@ -295,16 +298,20 @@ export default function CreateBotFlow({ username }) {
       <Box>
         <Container marginTop={8} maxWidth="lg">
           <Text>
-            You either have not consented to the privacy policy, or have reached
-            the limit on how many bots a user may create.
+            <Trans>
+              You either have not consented to the privacy policy, or have
+              reached the limit on how many bots a user may create.
+            </Trans>
           </Text>
           <Text marginTop={4}>
-            Please{" "}
-            <Link color={color} href="/my-bots" variant="underline">
-              return to My Bots
-            </Link>{" "}
-            and either complete the privacy consent form, or delete a bot if you
-            would like to create a new one.
+            <Trans>
+              Please{" "}
+              <Link color={color} href="/my-bots" variant="underline">
+                return to My Bots
+              </Link>{" "}
+              and either complete the privacy consent form, or delete a bot if
+              you would like to create a new one.
+            </Trans>
           </Text>
         </Container>
       </Box>
@@ -318,17 +325,17 @@ export default function CreateBotFlow({ username }) {
           marginBottom={8}
           size="3xl"
         >
-          Create a new bot
+          <Trans>Create a new bot</Trans>
         </Heading>
         <FormProvider {...methods}>
           <StepsRoot count={4} linear step={stepCount} variant="subtle">
             <StepsList>
               <Stack direction={["column", "column", "row"]}>
-                <StepsItem index={0} title="Choose your bot type" />
-                <StepsItem index={1} title="Customize your bot" />
-                <StepsItem index={2} title="Confirm your data" />
-                <StepsItem index={3} title="Connect your bot" />
-                <StepsItem index={4} title="Use your bot" />
+                <StepsItem index={0} title={t`Choose your bot type`} />
+                <StepsItem index={1} title={t`Customize your bot`} />
+                <StepsItem index={2} title={t`Confirm your data`} />
+                <StepsItem index={3} title={t`Connect your bot`} />
+                <StepsItem index={4} title={t`Use your bot`} />
               </Stack>
             </StepsList>
             <StepsContent
@@ -342,8 +349,10 @@ export default function CreateBotFlow({ username }) {
                   <Info color={color} />
                 </Box>
                 <Text>
-                  The Bitpart bot connects to a Signal account to send and
-                  receive messages.{" "}
+                  <Trans>
+                    The Bitpart bot connects to a Signal account to send and
+                    receive messages.
+                  </Trans>{" "}
                   {links.faq ? (
                     <>
                       (Learn more about{" "}
@@ -354,36 +363,38 @@ export default function CreateBotFlow({ username }) {
                         target="_blank"
                         variant="underline"
                       >
-                        how Bitpart works
+                        <Trans>how Bitpart works</Trans>
                       </Link>
                       .)
                     </>
                   ) : null}
                 </Text>
                 <Text marginTop={4}>
-                  Set up a{" "}
-                  <Link
-                    href="https://support.signal.org/hc/en-us/articles/360007318691-Register-a-phone-number"
-                    color={color}
-                    textDecoration="underline"
-                    target="_blank"
-                    variant="underline"
-                  >
-                    separate Signal account
-                  </Link>
-                  . You may need a separate SIM card and device or an online
-                  number. Once the bot is activated, the bot responds to all
-                  messages sent to that Signal account.{" "}
-                  <Link
-                    href="https://support.signal.org/hc/en-us/articles/360007318691-Register-a-phone-number"
-                    color={color}
-                    textDecoration="underline"
-                    target="_blank"
-                    variant="underline"
-                  >
-                    Learn more about why
-                  </Link>{" "}
-                  we don't recommend using your personal account.
+                  <Trans>
+                    Set up a{" "}
+                    <Link
+                      href="https://support.signal.org/hc/en-us/articles/360007318691-Register-a-phone-number"
+                      color={color}
+                      textDecoration="underline"
+                      target="_blank"
+                      variant="underline"
+                    >
+                      separate Signal account
+                    </Link>
+                    . You may need a separate SIM card and device or an online
+                    number. Once the bot is activated, the bot responds to all
+                    messages sent to that Signal account.{" "}
+                    <Link
+                      href="https://support.signal.org/hc/en-us/articles/360007318691-Register-a-phone-number"
+                      color={color}
+                      textDecoration="underline"
+                      target="_blank"
+                      variant="underline"
+                    >
+                      Learn more about why
+                    </Link>{" "}
+                    we don't recommend using your personal account.
+                  </Trans>
                 </Text>
               </Box>
               <Heading
@@ -392,7 +403,7 @@ export default function CreateBotFlow({ username }) {
                 marginTop={10}
                 size="md"
               >
-                What kind of bot do you want to create?
+                <Trans>What kind of bot do you want to create?</Trans>
               </Heading>
               <RadioCardRoot
                 align="center"
@@ -403,7 +414,9 @@ export default function CreateBotFlow({ username }) {
                 onChange={updateBotType}
                 orientation="vertical"
               >
-                <RadioCardLabel>Choose your bot type:</RadioCardLabel>
+                <RadioCardLabel>
+                  <Trans>Choose your bot type:</Trans>
+                </RadioCardLabel>
                 <Stack
                   align="stretch"
                   direction={["column", "row"]}
@@ -435,7 +448,7 @@ export default function CreateBotFlow({ username }) {
               {templates.length ? (
                 <Box marginX="auto" maxW="4xl">
                   <Text fontSize="sm" fontWeight="bold">
-                    Or start from a custom bot made for you:
+                    <Trans>Or start from a custom bot made for you:</Trans>
                   </Text>
                   <Stack
                     direction={["column", "row"]}
@@ -467,7 +480,7 @@ export default function CreateBotFlow({ username }) {
                           size="sm"
                           variant="outline"
                         >
-                          Use this
+                          <Trans>Use this</Trans>
                         </Button>
                       </Box>
                     ))}
@@ -495,10 +508,12 @@ export default function CreateBotFlow({ username }) {
                   <Info />
                 </Box>
                 <Text fontSize="md" fontStyle="italic">
-                  Anyone who has consented to receive messages from your bot
-                  will be able to request to see a menu, which offers them the
-                  option to learn about the bot. Fill out these sections below
-                  to customize the text.
+                  <Trans>
+                    Anyone who has consented to receive messages from your bot
+                    will be able to request to see a menu, which offers them the
+                    option to learn about the bot. Fill out these sections below
+                    to customize the text.
+                  </Trans>
                 </Text>
               </Flex>
               {botType == "broadcast" ? (
@@ -514,8 +529,10 @@ export default function CreateBotFlow({ username }) {
               ) : (
                 <>
                   <Text>
-                    Something went wrong. Please contact a system administrator:
-                    no bot type selected.
+                    <Trans>
+                      Something went wrong. Please contact a system
+                      administrator: no bot type selected.
+                    </Trans>
                   </Text>
                 </>
               )}
@@ -526,16 +543,20 @@ export default function CreateBotFlow({ username }) {
               marginInlineEnd="auto"
               maxW={"2xl"}
             >
-              <Text marginTop={10}>Here is your new bot summary:</Text>
+              <Text marginTop={10}>
+                <Trans>Here is your new bot summary:</Trans>
+              </Text>
               <Summary data={values} errors={formState.errors} />
               <Flex direction="row" gap={2} marginTop={10}>
                 <Box marginTop={1} width={10}>
                   <Info />
                 </Box>
                 <Text fontStyle="italic">
-                  Does the above information look correct? If not, go back and
-                  update it. If so, click "Submit" to create your bot. You will
-                  be able to edit your bot again later if needed.
+                  <Trans>
+                    Does the above information look correct? If not, go back and
+                    update it. If so, click "Submit" to create your bot. You
+                    will be able to edit your bot again later if needed.
+                  </Trans>
                 </Text>
               </Flex>
             </StepsContent>
@@ -552,7 +573,7 @@ export default function CreateBotFlow({ username }) {
                 marginTop={10}
                 size="md"
               >
-                Connect Bitpart to Signal
+                <Trans>Connect Bitpart to Signal</Trans>
               </Heading>
               <LinkInstructions color={color} qrLink={qrLink} />
             </StepsContent>
@@ -604,8 +625,10 @@ export default function CreateBotFlow({ username }) {
               ) : (
                 <>
                   <Text>
-                    Something went wrong. Please contact a system administrator:
-                    no bot type selected.
+                    <Trans>
+                      Something went wrong. Please contact a system
+                      administrator: no bot type selected.
+                    </Trans>
                   </Text>
                 </>
               )}
@@ -624,7 +647,7 @@ export default function CreateBotFlow({ username }) {
                     size="sm"
                     variant="outline"
                   >
-                    Prev
+                    <Trans>Prev</Trans>
                   </Button>
                 </StepsPrevTrigger>
                 <StepsNextTrigger asChild>
@@ -677,7 +700,9 @@ export default function CreateBotFlow({ username }) {
                           <AbsoluteCenter>
                             <VStack>
                               <Spinner size="xl" />
-                              <Text>Creating your bot...</Text>
+                              <Text>
+                                <Trans>Creating your bot...</Trans>
+                              </Text>
                             </VStack>
                           </AbsoluteCenter>
                         </Dialog.Body>

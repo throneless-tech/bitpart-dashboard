@@ -1,4 +1,5 @@
 "use client";
+import { Trans } from "@lingui/react/macro";
 
 import { useEffect, useState } from "react";
 
@@ -48,15 +49,17 @@ export default function EmailUsersDialog({ onClose, userIds }) {
       <DialogContent>
         <DialogHeader>
           <DialogTitle className={geistMono.className}>
-            Email selected users
+            <Trans>Email selected users</Trans>
           </DialogTitle>
         </DialogHeader>
         <DialogCloseTrigger />
         <DialogBody>
           {summary ? (
             <Text fontSize="sm">
-              Sent {summary.sent}. Failed {summary.failed}. Skipped{" "}
-              {summary.skipped} without a confirmed email address.
+              <Trans>
+                Sent {summary.sent}. Failed {summary.failed}. Skipped{" "}
+                {summary.skipped} without a confirmed email address.
+              </Trans>
             </Text>
           ) : (
             <>
@@ -66,11 +69,15 @@ export default function EmailUsersDialog({ onClose, userIds }) {
                   : "Counting recipients…"}
               </Text>
               <Text color="fg.muted" fontSize="sm" marginTop={1}>
-                Each person gets their own email, starting &quot;Hi
-                username,&quot;.
+                <Trans>
+                  Each person gets their own email, starting &quot;Hi
+                  username,&quot;.
+                </Trans>
               </Text>
               <Field.Root marginTop={4} required>
-                <Field.Label>Subject</Field.Label>
+                <Field.Label>
+                  <Trans>Subject</Trans>
+                </Field.Label>
                 <Input
                   onChange={(e) => setSubject(e.target.value)}
                   size="sm"
@@ -78,7 +85,9 @@ export default function EmailUsersDialog({ onClose, userIds }) {
                 />
               </Field.Root>
               <Field.Root marginTop={4} required>
-                <Field.Label>Message</Field.Label>
+                <Field.Label>
+                  <Trans>Message</Trans>
+                </Field.Label>
                 <Textarea
                   onChange={(e) => setBody(e.target.value)}
                   rows={8}
@@ -101,7 +110,7 @@ export default function EmailUsersDialog({ onClose, userIds }) {
         <DialogFooter>
           {summary ? (
             <Button color="fg" onClick={onClose} size="sm" variant="outline">
-              Close
+              <Trans>Close</Trans>
             </Button>
           ) : (
             <Stack direction="row">
@@ -112,7 +121,7 @@ export default function EmailUsersDialog({ onClose, userIds }) {
                 size="sm"
                 variant="outline"
               >
-                Send test to me
+                <Trans>Send test to me</Trans>
               </Button>
               <Button
                 color="white"
@@ -121,7 +130,7 @@ export default function EmailUsersDialog({ onClose, userIds }) {
                 onClick={() => send(false)}
                 size="sm"
               >
-                Send to {preview?.recipients ?? 0}
+                <Trans>Send to</Trans> {preview?.recipients ?? 0}
               </Button>
             </Stack>
           )}

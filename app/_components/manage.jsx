@@ -1,4 +1,5 @@
 "use client";
+import { Trans, useLingui } from "@lingui/react/macro";
 
 import {
   Badge,
@@ -68,17 +69,29 @@ const Figure = ({ label, value }) => (
 
 function Servers({ servers }) {
   if (!servers.length) {
-    return <Text fontSize="sm">BITPART_SERVER_HOSTS is not set.</Text>;
+    return (
+      <Text fontSize="sm">
+        <Trans>BITPART_SERVER_HOSTS is not set.</Trans>
+      </Text>
+    );
   }
 
   return (
     <Table.Root size="sm">
       <Table.Header>
         <Table.Row>
-          <Table.ColumnHeader>Server</Table.ColumnHeader>
-          <Table.ColumnHeader>Status</Table.ColumnHeader>
-          <Table.ColumnHeader textAlign="end">Response time</Table.ColumnHeader>
-          <Table.ColumnHeader textAlign="end">Bots</Table.ColumnHeader>
+          <Table.ColumnHeader>
+            <Trans>Server</Trans>
+          </Table.ColumnHeader>
+          <Table.ColumnHeader>
+            <Trans>Status</Trans>
+          </Table.ColumnHeader>
+          <Table.ColumnHeader textAlign="end">
+            <Trans>Response time</Trans>
+          </Table.ColumnHeader>
+          <Table.ColumnHeader textAlign="end">
+            <Trans>Bots</Trans>
+          </Table.ColumnHeader>
         </Table.Row>
       </Table.Header>
       <Table.Body>
@@ -92,7 +105,9 @@ function Servers({ servers }) {
                 {server.status}
               </Badge>
             </Table.Cell>
-            <Table.Cell textAlign="end">{server.latencyMs} ms</Table.Cell>
+            <Table.Cell textAlign="end">
+              <Trans>{server.latencyMs} ms</Trans>
+            </Table.Cell>
             <Table.Cell textAlign="end">{server.bots}</Table.Cell>
           </Table.Row>
         ))}
@@ -137,29 +152,42 @@ function BotStatus({ botStatus, total }) {
 }
 
 function Status({ status }) {
+  const { t } = useLingui();
+
   return (
     <>
-      <SubHeading>Servers</SubHeading>
+      <SubHeading>
+        <Trans>Servers</Trans>
+      </SubHeading>
       <Servers servers={status.servers} />
 
-      <SubHeading>Users</SubHeading>
+      <SubHeading>
+        <Trans>Users</Trans>
+      </SubHeading>
       <SimpleGrid columns={[2, 4]} gap={4}>
-        <Figure label="Users" value={status.users.total} />
-        <Figure label="Confirmed email" value={status.users.confirmedEmail} />
-        <Figure label="Two-step verification" value={status.users.mfa} />
-        <Figure label="Passkeys" value={status.users.passkeys} />
+        <Figure label={t`Users`} value={status.users.total} />
+        <Figure
+          label={t`Confirmed email`}
+          value={status.users.confirmedEmail}
+        />
+        <Figure label={t`Two-step verification`} value={status.users.mfa} />
+        <Figure label={t`Passkeys`} value={status.users.passkeys} />
       </SimpleGrid>
 
-      <SubHeading>Bots by type</SubHeading>
+      <SubHeading>
+        <Trans>Bots by type</Trans>
+      </SubHeading>
       <SimpleGrid columns={[2, 3, 6]} gap={4}>
         {Object.entries(BOT_TYPE_LABELS).map(([type, label]) => (
           <Figure key={type} label={label} value={status.botTypes[type] ?? 0} />
         ))}
       </SimpleGrid>
 
-      <SubHeading>Bot status</SubHeading>
+      <SubHeading>
+        <Trans>Bot status</Trans>
+      </SubHeading>
       <Text color="fg.muted" fontSize="sm" marginBottom={4}>
-        From the alert poller&apos;s last check of each bot.{" "}
+        <Trans>From the alert poller&apos;s last check of each bot.</Trans>{" "}
         {status.lastPoll
           ? `Last poll: ${new Date(status.lastPoll).toLocaleString()}.`
           : "No bot has been checked yet."}
@@ -187,11 +215,21 @@ export default function Manage({
       variant="line"
     >
       <Tabs.List>
-        <Tabs.Trigger value="status">Status</Tabs.Trigger>
-        <Tabs.Trigger value="users">Users</Tabs.Trigger>
-        <Tabs.Trigger value="bots">Bots</Tabs.Trigger>
-        <Tabs.Trigger value="templates">Templates</Tabs.Trigger>
-        <Tabs.Trigger value="audit">Audit log</Tabs.Trigger>
+        <Tabs.Trigger value="status">
+          <Trans>Status</Trans>
+        </Tabs.Trigger>
+        <Tabs.Trigger value="users">
+          <Trans>Users</Trans>
+        </Tabs.Trigger>
+        <Tabs.Trigger value="bots">
+          <Trans>Bots</Trans>
+        </Tabs.Trigger>
+        <Tabs.Trigger value="templates">
+          <Trans>Templates</Trans>
+        </Tabs.Trigger>
+        <Tabs.Trigger value="audit">
+          <Trans>Audit log</Trans>
+        </Tabs.Trigger>
       </Tabs.List>
       <Tabs.Content value={tab}>
         {tab === "status" && status ? <Status status={status} /> : null}

@@ -1,4 +1,5 @@
 "use client";
+import { Trans, useLingui } from "@lingui/react/macro";
 
 import { useState } from "react";
 import { useRouter } from "next/navigation";
@@ -56,6 +57,8 @@ const formatDate = (value) =>
   value ? new Date(value).toLocaleDateString() : "Never";
 
 function Filters({ params }) {
+  const { t } = useLingui();
+
   const update = useParamUpdater();
 
   return (
@@ -63,7 +66,7 @@ function Filters({ params }) {
       <SearchBox
         initial={params.q ?? ""}
         onSearch={(q) => update({ q })}
-        placeholder="Search username or email"
+        placeholder={t`Search username or email`}
         width="64"
       />
       {FILTERS.map(([name, label, options]) => (
@@ -73,7 +76,9 @@ function Filters({ params }) {
             onChange={(e) => update({ [name]: e.target.value })}
             value={params[name] ?? ""}
           >
-            <option value="">{label}: any</option>
+            <option value="">
+              <Trans>{label}: any</Trans>
+            </option>
             {Object.entries(options).map(([value, text]) => (
               <option key={value} value={value}>
                 {text}
@@ -112,6 +117,8 @@ function SortHeader({ field, users, textAlign }) {
 }
 
 export default function UsersTab({ params, users }) {
+  const { t } = useLingui();
+
   const router = useRouter();
   const [selected, setSelected] = useState([]);
   const [editing, setEditing] = useState(null);
@@ -146,7 +153,9 @@ export default function UsersTab({ params, users }) {
         marginTop={4}
         wrap="wrap"
       >
-        <Text fontSize="sm">{selected.length} selected</Text>
+        <Text fontSize="sm">
+          <Trans>{selected.length} selected</Trans>
+        </Text>
         <Button
           color="fg"
           disabled={!selected.length}
@@ -154,7 +163,7 @@ export default function UsersTab({ params, users }) {
           size="sm"
           variant="outline"
         >
-          Email selected
+          <Trans>Email selected</Trans>
         </Button>
         <Button
           color="fg"
@@ -165,7 +174,7 @@ export default function UsersTab({ params, users }) {
           size="sm"
           variant="outline"
         >
-          View bots
+          <Trans>View bots</Trans>
         </Button>
         <Button
           color="fg"
@@ -174,7 +183,7 @@ export default function UsersTab({ params, users }) {
           size="sm"
           variant="outline"
         >
-          Delete selected
+          <Trans>Delete selected</Trans>
         </Button>
         <Button
           color="white"
@@ -182,7 +191,7 @@ export default function UsersTab({ params, users }) {
           onClick={() => setAdding(true)}
           size="sm"
         >
-          Add user
+          <Trans>Add user</Trans>
         </Button>
         {selected.length ? (
           <Button
@@ -191,7 +200,7 @@ export default function UsersTab({ params, users }) {
             size="sm"
             variant="ghost"
           >
-            Clear selection
+            <Trans>Clear selection</Trans>
           </Button>
         ) : null}
       </Stack>
@@ -202,14 +211,18 @@ export default function UsersTab({ params, users }) {
             <Table.Row>
               <Table.ColumnHeader>
                 <Checkbox
-                  aria-label="Select all on this page"
+                  aria-label={t`Select all on this page`}
                   checked={allOnPage}
                   onCheckedChange={(e) => togglePage(!!e.checked)}
                 />
               </Table.ColumnHeader>
               <SortHeader field="username" users={users} />
-              <Table.ColumnHeader>Email</Table.ColumnHeader>
-              <Table.ColumnHeader>Two-step</Table.ColumnHeader>
+              <Table.ColumnHeader>
+                <Trans>Email</Trans>
+              </Table.ColumnHeader>
+              <Table.ColumnHeader>
+                <Trans>Two-step</Trans>
+              </Table.ColumnHeader>
               <SortHeader field="bots" textAlign="end" users={users} />
               <SortHeader field="created" users={users} />
               <SortHeader field="lastLogin" users={users} />
@@ -230,7 +243,7 @@ export default function UsersTab({ params, users }) {
                   {user.username}
                   {user.isAdmin ? (
                     <Badge colorPalette="purple" marginInlineStart={2}>
-                      admin
+                      <Trans>admin</Trans>
                     </Badge>
                   ) : null}
                 </Table.Cell>
@@ -282,7 +295,7 @@ export default function UsersTab({ params, users }) {
       </Box>
       {users.users.length ? null : (
         <Text fontSize="sm" marginTop={4}>
-          No users match.
+          <Trans>No users match.</Trans>
         </Text>
       )}
 
