@@ -8,6 +8,7 @@ import { prisma } from "@/lib/prisma";
 
 // actions
 import { formatCsml } from "./formatBot";
+import { buildFlows } from "@/app/_lib/botFlows";
 import { findBotForUser } from "@/app/_lib/botAccess";
 import { recordAdminAction } from "@/app/_lib/admin";
 
@@ -19,22 +20,14 @@ import { emsUrl, sendBitpartMessage } from "@/app/_lib/bitpart";
 export const updateBotBitpart = async (data, bitpartId, passcode, host) => {
   const appsEndpoint = emsUrl("ems");
 
-  // format csml
-  const formattedCsml = await formatCsml(data, passcode);
+  const flows = await buildFlows(data, passcode, formatCsml);
 
   const jsonUpdateBot = {
     message_type: "CreateBot",
     data: {
       id: bitpartId,
       apps_endpoint: appsEndpoint,
-      flows: [
-        {
-          id: "Default",
-          name: "Default",
-          content: formattedCsml,
-          commands: [],
-        },
-      ],
+      flows,
       default_flow: "Default",
     },
   };

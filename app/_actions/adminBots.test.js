@@ -143,7 +143,11 @@ describe("admin access to other people's bots", () => {
         data: expect.objectContaining({ id: "Tips_alice" }),
       }),
     );
-    expect(mocks.formatCsml).toHaveBeenCalledWith(expect.anything(), "OLD1");
+    expect(mocks.formatCsml).toHaveBeenCalledWith(
+      expect.anything(),
+      "OLD1",
+      "en",
+    );
     expect(bot.name).toBe("New name");
     expect(bot).not.toHaveProperty("editingAsAdmin");
     expect(actions()).toEqual(["bot.edit"]);
@@ -223,7 +227,11 @@ describe("re-save and admin code", () => {
     expect((await adminSetPasscode("b1", " new99 ")).success).toMatch(
       /changed/,
     );
-    expect(mocks.formatCsml).toHaveBeenCalledWith(expect.anything(), "NEW99");
+    expect(mocks.formatCsml).toHaveBeenCalledWith(
+      expect.anything(),
+      "NEW99",
+      "en",
+    );
     expect(bot.passcode).toBe("NEW99");
     expect(JSON.stringify(mocks.recordAdminAction.mock.calls)).not.toContain(
       "NEW99",

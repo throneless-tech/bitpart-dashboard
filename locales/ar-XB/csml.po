@@ -1300,6 +1300,11 @@ msgctxt "keyword"
 msgid "human"
 msgstr "[!!ĥũḿàń!!]"
 
+#: app/_lib/botFlows.js
+msgctxt "keyword"
+msgid "language"
+msgstr "[!!ĺàńĝũàĝē!!]"
+
 #: csml/broadcast.csml:331
 #: csml/broadcast.csml:367
 #: csml/broadcast.csml:399
