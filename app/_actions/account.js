@@ -297,6 +297,7 @@ export const verifyEmail = traceAction("action.verifyEmail", async (token) => {
     await trySend("email changed notice", () =>
       sendEmailChangedNotice({
         username: user.username,
+        locale: user.locale,
         oldEmail,
         newEmail,
       }),

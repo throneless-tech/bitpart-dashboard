@@ -167,7 +167,12 @@ export const CHECK_BOT_SELECT = {
   lastSendStatus: true,
   challengeToken: true,
   creator: {
-    select: { username: true, email: true, notifyBotIssues: true },
+    select: {
+      username: true,
+      email: true,
+      notifyBotIssues: true,
+      locale: true,
+    },
   },
 };
 

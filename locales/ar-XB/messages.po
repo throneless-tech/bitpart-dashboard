@@ -13,8 +13,16 @@ msgstr ""
 "Language-Team: \n"
 "Plural-Forms: \n"
 
+#: app/_lib/accountEmails.js:175
+msgid " The bot will try again after {time}."
+msgstr ""
+
 #: app/_components/header.js:50
 msgid "About Us"
+msgstr ""
+
+#: app/_lib/accountEmails.js:31
+msgid "Confirm your Bitpart email address"
 msgstr ""
 
 #: app/_components/header.js:56
@@ -24,6 +32,64 @@ msgstr ""
 
 #: app/_components/header.js:51
 msgid "FAQ"
+msgstr ""
+
+#: app/_lib/accountEmails.js:197
+msgid ""
+"Hi {username},\n"
+"\n"
+"{text}\n"
+"\n"
+"{footer}"
+msgstr ""
+
+#: app/_lib/accountEmails.js:32
+msgid ""
+"Hi {username},\n"
+"\n"
+"Please confirm this email address for your Bitpart account by opening the link below. The link expires in 24 hours.\n"
+"\n"
+"{link}\n"
+"\n"
+"If you didn't ask for this, you can ignore this email."
+msgstr ""
+
+#: app/_lib/accountEmails.js:74
+msgid ""
+"Hi {username},\n"
+"\n"
+"Someone asked to reset the password for your Bitpart account. To choose a new password, open the link below. The link expires in 1 hour.\n"
+"\n"
+"{link}\n"
+"\n"
+"If you didn't ask for this, you can ignore this email. Your password won't change."
+msgstr ""
+
+#: app/_lib/accountEmails.js:120
+msgid ""
+"Hi {username},\n"
+"\n"
+"The email address on your Bitpart account was changed to {newEmail}. This address will no longer be used for your account.\n"
+"\n"
+"If you didn't make this change, please contact us at contact@bitp.art."
+msgstr ""
+
+#: app/_lib/accountEmails.js:213
+msgid ""
+"Hi {username},\n"
+"\n"
+"The password for your Bitpart account was just changed, and you've been logged out everywhere.\n"
+"\n"
+"If you didn't make this change, reset your password straight away from the login page, or contact us at contact@bitp.art."
+msgstr ""
+
+#: app/_lib/accountEmails.js:100
+msgid ""
+"Hi {username},\n"
+"\n"
+"Your Bitpart sign-in code is {code}. It expires in {minutes} minutes.\n"
+"\n"
+"If you didn't just try to log in, someone else may know your password. Change it from your settings page."
 msgstr ""
 
 #: app/_components/languageSelect.jsx:34
@@ -55,6 +121,10 @@ msgstr ""
 msgid "My Bots"
 msgstr ""
 
+#: app/_lib/accountEmails.js:73
+msgid "Reset your Bitpart password"
+msgstr ""
+
 #: app/_components/languageSelect.jsx:38
 msgid "Same as my browser"
 msgstr ""
@@ -64,10 +134,79 @@ msgstr ""
 msgid "Settings"
 msgstr ""
 
+#: app/_lib/accountEmails.js:165
+msgid ""
+"Signal is asking your bot \"{name}\" to solve a captcha before it can send more messages. Until it's solved, the bot can't send messages.\n"
+"\n"
+"Open the link below for instructions:\n"
+"\n"
+"{link}"
+msgstr ""
+
+#: app/_lib/accountEmails.js:178
+msgid ""
+"Signal is temporarily limiting how many messages your bot \"{name}\" can send.{retry}\n"
+"\n"
+"You don't need to do anything; this usually clears up by itself. If it keeps happening, the bot may be sending too many messages too quickly."
+msgstr ""
+
 #: app/_components/header.js:52
 msgid "Terms of Use and Privacy"
 msgstr ""
 
 #: app/_components/languageSelect.jsx:47
 msgid "Used for the dashboard and the emails we send you."
+msgstr ""
+
+#: app/_lib/accountEmails.js:130
+msgid ""
+"You're getting this because bot problem emails are turned on for your Bitpart account. You can turn them off on your settings page:\n"
+"\n"
+"{link}"
+msgstr ""
+
+#: app/_lib/accountEmails.js:152
+msgid "Your Bitpart bot \"{name}\" couldn't send a message"
+msgstr ""
+
+#: app/_lib/accountEmails.js:177
+msgid "Your Bitpart bot \"{name}\" is being rate limited by Signal"
+msgstr ""
+
+#: app/_lib/accountEmails.js:140
+msgid "Your Bitpart bot \"{name}\" is no longer linked to Signal"
+msgstr ""
+
+#: app/_lib/accountEmails.js:164
+msgid "Your Bitpart bot \"{name}\" needs a captcha solved"
+msgstr ""
+
+#: app/_lib/accountEmails.js:119
+msgid "Your Bitpart email address was changed"
+msgstr ""
+
+#: app/_lib/accountEmails.js:212
+msgid "Your Bitpart password was changed"
+msgstr ""
+
+#: app/_lib/accountEmails.js:99
+msgid "Your Bitpart sign-in code"
+msgstr ""
+
+#: app/_lib/accountEmails.js:153
+msgid ""
+"Your bot \"{name}\" failed the last time it tried to send a message on Signal.\n"
+"\n"
+"If this keeps happening, check the bot's status on My Bots, and try re-linking it:\n"
+"\n"
+"{link}"
+msgstr ""
+
+#: app/_lib/accountEmails.js:141
+msgid ""
+"Your bot \"{name}\" has stopped being linked to its Signal account, so it can't send or receive messages.\n"
+"\n"
+"To fix this, open My Bots and choose \"Re-link this bot\" on the bot's card, then scan the QR code with Signal:\n"
+"\n"
+"{link}"
 msgstr ""

@@ -1,14 +1,97 @@
 {
   "messages": {
     "/lDBHm": ["FAQ"],
+    "4cCpR3": [
+      "Hi ",
+      ["username"],
+      ",\n\nThe email address on your Bitpart account was changed to ",
+      ["newEmail"],
+      ". This address will no longer be used for your account.\n\nIf you didn't make this change, please contact us at contact@bitp.art."
+    ],
+    "7iyff+": [" The bot will try again after ", ["time"], "."],
+    "8SHrg0": [
+      "Your bot \"",
+      ["name"],
+      "\" failed the last time it tried to send a message on Signal.\n\nIf this keeps happening, check the bot's status on My Bots, and try re-linking it:\n\n",
+      ["link"]
+    ],
+    "9zLVe1": ["Your Bitpart email address was changed"],
     "Bc9NwP": ["Terms of Use and Privacy"],
     "C0LCKN": ["About Us"],
+    "CVXUIc": [
+      "Signal is asking your bot \"",
+      ["name"],
+      "\" to solve a captcha before it can send more messages. Until it's solved, the bot can't send messages.\n\nOpen the link below for instructions:\n\n",
+      ["link"]
+    ],
+    "EJ8FSd": ["Reset your Bitpart password"],
+    "IU+70d": [
+      "Hi ",
+      ["username"],
+      ",\n\nSomeone asked to reset the password for your Bitpart account. To choose a new password, open the link below. The link expires in 1 hour.\n\n",
+      ["link"],
+      "\n\nIf you didn't ask for this, you can ignore this email. Your password won't change."
+    ],
+    "JRLn+d": [
+      "Hi ",
+      ["username"],
+      ",\n\nYour Bitpart sign-in code is ",
+      ["code"],
+      ". It expires in ",
+      ["minutes"],
+      " minutes.\n\nIf you didn't just try to log in, someone else may know your password. Change it from your settings page."
+    ],
+    "JYFDF7": ["Your Bitpart bot \"", ["name"], "\" needs a captcha solved"],
     "Ng063n": ["Donate"],
+    "Pfh6/f": ["Your Bitpart password was changed"],
+    "SYK+J2": [
+      "Your bot \"",
+      ["name"],
+      "\" has stopped being linked to its Signal account, so it can't send or receive messages.\n\nTo fix this, open My Bots and choose \"Re-link this bot\" on the bot's card, then scan the QR code with Signal:\n\n",
+      ["link"]
+    ],
     "Tz0i8g": ["Settings"],
+    "X42+2n": [
+      "Your Bitpart bot \"",
+      ["name"],
+      "\" is no longer linked to Signal"
+    ],
+    "ZObjGi": ["Confirm your Bitpart email address"],
+    "a6Gh2O": ["Hi ", ["username"], ",\n\n", ["text"], "\n\n", ["footer"]],
+    "b3SOFQ": [
+      "Hi ",
+      ["username"],
+      ",\n\nPlease confirm this email address for your Bitpart account by opening the link below. The link expires in 24 hours.\n\n",
+      ["link"],
+      "\n\nIf you didn't ask for this, you can ignore this email."
+    ],
+    "dy091a": ["Your Bitpart sign-in code"],
     "nLtonA": ["Logout not successful. Contact an administrator."],
     "nOhz3x": ["Logout"],
+    "p307gt": ["Your Bitpart bot \"", ["name"], "\" couldn't send a message"],
+    "pIocUE": [
+      "Signal is temporarily limiting how many messages your bot \"",
+      ["name"],
+      "\" can send.",
+      ["retry"],
+      "\n\nYou don't need to do anything; this usually clears up by itself. If it keeps happening, the bot may be sending too many messages too quickly."
+    ],
     "pVGjjU": ["Same as my browser"],
+    "pjW70h": [
+      "Hi ",
+      ["username"],
+      ",\n\nThe password for your Bitpart account was just changed, and you've been logged out everywhere.\n\nIf you didn't make this change, reset your password straight away from the login page, or contact us at contact@bitp.art."
+    ],
+    "rFqdNr": [
+      "Your Bitpart bot \"",
+      ["name"],
+      "\" is being rate limited by Signal"
+    ],
     "unqx8n": ["Used for the dashboard and the emails we send you."],
+    "v1kxui": [
+      "You're getting this because bot problem emails are turned on for your Bitpart account. You can turn them off on your settings page:\n\n",
+      ["link"]
+    ],
     "vXIe7J": ["Language"],
     "wckWOP": ["Manage"],
     "xpgPPI": ["My Bots"],

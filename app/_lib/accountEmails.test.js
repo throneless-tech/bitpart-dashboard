@@ -58,3 +58,31 @@ describe("sendBotAlert", () => {
     expect(sent().subject).toContain("Acme");
   });
 });
+
+describe("email language", () => {
+  it("uses the recipient's locale, falling back to English", async () => {
+    await sendBotAlert({ user, bot, kind: "unlinked" });
+    await sendBotAlert({
+      user: { ...user, locale: "ar-XB" },
+      bot,
+      kind: "unlinked",
+    });
+    await sendBotAlert({
+      user: { ...user, locale: "xx" },
+      bot,
+      kind: "unlinked",
+    });
+
+    const [english, pseudo, unknown] = mocks.sendMail.mock.calls.map(
+      ([m]) => m,
+    );
+
+    expect(english.subject).toBe(
+      'Your Bitpart bot "Acme" is no longer linked to Signal',
+    );
+    expect(pseudo.subject).not.toBe(english.subject);
+    expect(pseudo.subject).toContain("Acme");
+    expect(pseudo.text).toContain("https://dash.example/my-bots");
+    expect(unknown.subject).toBe(english.subject);
+  });
+});
