@@ -5,16 +5,9 @@
 // Remove once an admin panel can do this.
 
 import { prisma } from "@/lib/prisma";
-import { updateBotBitpart } from "@/app/_actions/updateBot";
-import { escapeSpecials } from "@/app/_utils/escapeSpecials";
+import { resaveBot } from "@/app/_lib/resaveBot";
 
 const apply = process.argv.includes("--apply");
-
-// the edit form submits empty inputs as "", which formatCsml expects
-const asSubmitted = (bot) =>
-  Object.fromEntries(
-    Object.entries(bot).map(([key, value]) => [key, value ?? ""]),
-  );
 
 async function main() {
   const bots = await prisma.bot.findMany({ orderBy: { createdAt: "asc" } });
@@ -32,17 +25,7 @@ async function main() {
     }
 
     try {
-      const response = await updateBotBitpart(
-        escapeSpecials(asSubmitted(bot)),
-        bot.bitpartId,
-        bot.passcode,
-        bot.instance,
-      );
-
-      if (response?.message_type === "Error") {
-        throw new Error(JSON.stringify(response.data?.response));
-      }
-
+      await resaveBot(bot);
       console.log(`re-saved ${label}`);
     } catch (error) {
       failed++;

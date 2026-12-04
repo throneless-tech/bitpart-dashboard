@@ -44,8 +44,6 @@ export const adminState = async () => {
   return { status: hasSecondFactor(user) ? "admin" : "no_mfa", user };
 };
 
-export class AdminRequiredError extends Error {}
-
 export const requireAdmin = async () => {
   const { status, user } = await adminState();
 
@@ -58,9 +56,7 @@ export const requireAdmin = async () => {
   }
 
   if (status === "no_mfa") {
-    throw new AdminRequiredError(
-      "Set up two-step verification in Settings before using admin tools.",
-    );
+    redirect("/manage");
   }
 
   return user;

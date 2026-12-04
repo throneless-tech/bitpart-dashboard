@@ -158,6 +158,19 @@ const recordCheck = (bot, outcome) =>
     data: { lastCheckedAt: new Date(), lastCheckOutcome: outcome },
   });
 
+export const CHECK_BOT_SELECT = {
+  id: true,
+  bitpartId: true,
+  instance: true,
+  botName: true,
+  lastLinkStatus: true,
+  lastSendStatus: true,
+  challengeToken: true,
+  creator: {
+    select: { username: true, email: true, notifyBotIssues: true },
+  },
+};
+
 export const checkBot = async (bot, { cooldownMs }) => {
   let response;
 
@@ -274,20 +287,7 @@ export const pollOnce = async (
   { intervalMs, cooldownMs, concurrency },
   { random = Math.random, wait = sleep } = {},
 ) => {
-  const bots = await prisma.bot.findMany({
-    select: {
-      id: true,
-      bitpartId: true,
-      instance: true,
-      botName: true,
-      lastLinkStatus: true,
-      lastSendStatus: true,
-      challengeToken: true,
-      creator: {
-        select: { username: true, email: true, notifyBotIssues: true },
-      },
-    },
-  });
+  const bots = await prisma.bot.findMany({ select: CHECK_BOT_SELECT });
 
   // spread over 90% of the interval so a run finishes before the next starts
   const schedule = bots

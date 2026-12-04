@@ -2,6 +2,7 @@
 
 import { prisma } from "@/lib/prisma";
 import { botLimit } from "@/app/_lib/botLimit";
+import { findBotForUser } from "@/app/_lib/botAccess";
 
 // actions
 import { getUser } from "./getUser";
@@ -13,12 +14,22 @@ export const getUserBots = async (username) => {
   try {
     const user = await getUser(username);
 
-    const bots = await prisma.bot.findMany({
-      where: {
-        creatorId: user.id,
-      },
-      omit,
-    });
+    const [bots, grants] = await Promise.all([
+      prisma.bot.findMany({
+        where: {
+          creatorId: user.id,
+        },
+        omit,
+        include: { template: { select: { name: true } } },
+      }),
+      prisma.botTemplateGrant.findMany({
+        where: { userId: user.id },
+        select: {
+          template: { select: { id: true, name: true, description: true } },
+        },
+        orderBy: { template: { name: "asc" } },
+      }),
+    ]);
 
     return {
       bots,
@@ -26,6 +37,7 @@ export const getUserBots = async (username) => {
         consent_agree: user.consent_agree,
         maxBots: botLimit(user),
       },
+      templates: grants.map((g) => g.template),
     };
   } catch (error) {
     throw new Error(error.message);
@@ -33,18 +45,17 @@ export const getUserBots = async (username) => {
 };
 
 export const getBot = async (botId, username) => {
-  try {
-    const user = await getUser(username);
-    const bot = await prisma.bot.findUnique({
-      where: {
-        id: botId,
-        creatorId: user.id,
-      },
-      omit,
-    });
+  const access = await findBotForUser(botId, username);
 
-    return bot;
-  } catch (error) {
-    throw new Error(error.message);
+  if (!access) {
+    return null;
   }
+
+  if (!access.asAdmin) {
+    return access.bot;
+  }
+
+  const { creator, ...bot } = access.bot;
+
+  return { ...bot, editingAsAdmin: true, ownerUsername: creator?.username };
 };

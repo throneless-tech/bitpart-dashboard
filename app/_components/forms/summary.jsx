@@ -31,10 +31,19 @@ import { expireTimerSeconds, formatExpireTimer } from "@/app/_lib/expireTimer";
 // fonts
 import { geistMono } from "@/app/fonts";
 
+const HIDDEN = [
+  "template",
+  "templateId",
+  "lastCheckedAt",
+  "lastCheckOutcome",
+  "ownerUsername",
+];
+
 export const Summary = ({ data, errors, botId, username }) => {
   const [bot, setBot] = useState(null);
   const [isFetching, setIsFetching] = useState(true);
   const [notAllowed, setNotAllowed] = useState(false);
+  const [ownerUsername, setOwnerUsername] = useState(null);
 
   const fetchBot = useCallback(async () => {
     try {
@@ -42,9 +51,19 @@ export const Summary = ({ data, errors, botId, username }) => {
 
       if (!fetchedBot) {
         setNotAllowed(true);
+        return;
       }
 
-      setBot(fetchedBot);
+      const shown = Object.fromEntries(
+        Object.entries(fetchedBot).filter(([key]) => !HIDDEN.includes(key)),
+      );
+
+      setBot(
+        fetchedBot.template
+          ? { ...shown, template: fetchedBot.template.name }
+          : shown,
+      );
+      setOwnerUsername(fetchedBot.ownerUsername);
     } catch (error) {
       setNotAllowed(true);
     } finally {
@@ -95,7 +114,11 @@ export const Summary = ({ data, errors, botId, username }) => {
             direction={["column", "row"]}
             justifyContent="space-between"
           >
-            <Text>Here is your bot summary:</Text>
+            <Text>
+              {bot?.editingAsAdmin
+                ? `Viewing ${ownerUsername}'s bot as an admin:`
+                : "Here is your bot summary:"}
+            </Text>
             <Stack direction="row">
               <Button
                 as="a"

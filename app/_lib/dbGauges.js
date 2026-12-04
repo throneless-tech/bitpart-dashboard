@@ -12,11 +12,11 @@ import { errorFields, logger } from "@/app/_lib/logger";
 
 export const REFRESH_MS = 60 * 1000;
 
-const emailBucket = (user) =>
+export const emailBucket = (user) =>
   !realEmail(user) ? "none" : user.emailVerified ? "confirmed" : "unconfirmed";
 
 // the same rules as loginMethods() in app/_lib/mfa.js
-const mfaBucket = (user) => {
+export const mfaBucket = (user) => {
   const totp = !!user.twoFactor?.verified;
   const email = !!user.emailOtpEnabled && canUseEmailCodes(user);
 

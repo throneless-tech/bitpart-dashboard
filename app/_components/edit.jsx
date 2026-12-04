@@ -31,6 +31,7 @@ import { useColorModeValue } from "@/app/_components/ui/color-mode";
 
 // form imports
 import { BasicsForm } from "@/app/_components/forms/basics";
+import { CustomForm } from "@/app/_components/forms/custom";
 import { BroadcastForm } from "@/app/_components/forms/broadcast";
 import { EsimForm } from "@/app/_components/forms/esim";
 import { HelpdeskForm } from "@/app/_components/forms/helpdesk";
@@ -200,12 +201,19 @@ export default function EditBotFlow({ botId, username }) {
         <Heading as="h1" marginBottom={4} size="xl">
           Edit{` ${bot?.botName}`}
         </Heading>
+        {bot?.editingAsAdmin ? (
+          <Text color="orange.500" fontSize="sm" marginBottom={4}>
+            You&apos;re editing {bot.ownerUsername}&apos;s bot as an admin.
+          </Text>
+        ) : null}
         <FormProvider {...methods}>
-          <BasicsForm bot={bot} />
+          {bot?.botType === "custom" ? null : <BasicsForm bot={bot} />}
           <Heading as="h2" marginBottom={4} size="md">
             Bot specifics
           </Heading>
-          {bot?.botType == "broadcast" ? (
+          {bot?.botType === "custom" ? (
+            <CustomForm bot={bot} />
+          ) : bot?.botType == "broadcast" ? (
             <>
               <Text fontSize="sm" marginBottom={8}>
                 Anyone who has signed up to receive messages from your bot will

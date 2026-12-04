@@ -151,6 +151,7 @@ export default function CreateBotFlow({ username }) {
   const [isFetching, setIsFetching] = useState(false);
   const [botPasscode, setBotPasscode] = useState("");
   const [qrLink, setQRLink] = useState("");
+  const [templates, setTemplates] = useState([]);
 
   const step = searchParams.get("step");
 
@@ -158,6 +159,7 @@ export default function CreateBotFlow({ username }) {
   useEffect(() => {
     async function fetchBots() {
       const fetched = await getUserBots(username);
+      setTemplates(fetched?.templates ?? []);
 
       if (
         fetched?.user?.consent_agree === false ||
@@ -423,6 +425,48 @@ export default function CreateBotFlow({ username }) {
                   ))}
                 </Stack>
               </RadioCardRoot>
+              {templates.length ? (
+                <Box marginX="auto" maxW="4xl">
+                  <Text fontSize="sm" fontWeight="bold">
+                    Or start from a custom bot made for you:
+                  </Text>
+                  <Stack
+                    direction={["column", "row"]}
+                    flexWrap="wrap"
+                    gap={4}
+                    marginTop={3}
+                  >
+                    {templates.map((template) => (
+                      <Box
+                        borderRadius="md"
+                        borderWidth="1px"
+                        key={template.id}
+                        padding={4}
+                        width={300}
+                      >
+                        <Text className={geistMono.className} fontWeight="bold">
+                          {template.name}
+                        </Text>
+                        {template.description ? (
+                          <Text fontSize="sm" marginTop={1}>
+                            {template.description}
+                          </Text>
+                        ) : null}
+                        <Button
+                          as="a"
+                          color="fg"
+                          href={`/create/custom/${template.id}`}
+                          marginTop={3}
+                          size="sm"
+                          variant="outline"
+                        >
+                          Use this
+                        </Button>
+                      </Box>
+                    ))}
+                  </Stack>
+                </Box>
+              ) : null}
             </StepsContent>
             <StepsContent
               index={1}

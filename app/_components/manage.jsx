@@ -11,6 +11,12 @@ import {
   Text,
 } from "@chakra-ui/react";
 
+import { useRouter } from "next/navigation";
+
+import AuditTab from "@/app/_components/manageAudit";
+import BotsTab from "@/app/_components/manageBots";
+import TemplatesTab from "@/app/_components/manageTemplates";
+import UsersTab from "@/app/_components/manageUsers";
 import { geistMono } from "@/app/fonts";
 
 const SERVER_COLORS = {
@@ -163,14 +169,46 @@ function Status({ status }) {
   );
 }
 
-export default function Manage({ status }) {
+export const MANAGE_TABS = ["status", "users", "bots", "templates", "audit"];
+
+export default function Manage({
+  tab,
+  params,
+  status,
+  users,
+  bots,
+  templates,
+  audit,
+}) {
+  const router = useRouter();
+
   return (
-    <Tabs.Root defaultValue="status" variant="line">
+    <Tabs.Root
+      onValueChange={(e) => router.push(`/manage?tab=${e.value}`)}
+      value={tab}
+      variant="line"
+    >
       <Tabs.List>
         <Tabs.Trigger value="status">Status</Tabs.Trigger>
+        <Tabs.Trigger value="users">Users</Tabs.Trigger>
+        <Tabs.Trigger value="bots">Bots</Tabs.Trigger>
+        <Tabs.Trigger value="templates">Templates</Tabs.Trigger>
+        <Tabs.Trigger value="audit">Audit log</Tabs.Trigger>
       </Tabs.List>
-      <Tabs.Content value="status">
-        <Status status={status} />
+      <Tabs.Content value={tab}>
+        {tab === "status" && status ? <Status status={status} /> : null}
+        {tab === "users" && users ? (
+          <UsersTab params={params} users={users} />
+        ) : null}
+        {tab === "bots" && bots ? (
+          <BotsTab bots={bots} params={params} />
+        ) : null}
+        {tab === "templates" && templates ? (
+          <TemplatesTab params={params} templates={templates} />
+        ) : null}
+        {tab === "audit" && audit ? (
+          <AuditTab audit={audit} params={params} />
+        ) : null}
       </Tabs.Content>
     </Tabs.Root>
   );

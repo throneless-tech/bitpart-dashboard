@@ -1,6 +1,6 @@
 // better auth needs an email on every user, so accounts without one get a
 // unique address on a reserved domain. it is never shown, compared or mailed.
-const PLACEHOLDER_DOMAIN = "@no-email.invalid";
+export const PLACEHOLDER_DOMAIN = "@no-email.invalid";
 
 export const newPlaceholderEmail = () =>
   `${globalThis.crypto.randomUUID()}${PLACEHOLDER_DOMAIN}`;

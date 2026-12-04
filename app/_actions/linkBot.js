@@ -2,7 +2,7 @@
 import { traceAction } from "@/app/_lib/otel";
 import { prisma } from "@/lib/prisma";
 import { getUser } from "./getUser";
-import { linkChannelBitpart } from "./createBot";
+import { relinkSignal } from "@/app/_lib/botChannel";
 import {
   readBotBitpart,
   signalChannelHealth,
@@ -154,39 +154,6 @@ export const relinkBot = traceAction(
   async (botId, username) => {
     const bot = await getOwnedBot(botId, username);
 
-    const channelLink = await linkChannelBitpart(
-      bot.bitpartId,
-      bot.instance,
-      bot.botName,
-    );
-
-    if (channelLink?.message_type === "Error") {
-      recordBotEvent({
-        event: "relinked",
-        botType: bot.botType,
-        botId: bot.bitpartId,
-        outcome: "error",
-      });
-      throw new Error(channelLink.data.response);
-    }
-
-    const qrLink = channelLink.data.response;
-
-    await prisma.bot.update({
-      where: {
-        id: bot.id,
-        creatorId: bot.creatorId,
-      },
-      data: {
-        qrLink,
-      },
-    });
-
-    recordBotEvent({
-      event: "relinked",
-      botType: bot.botType,
-      botId: bot.bitpartId,
-    });
-    return { qr: qrLink };
+    return relinkSignal(bot);
   },
 );

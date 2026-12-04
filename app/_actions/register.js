@@ -3,17 +3,16 @@ import { traceAction } from "@/app/_lib/otel";
 import { errorFields, logger } from "@/app/_lib/logger";
 import { recordSignup as countSignup } from "@/app/_lib/events";
 import { isReservedUsername } from "@/app/_lib/admin-list";
-import { prisma } from "@/lib/prisma";
 import { headers } from "next/headers";
 import { redirect } from "next/navigation";
 
-import { betterAuthServer } from "@/auth";
 import { SignupSchema } from "../_lib/definitions";
-import { collectAuthMail, sendAuthMail } from "@/app/_lib/authMail";
+import { isPlaceholderEmail } from "@/app/_lib/placeholderEmail";
 import {
-  isPlaceholderEmail,
-  newPlaceholderEmail,
-} from "@/app/_lib/placeholderEmail";
+  accountExists,
+  createAccount,
+  sendConfirmation,
+} from "@/app/_lib/createAccount";
 import {
   clientIp,
   recordSignup,
@@ -72,21 +71,7 @@ export const register = traceAction(
         };
       }
 
-      const userFound = await prisma.user.findFirst({
-        where: {
-          OR: [
-            { username },
-            ...(email
-              ? [
-                  { email: { equals: email, mode: "insensitive" } },
-                  { pendingEmail: { equals: email, mode: "insensitive" } },
-                ]
-              : []),
-          ],
-        },
-      });
-
-      if (userFound || isPlaceholderEmail(email)) {
+      if ((await accountExists(username, email)) || isPlaceholderEmail(email)) {
         countSignup({ email, outcome: "duplicate" });
         return {
           error: {
@@ -95,24 +80,14 @@ export const register = traceAction(
         };
       }
 
-      const { user } = await betterAuthServer.api.signUpEmail({
-        body: {
-          email: email ?? newPlaceholderEmail(),
-          password,
-          name: username,
-          username,
-        },
-      });
+      const user = await createAccount({ username, email, password });
 
       await recordSignup(ip);
       countSignup({ email, outcome: "ok", userId: user?.id });
 
       if (email) {
         try {
-          const { mail } = await collectAuthMail(() =>
-            betterAuthServer.api.sendVerificationEmail({ body: { email } }),
-          );
-          await sendAuthMail(mail);
+          await sendConfirmation(email);
         } catch (error) {
           // the account is created either way; they can resend from settings
           logger.warn(errorFields(error), "failed to send confirmation email");

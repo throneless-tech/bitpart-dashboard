@@ -67,6 +67,16 @@ export const linkChannelBitpart = traceAction(
   },
 );
 
+const customBotData = (data) => ({
+  botType: "custom",
+  templateId: data.templateId,
+  botName: data.botName,
+  name: data.name,
+  expireTimer: data.expireTimer,
+  expireTimerCustomValue: data.expireTimerCustomValue,
+  expireTimerCustomUnit: data.expireTimerCustomUnit,
+});
+
 export const createBot = traceAction(
   "action.createBot",
   async (data, bitpartId, username, passcode) => {
@@ -97,6 +107,27 @@ export const createBot = traceAction(
               throw new Error(
                 `You can have at most ${limit} bots. Delete one to create another.`,
               );
+            }
+
+            if (data.templateId || data.botType === "custom") {
+              const grant = data.templateId
+                ? await tx.botTemplateGrant.findUnique({
+                    where: {
+                      userId_templateId: {
+                        userId: user.id,
+                        templateId: data.templateId,
+                      },
+                    },
+                  })
+                : null;
+
+              if (!grant) {
+                throw new Error("You can't create a bot from this template.");
+              }
+
+              data = customBotData(data);
+            } else {
+              delete data.templateId;
             }
 
             const expireTimer = expireTimerSeconds(data);

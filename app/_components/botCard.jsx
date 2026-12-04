@@ -74,6 +74,11 @@ export default function BotCard(props) {
         <Card.Title className={geistMono.className} mt="2">
           {bot.botName}
         </Card.Title>
+        {bot.botType === "custom" ? (
+          <Text color="fg.muted" fontSize="sm">
+            {bot.template?.name ?? "Custom bot"}
+          </Text>
+        ) : null}
         <ClientOnly>
           <BotLinkStatus bot={bot} username={username} />
           <Box>

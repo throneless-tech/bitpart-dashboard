@@ -9,6 +9,7 @@ import { prisma } from "@/lib/prisma";
 import { betterAuthServer } from "@/auth";
 import { getUser } from "./getUser";
 import { getVerifiedUser } from "@/app/_lib/verifiedUser";
+import { emailInUse, emailIs } from "@/app/_lib/emailInUse";
 import { canUseEmailCodes } from "@/app/_lib/mfa";
 import { collectAuthMail, sendAuthMail } from "@/app/_lib/authMail";
 import { clearMailThrottle, clearResetTokens } from "@/app/_lib/mailThrottle";
@@ -36,9 +37,6 @@ const EMAIL_TAKEN_ON_CONFIRM =
   "This email address is now used by another account. Please choose a different one.";
 
 const normalizeEmail = (value) => value?.trim().toLowerCase() || null;
-
-// match emails case-insensitively, in case any were stored as typed
-const emailIs = (email) => ({ equals: email, mode: "insensitive" });
 
 const isUniqueViolation = (error) =>
   error?.code === "P2002" || error?.cause?.code === "P2002";
@@ -72,15 +70,6 @@ const callAndSend = async (label, call) => {
 
   return trySend(label, () => sendAuthMail(mail));
 };
-
-const emailInUse = async (email, userId) =>
-  !!(await prisma.user.findFirst({
-    where: {
-      id: { not: userId },
-      OR: [{ email: emailIs(email) }, { pendingEmail: emailIs(email) }],
-    },
-    select: { id: true },
-  }));
 
 // what the settings page shows about the logged in user
 export const getAccountSettings = async (username) => {

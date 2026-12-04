@@ -3,6 +3,8 @@ import { errorFields, logger } from "@/app/_lib/logger";
 
 // base imports
 import fs from "node:fs/promises";
+import { prisma } from "@/lib/prisma";
+import { renderTemplate } from "@/app/_lib/templateCsml";
 
 const schema = [
   "about",
@@ -47,6 +49,21 @@ export const formatBotName = async (botName, username) => {
 
 // format the csml string for bitpart
 export const formatCsml = async (data, passcode) => {
+  if (data.botType === "custom") {
+    const template = data.templateId
+      ? await prisma.botTemplate.findUnique({
+          where: { id: data.templateId },
+          select: { csml: true },
+        })
+      : null;
+
+    if (!template) {
+      throw new Error("This bot's template no longer exists.");
+    }
+
+    return renderTemplate(template.csml, passcode);
+  }
+
   const file = `./csml/${data.botType}.csml`;
   let csml = "";
   let formattedCsml = "";

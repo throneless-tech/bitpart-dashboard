@@ -8,7 +8,8 @@ import { prisma } from "@/lib/prisma";
 
 // actions
 import { formatCsml } from "./formatBot";
-import { getUser } from "./getUser";
+import { findBotForUser } from "@/app/_lib/botAccess";
+import { recordAdminAction } from "@/app/_lib/admin";
 
 // utils
 import { escapeSpecials } from "@/app/_utils/escapeSpecials";
@@ -43,7 +44,24 @@ export const updateBotBitpart = async (data, bitpartId, passcode, host) => {
 
 export const updateBot = traceAction(
   "action.updateBot",
-  async (data, botId, bitpartId, username, passcode, host) => {
+  async (data, botId, _bitpartId, username, _passcode, _host) => {
+    const access = await findBotForUser(botId, username);
+
+    if (!access) {
+      throw new Error("Not authorized to edit this bot.");
+    }
+
+    const { bitpartId, passcode, instance: host, creatorId } = access.bot;
+
+    if (access.bot.botType === "custom" || access.bot.templateId) {
+      data = {
+        botType: "custom",
+        templateId: access.bot.templateId,
+        name: data?.name ?? access.bot.name,
+      };
+    } else {
+      delete data.templateId;
+    }
     const MAX_RETRIES = 5;
     let retries = 0;
 
@@ -63,6 +81,8 @@ export const updateBot = traceAction(
             delete data.lastLinkStatus;
             delete data.lastSendStatus;
             delete data.challengeToken;
+            delete data.lastCheckedAt;
+            delete data.lastCheckOutcome;
 
             const formattedData = escapeSpecials(data);
 
@@ -78,14 +98,15 @@ export const updateBot = traceAction(
               throw new Error(updatedBitpartBot.data.response);
             }
 
-            // find the user to attach the bot to
-            const user = await getUser(username);
+            delete data.editingAsAdmin;
+            delete data.ownerUsername;
+            delete data.creator;
+            delete data.template;
 
-            // update the bot in the prisma db
             const bot = await tx.bot.update({
               where: {
                 id: botId,
-                creatorId: user.id,
+                creatorId,
               },
               data: {
                 ...data,
@@ -103,6 +124,15 @@ export const updateBot = traceAction(
           botType: data.botType ?? result?.botType,
           botId: bitpartId,
         });
+        if (access.asAdmin) {
+          await recordAdminAction({
+            admin: access.user,
+            action: "bot.edit",
+            targetType: "bot",
+            targetId: botId,
+            details: { bitpartId, ownerId: creatorId },
+          });
+        }
         return result;
       } catch (error) {
         if (error.code === "P2034") {

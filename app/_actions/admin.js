@@ -1,0 +1,1225 @@
+"use server";
+import bcrypt from "bcryptjs";
+import { prisma } from "@/lib/prisma";
+import { betterAuthServer } from "@/auth";
+import { traceAction } from "@/app/_lib/otel";
+import { errorFields, logger } from "@/app/_lib/logger";
+import { recordAdminAction, requireAdmin } from "@/app/_lib/admin";
+import { collectAuthMail, sendAuthMail } from "@/app/_lib/authMail";
+import { clearMailThrottle, clearResetTokens } from "@/app/_lib/mailThrottle";
+import { sendPasswordChangedNotice } from "@/app/_lib/accountEmails";
+import { sendMail } from "@/app/_lib/mail";
+import { emailInUse, isValidEmail } from "@/app/_lib/emailInUse";
+import {
+  isPlaceholderEmail,
+  newPlaceholderEmail,
+  realEmail,
+} from "@/app/_lib/placeholderEmail";
+import {
+  MIN_PASSWORD_LENGTH,
+  PASSWORD_LENGTH_MESSAGE,
+  SignupSchema,
+} from "@/app/_lib/definitions";
+import {
+  MAX_RECIPIENTS,
+  canReceiveAdminEmail,
+  splitRecipients,
+  userRow,
+} from "@/app/_lib/adminUsers";
+import { BOT_ROW_SELECT, botRow } from "@/app/_lib/adminBots";
+import {
+  CHECK_BOT_SELECT,
+  checkBot,
+  pollerSettings,
+} from "@/app/_lib/botAlerts";
+import { relinkSignal, unlinkSignal } from "@/app/_lib/botChannel";
+import { resaveBot } from "@/app/_lib/resaveBot";
+import { validateTemplate } from "@/app/_lib/adminTemplates";
+import { isAdminUsername } from "@/app/_lib/admin-list";
+import { removeBot } from "@/app/_lib/botDeletion";
+import {
+  accountExists,
+  createAccount,
+  sendConfirmation,
+} from "@/app/_lib/createAccount";
+import { recordBotEvent } from "@/app/_lib/events";
+import { createPasscode } from "./formatBot";
+
+const NOT_FOUND = { error: "That user no longer exists." };
+
+const findUser = (userId) =>
+  typeof userId === "string" && userId
+    ? prisma.user.findUnique({
+        where: { id: userId },
+        include: {
+          twoFactor: { select: { verified: true } },
+          _count: { select: { passkeys: true, bots: true } },
+        },
+      })
+    : null;
+
+const audit = (admin, action, user, details) =>
+  recordAdminAction({
+    admin,
+    action,
+    targetType: "user",
+    targetId: user.id,
+    details,
+  });
+
+const trySend = async (label, send) => {
+  try {
+    return (await send()) !== false;
+  } catch (error) {
+    logger.warn({ email_kind: label, ...errorFields(error) }, "email not sent");
+    return false;
+  }
+};
+
+const sendVerification = async (user, email) => {
+  await clearMailThrottle("verify-email", user.id);
+
+  return trySend("verify", async () => {
+    const { mail } = await collectAuthMail(() =>
+      betterAuthServer.api.sendVerificationEmail({ body: { email } }),
+    );
+    return sendAuthMail(mail);
+  });
+};
+
+const emailCodesOff = async (user) => {
+  if (!user.emailOtpEnabled) {
+    return false;
+  }
+
+  if (user.twoFactor?.verified) {
+    await prisma.user.update({
+      where: { id: user.id },
+      data: { emailOtpEnabled: false },
+    });
+  } else {
+    await prisma.$transaction([
+      prisma.twoFactor.deleteMany({ where: { userId: user.id } }),
+      prisma.user.update({
+        where: { id: user.id },
+        data: { emailOtpEnabled: false, twoFactorEnabled: false },
+      }),
+    ]);
+  }
+
+  return true;
+};
+
+export const adminGetUser = traceAction(
+  "action.adminGetUser",
+  async (userId) => {
+    await requireAdmin();
+    const user = await findUser(userId);
+
+    if (!user) {
+      return NOT_FOUND;
+    }
+
+    const [passkeys, templates, grants] = await Promise.all([
+      prisma.passkey.findMany({
+        where: { userId: user.id },
+        select: { id: true, name: true, createdAt: true },
+        orderBy: { createdAt: "asc" },
+      }),
+      prisma.botTemplate.findMany({
+        select: { id: true, name: true },
+        orderBy: { name: "asc" },
+      }),
+      prisma.botTemplateGrant.findMany({
+        where: { userId: user.id },
+        select: { templateId: true },
+      }),
+    ]);
+
+    return {
+      user: {
+        ...userRow(user),
+        maxBots: user.maxBots,
+        emailCodes: !!user.emailOtpEnabled,
+      },
+      passkeys,
+      templates,
+      grantedTemplateIds: grants.map((g) => g.templateId),
+    };
+  },
+);
+
+export const adminChangeEmail = traceAction(
+  "action.adminChangeEmail",
+  async (userId, value) => {
+    const admin = await requireAdmin();
+    const user = await findUser(userId);
+
+    if (!user) {
+      return NOT_FOUND;
+    }
+
+    const email = value?.trim().toLowerCase() || "";
+
+    if (!isValidEmail(email) || isPlaceholderEmail(email)) {
+      return { error: "Enter a valid email address." };
+    }
+
+    if (email === realEmail(user)?.toLowerCase()) {
+      return { error: "This is already their email address." };
+    }
+
+    if (await emailInUse(email, user.id)) {
+      return { error: "This email address is already in use." };
+    }
+
+    const codesOff = await emailCodesOff(user);
+
+    await prisma.user.update({
+      where: { id: user.id },
+      data: { email, emailVerified: false, pendingEmail: null },
+    });
+    await clearResetTokens(user.id);
+
+    const sent = await sendVerification(user, email);
+
+    await audit(admin, "user.change_email", user, {
+      emailCodesTurnedOff: codesOff,
+      confirmationSent: sent,
+    });
+
+    return {
+      success: sent
+        ? "Email changed. We've sent a confirmation link to the new address."
+        : "Email changed, but the confirmation link couldn't be sent.",
+    };
+  },
+);
+
+export const adminRemoveEmail = traceAction(
+  "action.adminRemoveEmail",
+  async (userId) => {
+    const admin = await requireAdmin();
+    const user = await findUser(userId);
+
+    if (!user) {
+      return NOT_FOUND;
+    }
+
+    if (!realEmail(user)) {
+      return { error: "They don't have an email address." };
+    }
+
+    const codesOff = await emailCodesOff(user);
+
+    await prisma.user.update({
+      where: { id: user.id },
+      data: {
+        email: newPlaceholderEmail(),
+        emailVerified: false,
+        pendingEmail: null,
+      },
+    });
+    await clearResetTokens(user.id);
+
+    await audit(admin, "user.remove_email", user, {
+      emailCodesTurnedOff: codesOff,
+    });
+
+    return { success: "Email removed." };
+  },
+);
+
+export const adminSetEmailConfirmed = traceAction(
+  "action.adminSetEmailConfirmed",
+  async (userId, confirmed) => {
+    const admin = await requireAdmin();
+    const user = await findUser(userId);
+
+    if (!user) {
+      return NOT_FOUND;
+    }
+
+    if (!realEmail(user)) {
+      return { error: "They don't have an email address." };
+    }
+
+    const codesOff = confirmed ? false : await emailCodesOff(user);
+
+    await prisma.user.update({
+      where: { id: user.id },
+      data: { emailVerified: !!confirmed },
+    });
+
+    await audit(
+      admin,
+      confirmed ? "user.mark_email_confirmed" : "user.mark_email_unconfirmed",
+      user,
+      { emailCodesTurnedOff: codesOff },
+    );
+
+    return {
+      success: confirmed
+        ? "Email marked as confirmed."
+        : "Email marked as unconfirmed.",
+    };
+  },
+);
+
+export const adminResetMfa = traceAction(
+  "action.adminResetMfa",
+  async (userId) => {
+    const admin = await requireAdmin();
+    const user = await findUser(userId);
+
+    if (!user) {
+      return NOT_FOUND;
+    }
+
+    await prisma.$transaction([
+      prisma.twoFactor.deleteMany({ where: { userId: user.id } }),
+      prisma.user.update({
+        where: { id: user.id },
+        data: { twoFactorEnabled: false, emailOtpEnabled: false },
+      }),
+    ]);
+
+    await audit(admin, "user.reset_mfa", user, {
+      hadTotp: !!user.twoFactor?.verified,
+      hadEmailCodes: !!user.emailOtpEnabled,
+    });
+
+    return {
+      success: "Two-step verification reset. Passkeys weren't changed.",
+    };
+  },
+);
+
+export const adminRemovePasskeys = traceAction(
+  "action.adminRemovePasskeys",
+  async (userId, passkeyId) => {
+    const admin = await requireAdmin();
+    const user = await findUser(userId);
+
+    if (!user) {
+      return NOT_FOUND;
+    }
+
+    const { count } = await prisma.passkey.deleteMany({
+      where: { userId: user.id, ...(passkeyId ? { id: passkeyId } : {}) },
+    });
+
+    await audit(
+      admin,
+      passkeyId ? "user.remove_passkey" : "user.remove_all_passkeys",
+      user,
+      { removed: count, ...(passkeyId ? { passkeyId } : {}) },
+    );
+
+    return {
+      success: count === 1 ? "Passkey removed." : `${count} passkeys removed.`,
+    };
+  },
+);
+
+export const adminSetPassword = traceAction(
+  "action.adminSetPassword",
+  async (userId, password) => {
+    const admin = await requireAdmin();
+    const user = await findUser(userId);
+
+    if (!user) {
+      return NOT_FOUND;
+    }
+
+    if (typeof password !== "string" || password.length < MIN_PASSWORD_LENGTH) {
+      return { error: PASSWORD_LENGTH_MESSAGE };
+    }
+
+    const hash = await bcrypt.hash(password, 10);
+    const account = await prisma.account.findFirst({
+      where: { userId: user.id, providerId: "credential" },
+      select: { id: true },
+    });
+
+    await prisma.$transaction([
+      account
+        ? prisma.account.update({
+            where: { id: account.id },
+            data: { password: hash },
+          })
+        : prisma.account.create({
+            data: {
+              id: globalThis.crypto.randomUUID(),
+              accountId: user.id,
+              providerId: "credential",
+              userId: user.id,
+              password: hash,
+            },
+          }),
+      prisma.session.deleteMany({ where: { userId: user.id } }),
+    ]);
+    await clearResetTokens(user.id);
+
+    const notified = realEmail(user)
+      ? await trySend("password_changed", () => sendPasswordChangedNotice(user))
+      : false;
+
+    await audit(admin, "user.set_password", user, { notified });
+
+    return {
+      success: notified
+        ? "Password set. They've been logged out and emailed about it."
+        : "Password set. They've been logged out.",
+    };
+  },
+);
+
+export const adminSendResetLink = traceAction(
+  "action.adminSendResetLink",
+  async (userId) => {
+    const admin = await requireAdmin();
+    const user = await findUser(userId);
+
+    if (!user) {
+      return NOT_FOUND;
+    }
+
+    const email = realEmail(user);
+
+    if (!email) {
+      return { error: "They don't have an email address." };
+    }
+
+    await clearMailThrottle("reset-password", user.id);
+
+    const sent = await trySend("reset", async () => {
+      const { mail } = await collectAuthMail(() =>
+        betterAuthServer.api.requestPasswordReset({ body: { email } }),
+      );
+      return sendAuthMail(mail);
+    });
+
+    await audit(admin, "user.send_reset_link", user, { sent });
+
+    return sent
+      ? { success: "Password reset link sent." }
+      : { error: "The reset link couldn't be sent." };
+  },
+);
+
+export const adminEndSessions = traceAction(
+  "action.adminEndSessions",
+  async (userId) => {
+    const admin = await requireAdmin();
+    const user = await findUser(userId);
+
+    if (!user) {
+      return NOT_FOUND;
+    }
+
+    const { count } = await prisma.session.deleteMany({
+      where: { userId: user.id },
+    });
+
+    await audit(admin, "user.end_sessions", user, { ended: count });
+
+    return { success: `Logged out of ${count} sessions.` };
+  },
+);
+
+export const adminSetBotLimit = traceAction(
+  "action.adminSetBotLimit",
+  async (userId, value) => {
+    const admin = await requireAdmin();
+    const user = await findUser(userId);
+
+    if (!user) {
+      return NOT_FOUND;
+    }
+
+    const text = String(value ?? "").trim();
+    const maxBots = text === "" ? null : Number(text);
+
+    if (maxBots !== null && (!Number.isInteger(maxBots) || maxBots < 0)) {
+      return { error: "Enter a whole number of 0 or more, or leave it blank." };
+    }
+
+    await prisma.user.update({
+      where: { id: user.id },
+      data: { maxBots },
+    });
+
+    await audit(admin, "user.set_bot_limit", user, {
+      from: user.maxBots,
+      to: maxBots,
+    });
+
+    return { success: "Bot limit saved." };
+  },
+);
+
+export const adminSetTemplateGrants = traceAction(
+  "action.adminSetTemplateGrants",
+  async (userId, templateIds) => {
+    const admin = await requireAdmin();
+    const user = await findUser(userId);
+
+    if (!user) {
+      return NOT_FOUND;
+    }
+
+    const wanted = [
+      ...new Set(Array.isArray(templateIds) ? templateIds : []),
+    ].filter((id) => typeof id === "string");
+    const existing = await prisma.botTemplate.findMany({
+      where: { id: { in: wanted } },
+      select: { id: true },
+    });
+    const ids = existing.map((t) => t.id);
+
+    await prisma.$transaction([
+      prisma.botTemplateGrant.deleteMany({
+        where: { userId: user.id, templateId: { notIn: ids } },
+      }),
+      prisma.botTemplateGrant.createMany({
+        data: ids.map((templateId) => ({ userId: user.id, templateId })),
+        skipDuplicates: true,
+      }),
+    ]);
+
+    await audit(admin, "user.set_template_grants", user, { templateIds: ids });
+
+    return { success: "Templates saved." };
+  },
+);
+
+const findRecipients = (userIds) =>
+  prisma.user.findMany({
+    where: { id: { in: Array.isArray(userIds) ? userIds : [] } },
+    select: { id: true, username: true, email: true, emailVerified: true },
+  });
+
+export const adminPreviewEmail = traceAction(
+  "action.adminPreviewEmail",
+  async (userIds) => {
+    await requireAdmin();
+    const { recipients, skipped } = splitRecipients(
+      await findRecipients(userIds),
+    );
+
+    return { recipients: recipients.length, skipped };
+  },
+);
+
+const messageText = (user, body) => `Hi ${user.username},\n\n${body}`;
+
+export const adminEmailUsers = traceAction(
+  "action.adminEmailUsers",
+  async ({ userIds, subject, body, test = false }) => {
+    const admin = await requireAdmin();
+    const cleanSubject = subject?.trim();
+    const cleanBody = body?.trim();
+
+    if (!cleanSubject || !cleanBody) {
+      return { error: "Enter a subject and a message." };
+    }
+
+    if (test) {
+      if (!canReceiveAdminEmail(admin)) {
+        return { error: "You need a confirmed email address to get a test." };
+      }
+
+      const sent = await trySend("admin_message", () =>
+        sendMail({
+          kind: "admin_message",
+          to: admin.email,
+          subject: `[Test] ${cleanSubject}`,
+          text: messageText(admin, cleanBody),
+        }),
+      );
+
+      return sent
+        ? { success: "Test sent to your email address." }
+        : { error: "The test couldn't be sent." };
+    }
+
+    const { recipients, skipped } = splitRecipients(
+      await findRecipients(userIds),
+    );
+
+    if (recipients.length > MAX_RECIPIENTS) {
+      return {
+        error: `You can email at most ${MAX_RECIPIENTS} users at once.`,
+      };
+    }
+
+    let sent = 0;
+    let failed = 0;
+
+    for (const user of recipients) {
+      const ok = await trySend("admin_message", () =>
+        sendMail({
+          kind: "admin_message",
+          to: user.email,
+          subject: cleanSubject,
+          text: messageText(user, cleanBody),
+        }),
+      );
+      if (ok) sent++;
+      else failed++;
+    }
+
+    await recordAdminAction({
+      admin,
+      action: "users.email",
+      targetType: "users",
+      targetId: null,
+      details: {
+        subject: cleanSubject,
+        userIds: recipients.map((u) => u.id),
+        sent,
+        failed,
+        skipped,
+      },
+    });
+
+    return { sent, failed, skipped };
+  },
+);
+
+const findBot = (botId) =>
+  typeof botId === "string" && botId
+    ? prisma.bot.findUnique({ where: { id: botId } })
+    : null;
+
+const BOT_NOT_FOUND = { error: "That bot no longer exists." };
+
+const auditBot = (admin, action, bot, details) =>
+  recordAdminAction({
+    admin,
+    action,
+    targetType: "bot",
+    targetId: bot.id,
+    details: { bitpartId: bot.bitpartId, ownerId: bot.creatorId, ...details },
+  });
+
+const failed = (error) => ({
+  error: error?.message || "Bitpart couldn't be reached.",
+});
+
+export const adminCheckBot = traceAction(
+  "action.adminCheckBot",
+  async (botId) => {
+    await requireAdmin();
+    const bot = await prisma.bot.findUnique({
+      where: { id: typeof botId === "string" ? botId : "" },
+      select: CHECK_BOT_SELECT,
+    });
+
+    if (!bot) {
+      return BOT_NOT_FOUND;
+    }
+
+    await checkBot(bot, { cooldownMs: pollerSettings().cooldownMs });
+
+    const updated = await prisma.bot.findUnique({
+      where: { id: bot.id },
+      select: BOT_ROW_SELECT,
+    });
+
+    return { bot: botRow(updated) };
+  },
+);
+
+export const adminResaveBot = traceAction(
+  "action.adminResaveBot",
+  async (botId) => {
+    const admin = await requireAdmin();
+    const bot = await findBot(botId);
+
+    if (!bot) {
+      return BOT_NOT_FOUND;
+    }
+
+    try {
+      await resaveBot(bot);
+    } catch (error) {
+      recordBotEvent({
+        event: "resaved",
+        botType: bot.botType,
+        botId: bot.bitpartId,
+        outcome: "error",
+      });
+      return failed(error);
+    }
+
+    recordBotEvent({
+      event: "resaved",
+      botType: bot.botType,
+      botId: bot.bitpartId,
+    });
+    await auditBot(admin, "bot.resave", bot);
+
+    return { success: "Bot re-saved to bitpart." };
+  },
+);
+
+export const adminGeneratePasscode = traceAction(
+  "action.adminGeneratePasscode",
+  async () => {
+    await requireAdmin();
+    return { passcode: await createPasscode() };
+  },
+);
+
+export const adminSetPasscode = traceAction(
+  "action.adminSetPasscode",
+  async (botId, value) => {
+    const admin = await requireAdmin();
+    const bot = await findBot(botId);
+
+    if (!bot) {
+      return BOT_NOT_FOUND;
+    }
+
+    const passcode = value?.trim().toUpperCase() ?? "";
+
+    if (!/^[A-Z0-9]{4,32}$/.test(passcode)) {
+      return { error: "Use 4 to 32 letters and numbers." };
+    }
+
+    try {
+      await resaveBot(bot, { passcode });
+    } catch (error) {
+      return failed(error);
+    }
+
+    await prisma.bot.update({ where: { id: bot.id }, data: { passcode } });
+    await auditBot(admin, "bot.set_passcode", bot);
+
+    return { success: "Admin code changed and the bot re-saved." };
+  },
+);
+
+export const adminUnlinkBot = traceAction(
+  "action.adminUnlinkBot",
+  async (botId) => {
+    const admin = await requireAdmin();
+    const bot = await findBot(botId);
+
+    if (!bot) {
+      return BOT_NOT_FOUND;
+    }
+
+    try {
+      await unlinkSignal(bot);
+    } catch (error) {
+      return failed(error);
+    }
+
+    await auditBot(admin, "bot.unlink", bot);
+
+    return {
+      success:
+        "Unlinked. The phone still lists the linked device until it's removed in Signal's settings.",
+    };
+  },
+);
+
+export const adminRelinkBot = traceAction(
+  "action.adminRelinkBot",
+  async (botId) => {
+    const admin = await requireAdmin();
+    const bot = await findBot(botId);
+
+    if (!bot) {
+      return BOT_NOT_FOUND;
+    }
+
+    try {
+      const { qr } = await relinkSignal(bot);
+      await auditBot(admin, "bot.relink", bot);
+      return { qr };
+    } catch (error) {
+      return failed(error);
+    }
+  },
+);
+
+const TEMPLATE_NOT_FOUND = { error: "That template no longer exists." };
+
+const templateInput = ({ name, description, csml } = {}) => ({
+  name: typeof name === "string" ? name.trim() : "",
+  description:
+    typeof description === "string" && description.trim()
+      ? description.trim()
+      : null,
+  csml: typeof csml === "string" ? csml : "",
+});
+
+const checkTemplate = async (input, templateId) => {
+  if (!input.name) {
+    return { error: "Enter a name." };
+  }
+
+  if (input.name.length > 100) {
+    return { error: "Use a name of at most 100 characters." };
+  }
+
+  if (input.description && input.description.length > 500) {
+    return { error: "Use a description of at most 500 characters." };
+  }
+
+  if (!input.csml.trim()) {
+    return { error: "Enter the CSML." };
+  }
+
+  const taken = await prisma.botTemplate.findFirst({
+    where: {
+      name: { equals: input.name, mode: "insensitive" },
+      ...(templateId ? { id: { not: templateId } } : {}),
+    },
+    select: { id: true },
+  });
+
+  if (taken) {
+    return { error: "A template with this name already exists." };
+  }
+
+  const validation = await validateTemplate(input.csml);
+
+  return validation.ok
+    ? null
+    : { error: `Bitpart rejected the CSML: ${validation.error}` };
+};
+
+export const adminGetTemplate = traceAction(
+  "action.adminGetTemplate",
+  async (templateId) => {
+    await requireAdmin();
+    const template = await prisma.botTemplate.findUnique({
+      where: { id: typeof templateId === "string" ? templateId : "" },
+      include: {
+        grants: {
+          select: { user: { select: { id: true, username: true } } },
+        },
+        _count: { select: { bots: true } },
+      },
+    });
+
+    if (!template) {
+      return TEMPLATE_NOT_FOUND;
+    }
+
+    return {
+      template: {
+        id: template.id,
+        name: template.name,
+        description: template.description,
+        csml: template.csml,
+        bots: template._count.bots,
+        users: template.grants.map((g) => g.user),
+      },
+    };
+  },
+);
+
+export const adminSaveTemplate = traceAction(
+  "action.adminSaveTemplate",
+  async (templateId, values) => {
+    const admin = await requireAdmin();
+    const input = templateInput(values);
+    const existing = templateId
+      ? await prisma.botTemplate.findUnique({ where: { id: templateId } })
+      : null;
+
+    if (templateId && !existing) {
+      return TEMPLATE_NOT_FOUND;
+    }
+
+    const invalid = await checkTemplate(input, templateId);
+
+    if (invalid) {
+      return invalid;
+    }
+
+    const template = existing
+      ? await prisma.botTemplate.update({
+          where: { id: existing.id },
+          data: input,
+        })
+      : await prisma.botTemplate.create({
+          data: { ...input, createdById: admin.id },
+        });
+
+    await recordAdminAction({
+      admin,
+      action: existing ? "template.update" : "template.create",
+      targetType: "template",
+      targetId: template.id,
+      details: {
+        name: template.name,
+        csmlChanged: existing ? existing.csml !== input.csml : true,
+      },
+    });
+
+    return {
+      success: existing
+        ? "Template saved. Existing bots keep their old flow until they're re-saved."
+        : "Template created.",
+      id: template.id,
+    };
+  },
+);
+
+export const adminDeleteTemplate = traceAction(
+  "action.adminDeleteTemplate",
+  async (templateId) => {
+    const admin = await requireAdmin();
+    const template = await prisma.botTemplate.findUnique({
+      where: { id: typeof templateId === "string" ? templateId : "" },
+      include: { _count: { select: { bots: true } } },
+    });
+
+    if (!template) {
+      return TEMPLATE_NOT_FOUND;
+    }
+
+    if (template._count.bots) {
+      return {
+        error: `${template._count.bots} bots use this template. Delete them first.`,
+      };
+    }
+
+    await prisma.botTemplate.delete({ where: { id: template.id } });
+
+    await recordAdminAction({
+      admin,
+      action: "template.delete",
+      targetType: "template",
+      targetId: template.id,
+      details: { name: template.name },
+    });
+
+    return { success: "Template deleted." };
+  },
+);
+
+export const adminFindUsers = traceAction(
+  "action.adminFindUsers",
+  async (query) => {
+    await requireAdmin();
+    const q = typeof query === "string" ? query.trim() : "";
+
+    if (!q) {
+      return { users: [] };
+    }
+
+    const users = await prisma.user.findMany({
+      where: { username: { contains: q, mode: "insensitive" } },
+      select: { id: true, username: true },
+      orderBy: { username: "asc" },
+      take: 20,
+    });
+
+    return { users };
+  },
+);
+
+export const adminSetTemplateUsers = traceAction(
+  "action.adminSetTemplateUsers",
+  async (templateId, userIds) => {
+    const admin = await requireAdmin();
+    const template = await prisma.botTemplate.findUnique({
+      where: { id: typeof templateId === "string" ? templateId : "" },
+      select: { id: true, name: true },
+    });
+
+    if (!template) {
+      return TEMPLATE_NOT_FOUND;
+    }
+
+    const wanted = [...new Set(Array.isArray(userIds) ? userIds : [])].filter(
+      (id) => typeof id === "string",
+    );
+    const users = await prisma.user.findMany({
+      where: { id: { in: wanted } },
+      select: { id: true },
+    });
+    const ids = users.map((u) => u.id);
+
+    await prisma.$transaction([
+      prisma.botTemplateGrant.deleteMany({
+        where: { templateId: template.id, userId: { notIn: ids } },
+      }),
+      prisma.botTemplateGrant.createMany({
+        data: ids.map((userId) => ({ userId, templateId: template.id })),
+        skipDuplicates: true,
+      }),
+    ]);
+
+    await recordAdminAction({
+      admin,
+      action: "template.set_users",
+      targetType: "template",
+      targetId: template.id,
+      details: { userIds: ids },
+    });
+
+    return { success: "Users saved." };
+  },
+);
+
+const MAX_DELETE = 100;
+
+const randomPassword = () =>
+  Buffer.from(globalThis.crypto.getRandomValues(new Uint8Array(48))).toString(
+    "base64url",
+  );
+
+export const adminCreateUser = traceAction(
+  "action.adminCreateUser",
+  async ({
+    username,
+    email,
+    emailConfirmed = false,
+    passwordMode,
+    password,
+    passwordConfirm,
+  } = {}) => {
+    const admin = await requireAdmin();
+    const name = typeof username === "string" ? username : "";
+    const address =
+      typeof email === "string" ? email.trim().toLowerCase() || null : null;
+    const sendLink = passwordMode === "link";
+
+    try {
+      await SignupSchema.validate({
+        username: name,
+        password: sendLink ? "x".repeat(MIN_PASSWORD_LENGTH) : password,
+      });
+    } catch (error) {
+      return { error: { [error.path ?? "general"]: error.message } };
+    }
+
+    if (address && (!isValidEmail(address) || isPlaceholderEmail(address))) {
+      return { error: { email: "Enter a valid email address." } };
+    }
+
+    if (sendLink && !address) {
+      return {
+        error: {
+          general:
+            "Add an email address to send a reset link, or set a password.",
+        },
+      };
+    }
+
+    if (!sendLink && password !== passwordConfirm) {
+      return { error: { passwordConfirm: "Passwords do not match." } };
+    }
+
+    if (await accountExists(name, address)) {
+      return {
+        error: {
+          username: "A user with this username or email already exists.",
+        },
+      };
+    }
+
+    const user = await createAccount({
+      username: name,
+      email: address,
+      password: sendLink ? randomPassword() : password,
+    });
+
+    const confirmed = !!address && !!emailConfirmed;
+
+    if (confirmed) {
+      await prisma.user.update({
+        where: { id: user.id },
+        data: { emailVerified: true },
+      });
+    }
+
+    const confirmationSent =
+      address && !confirmed
+        ? await trySend("verify", () => sendConfirmation(address))
+        : false;
+
+    const resetSent = sendLink
+      ? await trySend("reset", async () => {
+          const { mail } = await collectAuthMail(() =>
+            betterAuthServer.api.requestPasswordReset({
+              body: { email: address },
+            }),
+          );
+          return sendAuthMail(mail);
+        })
+      : false;
+
+    await recordAdminAction({
+      admin,
+      action: "user.create",
+      targetType: "user",
+      targetId: user.id,
+      details: {
+        username: name,
+        hasEmail: !!address,
+        emailConfirmed: confirmed,
+        passwordMode: sendLink ? "reset_link" : "set",
+        confirmationSent,
+        resetSent,
+      },
+    });
+
+    const notes = [
+      confirmationSent ? "a confirmation link was sent" : null,
+      resetSent ? "a password reset link was sent" : null,
+      sendLink && !resetSent ? "the reset link couldn't be sent" : null,
+    ].filter(Boolean);
+
+    return {
+      success: `User ${name} created${notes.length ? `; ${notes.join(", ")}` : ""}.`,
+      id: user.id,
+    };
+  },
+);
+
+const deletionTargets = (userIds) =>
+  prisma.user.findMany({
+    where: {
+      id: { in: [...new Set(Array.isArray(userIds) ? userIds : [])] },
+    },
+    select: {
+      id: true,
+      username: true,
+      bots: {
+        select: {
+          id: true,
+          bitpartId: true,
+          botType: true,
+          instance: true,
+          creatorId: true,
+        },
+      },
+    },
+    orderBy: { username: "asc" },
+  });
+
+const deleteRefusal = (admin, user) =>
+  user.id === admin.id
+    ? "You can't delete yourself."
+    : isAdminUsername(user.username)
+      ? "Admins can't be deleted. Remove them from BITPART_ADMINS first."
+      : null;
+
+export const adminPreviewDeleteUsers = traceAction(
+  "action.adminPreviewDeleteUsers",
+  async (userIds) => {
+    const admin = await requireAdmin();
+    const users = await deletionTargets(userIds);
+
+    return {
+      users: users.map((user) => ({
+        id: user.id,
+        username: user.username,
+        bots: user.bots.length,
+        refused: deleteRefusal(admin, user),
+      })),
+    };
+  },
+);
+
+export const adminDeleteUsers = traceAction(
+  "action.adminDeleteUsers",
+  async (userIds) => {
+    const admin = await requireAdmin();
+
+    if (!Array.isArray(userIds) || !userIds.length) {
+      return { error: "Choose some users to delete." };
+    }
+
+    if (userIds.length > MAX_DELETE) {
+      return { error: `You can delete at most ${MAX_DELETE} users at once.` };
+    }
+
+    const results = [];
+
+    for (const user of await deletionTargets(userIds)) {
+      const refused = deleteRefusal(admin, user);
+
+      if (refused) {
+        results.push({
+          id: user.id,
+          username: user.username,
+          ok: false,
+          error: refused,
+        });
+        continue;
+      }
+
+      let removed = 0;
+      let failure = null;
+
+      for (const bot of user.bots) {
+        try {
+          await removeBot(bot);
+          recordBotEvent({
+            event: "deleted",
+            botType: bot.botType,
+            botId: bot.bitpartId,
+            userId: user.id,
+          });
+          removed++;
+        } catch (error) {
+          recordBotEvent({
+            event: "deleted",
+            botType: bot.botType,
+            botId: bot.bitpartId,
+            userId: user.id,
+            outcome: "error",
+          });
+          failure = `Couldn't delete the bot ${bot.bitpartId}: ${error?.message ?? "bitpart error"}`;
+          break;
+        }
+      }
+
+      if (!failure) {
+        await prisma.user.delete({ where: { id: user.id } });
+      }
+
+      await recordAdminAction({
+        admin,
+        action: failure ? "user.delete_failed" : "user.delete",
+        targetType: "user",
+        targetId: user.id,
+        details: {
+          username: user.username,
+          bots: user.bots.length,
+          botsDeleted: removed,
+        },
+      });
+
+      results.push(
+        failure
+          ? {
+              id: user.id,
+              username: user.username,
+              ok: false,
+              error: failure,
+              botsDeleted: removed,
+            }
+          : {
+              id: user.id,
+              username: user.username,
+              ok: true,
+              botsDeleted: removed,
+            },
+      );
+    }
+
+    return { results };
+  },
+);

@@ -33,7 +33,6 @@ vi.mock("next/navigation", () => ({
 
 import { logger } from "./logger";
 import {
-  AdminRequiredError,
   adminUsernames,
   auditDetails,
   hasSecondFactor,
@@ -127,13 +126,11 @@ describe("requireAdmin", () => {
     expect((await outcome()).error.notFound).toBe(true);
   });
 
-  it("refuses an admin without a second factor", async () => {
+  it("sends an admin without a second factor to the setup page", async () => {
     mocks.session = { user: { id: "admin-1", name: "Root Admin" } };
     mocks.user = adminUser();
 
-    const { error } = await outcome();
-    expect(error).toBeInstanceOf(AdminRequiredError);
-    expect(error.message).toMatch(/two-step verification/);
+    expect((await outcome()).error.path).toBe("/manage");
   });
 
   it("gives back the admin with a second factor", async () => {
