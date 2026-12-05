@@ -73,7 +73,7 @@ describe("pickerCsml", () => {
     const csml = pickerCsml(["en", "es"]);
 
     expect(csml).toContain('if (language == "en") {\n    goto flow lang_en');
-    expect(csml).toContain('say "1. English\n2. español"');
+    expect(csml).toContain('say "1. English\n2. Español"');
     expect(csml).toContain(
       'event == 2 || event.to_lowercase() == "español" || event.to_lowercase() == "es"',
     );

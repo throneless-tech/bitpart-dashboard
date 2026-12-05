@@ -59,9 +59,10 @@ describe("localeDir", () => {
 
 describe("availableLocales", () => {
   it("offers the RTL test locale outside production only", () => {
-    expect(availableLocales({ NODE_ENV: "production" })).toEqual(["en"]);
+    expect(availableLocales({ NODE_ENV: "production" })).toEqual(["en", "es"]);
     expect(availableLocales({ NODE_ENV: "development" })).toEqual([
       "en",
+      "es",
       "ar-XB",
     ]);
   });
