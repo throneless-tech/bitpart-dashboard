@@ -21,7 +21,7 @@ msgstr ""
 msgid ".csv files only accepted"
 msgstr ""
 
-#: app/_components/forms/summary.jsx:261
+#: app/_components/forms/summary.jsx:253
 msgid "(Uploaded)"
 msgstr ""
 
@@ -641,7 +641,7 @@ msgid "Donate"
 msgstr ""
 
 #: app/_components/botLinkStatus.jsx:154
-#: app/_components/forms/summary.jsx:200
+#: app/_components/forms/summary.jsx:192
 msgid "Done"
 msgstr ""
 
@@ -663,7 +663,7 @@ msgid "Each person gets their own email, starting \"Hi username,\"."
 msgstr ""
 
 #: app/_components/botCard.jsx:123
-#: app/_components/forms/summary.jsx:191
+#: app/_components/forms/summary.jsx:183
 #: app/_components/manageTemplates.jsx:516
 msgid "Edit"
 msgstr ""
@@ -1030,7 +1030,7 @@ msgstr ""
 msgid "Invalid credentials. Please try again."
 msgstr ""
 
-#: app/_components/forms/summary.jsx:208
+#: app/_components/forms/summary.jsx:200
 msgid "Invalid Fields"
 msgstr ""
 
@@ -1040,7 +1040,7 @@ msgstr ""
 msgid "Language"
 msgstr ""
 
-#: app/_components/forms/summary.jsx:299
+#: app/_components/forms/summary.jsx:279
 msgid "Languages"
 msgstr ""
 
@@ -2200,7 +2200,7 @@ msgid "You are not authorized to view this page."
 msgstr ""
 
 #: app/_components/edit.jsx:211
-#: app/_components/forms/summary.jsx:158
+#: app/_components/forms/summary.jsx:150
 msgid "You can <0>return to My Bots</0>."
 msgstr ""
 
@@ -2229,7 +2229,7 @@ msgid "You can send the word \"Admin\" to your bot at any time to enter the pass
 msgstr ""
 
 #: app/_components/edit.jsx:206
-#: app/_components/forms/summary.jsx:153
+#: app/_components/forms/summary.jsx:145
 msgid "You do not have access rights to view or edit this bot."
 msgstr ""
 
@@ -2363,7 +2363,7 @@ msgstr ""
 msgid "Your eSIM distribution bot has now been created!"
 msgstr ""
 
-#: app/_components/forms/summary.jsx:210
+#: app/_components/forms/summary.jsx:202
 msgid "Your form has some errors. Please go back and fix the following fields before submitting this form:"
 msgstr ""
 

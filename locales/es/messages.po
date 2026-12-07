@@ -22,7 +22,7 @@ msgstr " El bot volverá a intentarlo después de {time}."
 msgid ".csv files only accepted"
 msgstr "Solo se aceptan archivos .csv"
 
-#: app/_components/forms/summary.jsx:261
+#: app/_components/forms/summary.jsx:253
 msgid "(Uploaded)"
 msgstr "(Subido)"
 
@@ -642,7 +642,7 @@ msgid "Donate"
 msgstr "Donar"
 
 #: app/_components/botLinkStatus.jsx:154
-#: app/_components/forms/summary.jsx:200
+#: app/_components/forms/summary.jsx:192
 msgid "Done"
 msgstr "Listo"
 
@@ -664,7 +664,7 @@ msgid "Each person gets their own email, starting \"Hi username,\"."
 msgstr "Cada persona recibe su propio correo, que empieza con \"Hola, nombre de usuario,\"."
 
 #: app/_components/botCard.jsx:123
-#: app/_components/forms/summary.jsx:191
+#: app/_components/forms/summary.jsx:183
 #: app/_components/manageTemplates.jsx:516
 msgid "Edit"
 msgstr "Editar"
@@ -1065,7 +1065,7 @@ msgstr "Incluye consejos de seguridad para quienes reciben los mensajes, como qu
 msgid "Invalid credentials. Please try again."
 msgstr "Datos de acceso incorrectos. Inténtalo de nuevo."
 
-#: app/_components/forms/summary.jsx:208
+#: app/_components/forms/summary.jsx:200
 msgid "Invalid Fields"
 msgstr "Campos no válidos"
 
@@ -1075,7 +1075,7 @@ msgstr "Campos no válidos"
 msgid "Language"
 msgstr "Idioma"
 
-#: app/_components/forms/summary.jsx:299
+#: app/_components/forms/summary.jsx:279
 msgid "Languages"
 msgstr "Idiomas"
 
@@ -2264,7 +2264,7 @@ msgid "You are not authorized to view this page."
 msgstr "No tienes autorización para ver esta página."
 
 #: app/_components/edit.jsx:211
-#: app/_components/forms/summary.jsx:158
+#: app/_components/forms/summary.jsx:150
 msgid "You can <0>return to My Bots</0>."
 msgstr "Puedes <0>volver a Mis bots</0>."
 
@@ -2293,7 +2293,7 @@ msgid "You can send the word \"Admin\" to your bot at any time to enter the pass
 msgstr "Puedes enviar a tu bot la palabra \"Admin\" en cualquier momento para introducir el código de acceso y ver tu bot como administrador en Signal."
 
 #: app/_components/edit.jsx:206
-#: app/_components/forms/summary.jsx:153
+#: app/_components/forms/summary.jsx:145
 msgid "You do not have access rights to view or edit this bot."
 msgstr "No tienes permiso para ver ni editar este bot."
 
@@ -2440,7 +2440,7 @@ msgstr "Se quitó tu correo electrónico."
 msgid "Your eSIM distribution bot has now been created!"
 msgstr "¡Tu bot de distribución de eSIM ya está creado!"
 
-#: app/_components/forms/summary.jsx:210
+#: app/_components/forms/summary.jsx:202
 msgid "Your form has some errors. Please go back and fix the following fields before submitting this form:"
 msgstr "Tu formulario tiene errores. Vuelve atrás y corrige los siguientes campos antes de enviarlo:"
 
