@@ -53,6 +53,7 @@ for (const locale of locales) {
     ]),
   );
   const po = new PO();
+  po.comments = previous?.comments ?? [];
   po.headers = {
     "Content-Type": "text/plain; charset=utf-8",
     "Content-Transfer-Encoding": "8bit",

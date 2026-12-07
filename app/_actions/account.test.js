@@ -5,6 +5,8 @@ import { afterEach, beforeEach, describe, expect, it, vi } from "vitest";
 const SECRET = vi.hoisted(() => "test-secret-test-secret-test-secret");
 
 const mocks = vi.hoisted(() => ({
+  session: null,
+  cookies: { set: vi.fn(), delete: vi.fn() },
   users: [],
   accounts: [],
   getUser: vi.fn(),
@@ -81,9 +83,13 @@ vi.mock("@/lib/prisma", () => ({
   },
 }));
 vi.mock("next/navigation", () => ({ redirect: mocks.redirect }));
-vi.mock("next/headers", () => ({ headers: async () => new Headers() }));
+vi.mock("next/headers", () => ({
+  headers: async () => new Headers(),
+  cookies: async () => mocks.cookies,
+}));
 vi.mock("./getUser", () => ({ getUser: mocks.getUser }));
 vi.mock("@/auth", () => ({
+  auth: async () => mocks.session,
   betterAuthServer: {
     api: mocks.api,
     $context: Promise.resolve({ secret: SECRET }),
@@ -103,6 +109,7 @@ vi.mock("@/app/_lib/accountEmails", () => ({
 import { authMailCallback } from "@/app/_lib/authMail";
 import {
   cancelEmailChange,
+  chooseLocale,
   changeEmail,
   changePassword,
   getAccountSettings,
@@ -623,5 +630,27 @@ describe("language setting", () => {
       (await getAccountSettings("alice")).locales.map((l) => l.code),
     ).toEqual(["en", "es", "ar-XB"]);
     vi.unstubAllEnvs();
+  });
+});
+
+describe("chooseLocale", () => {
+  it("remembers the choice in a cookie, and on the account when logged in", async () => {
+    mocks.session = null;
+    await chooseLocale("es");
+    expect(mocks.cookies.set).toHaveBeenCalledWith(
+      "locale",
+      "es",
+      expect.any(Object),
+    );
+    expect(alice.locale).toBeUndefined();
+
+    mocks.session = { user: { id: "user-1" } };
+    await chooseLocale("es");
+    expect(alice.locale).toBe("es");
+
+    await chooseLocale("klingon");
+    expect(alice.locale).toBeNull();
+    expect(mocks.cookies.delete).toHaveBeenCalledWith("locale");
+    mocks.session = null;
   });
 });

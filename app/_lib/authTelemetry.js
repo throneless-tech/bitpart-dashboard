@@ -31,6 +31,10 @@ export const loginOutcome = (method, returned) => {
   const status = returned.statusCode;
   const code = returned.body?.code ?? "";
 
+  if (code === "MAINTENANCE") {
+    return "maintenance";
+  }
+
   if (code === "ACCOUNT_TEMPORARILY_LOCKED" || /TOO_MANY_ATTEMPTS/.test(code)) {
     return "locked";
   }

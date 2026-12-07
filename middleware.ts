@@ -13,13 +13,18 @@ const protectedPaths = [
 ];
 
 export function middleware(request: NextRequest) {
-  const { pathname } = request.nextUrl;
+  const { pathname, search } = request.nextUrl;
 
   if (protectedPaths.includes(pathname) && !getSessionCookie(request)) {
-    return NextResponse.redirect(new URL("/login", request.url));
+    const login = new URL("/login", request.url);
+    login.searchParams.set("next", pathname);
+    return NextResponse.redirect(login);
   }
 
-  return NextResponse.next();
+  const headers = new Headers(request.headers);
+  headers.set("x-url", `${pathname}${search}`);
+
+  return NextResponse.next({ request: { headers } });
 }
 
 // Read more: https://nextjs.org/docs/app/building-your-application/routing/middleware#matcher

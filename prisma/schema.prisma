@@ -209,6 +209,7 @@ model State {
   id           Int     @id @default(autoincrement())
   name         String  @unique @default("default")
   lastInstance String?
+  maintenance  Boolean @default(false)
 }
 
 model BotTemplate {

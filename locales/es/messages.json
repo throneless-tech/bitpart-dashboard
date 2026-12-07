@@ -1,5 +1,6 @@
 {
   "messages": {
+    "++iUa0": ["Datos de acceso incorrectos. Inténtalo de nuevo."],
     "++tTXH": [
       "Si no tienes una política de privacidad, este es el momento de pensar en los datos del chatbot que estás creando."
     ],
@@ -32,6 +33,10 @@
     "/EsjyQ": ["Usar esta"],
     "/NXWPw": ["Personaliza tu bot"],
     "/QNdfw": ["Bots de ", ["0"]],
+    "/ZEcYc": [
+      "El modo de mantenimiento está activado. Solo los administradores pueden usar el panel."
+    ],
+    "/hmUGb": ["Modo de mantenimiento"],
     "/lDBHm": ["Preguntas frecuentes"],
     "/nT6AE": ["Contraseña nueva"],
     "/yUi6k": ["Los códigos de acceso por correo están desactivados."],
@@ -209,6 +214,7 @@
     ],
     "Cdcioq": ["Buscar usuarios para añadir"],
     "Ce+QqS": ["Elegirá su propia contraseña desde el enlace."],
+    "Cou9ZA": ["Desactivar el modo de mantenimiento"],
     "CpauHc": ["Algunos consejos:"],
     "CrAjEy": ["¿Con qué necesita ayuda la gente?"],
     "DFjdv0": ["Eliminar plantilla"],
@@ -274,6 +280,9 @@
     ],
     "GEZh7u": ["Tu app de autenticación está activada."],
     "GHnYxd": ["Correo eliminado."],
+    "Ghyaqx": [
+      "El modo de mantenimiento está activado. Solo los administradores pueden usar el panel. Desactívalo en <0>Administrar</0>."
+    ],
     "GjGDuB": ["Ver código de acceso"],
     "Gjt/py": ["Cancelar el cambio de correo"],
     "GmyiDI": [
@@ -338,13 +347,20 @@
     "Jvx5tW": [
       "Si necesitas preguntas frecuentes, te recomendamos cuatro (4) o menos pares de pregunta y respuesta. Empieza por la pregunta más habitual. Ten en cuenta que Bitpart añade automáticamente una opción 'otra' para que la persona pregunte libremente."
     ],
+    "KNxK5c": [
+      "¿Activar el modo de mantenimiento? Los usuarios no podrán usar el panel hasta que se desactive. Los bots siguen funcionando."
+    ],
     "KOu+H0": [
       "Cualquier persona que use tu bot podrá enviarle 'Mis datos' para ver esta información. Personaliza el texto de arriba según la política de derechos sobre los datos de tu organización."
     ],
     "KaOlFn": ["Los códigos de acceso por correo ya están activados."],
     "Kaymhv": ["Se necesita una ubicación"],
     "KmFagX": ["Escribe un nombre."],
+    "KpcQkW": [
+      "Vuelve a intentarlo pronto. Mientras tanto, tus bots siguen funcionando con normalidad."
+    ],
     "KqLvxg": ["Códigos por correo"],
+    "KqvruN": ["Activar el modo de mantenimiento…"],
     "KzXe9R": [
       "Los nombres de usuario no se pueden cambiar: forman parte del id de cada bot."
     ],
@@ -445,8 +461,12 @@
       "\" ya no está vinculado a su cuenta de Signal, así que no puede enviar ni recibir mensajes.\n\nPara solucionarlo, abre Mis bots y elige \"Volver a vincular este bot\" en la tarjeta del bot, y luego escanea el código QR con Signal:\n\n",
       ["link"]
     ],
+    "SrcySB": [
+      "El panel está en mantenimiento. Ahora mismo solo los administradores pueden iniciar sesión."
+    ],
     "Sw8AMu": ["Ver bots"],
     "Sxm8rQ": ["Usuarios"],
+    "T4hQ3F": ["Activar el modo de mantenimiento"],
     "TCy5IE": [
       "Añade instrucciones con los pasos que deben seguir las personas para activar su eSIM. El proveedor de eSIM puede tener instrucciones que puedes copiar y pegar aquí. Si el texto es largo, puedes enlazar a una página web, pero recuerda que en lugares con poca conectividad puede ser más fácil recibir un mensaje en Signal que abrir una página web."
     ],
@@ -479,12 +499,16 @@
     "Vr0CdG": [
       "Desactiva los códigos de acceso por correo (en Seguridad) antes de quitar tu correo electrónico."
     ],
+    "WHfIba": ["El panel web de Bitpart está en mantenimiento"],
     "WYXh0/": [
       "Signal no aceptó ese captcha: ",
       ["0"],
       ". Resuelve uno nuevo e inténtalo de nuevo."
     ],
     "WaqaCM": ["Iniciar sesión con una llave de acceso"],
+    "WmIJVE": [
+      "Mientras esté activado, todo el mundo salvo los administradores ve una página de mantenimiento. Los administradores pueden seguir iniciando sesión en /login."
+    ],
     "Wo/X51": [
       "Cuando termines, la página muestra un enlace \"Open Signal\". No hagas clic en él. En su lugar, haz clic derecho y elige \"Copiar enlace\" (o \"Copiar dirección del enlace\")."
     ],
@@ -513,6 +537,7 @@
     ],
     "Yrrg+y": ["Objetivo"],
     "Yz9kRU": ["Se cerraron ", ["count"], " sesiones."],
+    "Z5HWHd": ["Activado"],
     "ZE9Anq": ["No tienes ningún bot. Haz clic abajo para crear uno."],
     "ZHxAMR": ["Indica un periodo de tiempo, en horas, días, semanas, etc."],
     "ZObjGi": ["Confirma tu correo electrónico de Bitpart"],
@@ -527,6 +552,7 @@
     "aOWA7S": ["Contacto de ayuda de emergencia"],
     "aSwfbR": ["Unidad"],
     "allrsB": ["Pulsa el botón de abajo para confirmar tu correo electrónico."],
+    "az8lvo": ["Desactivado"],
     "b07+Sm": ["Detalles del bot"],
     "b3SOFQ": [
       "Hola, ",
@@ -569,6 +595,7 @@
     "cyFpA+": ["Ir a tus ajustes"],
     "cyLJM2": ["admin"],
     "d1DWsb": ["Todavía no hay plantillas."],
+    "d1GvKB": ["Ese código no funcionó."],
     "d3m4BR": ["Quitar este idioma"],
     "d4qJ7A": [
       "El código de administración de tu bot es <0>",
@@ -599,6 +626,9 @@
     "eSh9qD": ["Buscar id del objetivo"],
     "eaUTwS": ["Enviar enlace de restablecimiento"],
     "efEPns": ["Este ya es tu correo electrónico."],
+    "efUTLZ": [
+      "No se pudo enviar un código. Inténtalo de nuevo en un momento."
+    ],
     "ei4v6L": ["Desactivar la app de autenticación"],
     "etvYt8": ["Enviar un enlace de restablecimiento"],
     "fDGOiR": ["Las contraseñas no coinciden."],
@@ -619,6 +649,7 @@
     "gaI/5W": ["Establecerla ahora"],
     "ghNyRu": ["Plantillas guardadas."],
     "glx6on": ["¿Olvidaste tu contraseña?"],
+    "h/z0Ia": ["No se pudo iniciar sesión con una llave de acceso."],
     "h7bAIy": [
       "Escanea este código QR con tu app de autenticación, o escribe la clave a mano. Después escribe el código de 6 dígitos que muestre."
     ],
@@ -802,6 +833,7 @@
     "tfDRzk": ["Guardar"],
     "tjRzN2": ["Cerrar todas las sesiones"],
     "tkLsRh": ["Volver al inicio de sesión"],
+    "tm143O": ["El modo de mantenimiento está desactivado."],
     "tzcKcd": ["Confirma tus datos"],
     "u41YBL": [
       "En tu teléfono, abre Signal y ve a Ajustes de Signal > Dispositivos vinculados."

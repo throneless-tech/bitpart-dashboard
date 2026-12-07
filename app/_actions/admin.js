@@ -37,6 +37,7 @@ import {
 import { relinkSignal, unlinkSignal } from "@/app/_lib/botChannel";
 import { resaveBot } from "@/app/_lib/resaveBot";
 import { validateTemplate } from "@/app/_lib/adminTemplates";
+import { setMaintenance } from "@/app/_lib/maintenance";
 import { isAdminUsername } from "@/app/_lib/admin-list";
 import { removeBot } from "@/app/_lib/botDeletion";
 import {
@@ -1505,6 +1506,28 @@ export const adminGrantTemplates = traceAction(
       success: t(
         await getI18n(),
       )`Gave ${users.length} users access to ${templates.length} templates.`,
+    };
+  },
+);
+
+export const adminSetMaintenance = traceAction(
+  "action.adminSetMaintenance",
+  async (on) => {
+    const admin = await requireAdmin();
+
+    await setMaintenance(!!on);
+    await recordAdminAction({
+      admin,
+      action: on ? "maintenance.on" : "maintenance.off",
+      targetType: "dashboard",
+      targetId: null,
+    });
+
+    const i18n = await getI18n();
+    return {
+      success: on
+        ? t(i18n)`Maintenance mode is on. Only admins can use the dashboard.`
+        : t(i18n)`Maintenance mode is off.`,
     };
   },
 );

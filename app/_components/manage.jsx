@@ -12,7 +12,11 @@ import {
   Text,
 } from "@chakra-ui/react";
 
+import { useState } from "react";
 import { useRouter } from "next/navigation";
+
+import { adminSetMaintenance } from "@/app/_actions/admin";
+import { Button } from "@/app/_components/ui/button";
 
 import AuditTab from "@/app/_components/manageAudit";
 import BotsTab from "@/app/_components/manageBots";
@@ -151,11 +155,99 @@ function BotStatus({ botStatus, total }) {
   );
 }
 
+function MaintenanceSwitch({ on }) {
+  const router = useRouter();
+  const [confirming, setConfirming] = useState(false);
+  const [pending, setPending] = useState(false);
+  const [result, setResult] = useState(null);
+
+  const set = async (value) => {
+    setPending(true);
+    try {
+      setResult(await adminSetMaintenance(value));
+      setConfirming(false);
+      router.refresh();
+    } finally {
+      setPending(false);
+    }
+  };
+
+  return (
+    <Box>
+      <Stack alignItems="center" direction="row" gap={3}>
+        <Badge colorPalette={on ? "orange" : "green"}>
+          {on ? <Trans>On</Trans> : <Trans>Off</Trans>}
+        </Badge>
+        <Text fontSize="sm">
+          <Trans>
+            While it's on, everyone except admins sees a maintenance page.
+            Admins can still log in at /login.
+          </Trans>
+        </Text>
+      </Stack>
+      {confirming ? (
+        <Box borderRadius="md" borderWidth="1px" marginTop={3} padding={4}>
+          <Text fontSize="sm">
+            <Trans>
+              Turn on maintenance mode? Users will be logged out of the
+              dashboard until it's turned off. Bots keep running.
+            </Trans>
+          </Text>
+          <Stack direction="row" marginTop={3}>
+            <Button
+              color="white"
+              colorPalette="orange"
+              disabled={pending}
+              onClick={() => set(true)}
+              size="sm"
+            >
+              <Trans>Turn on maintenance mode</Trans>
+            </Button>
+            <Button
+              color="fg"
+              onClick={() => setConfirming(false)}
+              size="sm"
+              variant="outline"
+            >
+              <Trans>Cancel</Trans>
+            </Button>
+          </Stack>
+        </Box>
+      ) : (
+        <Button
+          color="fg"
+          disabled={pending}
+          marginTop={3}
+          onClick={() => (on ? set(false) : setConfirming(true))}
+          size="sm"
+          variant="outline"
+        >
+          {on ? (
+            <Trans>Turn off maintenance mode</Trans>
+          ) : (
+            <Trans>Turn on maintenance mode…</Trans>
+          )}
+        </Button>
+      )}
+      {result?.success ? (
+        <Text color="green.600" fontSize="sm" marginTop={2}>
+          {result.success}
+        </Text>
+      ) : null}
+    </Box>
+  );
+}
+
 function Status({ status }) {
   const { t } = useLingui();
 
   return (
     <>
+      <SubHeading>
+        <Trans>Maintenance mode</Trans>
+      </SubHeading>
+      <MaintenanceSwitch on={status.maintenance} />
+
       <SubHeading>
         <Trans>Servers</Trans>
       </SubHeading>

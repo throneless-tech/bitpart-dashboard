@@ -6,10 +6,10 @@ export const SHIPPED_LOCALES = ["en", "es"];
 
 const RTL = ["ar", "fa", "he", "ur", "ps", "ku-arab", "yi", "dv"];
 
-export const isPseudoEnabled = (env = process.env) =>
+export const isPseudoEnabled = (env = { NODE_ENV: process.env.NODE_ENV }) =>
   env.NODE_ENV !== "production";
 
-export const availableLocales = (env = process.env) =>
+export const availableLocales = (env = { NODE_ENV: process.env.NODE_ENV }) =>
   isPseudoEnabled(env) ? [...SHIPPED_LOCALES, PSEUDO_LOCALE] : SHIPPED_LOCALES;
 
 export const localeDir = (locale) => {

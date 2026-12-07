@@ -10,6 +10,7 @@ const mocks = vi.hoisted(() => ({
   removeBot: vi.fn(),
   resaveBot: vi.fn(),
   checkBot: vi.fn(),
+  setMaintenance: vi.fn(),
 }));
 
 vi.mock("@/lib/prisma", () => ({
@@ -55,6 +56,9 @@ vi.mock("@/app/_lib/admin", () => ({
   recordAdminAction: mocks.recordAdminAction,
 }));
 vi.mock("@/app/_lib/botDeletion", () => ({ removeBot: mocks.removeBot }));
+vi.mock("@/app/_lib/maintenance", () => ({
+  setMaintenance: mocks.setMaintenance,
+}));
 vi.mock("@/app/_lib/resaveBot", () => ({ resaveBot: mocks.resaveBot }));
 vi.mock("@/app/_lib/botAlerts", () => ({
   CHECK_BOT_SELECT: {},
@@ -241,5 +245,26 @@ describe("bulk template actions", () => {
     await expect(adminDeleteTemplates(["t1"])).rejects.toThrow("NEXT_REDIRECT");
     expect(mocks.removeBot).not.toHaveBeenCalled();
     expect(mocks.templates).toHaveLength(2);
+  });
+});
+
+describe("maintenance mode", () => {
+  it("is set by admins and audited", async () => {
+    const { adminSetMaintenance } = await import("./admin");
+
+    expect((await adminSetMaintenance(true)).success).toMatch(
+      /Maintenance mode is on/,
+    );
+    expect(mocks.setMaintenance).toHaveBeenCalledWith(true);
+    expect(mocks.recordAdminAction.mock.calls.at(-1)[0]).toMatchObject({
+      action: "maintenance.on",
+      targetType: "dashboard",
+    });
+
+    mocks.requireAdmin.mockRejectedValue(
+      Object.assign(new Error("NEXT_REDIRECT"), { path: "/manage" }),
+    );
+    await expect(adminSetMaintenance(false)).rejects.toThrow("NEXT_REDIRECT");
+    expect(mocks.setMaintenance).toHaveBeenCalledTimes(1);
   });
 });

@@ -14,6 +14,7 @@ import { authMailCallback } from "@/app/_lib/authMail";
 import { EMAIL_CODE_MINUTES } from "@/app/_lib/accountEmails";
 import { sendTwoFactorOTP, twoFactorMethods } from "@/app/_lib/mfa";
 import { loginTelemetry } from "@/app/_lib/authTelemetry";
+import { isMaintenanceOn, maintenanceGuard } from "@/app/_lib/maintenance";
 import { realEmail } from "@/app/_lib/placeholderEmail";
 import { isAdminUsername } from "@/app/_lib/admin-list";
 
@@ -142,6 +143,7 @@ export const authOptions = {
     // after twoFactor, to fix up the methods it lists
     twoFactorMethods(),
     // after twoFactorMethods, to see the final response
+    maintenanceGuard(),
     loginTelemetry(),
     passkey({
       rpID: passkeyRpId(),
@@ -170,6 +172,10 @@ export const auth = async () => {
   });
 
   if (!session) {
+    return null;
+  }
+
+  if (!session.user.isAdmin && (await isMaintenanceOn())) {
     return null;
   }
 

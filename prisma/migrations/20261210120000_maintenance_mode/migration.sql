@@ -1,0 +1,1 @@
+ALTER TABLE "State" ADD COLUMN "maintenance" BOOLEAN NOT NULL DEFAULT false;

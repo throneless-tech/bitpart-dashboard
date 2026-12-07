@@ -32,6 +32,7 @@ import {
 } from "@/app/_components/ui/color-mode";
 import { toaster } from "@/app/_components/ui/toaster";
 import { useSiteLinks } from "@/app/_components/siteLinks";
+import LanguageMenu from "@/app/_components/languageMenu";
 import { headerPages } from "@/app/_lib/headerPages";
 import { Trans, useLingui } from "@lingui/react/macro";
 
@@ -97,7 +98,8 @@ export default function Header(props) {
                 <LogoWordmark color={color} />
               </Link>
             </Box>
-            <Flex gap={1}>
+            <Flex alignItems="center" gap={1}>
+              <LanguageMenu />
               <ColorModeButton />
               <Flex hideFrom="md">
                 <Menu.Root>

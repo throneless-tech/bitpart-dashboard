@@ -1,5 +1,6 @@
 {
   "messages": {
+    "++iUa0": ["Invalid credentials. Please try again."],
     "++tTXH": [
       "If you do not have a privacy policy, now is the time to think about data for the chatbot you are building."
     ],
@@ -32,6 +33,8 @@
     "/EsjyQ": ["Use this"],
     "/NXWPw": ["Customize your bot"],
     "/QNdfw": ["Bots owned by ", ["0"]],
+    "/ZEcYc": ["Maintenance mode is on. Only admins can use the dashboard."],
+    "/hmUGb": ["Maintenance mode"],
     "/lDBHm": ["FAQ"],
     "/nT6AE": ["New password"],
     "/yUi6k": ["Email sign-in codes are off."],
@@ -199,6 +202,7 @@
     ],
     "Cdcioq": ["Search users to add"],
     "Ce+QqS": ["They'll choose their own password from the link."],
+    "Cou9ZA": ["Turn off maintenance mode"],
     "CpauHc": ["Some top tips:"],
     "CrAjEy": ["What do people need help with?"],
     "DFjdv0": ["Delete template"],
@@ -256,6 +260,9 @@
     "GB46G9": ["You can delete at most ", ["MAX_DELETE"], " users at once."],
     "GEZh7u": ["Your authenticator app is on."],
     "GHnYxd": ["Email removed."],
+    "Ghyaqx": [
+      "Maintenance mode is on. Only admins can use the dashboard. Turn it off in <0>Manage</0>."
+    ],
     "GjGDuB": ["View passcode"],
     "Gjt/py": ["Cancel email change"],
     "GmyiDI": [
@@ -316,13 +323,20 @@
     "Jvx5tW": [
       "If you need Frequently Asked Questions, we recommend four (4) or fewer question/answer combos. Start with your most asked question at the top. Keep in mind Bitpart will automatically add an 'other' question for a freeform ask from a user."
     ],
+    "KNxK5c": [
+      "Turn on maintenance mode? Users will be logged out of the dashboard until it's turned off. Bots keep running."
+    ],
     "KOu+H0": [
       "Anyone interacting or using your bot will be able to send the bot 'My data' to access this information. Customize the above text to reflect your organization's data rights policy."
     ],
     "KaOlFn": ["Email sign-in codes are already on."],
     "Kaymhv": ["A location is required"],
     "KmFagX": ["Enter a name."],
+    "KpcQkW": [
+      "Please check back soon. Your bots keep running as usual in the meantime."
+    ],
     "KqLvxg": ["Email codes"],
+    "KqvruN": ["Turn on maintenance mode…"],
     "KzXe9R": ["Usernames can't be changed: they're part of each bot's id."],
     "L5wq3q": ["Email sign-in codes are on."],
     "L6XSjX": ["Yes, I agree"],
@@ -415,8 +429,12 @@
       "\" has stopped being linked to its Signal account, so it can't send or receive messages.\n\nTo fix this, open My Bots and choose \"Re-link this bot\" on the bot's card, then scan the QR code with Signal:\n\n",
       ["link"]
     ],
+    "SrcySB": [
+      "The dashboard is under maintenance. Only admins can log in right now."
+    ],
     "Sw8AMu": ["View bots"],
     "Sxm8rQ": ["Users"],
+    "T4hQ3F": ["Turn on maintenance mode"],
     "TCy5IE": [
       "Please add instructions for the steps people should take in order to activate their eSIM. The eSIM provider may have instructions you can copy and paste here. If the text is long you could link to a web page, but remember that people in low connectivity settings may be more able to receive a message on Signal than open a web page."
     ],
@@ -446,12 +464,16 @@
     "Vr0CdG": [
       "Turn off email sign-in codes (under Security) before removing your email address."
     ],
+    "WHfIba": ["The Bitpart web dashboard is under maintenance"],
     "WYXh0/": [
       "Signal didn't accept that captcha: ",
       ["0"],
       ". Solve a new one and try again."
     ],
     "WaqaCM": ["Sign in with a passkey"],
+    "WmIJVE": [
+      "While it's on, everyone except admins sees a maintenance page. Admins can still log in at /login."
+    ],
     "Wo/X51": [
       "When it's done, the page shows an \"Open Signal\" link. Don't click it. Instead, right-click it and choose \"Copy link\" (or \"Copy link address\")."
     ],
@@ -480,6 +502,7 @@
     ],
     "Yrrg+y": ["Target"],
     "Yz9kRU": ["Logged out of ", ["count"], " sessions."],
+    "Z5HWHd": ["On"],
     "ZE9Anq": ["You do not have any bots. Click below to create one."],
     "ZHxAMR": ["Enter a length of time, in hours, days or weeks etc."],
     "ZObjGi": ["Confirm your Bitpart email address"],
@@ -494,6 +517,7 @@
     "aOWA7S": ["Emergency support contact"],
     "aSwfbR": ["Unit"],
     "allrsB": ["Press the button below to confirm your email address."],
+    "az8lvo": ["Off"],
     "b07+Sm": ["Bot specifics"],
     "b3SOFQ": [
       "Hi ",
@@ -534,6 +558,7 @@
     "cyFpA+": ["Go to your settings"],
     "cyLJM2": ["admin"],
     "d1DWsb": ["No templates yet."],
+    "d1GvKB": ["That code didn't work."],
     "d3m4BR": ["Remove this language"],
     "d4qJ7A": [
       "Your bot's admin code is <0>",
@@ -562,6 +587,7 @@
     "eSh9qD": ["Search target id"],
     "eaUTwS": ["Send reset link"],
     "efEPns": ["This is already your email address."],
+    "efUTLZ": ["Couldn't send a code. Try again shortly."],
     "ei4v6L": ["Turn off authenticator app"],
     "etvYt8": ["Email a reset link"],
     "fDGOiR": ["Passwords do not match."],
@@ -582,6 +608,7 @@
     "gaI/5W": ["Set it now"],
     "ghNyRu": ["Templates saved."],
     "glx6on": ["Forgot your password?"],
+    "h/z0Ia": ["Couldn't sign in with a passkey."],
     "h7bAIy": [
       "Scan this QR code with your authenticator app, or enter the key by hand. Then enter the 6-digit code it shows."
     ],
@@ -749,6 +776,7 @@
     "tfDRzk": ["Save"],
     "tjRzN2": ["End all sessions"],
     "tkLsRh": ["Return to login"],
+    "tm143O": ["Maintenance mode is off."],
     "tzcKcd": ["Confirm your data"],
     "u41YBL": [
       "On your phone, open Signal and navigate to Signal Settings > Linked devices."

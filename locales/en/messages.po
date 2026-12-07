@@ -26,12 +26,12 @@ msgid "(Uploaded)"
 msgstr "(Uploaded)"
 
 #. placeholder {0}: template._count.bots
-#: app/_actions/admin.js:920
+#: app/_actions/admin.js:921
 msgid "{0} bots use this template. Delete them first."
 msgstr "{0} bots use this template. Delete them first."
 
 #. placeholder {0}: server.latencyMs
-#: app/_components/manage.jsx:109
+#: app/_components/manage.jsx:113
 msgid "{0} ms"
 msgstr "{0} ms"
 
@@ -94,7 +94,7 @@ msgstr "a right to privacy;"
 msgid "A solution is required"
 msgstr "A solution is required"
 
-#: app/_actions/admin.js:811
+#: app/_actions/admin.js:812
 msgid "A template with this name already exists."
 msgstr "A template with this name already exists."
 
@@ -102,7 +102,7 @@ msgstr "A template with this name already exists."
 msgid "A user with these credentials already exists."
 msgstr "A user with these credentials already exists."
 
-#: app/_actions/admin.js:1062
+#: app/_actions/admin.js:1063
 msgid "A user with this username or email already exists."
 msgstr "A user with this username or email already exists."
 
@@ -113,7 +113,7 @@ msgstr "A user with this username or email already exists."
 msgid "About"
 msgstr "About"
 
-#: app/_components/header.js:50
+#: app/_components/header.js:51
 msgid "About Us"
 msgstr "About Us"
 
@@ -143,7 +143,7 @@ msgstr "Add a phone number, Signal username, or email that a person should conta
 msgid "Add a phone number, Signal username, or link to a service that a person should contact if they need emergency assistance. For example, this could be emergency services or your work phone. It depends on your helpdesk as to what is appropriate."
 msgstr "Add a phone number, Signal username, or link to a service that a person should contact if they need emergency assistance. For example, this could be emergency services or your work phone. It depends on your helpdesk as to what is appropriate."
 
-#: app/_actions/admin.js:1046
+#: app/_actions/admin.js:1047
 msgid "Add an email address to send a reset link, or set a password."
 msgstr "Add an email address to send a reset link, or set a password."
 
@@ -197,7 +197,7 @@ msgstr "Admin"
 msgid "Admin code"
 msgstr "Admin code"
 
-#: app/_actions/admin.js:720
+#: app/_actions/admin.js:721
 msgid "Admin code changed and the bot re-saved."
 msgstr "Admin code changed and the bot re-saved."
 
@@ -263,7 +263,7 @@ msgstr "At least {MIN_PASSWORD_LENGTH} characters."
 msgid "At least {MIN_PASSWORD_LENGTH} characters. A few random words strung together make a strong password that's easy to remember."
 msgstr "At least {MIN_PASSWORD_LENGTH} characters. A few random words strung together make a strong password that's easy to remember."
 
-#: app/_components/manage.jsx:231
+#: app/_components/manage.jsx:323
 msgid "Audit log"
 msgstr "Audit log"
 
@@ -288,18 +288,18 @@ msgstr "Back to My Bots"
 msgid "Backup codes"
 msgstr "Backup codes"
 
-#: app/_components/header.js:95
+#: app/_components/header.js:96
 msgid "Bitpart"
 msgstr "Bitpart"
 
 #: app/(new)/layout.js:29
 #: app/(returning)/layout.js:29
-#: app/layout.js:22
+#: app/layout.js:26
 msgid "Bitpart is a one-to-many messaging tool that plugs into Signal. It was designed with rights defenders, activists and journalists operating in risky or repressive environments, and is intended for anyone needing to communicate with a large network safely over Signal."
 msgstr "Bitpart is a one-to-many messaging tool that plugs into Signal. It was designed with rights defenders, activists and journalists operating in risky or repressive environments, and is intended for anyone needing to communicate with a large network safely over Signal."
 
 #. placeholder {0}: validation.error
-#: app/_actions/admin.js:820
+#: app/_actions/admin.js:821
 msgid "Bitpart rejected the CSML: {0}"
 msgstr "Bitpart rejected the CSML: {0}"
 
@@ -307,7 +307,7 @@ msgstr "Bitpart rejected the CSML: {0}"
 msgid "Bitpart seeks to minimize the amount of personal information that is collected from you and works to promptly delete that data once it is no longer required. For instance, after you finish a conversation <0> [after X days] </0> we will delete your data from our system."
 msgstr "Bitpart seeks to minimize the amount of personal information that is collected from you and works to promptly delete that data once it is no longer required. For instance, after you finish a conversation <0> [after X days] </0> we will delete your data from our system."
 
-#: app/_components/manage.jsx:74
+#: app/_components/manage.jsx:78
 msgid "BITPART_SERVER_HOSTS is not set."
 msgstr "BITPART_SERVER_HOSTS is not set."
 
@@ -319,7 +319,7 @@ msgstr "Bitpart's data policy"
 msgid "Bot limit"
 msgstr "Bot limit"
 
-#: app/_actions/admin.js:470
+#: app/_actions/admin.js:471
 msgid "Bot limit saved."
 msgstr "Bot limit saved."
 
@@ -331,7 +331,7 @@ msgstr "Bot name"
 msgid "Bot name is required"
 msgstr "Bot name is required"
 
-#: app/_actions/admin.js:682
+#: app/_actions/admin.js:683
 msgid "Bot re-saved to bitpart."
 msgstr "Bot re-saved to bitpart."
 
@@ -339,16 +339,16 @@ msgstr "Bot re-saved to bitpart."
 msgid "Bot specifics"
 msgstr "Bot specifics"
 
-#: app/_components/manage.jsx:187
+#: app/_components/manage.jsx:279
 msgid "Bot status"
 msgstr "Bot status"
 
-#: app/_components/manage.jsx:93
-#: app/_components/manage.jsx:225
+#: app/_components/manage.jsx:97
+#: app/_components/manage.jsx:317
 msgid "Bots"
 msgstr "Bots"
 
-#: app/_components/manage.jsx:178
+#: app/_components/manage.jsx:270
 msgid "Bots by type"
 msgstr "Bots by type"
 
@@ -362,6 +362,7 @@ msgid "Broadcast channel"
 msgstr "Broadcast channel"
 
 #: app/_components/edit.jsx:258
+#: app/_components/manage.jsx:212
 #: app/_components/manageBots.jsx:299
 #: app/_components/manageBulk.jsx:144
 #: app/_components/manageDeleteUsers.jsx:123
@@ -426,11 +427,11 @@ msgstr "Choose a unique username and password, and store this somewhere safe. If
 msgid "Choose a username"
 msgstr "Choose a username"
 
-#: app/_actions/admin.js:1181
+#: app/_actions/admin.js:1182
 msgid "Choose some users to delete."
 msgstr "Choose some users to delete."
 
-#: app/_actions/admin.js:1484
+#: app/_actions/admin.js:1485
 msgid "Choose some users."
 msgstr "Choose some users."
 
@@ -489,7 +490,7 @@ msgstr "Confirm your data"
 msgid "Confirmation email sent. Check your inbox."
 msgstr "Confirmation email sent. Check your inbox."
 
-#: app/_components/manage.jsx:170
+#: app/_components/manage.jsx:262
 msgid "Confirmed email"
 msgstr "Confirmed email"
 
@@ -521,6 +522,14 @@ msgstr "Couldn't remove that passkey."
 #: app/_actions/security.js:321
 msgid "Couldn't rename that passkey."
 msgstr "Couldn't rename that passkey."
+
+#: app/_components/login.js:55
+msgid "Couldn't send a code. Try again shortly."
+msgstr "Couldn't send a code. Try again shortly."
+
+#: app/_components/login.js:234
+msgid "Couldn't sign in with a passkey."
+msgstr "Couldn't sign in with a passkey."
 
 #: app/_components/botsList.jsx:151
 #: app/_components/createFlow.jsx:348
@@ -622,12 +631,12 @@ msgstr "Do you agree to the Terms of Use and Privacy Policy?"
 msgid "Does the above information look correct? If not, go back and update it. If so, click \"Submit\" to create your bot. You will be able to edit your bot again later if needed."
 msgstr "Does the above information look correct? If not, go back and update it. If so, click \"Submit\" to create your bot. You will be able to edit your bot again later if needed."
 
-#: app/_components/login.js:299
+#: app/_components/login.js:314
 msgid "Don't have an account? <0>Create one here</0>."
 msgstr "Don't have an account? <0>Create one here</0>."
 
-#: app/_components/header.js:56
-#: app/_components/header.js:228
+#: app/_components/header.js:57
+#: app/_components/header.js:230
 msgid "Donate"
 msgstr "Donate"
 
@@ -694,7 +703,7 @@ msgstr "Email codes"
 msgid "Email me when one of my bots has a problem"
 msgstr "Email me when one of my bots has a problem"
 
-#: app/_actions/admin.js:235
+#: app/_actions/admin.js:236
 msgid "Email removed."
 msgstr "Email removed."
 
@@ -740,12 +749,12 @@ msgstr "End all sessions"
 msgid "Enter a length of time, in hours, days or weeks etc."
 msgstr "Enter a length of time, in hours, days or weeks etc."
 
-#: app/_actions/admin.js:784
+#: app/_actions/admin.js:785
 #: app/_actions/security.js:311
 msgid "Enter a name."
 msgstr "Enter a name."
 
-#: app/_actions/admin.js:537
+#: app/_actions/admin.js:538
 msgid "Enter a subject and a message."
 msgstr "Enter a subject and a message."
 
@@ -754,8 +763,8 @@ msgid "Enter a time"
 msgstr "Enter a time"
 
 #: app/_actions/account.js:395
-#: app/_actions/admin.js:167
-#: app/_actions/admin.js:1039
+#: app/_actions/admin.js:168
+#: app/_actions/admin.js:1040
 msgid "Enter a valid email address."
 msgstr "Enter a valid email address."
 
@@ -763,7 +772,7 @@ msgstr "Enter a valid email address."
 msgid "Enter a whole number greater than 0, up to about 68 years"
 msgstr "Enter a whole number greater than 0, up to about 68 years"
 
-#: app/_actions/admin.js:454
+#: app/_actions/admin.js:455
 msgid "Enter a whole number of 0 or more, or leave it blank."
 msgstr "Enter a whole number of 0 or more, or leave it blank."
 
@@ -779,7 +788,7 @@ msgstr "Enter one sentence describing your group or organization, why you distri
 msgid "Enter one sentence describing your group or organization, why you distribute VPNs or who the VPN distribution is for. Also include locations where the VPN codes work."
 msgstr "Enter one sentence describing your group or organization, why you distribute VPNs or who the VPN distribution is for. Also include locations where the VPN codes work."
 
-#: app/_actions/admin.js:798
+#: app/_actions/admin.js:799
 msgid "Enter the CSML."
 msgstr "Enter the CSML."
 
@@ -817,7 +826,7 @@ msgstr "Everyone who uses Bitpart will have access to this data rights policy by
 #: app/_components/forms/broadcast.jsx:107
 #: app/_components/forms/vpn.jsx:190
 #: app/_components/forms/vpn.jsx:193
-#: app/_components/header.js:51
+#: app/_components/header.js:52
 msgid "FAQ"
 msgstr "FAQ"
 
@@ -829,17 +838,17 @@ msgstr "For instance, you might want to remind people that they can set a short 
 msgid "For our full terms of use and privacy policy, see <0>here</0>."
 msgstr "For our full terms of use and privacy policy, see <0>here</0>."
 
-#: app/_components/login.js:265
+#: app/_components/login.js:280
 msgid "Forgot your password?"
 msgstr "Forgot your password?"
 
-#: app/_components/manage.jsx:190
+#: app/_components/manage.jsx:282
 msgid "From the alert poller's last check of each bot."
 msgstr "From the alert poller's last check of each bot."
 
 #. placeholder {0}: users.length
 #. placeholder {1}: templates.length
-#: app/_actions/admin.js:1505
+#: app/_actions/admin.js:1506
 msgid "Gave {0} users access to {1} templates."
 msgstr "Gave {0} users access to {1} templates."
 
@@ -1047,10 +1056,15 @@ msgstr "Include helpful instructions for what a user should do if their eSIM is 
 msgid "Include safety tips for the recipients, such as what to do in an emergency or best practices for digital security hygiene."
 msgstr "Include safety tips for the recipients, such as what to do in an emergency or best practices for digital security hygiene."
 
+#: app/_components/login.js:161
+msgid "Invalid credentials. Please try again."
+msgstr "Invalid credentials. Please try again."
+
 #: app/_components/forms/summary.jsx:156
 msgid "Invalid Fields"
 msgstr "Invalid Fields"
 
+#: app/_components/languageMenu.jsx:30
 #: app/_components/languageSelect.jsx:34
 #: app/_components/settings.jsx:242
 msgid "Language"
@@ -1060,32 +1074,48 @@ msgstr "Language"
 msgid "Log in with your device's fingerprint, face or screen lock instead of your password. Logging in with a passkey doesn't ask for a code."
 msgstr "Log in with your device's fingerprint, face or screen lock instead of your password. Logging in with a passkey doesn't ask for a code."
 
-#: app/_actions/admin.js:435
+#: app/_actions/admin.js:436
 msgid "Logged out of {count} sessions."
 msgstr "Logged out of {count} sessions."
 
-#: app/_components/header.js:166
-#: app/_components/header.js:240
+#: app/_components/header.js:168
+#: app/_components/header.js:242
 #: app/_components/verifyEmail.jsx:31
 msgid "Login"
 msgstr "Login"
 
-#: app/_components/header.js:154
-#: app/_components/header.js:235
+#: app/_components/header.js:156
+#: app/_components/header.js:237
 msgid "Logout"
 msgstr "Logout"
 
-#: app/_components/header.js:71
-#: app/_components/header.js:77
+#: app/_components/header.js:72
+#: app/_components/header.js:78
 msgid "Logout not successful. Contact an administrator."
 msgstr "Logout not successful. Contact an administrator."
+
+#: app/_components/manage.jsx:247
+msgid "Maintenance mode"
+msgstr "Maintenance mode"
+
+#: app/_actions/admin.js:1530
+msgid "Maintenance mode is off."
+msgstr "Maintenance mode is off."
+
+#: app/_actions/admin.js:1529
+msgid "Maintenance mode is on. Only admins can use the dashboard."
+msgstr "Maintenance mode is on. Only admins can use the dashboard."
+
+#: app/_components/maintenance.jsx:20
+msgid "Maintenance mode is on. Only admins can use the dashboard. Turn it off in <0>Manage</0>."
+msgstr "Maintenance mode is on. Only admins can use the dashboard. Turn it off in <0>Manage</0>."
 
 #: app/_components/securitySettings.jsx:299
 msgid "Make new backup codes"
 msgstr "Make new backup codes"
 
-#: app/_components/header.js:134
-#: app/_components/header.js:200
+#: app/_components/header.js:136
+#: app/_components/header.js:202
 #: app/_components/manageBots.jsx:544
 msgid "Manage"
 msgstr "Manage"
@@ -1138,8 +1168,8 @@ msgstr "Messages in new conversations with the bot will disappear after this amo
 msgid "My bots"
 msgstr "My bots"
 
-#: app/_components/header.js:124
-#: app/_components/header.js:196
+#: app/_components/header.js:126
+#: app/_components/header.js:198
 msgid "My Bots"
 msgstr "My Bots"
 
@@ -1224,9 +1254,17 @@ msgstr "Nothing has been logged yet."
 msgid "Notifications"
 msgstr "Notifications"
 
+#: app/_components/manage.jsx:179
+msgid "Off"
+msgstr "Off"
+
 #: app/_components/forms/broadcast.jsx:68
 msgid "Offer a short description of why you set up this broadcast channel, who manages it, and why messages will be sent."
 msgstr "Offer a short description of why you set up this broadcast channel, who manages it, and why messages will be sent."
+
+#: app/_components/manage.jsx:179
+msgid "On"
+msgstr "On"
 
 #: app/_components/linkInstructions.jsx:28
 msgid "On your phone, open Signal and navigate to Signal Settings > Linked devices."
@@ -1267,13 +1305,13 @@ msgstr "Passkey removed."
 msgid "Passkey renamed."
 msgstr "Passkey renamed."
 
-#: app/_components/manage.jsx:174
+#: app/_components/manage.jsx:266
 #: app/_components/manageEditUser.jsx:258
 #: app/_components/securitySettings.jsx:485
 msgid "Passkeys"
 msgstr "Passkeys"
 
-#: app/_components/login.js:255
+#: app/_components/login.js:270
 #: app/_components/manageAddUser.jsx:113
 #: app/_components/manageAddUser.jsx:170
 #: app/_components/settings.jsx:273
@@ -1288,11 +1326,11 @@ msgstr "Password and sessions"
 msgid "Password must contain at least {length} characters"
 msgstr "Password must contain at least {length} characters"
 
-#: app/_actions/admin.js:414
+#: app/_actions/admin.js:415
 msgid "Password reset link sent."
 msgstr "Password reset link sent."
 
-#: app/_actions/admin.js:1055
+#: app/_actions/admin.js:1056
 #: app/_actions/register.js:54
 msgid "Passwords do not match."
 msgstr "Passwords do not match."
@@ -1320,6 +1358,10 @@ msgstr "Please add instructions for the steps people should take in order to act
 #: app/_components/forms/vpn.jsx:126
 msgid "Please add instructions for the steps people should take in order to use their VPN code. The  VPN provider may have instructions you can copy and paste here. If the text is long you could link to a web page, but remember that people in low connectivity settings may be more able to receive a message on Signal than open a web page."
 msgstr "Please add instructions for the steps people should take in order to use their VPN code. The  VPN provider may have instructions you can copy and paste here. If the text is long you could link to a web page, but remember that people in low connectivity settings may be more able to receive a message on Signal than open a web page."
+
+#: app/_components/maintenance.jsx:44
+msgid "Please check back soon. Your bots keep running as usual in the meantime."
+msgstr "Please check back soon. Your bots keep running as usual in the meantime."
 
 #: app/_components/forms/esim.jsx:256
 msgid "Please provide a CSV file of your eSIM codes for use. Note that the list should only include the mobile network and the code. You must download the following template, save and export as a .csv, and upload it here. Do not make any changes to the header row."
@@ -1443,7 +1485,7 @@ msgstr "Resetting your password logs you out on every device."
 
 #: app/_components/forms/helpdesk.jsx:79
 #: app/_components/forms/vpn.jsx:115
-#: app/_components/manage.jsx:90
+#: app/_components/manage.jsx:94
 msgid "Response time"
 msgstr "Response time"
 
@@ -1549,12 +1591,12 @@ msgstr "Send to"
 msgid "Sent {0}. Failed {1}. Skipped {2} without a confirmed email address."
 msgstr "Sent {0}. Failed {1}. Skipped {2} without a confirmed email address."
 
-#: app/_components/manage.jsx:84
+#: app/_components/manage.jsx:88
 #: app/_components/manageBots.jsx:477
 msgid "Server"
 msgstr "Server"
 
-#: app/_components/manage.jsx:160
+#: app/_components/manage.jsx:252
 msgid "Servers"
 msgstr "Servers"
 
@@ -1574,8 +1616,8 @@ msgstr "Set up a <0>separate Signal account</0>. You may need a separate SIM car
 msgid "Set up authenticator app"
 msgstr "Set up authenticator app"
 
-#: app/_components/header.js:144
-#: app/_components/header.js:204
+#: app/_components/header.js:146
+#: app/_components/header.js:206
 msgid "Settings"
 msgstr "Settings"
 
@@ -1599,11 +1641,11 @@ msgstr "Show all owners"
 msgid "Shown to users when they create a bot."
 msgstr "Shown to users when they create a bot."
 
-#: app/_components/login.js:282
+#: app/_components/login.js:297
 msgid "Sign in"
 msgstr "Sign in"
 
-#: app/_components/login.js:290
+#: app/_components/login.js:305
 msgid "Sign in with a passkey"
 msgstr "Sign in with a passkey"
 
@@ -1687,8 +1729,8 @@ msgstr "Something went wrong. Please contact a system administrator: no bot type
 msgid "Start typing..."
 msgstr "Start typing..."
 
-#: app/_components/manage.jsx:87
-#: app/_components/manage.jsx:219
+#: app/_components/manage.jsx:91
+#: app/_components/manage.jsx:311
 msgid "Status"
 msgstr "Status"
 
@@ -1713,7 +1755,7 @@ msgstr "Tap the blue button: \"Link a new device\""
 msgid "Target"
 msgstr "Target"
 
-#: app/_actions/admin.js:936
+#: app/_actions/admin.js:937
 msgid "Template deleted."
 msgstr "Template deleted."
 
@@ -1721,19 +1763,19 @@ msgstr "Template deleted."
 msgid "template. Saving re-sends the template's current flow to the bot."
 msgstr "template. Saving re-sends the template's current flow to the bot."
 
-#: app/_components/manage.jsx:228
+#: app/_components/manage.jsx:320
 msgid "Templates"
 msgstr "Templates"
 
-#: app/_actions/admin.js:505
+#: app/_actions/admin.js:506
 msgid "Templates saved."
 msgstr "Templates saved."
 
-#: app/_components/header.js:52
+#: app/_components/header.js:53
 msgid "Terms of Use and Privacy"
 msgstr "Terms of Use and Privacy"
 
-#: app/_actions/admin.js:559
+#: app/_actions/admin.js:560
 msgid "Test sent to your email address."
 msgstr "Test sent to your email address."
 
@@ -1750,6 +1792,10 @@ msgstr "Test your bot by using a different number to send a Signal message to yo
 msgid "Thanks, {0} is now confirmed for your account."
 msgstr "Thanks, {0} is now confirmed for your account."
 
+#: app/_components/login.js:76
+msgid "That code didn't work."
+msgstr "That code didn't work."
+
 #: app/_actions/security.js:108
 msgid "That code didn't work. Check the time on your phone is right, and try the newest code."
 msgstr "That code didn't work. Check the time on your phone is right, and try the newest code."
@@ -1758,9 +1804,19 @@ msgstr "That code didn't work. Check the time on your phone is right, and try th
 msgid "The Bitpart bot connects to a Signal account to send and receive messages."
 msgstr "The Bitpart bot connects to a Signal account to send and receive messages."
 
+#: app/_components/maintenance.jsx:41
+msgid "The Bitpart web dashboard is under maintenance"
+msgstr "The Bitpart web dashboard is under maintenance"
+
 #: app/_components/languageTabs.jsx:155
 msgid "The bot name, public name and disappearing messages timer are shared by every language. People choose a language when they first message the bot, and can send \"language\" to choose again."
 msgstr "The bot name, public name and disappearing messages timer are shared by every language. People choose a language when they first message the bot, and can send \"language\" to choose again."
+
+#: app/_components/login.js:75
+#: app/_components/login.js:211
+#: app/_components/login.js:233
+msgid "The dashboard is under maintenance. Only admins can log in right now."
+msgstr "The dashboard is under maintenance. Only admins can log in right now."
 
 #: app/_components/customCreate.jsx:126
 #: app/_components/forms/custom.jsx:27
@@ -1771,11 +1827,11 @@ msgstr "The name people see when they message your bot."
 msgid "The people who will use your chatbot have rights over their data. They have:"
 msgstr "The people who will use your chatbot have rights over their data. They have:"
 
-#: app/_actions/admin.js:415
+#: app/_actions/admin.js:416
 msgid "The reset link couldn't be sent."
 msgstr "The reset link couldn't be sent."
 
-#: app/_actions/admin.js:560
+#: app/_actions/admin.js:561
 msgid "The test couldn't be sent."
 msgstr "The test couldn't be sent."
 
@@ -1791,9 +1847,9 @@ msgstr "There was a problem when trying to authenticate. Please contact us if th
 msgid "These users and all their bots will be deleted. Their bots are deleted from bitpart too, and this can't be undone."
 msgstr "These users and all their bots will be deleted. Their bots are deleted from bitpart too, and this can't be undone."
 
-#: app/_actions/admin.js:216
-#: app/_actions/admin.js:250
-#: app/_actions/admin.js:399
+#: app/_actions/admin.js:217
+#: app/_actions/admin.js:251
+#: app/_actions/admin.js:400
 msgid "They don't have an email address."
 msgstr "They don't have an email address."
 
@@ -1816,7 +1872,7 @@ msgstr "This bot was made from the"
 
 #: app/_actions/account.js:412
 #: app/_actions/account.js:438
-#: app/_actions/admin.js:178
+#: app/_actions/admin.js:179
 msgid "This email address is already in use."
 msgstr "This email address is already in use."
 
@@ -1824,7 +1880,7 @@ msgstr "This email address is already in use."
 msgid "This field is optional. You may include an email for password recovery. Password recovery will not be possible without an email address."
 msgstr "This field is optional. You may include an email for password recovery. Password recovery will not be possible without an email address."
 
-#: app/_actions/admin.js:172
+#: app/_actions/admin.js:173
 msgid "This is already their email address."
 msgstr "This is already their email address."
 
@@ -1886,6 +1942,10 @@ msgstr "Turn off authenticator app"
 msgid "Turn off email sign-in codes (under Security) before removing your email address."
 msgstr "Turn off email sign-in codes (under Security) before removing your email address."
 
+#: app/_components/manage.jsx:226
+msgid "Turn off maintenance mode"
+msgstr "Turn off maintenance mode"
+
 #: app/_components/securitySettings.jsx:210
 msgid "Turn on"
 msgstr "Turn on"
@@ -1894,16 +1954,28 @@ msgstr "Turn on"
 msgid "Turn on an authenticator app or email codes to get backup codes."
 msgstr "Turn on an authenticator app or email codes to get backup codes."
 
+#: app/_components/manage.jsx:204
+msgid "Turn on maintenance mode"
+msgstr "Turn on maintenance mode"
+
+#: app/_components/manage.jsx:191
+msgid "Turn on maintenance mode? Users will be logged out of the dashboard until it's turned off. Bots keep running."
+msgstr "Turn on maintenance mode? Users will be logged out of the dashboard until it's turned off. Bots keep running."
+
+#: app/_components/manage.jsx:228
+msgid "Turn on maintenance mode…"
+msgstr "Turn on maintenance mode…"
+
 #: app/_components/manageUsers.jsx:224
 msgid "Two-step"
 msgstr "Two-step"
 
-#: app/_components/manage.jsx:173
+#: app/_components/manage.jsx:265
 #: app/_components/manageEditUser.jsx:233
 msgid "Two-step verification"
 msgstr "Two-step verification"
 
-#: app/_actions/admin.js:299
+#: app/_actions/admin.js:300
 msgid "Two-step verification reset. Passkeys weren't changed."
 msgstr "Two-step verification reset. Passkeys weren't changed."
 
@@ -1924,7 +1996,7 @@ msgstr "Unlink"
 msgid "Unlink this bot from Signal? It stops sending and receiving messages. The phone will still list the linked device until it's removed in Signal's settings."
 msgstr "Unlink this bot from Signal? It stops sending and receiving messages. The phone will still list the linked device until it's removed in Signal's settings."
 
-#: app/_actions/admin.js:744
+#: app/_actions/admin.js:745
 msgid "Unlinked. The phone still lists the linked device until it's removed in Signal's settings."
 msgstr "Unlinked. The phone still lists the linked device until it's removed in Signal's settings."
 
@@ -1944,15 +2016,15 @@ msgstr "Upload eSIM codes"
 msgid "Upload VPN codes"
 msgstr "Upload VPN codes"
 
-#: app/_actions/admin.js:707
+#: app/_actions/admin.js:708
 msgid "Use 4 to 32 letters and numbers."
 msgstr "Use 4 to 32 letters and numbers."
 
-#: app/_actions/admin.js:793
+#: app/_actions/admin.js:794
 msgid "Use a description of at most 500 characters."
 msgstr "Use a description of at most 500 characters."
 
-#: app/_actions/admin.js:788
+#: app/_actions/admin.js:789
 msgid "Use a name of at most 100 characters."
 msgstr "Use a name of at most 100 characters."
 
@@ -1977,7 +2049,7 @@ msgid "Used for the dashboard and the emails we send you."
 msgstr "Used for the dashboard and the emails we send you."
 
 #. placeholder {0}: notes.length ? `; ${notes.join(", ")}` : ""
-#: app/_actions/admin.js:1122
+#: app/_actions/admin.js:1123
 msgid "User {name} created{0}."
 msgstr "User {name} created{0}."
 
@@ -1987,7 +2059,7 @@ msgid "Username"
 msgstr "Username"
 
 #: app/_components/forgotPassword.jsx:47
-#: app/_components/login.js:245
+#: app/_components/login.js:260
 msgid "Username or email"
 msgstr "Username or email"
 
@@ -2003,17 +2075,17 @@ msgstr "Usernames can't be changed later."
 msgid "Usernames can't be changed: they're part of each bot's id."
 msgstr "Usernames can't be changed: they're part of each bot's id."
 
-#: app/_components/manage.jsx:165
-#: app/_components/manage.jsx:168
-#: app/_components/manage.jsx:222
+#: app/_components/manage.jsx:257
+#: app/_components/manage.jsx:260
+#: app/_components/manage.jsx:314
 msgid "Users"
 msgstr "Users"
 
-#: app/_actions/admin.js:1001
+#: app/_actions/admin.js:1002
 msgid "Users saved."
 msgstr "Users saved."
 
-#: app/_components/login.js:149
+#: app/_components/login.js:152
 msgid "Verify"
 msgstr "Verify"
 
@@ -2059,7 +2131,7 @@ msgstr "We delete tips every [TIMEFRAME?]"
 msgid "We'll send a confirmation link to the new address."
 msgstr "We'll send a confirmation link to the new address."
 
-#: app/_components/login.js:120
+#: app/_components/login.js:123
 msgid "We've emailed you a code."
 msgstr "We've emailed you a code."
 
@@ -2104,6 +2176,10 @@ msgstr "What should I do now?"
 msgid "When it's done, the page shows an \"Open Signal\" link. Don't click it. Instead, right-click it and choose \"Copy link\" (or \"Copy link address\")."
 msgstr "When it's done, the page shows an \"Open Signal\" link. Don't click it. Instead, right-click it and choose \"Copy link\" (or \"Copy link address\")."
 
+#: app/_components/manage.jsx:182
+msgid "While it's on, everyone except admins sees a maintenance page. Admins can still log in at /login."
+msgstr "While it's on, everyone except admins sees a maintenance page. Admins can still log in at /login."
+
 #: app/_components/manageTemplates.jsx:298
 msgid "Who can use it"
 msgstr "Who can use it"
@@ -2129,11 +2205,11 @@ msgstr "You are not authorized to view this page."
 msgid "You can <0>return to My Bots</0>."
 msgstr "You can <0>return to My Bots</0>."
 
-#: app/_actions/admin.js:1186
+#: app/_actions/admin.js:1187
 msgid "You can delete at most {MAX_DELETE} users at once."
 msgstr "You can delete at most {MAX_DELETE} users at once."
 
-#: app/_actions/admin.js:569
+#: app/_actions/admin.js:570
 msgid "You can email at most {MAX_RECIPIENTS} users at once."
 msgstr "You can email at most {MAX_RECIPIENTS} users at once."
 
@@ -2177,11 +2253,11 @@ msgstr "You have successfully logged out"
 #: app/_actions/account.js:143
 #: app/_actions/account.js:328
 #: app/_actions/account.js:470
-#: app/_actions/account.js:586
+#: app/_actions/account.js:621
 msgid "You must be logged in to do this."
 msgstr "You must be logged in to do this."
 
-#: app/_actions/admin.js:543
+#: app/_actions/admin.js:544
 msgid "You need a confirmed email address to get a test."
 msgstr "You need a confirmed email address to get a test."
 
@@ -2208,11 +2284,11 @@ msgstr ""
 msgid "Your account has no email address. Without one, you won't be able to reset your password if you forget it."
 msgstr "Your account has no email address. Without one, you won't be able to reset your password if you forget it."
 
-#: app/_components/login.js:83
+#: app/_components/login.js:86
 msgid "Your account has two-factor authentication on. Enter a code to finish signing in."
 msgstr "Your account has two-factor authentication on. Enter a code to finish signing in."
 
-#: app/_components/login.js:235
+#: app/_components/login.js:250
 msgid "Your account needs a second factor, but none can be used. Contact us at contact@bitp.art."
 msgstr "Your account needs a second factor, but none can be used. Contact us at contact@bitp.art."
 

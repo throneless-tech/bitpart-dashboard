@@ -1,4 +1,5 @@
 import { prisma } from "@/lib/prisma";
+import { isMaintenanceOn } from "@/app/_lib/maintenance";
 import { bitpartInstance } from "@/app/_lib/otel";
 import { sendBitpartMessage } from "@/app/_lib/bitpart";
 import { pollerSettings } from "@/app/_lib/botAlerts";
@@ -148,5 +149,6 @@ export const getStatus = async () => {
     totalBots: bots.length,
     lastPoll: lastPoll(bots),
     pollIntervalMs: pollerSettings().intervalMs,
+    maintenance: await isMaintenanceOn({ fresh: true }),
   };
 };

@@ -1,5 +1,5 @@
 "use client";
-import { Trans } from "@lingui/react/macro";
+import { Trans, useLingui } from "@lingui/react/macro";
 
 // react imports
 import React, { useEffect, useState } from "react";
@@ -31,8 +31,6 @@ import { useColorModeValue } from "@/app/_components/ui/color-mode";
 // fonts
 import { geistMono } from "../fonts";
 
-const INVALID = "Invalid credentials. Please try again.";
-
 const METHOD_LABELS = {
   totp: "Authenticator app",
   otp: "Email code",
@@ -43,6 +41,7 @@ const showError = (title) => toaster.create({ title, type: "error" });
 
 // the second step for users with an authenticator app or email codes
 function SecondFactor({ methods, onDone }) {
+  const { t } = useLingui();
   const [method, setMethod] = useState(methods[0]);
   const [code, setCode] = useState("");
   const [pending, setPending] = useState(false);
@@ -53,7 +52,7 @@ function SecondFactor({ methods, onDone }) {
     const { error } = await authClient.twoFactor.sendOtp();
     setPending(false);
     if (error) {
-      showError(error.message || "Couldn't send a code. Try again shortly.");
+      showError(error.message || t`Couldn't send a code. Try again shortly.`);
     } else {
       setSent(true);
     }
@@ -71,7 +70,11 @@ function SecondFactor({ methods, onDone }) {
           : await authClient.twoFactor.verifyBackupCode(body);
     setPending(false);
     if (error) {
-      showError(error.message || "That code didn't work.");
+      showError(
+        error.code === "MAINTENANCE"
+          ? t`The dashboard is under maintenance. Only admins can log in right now.`
+          : error.message || t`That code didn't work.`,
+      );
     } else {
       onDone();
     }
@@ -154,6 +157,8 @@ function SecondFactor({ methods, onDone }) {
 }
 
 export function LoginForm() {
+  const { t } = useLingui();
+  const INVALID = t`Invalid credentials. Please try again.`;
   const router = useRouter();
   const [pending, setPending] = useState(false);
   const [methods, setMethods] = useState(null);
@@ -201,7 +206,13 @@ export function LoginForm() {
       );
 
       if (error) {
-        showError(error.status === 429 ? error.message : INVALID);
+        showError(
+          error.code === "MAINTENANCE"
+            ? t`The dashboard is under maintenance. Only admins can log in right now.`
+            : error.status === 429
+              ? error.message
+              : INVALID,
+        );
       } else if (data?.twoFactorRedirect) {
         setMethods(data.twoFactorMethods ?? []);
       } else {
@@ -217,7 +228,11 @@ export function LoginForm() {
   async function signInWithPasskey() {
     const { error } = await authClient.signIn.passkey();
     if (error) {
-      showError(error.message || "Couldn't sign in with a passkey.");
+      showError(
+        error.code === "MAINTENANCE"
+          ? t`The dashboard is under maintenance. Only admins can log in right now.`
+          : error.message || t`Couldn't sign in with a passkey.`,
+      );
     } else {
       loggedIn();
     }

@@ -8,7 +8,7 @@ import { headers } from "next/headers";
 import { redirect } from "next/navigation";
 import { verifyJWT } from "better-auth/crypto";
 import { prisma } from "@/lib/prisma";
-import { betterAuthServer } from "@/auth";
+import { auth, betterAuthServer } from "@/auth";
 import { getUser } from "./getUser";
 import { getVerifiedUser } from "@/app/_lib/verifiedUser";
 import { emailInUse, emailIs } from "@/app/_lib/emailInUse";
@@ -577,6 +577,41 @@ export const changePassword = traceAction(
   },
 );
 
+const validLocale = (value) =>
+  value && availableLocales().includes(value) ? value : null;
+
+const rememberLocale = async (locale) => {
+  const jar = await cookies();
+  if (locale) {
+    jar.set("locale", locale, {
+      path: "/",
+      sameSite: "lax",
+      maxAge: 31536000,
+    });
+  } else {
+    jar.delete("locale");
+  }
+};
+
+export const chooseLocale = traceAction(
+  "action.chooseLocale",
+  async (value) => {
+    const locale = validLocale(value);
+    const session = await auth();
+
+    if (session) {
+      await prisma.user.update({
+        where: { id: session.user.id },
+        data: { locale },
+      });
+    }
+
+    await rememberLocale(locale);
+
+    return { success: true };
+  },
+);
+
 export const setLocale = traceAction(
   "action.setLocale",
   async (username, value) => {
@@ -586,20 +621,10 @@ export const setLocale = traceAction(
       return { error: t(await getI18n())`You must be logged in to do this.` };
     }
 
-    const locale = value && availableLocales().includes(value) ? value : null;
+    const locale = validLocale(value);
 
     await prisma.user.update({ where: { id: user.id }, data: { locale } });
-
-    const jar = await cookies();
-    if (locale) {
-      jar.set("locale", locale, {
-        path: "/",
-        sameSite: "lax",
-        maxAge: 31536000,
-      });
-    } else {
-      jar.delete("locale");
-    }
+    await rememberLocale(locale);
 
     return { success: true };
   },

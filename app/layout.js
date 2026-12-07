@@ -1,5 +1,9 @@
 import React from "react";
 import { connection } from "next/server";
+import { headers } from "next/headers";
+import { auth } from "@/auth";
+import { isMaintenanceOn, maintenanceBlocks } from "@/app/_lib/maintenance";
+import Maintenance, { MaintenanceBanner } from "@/app/_components/maintenance";
 
 import { Provider } from "@/app/_components/ui/provider";
 import { SiteLinksProvider } from "@/app/_components/siteLinks";
@@ -29,6 +33,13 @@ export default async function RootLayout({ children }) {
   await connection();
   const locale = await getLocale();
   const dir = localeDir(locale);
+  const maintenance = await isMaintenanceOn();
+  const session = maintenance ? await auth() : null;
+  const blocked = maintenanceBlocks({
+    maintenance,
+    session,
+    url: (await headers()).get("x-url"),
+  });
 
   return (
     <html
@@ -41,7 +52,10 @@ export default async function RootLayout({ children }) {
         <LinguiProvider locale={locale} messages={loadMessages(locale)}>
           <SiteLinksProvider links={siteLinks()}>
             <Provider dir={dir} locale={locale}>
-              {children}
+              {maintenance && session?.user?.isAdmin ? (
+                <MaintenanceBanner />
+              ) : null}
+              {blocked ? <Maintenance /> : children}
             </Provider>
           </SiteLinksProvider>
         </LinguiProvider>

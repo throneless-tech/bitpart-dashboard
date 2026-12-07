@@ -4,9 +4,10 @@ import { availableBotLanguages, cleanLanguages } from "./botLanguages";
 
 describe("availableBotLanguages", () => {
   it("offers only complete catalogs, and the RTL test language outside production", () => {
-    expect(availableBotLanguages({ NODE_ENV: "production" })).toEqual([]);
+    expect(availableBotLanguages({ NODE_ENV: "production" })).toEqual(["es"]);
     expect(availableBotLanguages({ NODE_ENV: "development" })).toEqual([
       "ar-XB",
+      "es",
     ]);
   });
 });
