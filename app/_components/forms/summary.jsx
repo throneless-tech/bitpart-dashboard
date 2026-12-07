@@ -31,6 +31,50 @@ import { expireTimerSeconds, formatExpireTimer } from "@/app/_lib/expireTimer";
 
 // fonts
 import { geistMono } from "@/app/fonts";
+import { LOCALE_NAMES } from "@/app/_i18n/locales";
+
+const LABELS = {
+  botType: "Bot type",
+  botName: "Bot name",
+  adminPhones: "Admin phones",
+  privacyPolicy: "Data rights",
+  safetyTips: "Safety tips",
+  activationInstructions: "Activation instructions",
+  helpInstructions: "Help instructions",
+  storageAccess: "Storage access",
+  responseTime: "Response time",
+  maxCodes: "Maximum number of codes per user",
+  vpnName: "VPN name",
+  csv: "List of codes",
+  locations: "Network/Provider",
+  description: "About",
+  expireTimer: "Disappearing messages",
+};
+
+const UNLABELLED = new Set([
+  "bitpartId",
+  "countryCode",
+  "createdAt",
+  "creatorId",
+  "id",
+  "updatedAt",
+  "instance",
+  "qrLink",
+  "expireTimerCustomValue",
+  "expireTimerCustomUnit",
+  "lastLinkStatus",
+  "lastSendStatus",
+  "challengeToken",
+]);
+
+const fieldLabel = (key) =>
+  UNLABELLED.has(key)
+    ? ""
+    : (LABELS[key] ?? `${key.charAt(0).toUpperCase()}${key.slice(1)}`);
+
+const LANGUAGE_KEYS = ["languages", "defaultLanguage", "translations"];
+
+const languageName = (code) => LOCALE_NAMES[code] ?? code;
 
 const HIDDEN = [
   "template",
@@ -170,119 +214,92 @@ export const Summary = ({ data, errors, botId, username }) => {
           </>
         ) : null}
         {bot && Object.keys(bot).length != 0
-          ? Object.keys(bot).map((key) => (
-              <Text as="div" key={key} marginTop={4}>
-                <Text className={geistMono.className} fontWeight="bold">
-                  {(bot[key] && bot[key].length) || key === "expireTimer"
-                    ? key === "botType"
-                      ? "Bot type"
-                      : key === "botName"
-                        ? "Bot name"
-                        : key === "adminPhones"
-                          ? "Admin phones"
-                          : key === "privacyPolicy"
-                            ? "Data rights"
-                            : key === "safetyTips"
-                              ? "Safety tips"
-                              : key === "activationInstructions"
-                                ? "Activation instructions"
-                                : key === "helpInstructions"
-                                  ? "Help instructions"
-                                  : key === "storageAccess"
-                                    ? "Storage access"
-                                    : key === "responseTime"
-                                      ? "Response time"
-                                      : key === "maxCodes"
-                                        ? "Maximum number of codes per user"
-                                        : key === "vpnName"
-                                          ? "VPN name"
-                                          : key === "csv"
-                                            ? "List of codes"
-                                            : key === "locations"
-                                              ? "Network/Provider"
-                                              : key === "description"
-                                                ? "About"
-                                                : key === "expireTimer"
-                                                  ? "Disappearing messages"
-                                                  : key === "bitpartId" ||
-                                                      key === "countryCode" ||
-                                                      key === "createdAt" ||
-                                                      key === "creatorId" ||
-                                                      key === "id" ||
-                                                      key === "updatedAt" ||
-                                                      key === "instance" ||
-                                                      key === "qrLink" ||
-                                                      key ===
-                                                        "expireTimerCustomValue" ||
-                                                      key ===
-                                                        "expireTimerCustomUnit" ||
-                                                      key ===
-                                                        "lastLinkStatus" ||
-                                                      key ===
-                                                        "lastSendStatus" ||
-                                                      key === "challengeToken"
-                                                    ? ""
-                                                    : `${key.charAt(0).toUpperCase()}${key.slice(1)}`
-                    : null}
-                </Text>
-                {!!bot[key] &&
-                typeof bot[key] !== "string" &&
-                bot[key].length &&
-                key !== "csv" ? (
-                  bot[key].map((d, ind) => (
-                    <Box key={`innerdata-${ind}`}>
-                      {Object.keys(d).map((k, i) => {
-                        const text = d[k].replace(/\n/g, "\n");
-
-                        return (
-                          <Box key={`${k}-${i}`}>
-                            {/* <Text fontWeight="bold">{`${k.charAt(0).toUpperCase()}${k.slice(1)}`}</Text> */}
-                            <Text
-                              as="div"
-                              className="display-linebreak"
-                              marginBottom={4}
-                            >
-                              {text}
-                            </Text>
-                          </Box>
-                        );
-                      })}
-                    </Box>
-                  ))
-                ) : bot[key] && key === "csv" ? (
-                  Array.from(bot[key]).map((f, i) => (
-                    <Box key={`csv-${i}`}>
-                      <Trans>(Uploaded)</Trans>
-                    </Box>
-                  ))
-                ) : (
-                  <Text as="div" className="display-linebreak" marginBottom={4}>
-                    {key === "phone" && bot[key] && bot[key].length
-                      ? `+${bot["countryCode"]} ${bot[key]}`
-                      : key === "expireTimer"
-                        ? bot[key] === "custom"
-                          ? formatExpireTimer(expireTimerSeconds(bot) ?? 0)
-                          : formatExpireTimer(bot[key])
-                        : key === "bitpartId" ||
-                            key === "countryCode" ||
-                            key === "createdAt" ||
-                            key === "creatorId" ||
-                            key === "id" ||
-                            key === "updatedAt" ||
-                            key === "instance" ||
-                            key === "qrLink" ||
-                            key === "expireTimerCustomValue" ||
-                            key === "expireTimerCustomUnit" ||
-                            key === "lastLinkStatus" ||
-                            key === "lastSendStatus" ||
-                            key === "challengeToken"
-                          ? ""
-                          : bot[key]}
+          ? Object.keys(bot)
+              .filter((key) => !LANGUAGE_KEYS.includes(key))
+              .map((key) => (
+                <Text as="div" key={key} marginTop={4}>
+                  <Text className={geistMono.className} fontWeight="bold">
+                    {(bot[key] && bot[key].length) || key === "expireTimer"
+                      ? fieldLabel(key)
+                      : null}
                   </Text>
-                )}
-              </Text>
-            ))
+                  {!!bot[key] &&
+                  typeof bot[key] !== "string" &&
+                  bot[key].length &&
+                  key !== "csv" ? (
+                    bot[key].map((d, ind) => (
+                      <Box key={`innerdata-${ind}`}>
+                        {Object.keys(d).map((k, i) => {
+                          const text = d[k].replace(/\n/g, "\n");
+
+                          return (
+                            <Box key={`${k}-${i}`}>
+                              {/* <Text fontWeight="bold">{`${k.charAt(0).toUpperCase()}${k.slice(1)}`}</Text> */}
+                              <Text
+                                as="div"
+                                className="display-linebreak"
+                                marginBottom={4}
+                              >
+                                {text}
+                              </Text>
+                            </Box>
+                          );
+                        })}
+                      </Box>
+                    ))
+                  ) : bot[key] && key === "csv" ? (
+                    Array.from(bot[key]).map((f, i) => (
+                      <Box key={`csv-${i}`}>
+                        <Trans>(Uploaded)</Trans>
+                      </Box>
+                    ))
+                  ) : (
+                    <Text
+                      as="div"
+                      className="display-linebreak"
+                      marginBottom={4}
+                    >
+                      {key === "phone" && bot[key] && bot[key].length
+                        ? `+${bot["countryCode"]} ${bot[key]}`
+                        : key === "expireTimer"
+                          ? bot[key] === "custom"
+                            ? formatExpireTimer(expireTimerSeconds(bot) ?? 0)
+                            : formatExpireTimer(bot[key])
+                          : UNLABELLED.has(key)
+                            ? ""
+                            : bot[key]}
+                    </Text>
+                  )}
+                </Text>
+              ))
           : null}
+        {bot?.languages?.length > 1 ? (
+          <Text as="div" marginTop={4}>
+            <Text className={geistMono.className} fontWeight="bold">
+              <Trans>Languages</Trans>
+            </Text>
+            <Text marginBottom={4}>
+              {bot.languages.map(languageName).join(", ")}
+            </Text>
+            {Object.entries(bot.translations ?? {}).map(([code, fields]) => (
+              <Box key={code} marginTop={4}>
+                <Text className={geistMono.className} fontWeight="bold">
+                  {languageName(code)}
+                </Text>
+                {Object.entries(fields ?? {})
+                  .filter(([, value]) => typeof value === "string" && value)
+                  .map(([field, value]) => (
+                    <Box key={field} marginTop={2}>
+                      <Text fontWeight="bold">{fieldLabel(field)}</Text>
+                      <Text as="div" className="display-linebreak">
+                        {value}
+                      </Text>
+                    </Box>
+                  ))}
+              </Box>
+            ))}
+          </Text>
+        ) : null}
       </>
     );
   }

@@ -276,6 +276,7 @@
     "G952CW": [
       "El sistema automatizado no te pide a propósito tu número de teléfono ni tu ubicación, para ayudar a protegerte. Se te pedirá que compruebes si tu teléfono es compatible y qué redes móviles ves donde lo usas, para darte una eSIM que funcione.\n\nGuardamos un registro de qué eSIM se han distribuido y cuáles no, para darte una eSIM válida. Estos datos también pueden asociarse a la información de perfil que compartes en Signal (como tu nombre de perfil, nombre de usuario o número de teléfono, si es visible) y a metadatos (como la hora a la que nos contactaste).\n\nRegistramos y guardamos esta información <WHERE?>. Se borra <HOW OFTEN?>"
     ],
+    "GAmD3h": ["Idiomas"],
     "GB46G9": [
       "Puedes eliminar como máximo ",
       ["MAX_DELETE"],

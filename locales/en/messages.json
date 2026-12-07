@@ -260,6 +260,7 @@
     "G952CW": [
       "The automated system intentionally does not ask for your phone number or location, to help keep you safe. You will be asked to check if you have a compatible phone, and which mobile networks you can see where you use your phone, in order to give you an eSIM that will work.\n\nWe keep records of which eSIMs are distributed or not, in order to provide you with a valid eSIM. This data may also be associated with the profile information you share on Signal (such as your profile name, username, and/or phone number if it's visible); and with metadata (like timestamps of when you contacted us.)\n\nWe record and store this information <WHERE?>. It is deleted <HOW OFTEN?>"
     ],
+    "GAmD3h": ["Languages"],
     "GB46G9": ["You can delete at most ", ["MAX_DELETE"], " users at once."],
     "GEZh7u": ["Your authenticator app is on."],
     "GHnYxd": ["Email removed."],
