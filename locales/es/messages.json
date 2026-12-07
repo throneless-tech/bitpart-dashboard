@@ -273,6 +273,9 @@
     "G0xn4O": [
       "Añade un número de teléfono, nombre de usuario de Signal o enlace a un servicio al que una persona deba acudir si necesita ayuda de emergencia. Por ejemplo, pueden ser los servicios de emergencia o tu teléfono del trabajo. Lo adecuado depende de tu servicio de ayuda."
     ],
+    "G952CW": [
+      "El sistema automatizado no te pide a propósito tu número de teléfono ni tu ubicación, para ayudar a protegerte. Se te pedirá que compruebes si tu teléfono es compatible y qué redes móviles ves donde lo usas, para darte una eSIM que funcione.\n\nGuardamos un registro de qué eSIM se han distribuido y cuáles no, para darte una eSIM válida. Estos datos también pueden asociarse a la información de perfil que compartes en Signal (como tu nombre de perfil, nombre de usuario o número de teléfono, si es visible) y a metadatos (como la hora a la que nos contactaste).\n\nRegistramos y guardamos esta información <WHERE?>. Se borra <HOW OFTEN?>"
+    ],
     "GB46G9": [
       "Puedes eliminar como máximo ",
       ["MAX_DELETE"],
@@ -415,6 +418,9 @@
     "OTHEOs": ["Selecciona un código de país"],
     "Oa4IM+": ["Añadir una llave de acceso"],
     "OenGwo": ["Nuevo correo electrónico"],
+    "Ok6LbB": [
+      "Aquí recibirás mensajes sobre <ADD TOPIC> de <WHO? (OPTIONAL)>. Usamos este canal para no estar en un grupo, lo que podría poner en riesgo a todas las personas del grupo. Prometemos no enviarte spam, y puedes salir en cualquier momento. Si respondes a este número, no recibiremos tu mensaje. Así que, si quieres contactarnos, escribe a <ADD SIGNAL USERNAME / EMAIL>, que gestiona este grupo."
+    ],
     "OzkaJp": [
       "Los captchas caducan rápido, así que pega el enlace enseguida. Si Signal lo rechaza, resuelve uno nuevo."
     ],
@@ -611,6 +617,9 @@
     "dRuoag": [
       "Verificación en dos pasos restablecida. Las llaves de acceso no se cambiaron."
     ],
+    "dXBrHp": [
+      "El sistema automatizado que usamos para este servicio de ayuda, Bitpart, no te pide ningún dato personal.\n\nSi lo que necesitas no está en las preguntas frecuentes y necesitas hablar con alguien de nuestro equipo, puede que te hagamos preguntas iniciales y preguntas sobre el problema que tienes para poder ayudarte. Puedes negarte a responderlas en cualquier momento, aunque entonces quizá no podamos ayudarte."
+    ],
     "dj0NMc": ["Quedan ", ["0"], " códigos de respaldo sin usar."],
     "dy091a": ["Tu código de acceso de Bitpart"],
     "e+RpCP": ["Registrarse"],
@@ -659,6 +668,9 @@
     "heIJjk": [
       "Explica brevemente por qué creaste este canal de difusión, quién lo gestiona y por qué se enviarán mensajes."
     ],
+    "hii+0X": [
+      "El nombre del bot y el temporizador de mensajes temporales son comunes a todos los idiomas, y el perfil de Signal del bot usa el nombre público del idioma predeterminado. Las personas eligen un idioma la primera vez que escriben al bot y pueden enviar \"idioma\" para volver a elegir."
+    ],
     "hl4G41": [
       "Puedes enviar correo como máximo a ",
       ["MAX_RECIPIENTS"],
@@ -689,6 +701,9 @@
     "ivKAuh": ["Restablecer la verificación en dos pasos"],
     "jDMmxS": ["Correo confirmado"],
     "jGrTH0": ["No autenticado"],
+    "jJsgtT": [
+      "Este buzón de denuncias no te pide ningún dato personal para compartir una denuncia.\n\nLos datos personales asociados a tu denuncia son la información visible en tu perfil de Signal (por ejemplo, tu nombre de perfil y tu número de teléfono o nombre de usuario, si son visibles).\n\nRecuerda que puedes cambiar los ajustes de tu perfil de Signal, como el nombre y la foto de perfil, para tener más anonimato.\n\nDespués de compartir una denuncia, se te preguntará si quieres que te contactemos, y puedes decir que no.\n\nSi quieres que te contactemos, puedes compartir tu nombre de usuario o número de teléfono de Signal.\n\nLas denuncias se registran y se guardan <WHERE?>.\n\nBorramos las denuncias cada <TIMEFRAME?>."
+    ],
     "jNOZTW": ["Usa tu bot"],
     "jVtEAs": [
       "Al restablecer tu contraseña se cierra tu sesión en todos los dispositivos."
@@ -883,9 +898,6 @@
     "y/NCrb": ["Escribe un número entero mayor que 0, hasta unos 68 años"],
     "yEPv9S": [
       "Algo salió mal. Contacta con un administrador del sistema: no se seleccionó ningún tipo de bot."
-    ],
-    "yLc/8x": [
-      "El nombre del bot, el nombre público y el temporizador de mensajes temporales son comunes a todos los idiomas. Las personas eligen un idioma la primera vez que escriben al bot, y pueden enviar \"idioma\" para volver a elegir."
     ],
     "yMmkKG": [
       "Cuánto pueden esperar tus usuarios una respuesta, p. ej., '24 horas', '2 días' o '1 semana'."

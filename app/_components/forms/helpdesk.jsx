@@ -16,7 +16,7 @@ import {
 } from "@/app/_components/ui/number-input";
 import { useColorModeValue } from "@/app/_components/ui/color-mode";
 
-export const HelpdeskForm = ({ bot, translationOnly = false }) => {
+export const HelpdeskForm = ({ bot, samples }) => {
   const { t } = useLingui();
 
   const {
@@ -41,17 +41,15 @@ export const HelpdeskForm = ({ bot, translationOnly = false }) => {
 
   return (
     <>
-      {translationOnly ? null : (
-        <Field
-          errorText={!!errors?.name && errors.name.message}
-          helperText={t`Name your helpdesk. This is the name that is visible to your users. It can mirror the bot name, organization name, or be different.`}
-          invalid={!!errors?.name}
-          label={t`Public name`}
-          required
-        >
-          <Input {...register("name")} />
-        </Field>
-      )}
+      <Field
+        errorText={!!errors?.name && errors.name.message}
+        helperText={t`Name your helpdesk. This is the name that is visible to your users. It can mirror the bot name, organization name, or be different.`}
+        invalid={!!errors?.name}
+        label={t`Public name`}
+        required
+      >
+        <Input {...register("name")} />
+      </Field>
       <Field
         errorText={!!errors?.referral && errors.referral.message}
         helperText={t`Add a phone number, Signal username, or link to a service that a person should contact if they need emergency assistance. For example, this could be emergency services or your work phone. It depends on your helpdesk as to what is appropriate.`}
@@ -103,11 +101,7 @@ export const HelpdeskForm = ({ bot, translationOnly = false }) => {
       >
         <Textarea
           autoresize
-          defaultValue={
-            bot
-              ? bot.privacyPolicy
-              : `The automated system we use for this helpdesk, Bitpart, does not ask you for any personal data.\n\nIf what you need support with is not covered by the FAQ and you need to speak to a member of our team, we may ask intake questions and questions about the issue you are facing in order to support you. You can refuse to answer these at any time, but we may not be able to provide you with support.`
-          }
+          defaultValue={bot ? bot.privacyPolicy : samples?.privacyPolicy}
           {...register("privacyPolicy")}
         />
       </Field>

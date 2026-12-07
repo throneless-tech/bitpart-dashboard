@@ -103,7 +103,7 @@ export function SignupForm() {
           disabled={pending}
           marginTop={8}
           type="submit"
-          width={120}
+          minWidth={120}
         >
           <Trans>Sign up</Trans>
         </Button>

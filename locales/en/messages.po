@@ -106,10 +106,10 @@ msgstr "A user with these credentials already exists."
 msgid "A user with this username or email already exists."
 msgstr "A user with this username or email already exists."
 
-#: app/_components/forms/broadcast.jsx:70
-#: app/_components/forms/esim.jsx:75
-#: app/_components/forms/helpdesk.jsx:69
-#: app/_components/forms/vpn.jsx:82
+#: app/_components/forms/broadcast.jsx:68
+#: app/_components/forms/esim.jsx:73
+#: app/_components/forms/helpdesk.jsx:67
+#: app/_components/forms/vpn.jsx:80
 msgid "About"
 msgstr "About"
 
@@ -126,8 +126,8 @@ msgstr "Account"
 msgid "Action"
 msgstr "Action"
 
-#: app/_components/forms/esim.jsx:111
-#: app/_components/forms/vpn.jsx:128
+#: app/_components/forms/esim.jsx:105
+#: app/_components/forms/vpn.jsx:126
 msgid "Activation instructions"
 msgstr "Activation instructions"
 
@@ -135,11 +135,11 @@ msgstr "Activation instructions"
 msgid "Add a passkey"
 msgstr "Add a passkey"
 
-#: app/_components/forms/broadcast.jsx:86
+#: app/_components/forms/broadcast.jsx:80
 msgid "Add a phone number, Signal username, or email that a person should contact if they need assistance with an issue not covered in the menu or FAQ."
 msgstr "Add a phone number, Signal username, or email that a person should contact if they need assistance with an issue not covered in the menu or FAQ."
 
-#: app/_components/forms/helpdesk.jsx:57
+#: app/_components/forms/helpdesk.jsx:55
 msgid "Add a phone number, Signal username, or link to a service that a person should contact if they need emergency assistance. For example, this could be emergency services or your work phone. It depends on your helpdesk as to what is appropriate."
 msgstr "Add a phone number, Signal username, or link to a service that a person should contact if they need emergency assistance. For example, this could be emergency services or your work phone. It depends on your helpdesk as to what is appropriate."
 
@@ -159,14 +159,14 @@ msgstr "Add and confirm an email address above to use email sign-in codes."
 msgid "Add and confirm an email address before turning on email sign-in codes."
 msgstr "Add and confirm an email address before turning on email sign-in codes."
 
-#: app/_components/forms/broadcast.jsx:170
-#: app/_components/forms/helpdesk.jsx:186
-#: app/_components/forms/vpn.jsx:256
+#: app/_components/forms/broadcast.jsx:164
+#: app/_components/forms/helpdesk.jsx:180
+#: app/_components/forms/vpn.jsx:254
 msgid "Add FAQ"
 msgstr "Add FAQ"
 
-#: app/_components/languageTabs.jsx:126
-#: app/_components/languageTabs.jsx:149
+#: app/_components/languageTabs.jsx:177
+#: app/_components/languageTabs.jsx:200
 msgid "Add language"
 msgstr "Add language"
 
@@ -225,9 +225,9 @@ msgstr "An explanation of why collecting any personal data is required."
 msgid "and a right to be forgotten (i.e. to erase their data)."
 msgstr "and a right to be forgotten (i.e. to erase their data)."
 
-#: app/_components/forms/broadcast.jsx:138
-#: app/_components/forms/helpdesk.jsx:154
-#: app/_components/forms/vpn.jsx:224
+#: app/_components/forms/broadcast.jsx:132
+#: app/_components/forms/helpdesk.jsx:148
+#: app/_components/forms/vpn.jsx:222
 msgid "Answer"
 msgstr "Answer"
 
@@ -235,9 +235,9 @@ msgstr "Answer"
 msgid "Answer is required"
 msgstr "Answer is required"
 
-#: app/_components/forms/esim.jsx:87
-#: app/_components/forms/helpdesk.jsx:97
-#: app/_components/forms/tipline.jsx:32
+#: app/_components/forms/esim.jsx:85
+#: app/_components/forms/helpdesk.jsx:95
+#: app/_components/forms/tipline.jsx:30
 msgid "Anyone interacting or using your bot will be able to send the bot 'My data' to access this information. Customize the above text to reflect your organization's data rights policy."
 msgstr "Anyone interacting or using your bot will be able to send the bot 'My data' to access this information. Customize the above text to reflect your organization's data rights policy."
 
@@ -357,7 +357,7 @@ msgstr "Bots by type"
 msgid "Bots owned by {0}"
 msgstr "Bots owned by {0}"
 
-#: app/_components/forms/broadcast.jsx:63
+#: app/_components/forms/broadcast.jsx:62
 msgid "Broadcast channel"
 msgstr "Broadcast channel"
 
@@ -407,7 +407,7 @@ msgstr "Checking Signal status..."
 msgid "Choose a bot type"
 msgstr "Choose a bot type"
 
-#: app/_components/languageTabs.jsx:130
+#: app/_components/languageTabs.jsx:181
 msgid "Choose a language"
 msgstr "Choose a language"
 
@@ -507,7 +507,7 @@ msgstr "Connect your bot"
 msgid "Consent to Terms of Use and Privacy Policy"
 msgstr "Consent to Terms of Use and Privacy Policy"
 
-#: app/_components/forms/broadcast.jsx:88
+#: app/_components/forms/broadcast.jsx:82
 msgid "Contact"
 msgstr "Contact"
 
@@ -569,17 +569,17 @@ msgstr "Custom bot templates"
 msgid "Customize your bot"
 msgstr "Customize your bot"
 
-#: app/_components/forms/helpdesk.jsx:89
+#: app/_components/forms/helpdesk.jsx:87
 msgid "Data retention policy"
 msgstr "Data retention policy"
 
-#: app/_components/forms/esim.jsx:90
-#: app/_components/forms/helpdesk.jsx:100
-#: app/_components/forms/tipline.jsx:35
+#: app/_components/forms/esim.jsx:88
+#: app/_components/forms/helpdesk.jsx:98
+#: app/_components/forms/tipline.jsx:33
 msgid "Data rights"
 msgstr "Data rights"
 
-#: app/_components/languageTabs.jsx:108
+#: app/_components/languageTabs.jsx:159
 msgid "Default language"
 msgstr "Default language"
 
@@ -645,8 +645,8 @@ msgstr "Donate"
 msgid "Done"
 msgstr "Done"
 
-#: app/_components/forms/esim.jsx:265
-#: app/_components/forms/vpn.jsx:273
+#: app/_components/forms/esim.jsx:259
+#: app/_components/forms/vpn.jsx:271
 msgid "Download template"
 msgstr "Download template"
 
@@ -736,7 +736,7 @@ msgstr "Email sign-in codes are on."
 msgid "email@mail.org"
 msgstr "email@mail.org"
 
-#: app/_components/forms/helpdesk.jsx:59
+#: app/_components/forms/helpdesk.jsx:57
 msgid "Emergency support contact"
 msgstr "Emergency support contact"
 
@@ -776,15 +776,15 @@ msgstr "Enter a whole number greater than 0, up to about 68 years"
 msgid "Enter a whole number of 0 or more, or leave it blank."
 msgstr "Enter a whole number of 0 or more, or leave it blank."
 
-#: app/_components/forms/helpdesk.jsx:67
+#: app/_components/forms/helpdesk.jsx:65
 msgid "Enter one sentence about who you are and what this helpline offers. This information will be shared in the first message, after the name of the helpdesk. "
 msgstr "Enter one sentence about who you are and what this helpline offers. This information will be shared in the first message, after the name of the helpdesk. "
 
-#: app/_components/forms/esim.jsx:73
+#: app/_components/forms/esim.jsx:71
 msgid "Enter one sentence describing your group or organization, why you distribute eSIMs or who the eSIM distribution is for. Also include locations where the eSIMs work."
 msgstr "Enter one sentence describing your group or organization, why you distribute eSIMs or who the eSIM distribution is for. Also include locations where the eSIMs work."
 
-#: app/_components/forms/vpn.jsx:80
+#: app/_components/forms/vpn.jsx:78
 msgid "Enter one sentence describing your group or organization, why you distribute VPNs or who the VPN distribution is for. Also include locations where the VPN codes work."
 msgstr "Enter one sentence describing your group or organization, why you distribute VPNs or who the VPN distribution is for. Also include locations where the VPN codes work."
 
@@ -814,7 +814,7 @@ msgstr "Enter your username"
 msgid "Enter your username or email address."
 msgstr "Enter your username or email address."
 
-#: app/_components/forms/esim.jsx:68
+#: app/_components/forms/esim.jsx:67
 msgid "eSIM Distributor"
 msgstr "eSIM Distributor"
 
@@ -822,10 +822,10 @@ msgstr "eSIM Distributor"
 msgid "Everyone who uses Bitpart will have access to this data rights policy by messaging the bot with \"My data.\" This message contains 2 sections: space for your data policy, and information about Bitpart's Privacy policy. See below for our recommendations:"
 msgstr "Everyone who uses Bitpart will have access to this data rights policy by messaging the bot with \"My data.\" This message contains 2 sections: space for your data policy, and information about Bitpart's Privacy policy. See below for our recommendations:"
 
-#: app/_components/forms/broadcast.jsx:104
-#: app/_components/forms/broadcast.jsx:107
-#: app/_components/forms/vpn.jsx:190
-#: app/_components/forms/vpn.jsx:193
+#: app/_components/forms/broadcast.jsx:98
+#: app/_components/forms/broadcast.jsx:101
+#: app/_components/forms/vpn.jsx:188
+#: app/_components/forms/vpn.jsx:191
 #: app/_components/header.js:52
 msgid "FAQ"
 msgstr "FAQ"
@@ -884,13 +884,17 @@ msgstr "Go to Settings"
 msgid "Go to your settings"
 msgstr "Go to your settings"
 
-#: app/_components/forms/esim.jsx:122
+#: app/_components/forms/esim.jsx:116
 msgid "Help section"
 msgstr "Help section"
 
 #: app/_components/createFlow.jsx:560
 msgid "Here is your new bot summary:"
 msgstr "Here is your new bot summary:"
+
+#: app/_lib/sampleTexts.js:6
+msgid "Here you'll receive messages about <ADD TOPIC> from <WHO? (OPTIONAL)>. We use this channel so that we are not in a group, which can potentially compromise everyone in the group. We promise not to spam you, but you can leave at any time. If you reply to this number, we won't receive it. So if you want to contact us, please message <ADD SIGNAL USERNAME / EMAIL> who runs this group."
+msgstr "Here you'll receive messages about <ADD TOPIC> from <WHO? (OPTIONAL)>. We use this channel so that we are not in a group, which can potentially compromise everyone in the group. We promise not to spam you, but you can leave at any time. If you reply to this number, we won't receive it. So if you want to contact us, please message <ADD SIGNAL USERNAME / EMAIL> who runs this group."
 
 #: app/_components/drawer/safetyTips.js:12
 msgid "Here, you might want to encourage best digital safety practices that are best for your situation, context, and audience."
@@ -1000,7 +1004,7 @@ msgstr "How can someone using your bot edit or delete their data? <0>(For instan
 msgid "How is it processed? <0>(What will you do with the data you collect? How will you be storing it or using it?)</0>"
 msgstr "How is it processed? <0>(What will you do with the data you collect? How will you be storing it or using it?)</0>"
 
-#: app/_components/forms/helpdesk.jsx:87
+#: app/_components/forms/helpdesk.jsx:85
 msgid "How long the users' information will be stored by your team, and who will have access to the information stored."
 msgstr "How long the users' information will be stored by your team, and who will have access to the information stored."
 
@@ -1008,7 +1012,7 @@ msgstr "How long the users' information will be stored by your team, and who wil
 msgid "How long will information be stored and used? <0>(What if someone accesses the information you are collecting, who isn't meant to? It's better to minimise what you have, and one way to do this is to regularly delete data.)</0>"
 msgstr "How long will information be stored and used? <0>(What if someone accesses the information you are collecting, who isn't meant to? It's better to minimise what you have, and one way to do this is to regularly delete data.)</0>"
 
-#: app/_components/forms/vpn.jsx:113
+#: app/_components/forms/vpn.jsx:111
 msgid "How long your users can expect to have to wait for a reply, eg., '24 hours' or '2 days' or '1 week'."
 msgstr "How long your users can expect to have to wait for a reply, eg., '24 hours' or '2 days' or '1 week'."
 
@@ -1028,7 +1032,7 @@ msgstr "If you do not have a privacy policy, now is the time to think about data
 msgid "If you have a full privacy policy, we recommend linking to it at the end of your message"
 msgstr "If you have a full privacy policy, we recommend linking to it at the end of your message"
 
-#: app/_components/forms/vpn.jsx:196
+#: app/_components/forms/vpn.jsx:194
 msgid "If you need Frequently Asked Questions, we recommend four (4) or fewer question/answer combos. Start with your most asked question at the top. Keep in mind Bitpart will automatically add an 'other' question for a freeform ask from a user."
 msgstr "If you need Frequently Asked Questions, we recommend four (4) or fewer question/answer combos. Start with your most asked question at the top. Keep in mind Bitpart will automatically add an 'other' question for a freeform ask from a user."
 
@@ -1036,7 +1040,7 @@ msgstr "If you need Frequently Asked Questions, we recommend four (4) or fewer q
 msgid "If you would like your data deleted from our systems, please contact [ADD CONTACT METHOD]."
 msgstr "If you would like your data deleted from our systems, please contact [ADD CONTACT METHOD]."
 
-#: app/_components/forms/broadcast.jsx:110
+#: app/_components/forms/broadcast.jsx:104
 msgid "If your channel needs Frequently Asked Questions, we recommend four (4) or fewer question/answer combos. Start with your most asked question at the top. Keep in mind Bitpart will automatically add an 'other' question for a freeform ask from a user."
 msgstr "If your channel needs Frequently Asked Questions, we recommend four (4) or fewer question/answer combos. Start with your most asked question at the top. Keep in mind Bitpart will automatically add an 'other' question for a freeform ask from a user."
 
@@ -1048,11 +1052,11 @@ msgstr "In addition, we store login and logout information through cookies, whic
 msgid "In order to use Bitpart, we require active consent to our Terms of Use and Privacy Policy."
 msgstr "In order to use Bitpart, we require active consent to our Terms of Use and Privacy Policy."
 
-#: app/_components/forms/esim.jsx:120
+#: app/_components/forms/esim.jsx:114
 msgid "Include helpful instructions for what a user should do if their eSIM is not working."
 msgstr "Include helpful instructions for what a user should do if their eSIM is not working."
 
-#: app/_components/forms/broadcast.jsx:96
+#: app/_components/forms/broadcast.jsx:90
 msgid "Include safety tips for the recipients, such as what to do in an emergency or best practices for digital security hygiene."
 msgstr "Include safety tips for the recipients, such as what to do in an emergency or best practices for digital security hygiene."
 
@@ -1124,7 +1128,7 @@ msgstr "Manage"
 msgid "Mark the email as confirmed"
 msgstr "Mark the email as confirmed"
 
-#: app/_components/forms/vpn.jsx:96
+#: app/_components/forms/vpn.jsx:94
 msgid "Max downloads"
 msgstr "Max downloads"
 
@@ -1181,15 +1185,15 @@ msgstr "Name"
 msgid "Name is required"
 msgstr "Name is required"
 
-#: app/_components/forms/broadcast.jsx:58
+#: app/_components/forms/broadcast.jsx:57
 msgid "Name your channel. This is the name that is visible to your users. It can mirror the bot name, organization name, or be different."
 msgstr "Name your channel. This is the name that is visible to your users. It can mirror the bot name, organization name, or be different."
 
-#: app/_components/forms/helpdesk.jsx:47
+#: app/_components/forms/helpdesk.jsx:46
 msgid "Name your helpdesk. This is the name that is visible to your users. It can mirror the bot name, organization name, or be different."
 msgstr "Name your helpdesk. This is the name that is visible to your users. It can mirror the bot name, organization name, or be different."
 
-#: app/_components/forms/tipline.jsx:22
+#: app/_components/forms/tipline.jsx:21
 msgid "Name your tipline. This is the name that is visible to your users. It can mirror the bot name, organization name, or be different."
 msgstr "Name your tipline. This is the name that is visible to your users. It can mirror the bot name, organization name, or be different."
 
@@ -1258,7 +1262,7 @@ msgstr "Notifications"
 msgid "Off"
 msgstr "Off"
 
-#: app/_components/forms/broadcast.jsx:68
+#: app/_components/forms/broadcast.jsx:66
 msgid "Offer a short description of why you set up this broadcast channel, who manages it, and why messages will be sent."
 msgstr "Offer a short description of why you set up this broadcast channel, who manages it, and why messages will be sent."
 
@@ -1351,11 +1355,11 @@ msgstr "Personal data attached to your tip is any information that is visible on
 msgid "Please <0>return to My Bots</0> and either complete the privacy consent form, or delete a bot if you would like to create a new one."
 msgstr "Please <0>return to My Bots</0> and either complete the privacy consent form, or delete a bot if you would like to create a new one."
 
-#: app/_components/forms/esim.jsx:109
+#: app/_components/forms/esim.jsx:103
 msgid "Please add instructions for the steps people should take in order to activate their eSIM. The eSIM provider may have instructions you can copy and paste here. If the text is long you could link to a web page, but remember that people in low connectivity settings may be more able to receive a message on Signal than open a web page."
 msgstr "Please add instructions for the steps people should take in order to activate their eSIM. The eSIM provider may have instructions you can copy and paste here. If the text is long you could link to a web page, but remember that people in low connectivity settings may be more able to receive a message on Signal than open a web page."
 
-#: app/_components/forms/vpn.jsx:126
+#: app/_components/forms/vpn.jsx:124
 msgid "Please add instructions for the steps people should take in order to use their VPN code. The  VPN provider may have instructions you can copy and paste here. If the text is long you could link to a web page, but remember that people in low connectivity settings may be more able to receive a message on Signal than open a web page."
 msgstr "Please add instructions for the steps people should take in order to use their VPN code. The  VPN provider may have instructions you can copy and paste here. If the text is long you could link to a web page, but remember that people in low connectivity settings may be more able to receive a message on Signal than open a web page."
 
@@ -1363,11 +1367,11 @@ msgstr "Please add instructions for the steps people should take in order to use
 msgid "Please check back soon. Your bots keep running as usual in the meantime."
 msgstr "Please check back soon. Your bots keep running as usual in the meantime."
 
-#: app/_components/forms/esim.jsx:256
+#: app/_components/forms/esim.jsx:250
 msgid "Please provide a CSV file of your eSIM codes for use. Note that the list should only include the mobile network and the code. You must download the following template, save and export as a .csv, and upload it here. Do not make any changes to the header row."
 msgstr "Please provide a CSV file of your eSIM codes for use. Note that the list should only include the mobile network and the code. You must download the following template, save and export as a .csv, and upload it here. Do not make any changes to the header row."
 
-#: app/_components/forms/vpn.jsx:265
+#: app/_components/forms/vpn.jsx:263
 msgid "Please provide a CSV file of your VPN codes for use. Note that the list should only include the provider and the code. You must download the following template, save and export as a .csv, and upload it here. Do not make any changes to the header row."
 msgstr "Please provide a CSV file of your VPN codes for use. Note that the list should only include the provider and the code. You must download the following template, save and export as a .csv, and upload it here. Do not make any changes to the header row."
 
@@ -1388,12 +1392,12 @@ msgid "Privacy policy is required"
 msgstr "Privacy policy is required"
 
 #: app/_components/customCreate.jsx:128
-#: app/_components/forms/broadcast.jsx:60
+#: app/_components/forms/broadcast.jsx:59
 #: app/_components/forms/custom.jsx:29
-#: app/_components/forms/esim.jsx:65
-#: app/_components/forms/helpdesk.jsx:49
-#: app/_components/forms/tipline.jsx:24
-#: app/_components/forms/vpn.jsx:72
+#: app/_components/forms/esim.jsx:64
+#: app/_components/forms/helpdesk.jsx:48
+#: app/_components/forms/tipline.jsx:23
+#: app/_components/forms/vpn.jsx:71
 #: app/_components/manageBots.jsx:470
 msgid "Public name"
 msgstr "Public name"
@@ -1402,9 +1406,9 @@ msgstr "Public name"
 msgid "QR code for your authenticator app"
 msgstr "QR code for your authenticator app"
 
-#: app/_components/forms/broadcast.jsx:132
-#: app/_components/forms/helpdesk.jsx:144
-#: app/_components/forms/vpn.jsx:218
+#: app/_components/forms/broadcast.jsx:126
+#: app/_components/forms/helpdesk.jsx:138
+#: app/_components/forms/vpn.jsx:216
 msgid "Question"
 msgstr "Question"
 
@@ -1447,7 +1451,7 @@ msgstr "Remove all passkeys"
 msgid "Remove email"
 msgstr "Remove email"
 
-#: app/_components/languageTabs.jsx:191
+#: app/_components/languageTabs.jsx:243
 msgid "Remove this language"
 msgstr "Remove this language"
 
@@ -1483,8 +1487,8 @@ msgstr "Reset your Bitpart password"
 msgid "Resetting your password logs you out on every device."
 msgstr "Resetting your password logs you out on every device."
 
-#: app/_components/forms/helpdesk.jsx:79
-#: app/_components/forms/vpn.jsx:115
+#: app/_components/forms/helpdesk.jsx:77
+#: app/_components/forms/vpn.jsx:113
 #: app/_components/manage.jsx:94
 msgid "Response time"
 msgstr "Response time"
@@ -1501,7 +1505,7 @@ msgstr "Review the <0>FAQ</0> for more information on next steps."
 msgid "Rows per page"
 msgstr "Rows per page"
 
-#: app/_components/forms/broadcast.jsx:99
+#: app/_components/forms/broadcast.jsx:93
 msgid "Safety tips"
 msgstr "Safety tips"
 
@@ -1724,8 +1728,8 @@ msgstr "Something went wrong"
 msgid "Something went wrong. Please contact a system administrator: no bot type selected."
 msgstr "Something went wrong. Please contact a system administrator: no bot type selected."
 
-#: app/_components/forms/esim.jsx:81
-#: app/_components/forms/vpn.jsx:88
+#: app/_components/forms/esim.jsx:79
+#: app/_components/forms/vpn.jsx:86
 msgid "Start typing..."
 msgstr "Start typing..."
 
@@ -1800,6 +1804,30 @@ msgstr "That code didn't work."
 msgid "That code didn't work. Check the time on your phone is right, and try the newest code."
 msgstr "That code didn't work. Check the time on your phone is right, and try the newest code."
 
+#: app/_lib/sampleTexts.js:11
+msgid ""
+"The automated system intentionally does not ask for your phone number or location, to help keep you safe. You will be asked to check if you have a compatible phone, and which mobile networks you can see where you use your phone, in order to give you an eSIM that will work.\n"
+"\n"
+"We keep records of which eSIMs are distributed or not, in order to provide you with a valid eSIM. This data may also be associated with the profile information you share on Signal (such as your profile name, username, and/or phone number if it's visible); and with metadata (like timestamps of when you contacted us.)\n"
+"\n"
+"We record and store this information <WHERE?>. It is deleted <HOW OFTEN?>"
+msgstr ""
+"The automated system intentionally does not ask for your phone number or location, to help keep you safe. You will be asked to check if you have a compatible phone, and which mobile networks you can see where you use your phone, in order to give you an eSIM that will work.\n"
+"\n"
+"We keep records of which eSIMs are distributed or not, in order to provide you with a valid eSIM. This data may also be associated with the profile information you share on Signal (such as your profile name, username, and/or phone number if it's visible); and with metadata (like timestamps of when you contacted us.)\n"
+"\n"
+"We record and store this information <WHERE?>. It is deleted <HOW OFTEN?>"
+
+#: app/_lib/sampleTexts.js:16
+msgid ""
+"The automated system we use for this helpdesk, Bitpart, does not ask you for any personal data.\n"
+"\n"
+"If what you need support with is not covered by the FAQ and you need to speak to a member of our team, we may ask intake questions and questions about the issue you are facing in order to support you. You can refuse to answer these at any time, but we may not be able to provide you with support."
+msgstr ""
+"The automated system we use for this helpdesk, Bitpart, does not ask you for any personal data.\n"
+"\n"
+"If what you need support with is not covered by the FAQ and you need to speak to a member of our team, we may ask intake questions and questions about the issue you are facing in order to support you. You can refuse to answer these at any time, but we may not be able to provide you with support."
+
 #: app/_components/createFlow.jsx:372
 msgid "The Bitpart bot connects to a Signal account to send and receive messages."
 msgstr "The Bitpart bot connects to a Signal account to send and receive messages."
@@ -1808,9 +1836,9 @@ msgstr "The Bitpart bot connects to a Signal account to send and receive message
 msgid "The Bitpart web dashboard is under maintenance"
 msgstr "The Bitpart web dashboard is under maintenance"
 
-#: app/_components/languageTabs.jsx:155
-msgid "The bot name, public name and disappearing messages timer are shared by every language. People choose a language when they first message the bot, and can send \"language\" to choose again."
-msgstr "The bot name, public name and disappearing messages timer are shared by every language. People choose a language when they first message the bot, and can send \"language\" to choose again."
+#: app/_components/languageTabs.jsx:206
+msgid "The bot name and disappearing messages timer are shared by every language, and the bot's Signal profile uses the default language's public name. People choose a language when they first message the bot, and can send \"language\" to choose again."
+msgstr "The bot name and disappearing messages timer are shared by every language, and the bot's Signal profile uses the default language's public name. People choose a language when they first message the bot, and can send \"language\" to choose again."
 
 #: app/_components/login.js:75
 #: app/_components/login.js:211
@@ -1892,12 +1920,12 @@ msgstr "This is already your email address."
 msgid "This is set when the bot is created and applies to new conversations."
 msgstr "This is set when the bot is created and applies to new conversations."
 
-#: app/_components/forms/esim.jsx:63
-#: app/_components/forms/vpn.jsx:70
+#: app/_components/forms/esim.jsx:62
+#: app/_components/forms/vpn.jsx:69
 msgid "This is the name that is visible to your users. It can mirror the bot name, organization name, or be different."
 msgstr "This is the name that is visible to your users. It can mirror the bot name, organization name, or be different."
 
-#: app/_components/forms/helpdesk.jsx:120
+#: app/_components/forms/helpdesk.jsx:114
 msgid "This is what your helpdesk will help people with. Keep in mind this will appear as a text message, so we recommend four (4) or fewer question/answer combos."
 msgstr "This is what your helpdesk will help people with. Keep in mind this will appear as a text message, so we recommend four (4) or fewer question/answer combos."
 
@@ -1908,6 +1936,36 @@ msgstr "This reset link is incomplete. <0>Request a new one</0>."
 #: app/_actions/account.js:229
 msgid "This reset link is invalid or has expired. Please request a new one."
 msgstr "This reset link is invalid or has expired. Please request a new one."
+
+#: app/_lib/sampleTexts.js:21
+msgid ""
+"This tipline does not ask you for any personal data if you want to share a tip.\n"
+"\n"
+"Personal data attached to your tip is any information that is visible on your Signal profile (e.g. your profile name, your phone number or username if visible).\n"
+"\n"
+"Remember, you can adjust your Signal profile settings such as your profile name and image, to give you more anonymity.\n"
+"\n"
+"After sharing a tip, you will be asked if you would like to be contacted, which you can refuse.\n"
+"\n"
+"If you would like to be contacted you have the option to share your Signal username or phone number.\n"
+"\n"
+"Tips are recorded & stored <WHERE?>.\n"
+"\n"
+"We delete tips every <TIMEFRAME?>."
+msgstr ""
+"This tipline does not ask you for any personal data if you want to share a tip.\n"
+"\n"
+"Personal data attached to your tip is any information that is visible on your Signal profile (e.g. your profile name, your phone number or username if visible).\n"
+"\n"
+"Remember, you can adjust your Signal profile settings such as your profile name and image, to give you more anonymity.\n"
+"\n"
+"After sharing a tip, you will be asked if you would like to be contacted, which you can refuse.\n"
+"\n"
+"If you would like to be contacted you have the option to share your Signal username or phone number.\n"
+"\n"
+"Tips are recorded & stored <WHERE?>.\n"
+"\n"
+"We delete tips every <TIMEFRAME?>."
 
 #: app/_components/drawer/tiplineMyData.js:12
 msgid "This tipline does not ask you for any personal data."
@@ -2008,11 +2066,11 @@ msgstr "Update it regularly and inform the people using your service of any chan
 msgid "Updating your bot..."
 msgstr "Updating your bot..."
 
-#: app/_components/forms/esim.jsx:253
+#: app/_components/forms/esim.jsx:247
 msgid "Upload eSIM codes"
 msgstr "Upload eSIM codes"
 
-#: app/_components/forms/vpn.jsx:262
+#: app/_components/forms/vpn.jsx:260
 msgid "Upload VPN codes"
 msgstr "Upload VPN codes"
 
@@ -2102,7 +2160,7 @@ msgstr "View bots"
 msgid "View passcode"
 msgstr "View passcode"
 
-#: app/_components/forms/vpn.jsx:75
+#: app/_components/forms/vpn.jsx:74
 msgid "VPN Distributor"
 msgstr "VPN Distributor"
 
@@ -2140,7 +2198,7 @@ msgstr "We've emailed you a code."
 msgid "Welcome, {0}"
 msgstr "Welcome, {0}"
 
-#: app/_components/forms/helpdesk.jsx:117
+#: app/_components/forms/helpdesk.jsx:111
 msgid "What do people need help with?"
 msgstr "What do people need help with?"
 
@@ -2152,7 +2210,7 @@ msgstr "What happens after this period? <0>(For instance you may wish to delete 
 msgid "What information is being collected? <0>(For instance are your recording usernames and phone numbers? What are you doing with the contents of messages?)</0>"
 msgstr "What information is being collected? <0>(For instance are your recording usernames and phone numbers? What are you doing with the contents of messages?)</0>"
 
-#: app/_components/forms/vpn.jsx:94
+#: app/_components/forms/vpn.jsx:92
 msgid "What is the maximum number of codes a user can request at a time?"
 msgstr "What is the maximum number of codes a user can request at a time?"
 

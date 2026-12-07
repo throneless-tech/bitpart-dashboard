@@ -25,7 +25,7 @@ import Download from "@/app/_icons/download";
 // fonts
 import { geistMono } from "@/app/fonts";
 
-export const EsimForm = ({ bot, translationOnly = false }) => {
+export const EsimForm = ({ bot, samples, translationOnly = false }) => {
   const { t } = useLingui();
 
   // color mode
@@ -57,17 +57,15 @@ export const EsimForm = ({ bot, translationOnly = false }) => {
 
   return (
     <>
-      {translationOnly ? null : (
-        <Field
-          errorText={!!errors?.name && errors.name.message}
-          helperText={t`This is the name that is visible to your users. It can mirror the bot name, organization name, or be different.`}
-          invalid={!!errors?.name}
-          label={t`Public name`}
-          required
-        >
-          <Input placeholder={t`eSIM Distributor`} {...register("name")} />
-        </Field>
-      )}
+      <Field
+        errorText={!!errors?.name && errors.name.message}
+        helperText={t`This is the name that is visible to your users. It can mirror the bot name, organization name, or be different.`}
+        invalid={!!errors?.name}
+        label={t`Public name`}
+        required
+      >
+        <Input placeholder={t`eSIM Distributor`} {...register("name")} />
+      </Field>
       <Field
         errorText={!!errors?.description && errors.description.message}
         helperText={t`Enter one sentence describing your group or organization, why you distribute eSIMs or who the eSIM distribution is for. Also include locations where the eSIMs work.`}
@@ -93,11 +91,7 @@ export const EsimForm = ({ bot, translationOnly = false }) => {
       >
         <Textarea
           autoresize
-          defaultValue={
-            bot
-              ? bot.privacyPolicy
-              : `The automated system intentionally does not ask for your phone number or location, to help keep you safe. You will be asked to check if you have a compatible phone, and which mobile networks you can see where you use your phone, in order to give you an eSIM that will work.\n\nWe keep records of which eSIMs are distributed or not, in order to provide you with a valid eSIM. This data may also be associated with the profile information you share on Signal (such as your profile name, username, and/or phone number if it's visible); and with metadata (like timestamps of when you contacted us.)\n\nWe record and store this information <WHERE?>. It is deleted <HOW OFTEN?>`
-          }
+          defaultValue={bot ? bot.privacyPolicy : samples?.privacyPolicy}
           {...register("privacyPolicy")}
         />
       </Field>

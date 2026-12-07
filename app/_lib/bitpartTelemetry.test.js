@@ -171,3 +171,18 @@ describe("bitpart.request", () => {
     expect(outcomes).toEqual(["error", "error"]);
   });
 });
+
+describe("TLS", () => {
+  it("connects over wss with the token when BITPART_SERVER_TLS is set", async () => {
+    process.env.BITPART_SERVER_TLS = "true";
+    try {
+      await readBotBitpart("bot-123", HOST);
+      expect(mocks.sockets[0].url).toBe(`wss://${HOST}/ws`);
+      expect(mocks.sockets[0].options.headers.Authorization).toBe(
+        "server-token",
+      );
+    } finally {
+      delete process.env.BITPART_SERVER_TLS;
+    }
+  });
+});

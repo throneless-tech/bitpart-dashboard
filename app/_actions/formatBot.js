@@ -3,7 +3,8 @@ import { errorFields, logger } from "@/app/_lib/logger";
 
 // base imports
 import fs from "node:fs/promises";
-import { localizeCsml } from "@/app/_lib/csmlStrings.mjs";
+import { localizeCsml, markRtl } from "@/app/_lib/csmlStrings.mjs";
+import { localeDir } from "@/app/_i18n/locales";
 import { csmlTranslator } from "@/app/_lib/csmlCatalog.mjs";
 import {
   FAQ_INTRO,
@@ -204,7 +205,7 @@ export const formatCsml = async (data, passcode, language = "en") => {
     }
   });
 
-  return formattedCsml;
+  return localeDir(language) === "rtl" ? markRtl(formattedCsml) : formattedCsml;
 };
 
 // format the json string to create a bot, to send to bitpart

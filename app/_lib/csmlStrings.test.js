@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { localizeCsml, scanCsml } from "./csmlStrings.mjs";
+import { localizeCsml, markRtl, scanCsml } from "./csmlStrings.mjs";
 import { csmlTranslator, isCatalogComplete } from "./csmlCatalog.mjs";
 
 const source = `start:
@@ -55,5 +55,18 @@ describe("csml catalogs", () => {
     expect(isCatalogComplete("xx")).toBe(false);
     expect(csmlTranslator("en")("keyword", "delete")).toBeNull();
     expect(csmlTranslator("ar-XB")("keyword", "delete")).toBeTruthy();
+  });
+});
+
+describe("markRtl", () => {
+  it("starts every line of bot text with a right-to-left mark, once", () => {
+    const source =
+      'start:\n  say "[name]\n2. FAQ"\n  if (event.to_lowercase() == "x") {\n    say "ok"\n  }\n';
+    const marked = markRtl(source);
+
+    expect(marked).toBe(
+      'start:\n  say "\u200F[name]\n\u200F2. FAQ"\n  if (event.to_lowercase() == "x") {\n    say "\u200Fok"\n  }\n',
+    );
+    expect(markRtl(marked)).toBe(marked);
   });
 });

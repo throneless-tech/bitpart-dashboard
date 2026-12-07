@@ -147,7 +147,7 @@ function SecondFactor({ methods, onDone }) {
         disabled={pending || !code.trim()}
         marginTop={8}
         type="submit"
-        width={120}
+        minWidth={120}
       >
         <Trans>Verify</Trans>
       </Button>
@@ -292,7 +292,7 @@ export function LoginForm() {
                 disabled={pending}
                 id="submit"
                 type="submit"
-                width={120}
+                minWidth={120}
               >
                 <Trans>Sign in</Trans>
               </Button>

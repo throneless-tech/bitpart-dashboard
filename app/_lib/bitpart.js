@@ -1,3 +1,4 @@
+import fs from "node:fs";
 import WebSocket from "ws";
 import { context, propagation, SpanKind } from "@opentelemetry/api";
 import {
@@ -8,14 +9,40 @@ import {
 } from "@/app/_lib/otel";
 import { logger } from "@/app/_lib/logger";
 
+const readPem = (path) => (path ? fs.readFileSync(path) : undefined);
+
+// wss:// when BITPART_SERVER_TLS is set. BITPART_SERVER_CA trusts a private
+// CA; BITPART_CLIENT_CERT/KEY are for servers that require mutual TLS. The
+// files are read on each connection so rotated certificates are picked up.
+export const bitpartSocketOptions = (env = process.env) => {
+  if (!["1", "true"].includes(String(env.BITPART_SERVER_TLS).toLowerCase())) {
+    return { scheme: "ws", tls: {} };
+  }
+  if (!env.BITPART_CLIENT_CERT !== !env.BITPART_CLIENT_KEY) {
+    throw new Error(
+      "BITPART_CLIENT_CERT and BITPART_CLIENT_KEY must be set together.",
+    );
+  }
+  const tls = {
+    ca: readPem(env.BITPART_SERVER_CA),
+    cert: readPem(env.BITPART_CLIENT_CERT),
+    key: readPem(env.BITPART_CLIENT_KEY),
+  };
+  return {
+    scheme: "wss",
+    tls: Object.fromEntries(Object.entries(tls).filter(([, v]) => v)),
+  };
+};
+
 // inspired by https://lee-sherwood.com/2022/01/resolving-javascript-promises-externally-from-other-class-methods/
 class WSConnection {
   _socket = null;
   _readyPromise = null;
   _pending = null;
 
-  constructor(url) {
+  constructor(url, tls = {}) {
     this.url = url;
+    this.tls = tls;
   }
 
   start(json) {
@@ -28,7 +55,7 @@ class WSConnection {
     // traceparent, so bitpart continues the trace
     propagation.inject(context.active(), headers);
 
-    this._socket = new WebSocket(this.url, { headers });
+    this._socket = new WebSocket(this.url, { ...this.tls, headers });
 
     // throwing from the listener would be an uncaught exception
     this._socket.on("error", (err) => this._fail(err));
@@ -96,7 +123,8 @@ export const bitpartTimeout = () =>
   Number(process.env.BITPART_REQUEST_TIMEOUT_MS) || DEFAULT_TIMEOUT_MS;
 
 const requestBitpart = async (host, message) => {
-  const ws = new WSConnection(`ws://${host}/ws`);
+  const { scheme, tls } = bitpartSocketOptions();
+  const ws = new WSConnection(`${scheme}://${host}/ws`, tls);
   const timeoutMs = bitpartTimeout();
   let connected = false;
   let timer;

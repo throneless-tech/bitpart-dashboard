@@ -22,7 +22,7 @@ import { Field } from "@/app/_components/ui/field";
 // components imports
 import { useColorModeValue } from "@/app/_components/ui/color-mode";
 
-export const BroadcastForm = ({ bot, translationOnly = false }) => {
+export const BroadcastForm = ({ bot, samples }) => {
   const { t } = useLingui();
 
   const {
@@ -52,17 +52,15 @@ export const BroadcastForm = ({ bot, translationOnly = false }) => {
 
   return (
     <>
-      {translationOnly ? null : (
-        <Field
-          errorText={!!errors?.name && errors.name.message}
-          helperText={t`Name your channel. This is the name that is visible to your users. It can mirror the bot name, organization name, or be different.`}
-          invalid={!!errors?.name}
-          label={t`Public name`}
-          required
-        >
-          <Input placeholder={t`Broadcast channel`} {...register("name")} />
-        </Field>
-      )}
+      <Field
+        errorText={!!errors?.name && errors.name.message}
+        helperText={t`Name your channel. This is the name that is visible to your users. It can mirror the bot name, organization name, or be different.`}
+        invalid={!!errors?.name}
+        label={t`Public name`}
+        required
+      >
+        <Input placeholder={t`Broadcast channel`} {...register("name")} />
+      </Field>
       <Field
         errorText={!!errors?.description && errors.description.message}
         helperText={t`Offer a short description of why you set up this broadcast channel, who manages it, and why messages will be sent.`}
@@ -73,11 +71,7 @@ export const BroadcastForm = ({ bot, translationOnly = false }) => {
       >
         <Textarea
           autoresize
-          defaultValue={
-            bot
-              ? bot.description
-              : "Here you'll receive messages about <ADD TOPIC> from <WHO? (OPTIONAL)>. We use this channel so that we are not in a group, which can potentially compromise everyone in the group. We promise not to spam you, but you can leave at any time. If you reply to this number, we won't receive it. So if you want to contact us, please message <ADD SIGNAL USERNAME / EMAIL> who runs this group."
-          }
+          defaultValue={bot ? bot.description : samples?.description}
           {...register("description")}
         />
       </Field>

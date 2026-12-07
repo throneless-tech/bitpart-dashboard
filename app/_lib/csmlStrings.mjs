@@ -73,3 +73,25 @@ export const localizeCsml = (source, context, translate) => {
 
   return out + source.slice(last);
 };
+
+const RLM = "\u200F";
+
+// Signal picks each paragraph's direction from its first strong character, so
+// lines that start with a name, number or Latin word would show left-to-right.
+// A right-to-left mark at the start of every line of bot text prevents that.
+export const markRtl = (source) => {
+  let out = "";
+  let last = 0;
+
+  for (const item of scanCsml(source)) {
+    if (item.kind !== "text") continue;
+    const marked = item.value
+      .split("\n")
+      .map((line) => (line.startsWith(RLM) ? line : RLM + line))
+      .join("\n");
+    out += source.slice(last, item.start) + `"${marked}"`;
+    last = item.end;
+  }
+
+  return out + source.slice(last);
+};

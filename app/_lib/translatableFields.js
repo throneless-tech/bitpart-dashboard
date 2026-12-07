@@ -1,4 +1,5 @@
 export const TRANSLATABLE_FIELDS = [
+  "name",
   "about",
   "description",
   "safetyTips",
