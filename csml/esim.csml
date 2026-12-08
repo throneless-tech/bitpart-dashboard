@@ -119,6 +119,8 @@ Reply with 'Back' to go back to the beginning.")
 
   if (event.to_lowercase() == "delete") {
     goto confirm_delete_step
+  } else if (event.to_lowercase() == "language") {
+    goto select_language_step
   } else if (event.to_lowercase() == "back") {
     goto admin_interface_step
   } else if (event.to_lowercase() == "admin") {
@@ -170,6 +172,8 @@ Enter the number")
     goto admin_passcode_step
   } else if (event.to_lowercase() == "delete") {
     goto delete_me_confirm_step
+  } else if (event.to_lowercase() == "language") {
+    goto select_language_step
   } else {
     say "Sorry, the bot did not understand 🤖"
     goto menu_step
@@ -198,6 +202,8 @@ Reply with 'End' to end this chat for today.")
     goto help_step
   } else if (event.to_lowercase() == "delete") {
     goto delete_data_step
+  } else if (event.to_lowercase() == "language") {
+    goto select_language_step
   } else if (event.to_lowercase() == "admin") {
     goto admin_passcode_step
   } else if (event.to_lowercase() == "my data") {
@@ -230,6 +236,8 @@ Reply with 'Back' to go back to the beginning.")
 
   if (event.to_lowercase() == "delete") {
     goto confirm_delete_step
+  } else if (event.to_lowercase() == "language") {
+    goto select_language_step
   } else if (event.to_lowercase() == "back") {
     goto menu_step
   } else if (event.to_lowercase() == "admin") {
@@ -277,6 +285,8 @@ Would you like to flag this to our team? Reply with 'Yes' if so, or 'No' to end 
 
   } else if (event.to_lowercase() == "delete") {
     goto delete_data_step
+  } else if (event.to_lowercase() == "language") {
+    goto select_language_step
   } else if (event.to_lowercase() == "admin") {
     goto admin_passcode_step
   } else {
@@ -339,6 +349,8 @@ If you can't get it to work, reply with 'Help'.")
     goto help_step
   } else if (event.to_lowercase() == "delete") {
     goto delete_data_step
+  } else if (event.to_lowercase() == "language") {
+    goto select_language_step
   } else if (event.to_lowercase() == "admin") {
     goto admin_passcode_step
   } else {
@@ -388,6 +400,8 @@ Step 1: Open your phone's Settings.
     goto human_support_step
   } else if (event.to_lowercase() == "delete") {
     goto delete_data_step
+  } else if (event.to_lowercase() == "language") {
+    goto select_language_step
   } else if (event.to_lowercase() == "admin") {
     goto admin_passcode_step
   } else { 
@@ -416,6 +430,8 @@ Reply with 'End' to end this chat for today.")
       goto end
     } else if (event.to_lowercase() == "delete") {
       goto delete_data_step
+    } else if (event.to_lowercase() == "language") {
+      goto select_language_step
     } else if (event.to_lowercase() == "admin") {
       goto admin_passcode_step
     } else {
@@ -436,6 +452,8 @@ Please type your question:"
 
   if (event.to_lowercase() == "delete") {
     goto delete_data_step
+  } else if (event.to_lowercase() == "language") {
+    goto select_language_step
   } else if (event.to_lowercase() == "end") {
     say "Please contact us again if you need us."
     goto end
@@ -477,6 +495,8 @@ How do you prefer we contact you? Please choose the number that corresponds with
     goto confirm_no_contact_step
   } else if (event.to_lowercase() == "delete") {
     goto delete_data_step
+  } else if (event.to_lowercase() == "language") {
+    goto select_language_step
   } else if (event.to_lowercase() == "admin") {
     goto admin_passcode_step
   } else if (event.to_lowercase() == "end") {
@@ -523,6 +543,8 @@ They sent this problem anonymously and did not wish to be contacted."
     goto privacy_policy_step
   } else if (event.to_lowercase() == "delete") {
     goto delete_data_step
+  } else if (event.to_lowercase() == "language") {
+    goto select_language_step
   } else if (event.to_lowercase() == "admin") {
     goto admin_passcode_step
   } else {
@@ -531,3 +553,7 @@ They sent this problem anonymously and did not wish to be contacted."
   }
 
   // goto end // we are not ending the conversation, uncomment if that changes
+
+select_language_step:
+  forget language
+  goto flow Default

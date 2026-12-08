@@ -116,6 +116,8 @@ To disagree and end the conversation, reply with 'End'.")
       goto menu_step
     } else if (event.to_lowercase() == "end" || event.to_lowercase() == "delete") {
       goto delete_data_step
+    } else if (event.to_lowercase() == "language") {
+      goto select_language_step
     } else if (event.to_lowercase() == "admin") {
       goto admin_passcode_step
     } else {
@@ -135,6 +137,8 @@ Reply with 'Back' to go back to the beginning.")
 
   if (event.to_lowercase() == "delete") {
     goto confirm_delete_step
+  } else if (event.to_lowercase() == "language") {
+    goto select_language_step
   } else if (event.to_lowercase() == "back") {
     goto admin_interface_step
   } else
@@ -164,6 +168,8 @@ Reply with 'Delete' to delete your data.")
     goto menu_step
   } else if (event.to_lowercase() == "delete") {
     goto delete_data_step
+  } else if (event.to_lowercase() == "language") {
+    goto select_language_step
   } else if (event.to_lowercase() == "admin") {
     goto admin_passcode_step
   } else
@@ -187,6 +193,8 @@ Reply with 'Back' to go back to the menu.")
 
   if (event.to_lowercase() == "delete") {
     goto confirm_delete_step
+  } else if (event.to_lowercase() == "language") {
+    goto select_language_step
   } else if (event.to_lowercase() == "back" || event.to_lowercase() == "menu" || event.to_lowercase() == "faq") {
     goto menu_step
   } else if (event.to_lowercase() == "admin") {
@@ -214,6 +222,8 @@ menu_step:
     goto privacy_policy_step
   } else if (event.to_lowercase() == "delete") {
     goto delete_data_step
+  } else if (event.to_lowercase() == "language") {
+    goto select_language_step
   } else if (event.to_lowercase() == "admin") {
     goto admin_passcode_step
   } else {
@@ -238,6 +248,8 @@ Reply 'Yes' or 'No'.")
     goto human_support_step
   } else if (event.to_lowercase() == "delete") {
     goto delete_data_step
+  } else if (event.to_lowercase() == "language") {
+    goto select_language_step
   } else if (event.to_lowercase() == "admin") {
     goto admin_passcode_step
   } else {
@@ -267,6 +279,8 @@ Remember that if this is a sensitive conversation you can delete the conversatio
     goto menu_step
   } else if (event.to_lowercase() == "delete") {
     goto delete_data_step
+  } else if (event.to_lowercase() == "language") {
+    goto select_language_step
   } else if (event.to_lowercase() == "my data") {
     goto privacy_policy_step
   } else if (event.to_lowercase() == "end") {
@@ -294,6 +308,8 @@ Please type your question:"
 
   if (event.to_lowercase() == "delete") {
     goto delete_data_step
+  } else if (event.to_lowercase() == "language") {
+    goto select_language_step
   } else if (event.to_lowercase() == "my data") {
     goto privacy_policy_step
   } else if (event.to_lowercase() == "end") {
@@ -337,6 +353,8 @@ How do you prefer we contact you? Please choose the number that corresponds with
     goto confirm_no_contact_step
   } else if (event.to_lowercase() == "delete") {
     goto delete_data_step
+  } else if (event.to_lowercase() == "language") {
+    goto select_language_step
   } else if (event.to_lowercase() == "end") {
     say "Please contact us again if you need us."
     goto end
@@ -383,6 +401,8 @@ They sent this problem anonymously and did not wish to be contacted.", attachmen
     goto privacy_policy_step
   } else if (event.to_lowercase() == "delete") {
     goto delete_data_step
+  } else if (event.to_lowercase() == "language") {
+    goto select_language_step
   } else if (event.to_lowercase() == "admin") {
     goto admin_passcode_step
   } else {
@@ -391,3 +411,7 @@ They sent this problem anonymously and did not wish to be contacted.", attachmen
   }
 
   // goto end // we are not ending the conversation, uncomment if that changes
+
+select_language_step:
+  forget language
+  goto flow Default

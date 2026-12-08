@@ -1,4 +1,7 @@
+import fs from "node:fs/promises";
 import { csmlTranslator } from "@/app/_lib/csmlCatalog.mjs";
+import { localizeCsml, markRtl } from "@/app/_lib/csmlStrings.mjs";
+import { localeDir } from "@/app/_i18n/locales";
 import { escapeSpecials } from "@/app/_utils/escapeSpecials";
 import { pickTranslatable } from "@/app/_lib/translatableFields";
 
@@ -22,40 +25,29 @@ const flowId = (code) => `lang_${code.replace(/[^A-Za-z0-9]/g, "_")}`;
 const quote = (text) =>
   `"${String(text).replace(/\\/g, "\\\\").replace(/"/g, '\\"')}"`;
 
-const languageWords = (code) => {
-  const translated = csmlTranslator(code)("keyword", "language")?.toLowerCase();
-  return translated && translated !== "language"
-    ? ["language", translated]
-    : ["language"];
-};
+export const PICKER_TEMPLATE = "csml/picker.csml";
 
-const keywordCheck = (words) =>
-  words.map((w) => `event.to_lowercase() == ${quote(w)}`).join(" || ");
-
-export const withLanguageKeyword = (csml, code) =>
-  csml.replace(
-    /^start:\n/m,
-    `start:\n  if (${keywordCheck(languageWords(code))}) {\n    forget language\n    goto flow Default\n  }\n`,
-  );
-
-export const pickerCsml = (languages) => {
+export const pickerCsml = (languages, template) => {
   const remembered = languages
     .map(
       (code) =>
-        `  if (language == ${quote(code)}) {\n    goto flow ${flowId(code)}\n  }\n`,
+        `  if (language == ${quote(code)}) {\n    goto flow ${flowId(code)}\n  }`,
     )
-    .join("");
+    .join("\n");
   const list = languages
     .map((code, i) => `${i + 1}. ${endonym(code)}`)
     .join("\n");
   const choices = languages
     .map(
       (code, i) =>
-        `  if (event == ${i + 1} || event.to_lowercase() == ${quote(endonym(code).toLowerCase())} || event.to_lowercase() == ${quote(code.toLowerCase())}) {\n    remember language = ${quote(code)}\n    goto flow ${flowId(code)}\n  }\n`,
+        `  if (event == ${i + 1} || event.to_lowercase() == ${quote(endonym(code).toLowerCase())} || event.to_lowercase() == ${quote(code.toLowerCase())}) {\n    remember language = ${quote(code)}\n    goto flow ${flowId(code)}\n  }`,
     )
-    .join("");
+    .join("\n");
 
-  return `start:\n${remembered}  goto pick_language_step\n\npick_language_step:\n  say ${quote(list)}\n  hold\n${choices}  goto pick_language_step\n`;
+  return template
+    .replace("[rememberedLanguages]", remembered)
+    .replace("[languageList]", quote(list).slice(1, -1))
+    .replace("[languageChoices]", choices);
 };
 
 export const botLanguages = (data) => {
@@ -81,7 +73,18 @@ export const buildFlows = async (data, passcode, format) => {
     return [flow("Default", await format(data, passcode, languages[0]))];
   }
 
-  const flows = [flow("Default", pickerCsml(languages))];
+  const picker = localizeCsml(
+    await fs.readFile(PICKER_TEMPLATE, "utf8"),
+    "picker",
+    csmlTranslator(languages[0]),
+  );
+  const pickerFlow = pickerCsml(languages, picker);
+  const flows = [
+    flow(
+      "Default",
+      localeDir(languages[0]) === "rtl" ? markRtl(pickerFlow) : pickerFlow,
+    ),
+  ];
 
   for (const code of languages) {
     const fields =
@@ -89,7 +92,7 @@ export const buildFlows = async (data, passcode, format) => {
         ? {}
         : escapeSpecials(pickTranslatable(data.translations?.[code] ?? {}));
     const csml = await format({ ...data, ...fields }, passcode, code);
-    flows.push(flow(flowId(code), withLanguageKeyword(csml, code)));
+    flows.push(flow(flowId(code), csml));
   }
 
   return flows;

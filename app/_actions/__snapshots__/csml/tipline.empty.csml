@@ -106,6 +106,8 @@ Please share your tip with us.")
       goto admin_passcode_step
     }  else if (event.to_lowercase() == "delete") {
       goto delete_data_step
+    } else if (event.to_lowercase() == "language") {
+      goto select_language_step
     } else { 
       remember tip = event  
       remember tip_attachments = event.attachments
@@ -125,6 +127,8 @@ Reply with 'Back' to go back to the beginning.")
 
   if (event.to_lowercase() == "delete") {
     goto confirm_delete_step
+  } else if (event.to_lowercase() == "language") {
+    goto select_language_step
   } else if (event.to_lowercase() == "back") {
     goto admin_interface_step
   } else if (event.to_lowercase() == "admin") {
@@ -155,6 +159,8 @@ Reply with 'Delete' to delete your data.")
 
   } else if (event.to_lowercase() == "delete") {
     goto delete_data_step
+  } else if (event.to_lowercase() == "language") {
+    goto select_language_step
   } else if (event.to_lowercase() == "admin") {
     goto admin_passcode_step
   } else
@@ -173,6 +179,8 @@ Reply with 'Back' to go back to the data rights.")
 
   if (event.to_lowercase() == "delete") {
     goto confirm_delete_step
+  } else if (event.to_lowercase() == "language") {
+    goto select_language_step
   } else if (event.to_lowercase() == "back") {
     goto privacy_policy_step
   } else if (event.to_lowercase() == "admin") {
@@ -207,6 +215,8 @@ They did not wish to be contacted.", attachments=tip_attachments, strip_file_nam
     goto privacy_policy_step
   } else if (event.to_lowercase() == "delete") {
     goto delete_data_step
+  } else if (event.to_lowercase() == "language") {
+    goto select_language_step
   } else if (event.to_lowercase() == "admin") {
     goto admin_passcode_step
   } else {
@@ -245,6 +255,8 @@ How do you prefer we contact you? Please choose the number that corresponds with
     goto privacy_policy_step
   } else if (event.to_lowercase() == "delete") {
     goto delete_data_step
+  } else if (event.to_lowercase() == "language") {
+    goto select_language_step
   } else if (event.to_lowercase() == "admin") {
     goto admin_passcode_step
   } else {
@@ -288,6 +300,8 @@ They did not wish to be contacted.", attachments=tip_attachments, strip_file_nam
     goto privacy_policy_step
   } else if (event.to_lowercase() == "delete") {
     goto delete_data_step
+  } else if (event.to_lowercase() == "language") {
+    goto select_language_step
   } else if (event.to_lowercase() == "admin") {
     goto admin_passcode_step
   } else {
@@ -296,3 +310,7 @@ They did not wish to be contacted.", attachments=tip_attachments, strip_file_nam
   }
 
   // goto end // we are not ending the conversation, uncomment if that changes
+
+select_language_step:
+  forget language
+  goto flow Default

@@ -133,6 +133,8 @@ Reply with 'Back' to go back to the beginning.")
 
   if (event.to_lowercase() == "delete") {
     goto confirm_delete_step
+  } else if (event.to_lowercase() == "language") {
+    goto select_language_step
   } else if (event.to_lowercase() == "back") {
     goto admin_interface_step
   } else if (event.to_lowercase() == "admin") {
@@ -159,6 +161,8 @@ Reply with 'Back' to go back to the beginning.")
 
   if (event.to_lowercase() == "delete") {
     goto confirm_delete_step
+  } else if (event.to_lowercase() == "language") {
+    goto select_language_step
   } else if (event.to_lowercase() == "back") {
     goto user_welcome_step
   } else if (event.to_lowercase() == "menu") {
@@ -257,6 +261,8 @@ Send 'Menu' at any time to come back to this menu.")
     goto menu_step
   } else if (event.to_lowercase() == "delete") {
     goto consent_disagree_step
+  } else if (event.to_lowercase() == "language") {
+    goto select_language_step
   } else if (event.to_lowercase() == "admin") {
     goto admin_passcode_step
   }
@@ -291,6 +297,8 @@ await_reply_step:
     goto menu_step
   } else if (event.to_lowercase() == "delete") {
     goto consent_disagree_step
+  } else if (event.to_lowercase() == "language") {
+    goto select_language_step
   } else if (event.to_lowercase() == "admin") {
     goto admin_passcode_step
   }
@@ -315,6 +323,8 @@ faq_step:
     goto menu_step
   } else if (event.to_lowercase() == "delete") {
     goto consent_disagree_step
+  } else if (event.to_lowercase() == "language") {
+    goto select_language_step
   } else if (event.to_lowercase() == "admin") {
     goto admin_passcode_step
   } 
@@ -332,6 +342,8 @@ Reply with 'Menu' to return home.")
     goto menu_step
   } else if (event.to_lowercase() == "delete") {
     goto consent_disagree_step
+  } else if (event.to_lowercase() == "language") {
+    goto select_language_step
   } else if (event.to_lowercase() == "admin") {
     goto admin_passcode_step
   } 
@@ -368,6 +380,8 @@ Reply with 'Menu' to return home.")
       goto menu_step
     } else if (event.to_lowercase() == "delete") {
       goto consent_disagree_step
+    } else if (event.to_lowercase() == "language") {
+      goto select_language_step
     } else if (event.to_lowercase() == "admin") {
       goto admin_passcode_step
     } 
@@ -382,6 +396,8 @@ Reply with 'Menu' to return home.")
     goto admin_passcode_step
   } else if (event.to_lowercase() == "delete") {
       goto consent_disagree_step 
+  } else if (event.to_lowercase() == "language") {
+      goto select_language_step
   }
   else
     say "Sorry, the bot did not understand 🤖"
@@ -400,6 +416,8 @@ At any time, send 'Delete' to stop receiving messages and be removed from this c
       goto menu_step
   } else if (event.to_lowercase() == "delete") {
     goto consent_disagree_step
+  } else if (event.to_lowercase() == "language") {
+    goto select_language_step
   } else if (event.to_lowercase() == "admin") {
     goto admin_passcode_step
   } 
@@ -419,3 +437,7 @@ At any time, send 'Delete' to stop receiving messages and be removed from this c
   // say "We will contact you again the next time an admin broadcasts a message."
 
   // goto end // we are not ending the conversation, uncomment if that changes
+
+select_language_step:
+  forget language
+  goto flow Default

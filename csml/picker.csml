@@ -1,0 +1,13 @@
+start:
+[rememberedLanguages]
+  goto pick_language_step
+
+pick_language_step:
+  say Text("Please select the number of your preferred language to proceed:
+
+[languageList]
+
+Say 'language' at any time to return to this menu.")
+  hold
+[languageChoices]
+  goto pick_language_step

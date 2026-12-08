@@ -32,7 +32,6 @@ for (const file of fs.readdirSync("csml").sort()) {
 }
 for (const id of FORMAT_STRINGS)
   add("formatBot", id, "app/_actions/formatBot.js");
-add(KEYWORD_CONTEXT, "language", "app/_lib/botFlows.js");
 
 const sorted = [...entries.values()].sort(
   (a, b) => a.context.localeCompare(b.context) || a.id.localeCompare(b.id),

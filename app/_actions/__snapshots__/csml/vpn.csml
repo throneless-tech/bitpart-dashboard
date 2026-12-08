@@ -132,6 +132,8 @@ Reply with 'Back' to go back to the beginning.")
 
   if (event.to_lowercase() == "delete") {
     goto confirm_delete_step
+  } else if (event.to_lowercase() == "language") {
+    goto select_language_step
   } else if (event.to_lowercase() == "back") {
     goto admin_interface_step
   } else if (event.to_lowercase() == "admin") {
@@ -157,6 +159,8 @@ Reply with 'Back' to go back to the beginning.")
 
   if (event.to_lowercase() == "delete") {
     goto confirm_delete_step
+  } else if (event.to_lowercase() == "language") {
+    goto select_language_step
   } else if (event.to_lowercase() == "back") {
     goto menu_step
   } else if (event.to_lowercase() == "admin") {
@@ -185,6 +189,8 @@ request_step:
     goto over_limit_step
   } else if (event.to_lowercase() == "delete") {
     goto delete_data_step
+  } else if (event.to_lowercase() == "language") {
+    goto select_language_step
   } else if (event.to_lowercase() == "admin") {
     goto admin_passcode_step
   } else {
@@ -224,6 +230,8 @@ Otherwise, please wait at least 1 day and message next time you need VPN codes."
     goto help_step
   } else if (event.to_lowercase() == "delete") {
     goto delete_data_step
+  } else if (event.to_lowercase() == "language") {
+    goto select_language_step
   } else if (event.to_lowercase() == "admin") {
     goto admin_passcode_step
   } else {
@@ -247,6 +255,8 @@ Reply with the number of codes you would like to request, for a team member to m
     goto help_step
   } else if (event.to_lowercase() == "delete") {
     goto delete_data_step
+  } else if (event.to_lowercase() == "language") {
+    goto select_language_step
   } else if (event > 3) {
     remember request = event
     goto human_support_step
@@ -267,6 +277,8 @@ human_support_step:
     goto contact_method_step
   } else if (event.to_lowercase() == "delete") {
     goto delete_data_step
+  } else if (event.to_lowercase() == "language") {
+    goto select_language_step
   } else if (event.to_lowercase() == "my data") {
     goto privacy_policy_step
   } else if (event.to_lowercase() == "end") {
@@ -294,6 +306,8 @@ If you want to contact the team directly, reply with 'Human'."
     goto help_step
   } else if (event.to_lowercase() == "delete") {
     goto delete_data_step
+  } else if (event.to_lowercase() == "language") {
+    goto select_language_step
   } else if (event.to_lowercase() == "human" ) {
     goto human_support_step
   } else if (event.to_lowercase() == "admin") {
@@ -331,6 +345,8 @@ Reply with the number.")
     goto human_support_step
   } else if (event.to_lowercase() == "delete") {
     goto delete_data_step
+  } else if (event.to_lowercase() == "language") {
+    goto select_language_step
   } else if (event.to_lowercase() == "admin") {
     goto admin_passcode_step
   } else {
@@ -354,6 +370,8 @@ Reply with 'End' to end the conversation for now."
     goto help_step
   } else if (event.to_lowercase() == "delete") {
     goto delete_data_step
+  } else if (event.to_lowercase() == "language") {
+    goto select_language_step
   } else if (event.to_lowercase() == "end") {
     say "Please contact us again if you need us."
     goto end
@@ -385,6 +403,8 @@ Reply Yes or No."
       goto end
     } else if (event.to_lowercase() == "delete") {
       goto consent_disagree_step
+    } else if (event.to_lowercase() == "language") {
+      goto select_language_step
     } 
     else
       say "Sorry, the bot did not understand 🤖"
@@ -397,6 +417,8 @@ Reply Yes or No."
     goto admin_passcode_step
   } else if (event.to_lowercase() == "delete") {
     goto consent_disagree_step
+  } else if (event.to_lowercase() == "language") {
+    goto select_language_step
   } 
   else
     say "Sorry, the bot did not understand 🤖"
@@ -416,6 +438,8 @@ Please type your question:"
 
   if (event.to_lowercase() == "delete") {
     goto delete_data_step
+  } else if (event.to_lowercase() == "language") {
+    goto select_language_step
   } else if (event.to_lowercase() == "my data") {
     goto privacy_policy_step
   } else if (event.to_lowercase() == "end") {
@@ -457,6 +481,8 @@ How do you prefer we contact you? Please choose the number that corresponds with
     goto confirm_no_contact_step
   } else if (event.to_lowercase() == "delete") {
     goto delete_data_step
+  } else if (event.to_lowercase() == "language") {
+    goto select_language_step
   } else if (event.to_lowercase() == "end") {
     say "Please contact us again if you need us."
     goto end
@@ -511,6 +537,8 @@ They sent this problem anonymously and did not wish to be contacted."
     goto privacy_policy_step
   } else if (event.to_lowercase() == "delete") {
     goto delete_data_step
+  } else if (event.to_lowercase() == "language") {
+    goto select_language_step
   } else if (event.to_lowercase() == "admin") {
     goto admin_passcode_step
   } else {
@@ -519,3 +547,7 @@ They sent this problem anonymously and did not wish to be contacted."
   }
 
   // goto end // we are not ending the conversation, uncomment if that changes
+
+select_language_step:
+  forget language
+  goto flow Default

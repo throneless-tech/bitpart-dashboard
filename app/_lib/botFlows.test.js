@@ -2,9 +2,10 @@ import { describe, expect, it, vi } from "vitest";
 import {
   botLanguages,
   buildFlows,
+  PICKER_TEMPLATE,
   pickerCsml,
-  withLanguageKeyword,
 } from "./botFlows";
+import fs from "node:fs";
 
 const format = vi.fn(
   async (data, passcode, language) =>
@@ -59,21 +60,20 @@ describe("buildFlows", () => {
     ]);
     expect(flows[1].content).toContain('say "ar-XB:hello"');
     expect(flows[2].content).toContain('say "en:hello (en)"');
-    expect(flows[2].content).toMatch(
-      /if \(event\.to_lowercase\(\) == "language"\) \{\n {4}forget language\n {4}goto flow Default/,
-    );
-    expect(flows[1].content).toMatch(
-      /event\.to_lowercase\(\) == "language" \|\| event\.to_lowercase\(\) == "[^"]+"/,
-    );
+    expect(flows[0].content).toContain("goto pick_language_step");
+    expect(flows[0].content).toContain("1. Pseudo RTL\n\u200F2. English");
   });
 });
 
 describe("pickerCsml", () => {
   it("goes to a remembered language, else lists them by endonym", () => {
-    const csml = pickerCsml(["en", "es"]);
+    const csml = pickerCsml(
+      ["en", "es"],
+      fs.readFileSync(PICKER_TEMPLATE, "utf8"),
+    );
 
     expect(csml).toContain('if (language == "en") {\n    goto flow lang_en');
-    expect(csml).toContain('say "1. English\n2. Español"');
+    expect(csml).toContain("1. English\n2. Español\n");
     expect(csml).toContain(
       'event == 2 || event.to_lowercase() == "español" || event.to_lowercase() == "es"',
     );
@@ -93,12 +93,27 @@ describe("botLanguages", () => {
   });
 });
 
-describe("withLanguageKeyword", () => {
-  it("only touches the start step", () => {
-    expect(
-      withLanguageKeyword('intro:\n  say "x"\nstart:\n  say "y"\n', "en"),
-    ).toBe(
-      'intro:\n  say "x"\nstart:\n  if (event.to_lowercase() == "language") {\n    forget language\n    goto flow Default\n  }\n  say "y"\n',
-    );
-  });
+describe("workflow templates", () => {
+  const templates = fs.readdirSync("csml").filter((f) => f !== "picker.csml");
+
+  it.each(templates)(
+    "%s offers 'language' wherever it offers 'delete'",
+    (file) => {
+      const csml = fs.readFileSync(`csml/${file}`, "utf8");
+      const live = csml
+        .split("\n")
+        .filter((line) => !line.trim().startsWith("//"))
+        .join("\n");
+      const count = (re) => (live.match(re) ?? []).length;
+
+      expect(count(/event\.to_lowercase\(\) == "delete"/g)).toBe(
+        count(
+          /event\.to_lowercase\(\) == "language"\) \{\n\s*goto select_language_step/g,
+        ),
+      );
+      expect(csml).toMatch(
+        /\nselect_language_step:\n {2}forget language\n {2}goto flow Default\n$/,
+      );
+    },
+  );
 });
