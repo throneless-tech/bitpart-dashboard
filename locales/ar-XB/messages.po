@@ -165,8 +165,8 @@ msgstr ""
 msgid "Add FAQ"
 msgstr ""
 
-#: app/_components/languageTabs.jsx:174
-#: app/_components/languageTabs.jsx:197
+#: app/_components/languageTabs.jsx:172
+#: app/_components/languageTabs.jsx:195
 msgid "Add language"
 msgstr ""
 
@@ -407,7 +407,7 @@ msgstr ""
 msgid "Choose a bot type"
 msgstr ""
 
-#: app/_components/languageTabs.jsx:178
+#: app/_components/languageTabs.jsx:176
 msgid "Choose a language"
 msgstr ""
 
@@ -579,7 +579,7 @@ msgstr ""
 msgid "Data rights"
 msgstr ""
 
-#: app/_components/languageTabs.jsx:156
+#: app/_components/languageTabs.jsx:154
 msgid "Default language"
 msgstr ""
 
@@ -1421,7 +1421,7 @@ msgstr ""
 msgid "Remove email"
 msgstr ""
 
-#: app/_components/languageTabs.jsx:241
+#: app/_components/languageTabs.jsx:239
 msgid "Remove this language"
 msgstr ""
 
@@ -1790,7 +1790,7 @@ msgstr ""
 msgid "The Bitpart web dashboard is under maintenance"
 msgstr ""
 
-#: app/_components/languageTabs.jsx:203
+#: app/_components/languageTabs.jsx:201
 msgid "The bot name and disappearing messages timer are shared by every language, and the bot's Signal profile uses the default language's public name. People choose a language when they first message the bot, and can send \"language\" to choose again."
 msgstr ""
 
