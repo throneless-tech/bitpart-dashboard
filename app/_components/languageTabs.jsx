@@ -72,34 +72,27 @@ function TranslationForm({ code, FormComponent, validators }) {
 // language's public name, for anything not translated yet
 function LoadedTranslationForm({ code, FormComponent, samples, validators }) {
   const { i18n } = useLingui();
-  const parent = useFormContext();
-  const [botType, botName, name] = parent.getValues([
-    "botType",
-    "botName",
-    "name",
-  ]);
+  const { getValues, setValue } = useFormContext();
+  const [botType, botName, name] = getValues(["botType", "botName", "name"]);
   const methods = useForm({
     defaultValues: {
       botType,
       botName: botName || "-",
       name: name || "",
       ...samples,
-      ...(parent.getValues(`translations.${code}`) ?? {}),
+      ...(getValues(`translations.${code}`) ?? {}),
     },
     mode: "onBlur",
     resolver: yupResolver(botSchema(i18n)),
   });
 
   useEffect(() => {
-    parent.setValue(
-      `translations.${code}`,
-      pickTranslatable(methods.getValues()),
-    );
-  }, [code, methods, parent]);
+    setValue(`translations.${code}`, pickTranslatable(methods.getValues()));
+  }, [code, methods, setValue]);
 
   useEffect(() => {
     const subscription = methods.watch((values) =>
-      parent.setValue(`translations.${code}`, pickTranslatable(values)),
+      setValue(`translations.${code}`, pickTranslatable(values)),
     );
     const registry = validators.current;
     registry[code] = () => methods.trigger();
@@ -107,7 +100,7 @@ function LoadedTranslationForm({ code, FormComponent, samples, validators }) {
       subscription.unsubscribe();
       delete registry[code];
     };
-  }, [code, methods, parent, validators]);
+  }, [code, methods, setValue, validators]);
 
   return (
     <FormProvider {...methods}>
@@ -128,6 +121,7 @@ export default function LanguageTabs({ FormComponent, validators }) {
     useWatch({ control, name: "defaultLanguage" }) ?? "en";
   const [options, setOptions] = useState([]);
   const [adding, setAdding] = useState("");
+  const [activeTab, setActiveTab] = useState(defaultLanguage);
 
   useEffect(() => {
     getBotLanguageOptions().then(setOptions);
@@ -139,8 +133,11 @@ export default function LanguageTabs({ FormComponent, validators }) {
   ]);
   const addable = options.filter((o) => !languages.includes(o.code));
   const extra = languages.filter((code) => code !== defaultLanguage);
+  const tabs = [defaultLanguage, ...extra];
+  const currentTab = tabs.includes(activeTab) ? activeTab : defaultLanguage;
 
   const remove = (code) => {
+    setActiveTab(tabs[tabs.indexOf(code) - 1] ?? defaultLanguage);
     setValue(
       "languages",
       languages.filter((l) => l !== code),
@@ -211,12 +208,13 @@ export default function LanguageTabs({ FormComponent, validators }) {
         </Trans>
       </Text>
       <Tabs.Root
-        defaultValue={defaultLanguage}
         lazyMount={false}
+        onValueChange={(e) => setActiveTab(e.value)}
+        value={currentTab}
         variant="line"
       >
         <Tabs.List>
-          {[defaultLanguage, ...extra].map((code) => (
+          {tabs.map((code) => (
             <Tabs.Trigger key={code} value={code}>
               {names[code] ?? code}
             </Tabs.Trigger>
