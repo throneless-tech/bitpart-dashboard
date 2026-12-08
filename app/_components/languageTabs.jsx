@@ -86,6 +86,8 @@ function LoadedTranslationForm({ code, FormComponent, samples, validators }) {
     resolver: yupResolver(botSchema(i18n)),
   });
 
+  const [initial] = useState(() => methods.getValues());
+
   useEffect(() => {
     setValue(`translations.${code}`, pickTranslatable(methods.getValues()));
   }, [code, methods, setValue]);
@@ -104,11 +106,7 @@ function LoadedTranslationForm({ code, FormComponent, samples, validators }) {
 
   return (
     <FormProvider {...methods}>
-      <FormComponent
-        bot={methods.getValues()}
-        samples={samples}
-        translationOnly
-      />
+      <FormComponent bot={initial} samples={samples} translationOnly />
     </FormProvider>
   );
 }
