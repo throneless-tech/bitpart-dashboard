@@ -22,11 +22,10 @@ for (const file of fs.readdirSync("csml").sort()) {
   const template = file.replace(/\.csml$/, "");
   const source = fs.readFileSync(path.join("csml", file), "utf8");
   for (const item of scanCsml(source)) {
-    const line = source.slice(0, item.start).split("\n").length;
     add(
       item.kind === "keyword" ? KEYWORD_CONTEXT : template,
       item.value,
-      `csml/${file}:${line}`,
+      `csml/${file}`,
     );
   }
 }

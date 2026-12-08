@@ -5,12 +5,12 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Language: es\n"
 
-#: csml/broadcast.csml:316
+#: csml/broadcast.csml
 msgctxt "broadcast"
 msgid "[faq]"
 msgstr "[faq]"
 
-#: csml/broadcast.csml:101
+#: csml/broadcast.csml
 msgctxt "broadcast"
 msgid ""
 "Agree - I want to be added to the broadcast channel and consent to receiving messages\n"
@@ -25,7 +25,7 @@ msgstr ""
 "\n"
 "Responde 'Acepto' o 'Rechazo'."
 
-#: csml/broadcast.csml:185
+#: csml/broadcast.csml
 msgctxt "broadcast"
 msgid ""
 "Confirmed, we've added you to the channel.\n"
@@ -36,7 +36,7 @@ msgstr ""
 "\n"
 "¡Te damos la bienvenida!"
 
-#: csml/broadcast.csml:366
+#: csml/broadcast.csml
 msgctxt "broadcast"
 msgid ""
 "Did that solve your problem?\n"
@@ -47,7 +47,7 @@ msgstr ""
 "\n"
 "Responde Sí o No."
 
-#: csml/broadcast.csml:93
+#: csml/broadcast.csml
 msgctxt "broadcast"
 msgid ""
 "Hi. You have found the broadcast channel [name].\n"
@@ -66,12 +66,12 @@ msgstr ""
 "\n"
 "Puedes rechazar y terminar la conversación."
 
-#: csml/broadcast.csml:56
+#: csml/broadcast.csml
 msgctxt "broadcast"
 msgid "Incorrect passcode."
 msgstr "Código de acceso incorrecto."
 
-#: csml/broadcast.csml:234
+#: csml/broadcast.csml
 msgctxt "broadcast"
 msgid ""
 "Menu\n"
@@ -94,7 +94,7 @@ msgstr ""
 "\n"
 "Envía 'Menú' en cualquier momento para volver a este menú."
 
-#: csml/broadcast.csml:212
+#: csml/broadcast.csml
 msgctxt "broadcast"
 msgid ""
 "Menu\n"
@@ -119,7 +119,7 @@ msgstr ""
 "\n"
 "Envía 'Menú' en cualquier momento para volver a este menú."
 
-#: csml/broadcast.csml:223
+#: csml/broadcast.csml
 msgctxt "broadcast"
 msgid ""
 "Menu\n"
@@ -144,7 +144,7 @@ msgstr ""
 "\n"
 "Envía 'Menú' en cualquier momento para volver a este menú."
 
-#: csml/broadcast.csml:200
+#: csml/broadcast.csml
 msgctxt "broadcast"
 msgid ""
 "Menu\n"
@@ -171,17 +171,17 @@ msgstr ""
 "\n"
 "Envía 'Menú' en cualquier momento para volver a este menú."
 
-#: csml/broadcast.csml:32
+#: csml/broadcast.csml
 msgctxt "broadcast"
 msgid "Please enter your admin passcode now, or reply with 'Exit' to exit administrator mode."
 msgstr "Escribe ahora tu código de acceso de administración, o responde 'Salir' para salir del modo administrador."
 
-#: csml/broadcast.csml:72
+#: csml/broadcast.csml
 msgctxt "broadcast"
 msgid "Please send me your message now."
 msgstr "Envíame tu mensaje ahora."
 
-#: csml/broadcast.csml:334
+#: csml/broadcast.csml
 msgctxt "broadcast"
 msgid ""
 "Reply with 'FAQ' to see the list of questions.\n"
@@ -192,7 +192,7 @@ msgstr ""
 "  \n"
 "Responde 'Menú' para volver al inicio."
 
-#: csml/broadcast.csml:372
+#: csml/broadcast.csml
 msgctxt "broadcast"
 msgid ""
 "Reply with 'FAQ' to see the list of questions.\n"
@@ -203,8 +203,7 @@ msgstr ""
 "    \n"
 "Responde 'Menú' para volver al inicio."
 
-#: csml/broadcast.csml:252
-#: csml/broadcast.csml:288
+#: csml/broadcast.csml
 msgctxt "broadcast"
 msgid ""
 "Safety tips\n"
@@ -215,23 +214,12 @@ msgstr ""
 "\n"
 "[safetyTips]"
 
-#: csml/broadcast.csml:119
-#: csml/broadcast.csml:143
-#: csml/broadcast.csml:174
-#: csml/broadcast.csml:270
-#: csml/broadcast.csml:306
-#: csml/broadcast.csml:332
-#: csml/broadcast.csml:351
-#: csml/broadcast.csml:389
-#: csml/broadcast.csml:403
-#: csml/broadcast.csml:425
-#: csml/broadcast.csml:87
+#: csml/broadcast.csml
 msgctxt "broadcast"
 msgid "Sorry, the bot did not understand 🤖"
 msgstr "Lo siento, el bot no lo ha entendido 🤖"
 
-#: csml/broadcast.csml:247
-#: csml/broadcast.csml:283
+#: csml/broadcast.csml
 msgctxt "broadcast"
 msgid ""
 "This is a way to receive messages without being in a group (which can potentially compromise everyone in the group).\n"
@@ -242,7 +230,7 @@ msgstr ""
 "    \n"
 "[description]"
 
-#: csml/broadcast.csml:409
+#: csml/broadcast.csml
 msgctxt "broadcast"
 msgid ""
 "We've understood that you have a question not covered by the FAQ. Please reach out to [referral] for support.\n"
@@ -253,17 +241,17 @@ msgstr ""
 "  \n"
 "En cualquier momento, envía 'Borrar' para dejar de recibir mensajes y salir de este canal."
 
-#: csml/broadcast.csml:18
+#: csml/broadcast.csml
 msgctxt "broadcast"
 msgid "Welcome, you are now set up as a bot administrator for [name]. You can now send broadcast messages."
 msgstr "Te damos la bienvenida: ahora eres administrador del bot de [name]. Ya puedes enviar mensajes de difusión."
 
-#: csml/broadcast.csml:41
+#: csml/broadcast.csml
 msgctxt "broadcast"
 msgid "Welcome, you are now set up as a bot administrator who can send broadcast messages."
 msgstr "Te damos la bienvenida: ahora eres administrador del bot y puedes enviar mensajes de difusión."
 
-#: csml/broadcast.csml:64
+#: csml/broadcast.csml
 msgctxt "broadcast"
 msgid ""
 "What would you like to do? Enter a number:\n"
@@ -278,12 +266,12 @@ msgstr ""
 "2. Salir de esta conversación e interactuar como usuario del bot\n"
 "3. Borrar mis datos"
 
-#: csml/broadcast.csml:81
+#: csml/broadcast.csml
 msgctxt "broadcast"
 msgid "You can send a message that says 'Admin' at any time to return to this menu."
 msgstr "Puedes enviar un mensaje que diga 'Admin' en cualquier momento para volver a este menú."
 
-#: csml/broadcast.csml:153
+#: csml/broadcast.csml
 msgctxt "broadcast"
 msgid ""
 "You have asked that you be removed from the channel and all your data be deleted from the system.\n"
@@ -302,7 +290,7 @@ msgstr ""
 "\n"
 "Responde 'Volver' para volver al principio."
 
-#: csml/broadcast.csml:125
+#: csml/broadcast.csml
 msgctxt "broadcast"
 msgid ""
 "You have asked that you be removed from the conversation and all your data be deleted from the system\n"
@@ -321,32 +309,32 @@ msgstr ""
 "\n"
 "Responde 'Volver' para volver al principio."
 
-#: csml/broadcast.csml:52
+#: csml/broadcast.csml
 msgctxt "broadcast"
 msgid "You have tried to login too many times. Please contact an administrator for help."
 msgstr "Has intentado iniciar sesión demasiadas veces. Contacta con un administrador para pedir ayuda."
 
-#: csml/broadcast.csml:180
+#: csml/broadcast.csml
 msgctxt "broadcast"
 msgid "Your information has been deleted from the bot's system and you will no longer receive messages."
 msgstr "Tu información se ha borrado del sistema del bot y ya no recibirás mensajes."
 
-#: csml/broadcast.csml:77
+#: csml/broadcast.csml
 msgctxt "broadcast"
 msgid "Your message has been sent."
 msgstr "Tu mensaje se ha enviado."
 
-#: csml/esim.csml:168
+#: csml/esim.csml
 msgctxt "esim"
 msgid "[description]"
 msgstr "[description]"
 
-#: csml/esim.csml:164
+#: csml/esim.csml
 msgctxt "esim"
 msgid "[privacyPolicy]"
 msgstr "[privacyPolicy]"
 
-#: csml/esim.csml:517
+#: csml/esim.csml
 msgctxt "esim"
 msgid ""
 "A user had a problem not covered in the help section of the eSIM distribution, and provided the following contact information: Via {{contact_preference}}, contact {{contact_number}}.\n"
@@ -357,7 +345,7 @@ msgstr ""
 "  \n"
 "Este es el problema que tuvo: {{problem}}"
 
-#: csml/esim.csml:535
+#: csml/esim.csml
 msgctxt "esim"
 msgid ""
 "A user had the following problem not covered in the help section of the eSIM distribution: {{problem}}.\n"
@@ -368,7 +356,7 @@ msgstr ""
 "    \n"
 "Envió el problema de forma anónima y no quiere que la contacten."
 
-#: csml/esim.csml:390
+#: csml/esim.csml
 msgctxt "esim"
 msgid ""
 "DELETE eSIM\n"
@@ -387,7 +375,7 @@ msgstr ""
 "4. Elige el plan eSIM que quieres borrar.\n"
 "5. Desactiva la eSIM con el interruptor. Por último, toca 'Eliminar'."
 
-#: csml/esim.csml:378
+#: csml/esim.csml
 msgctxt "esim"
 msgid ""
 "eSIM Activation\n"
@@ -398,7 +386,7 @@ msgstr ""
 "\n"
 "[activationInstructions]"
 
-#: csml/esim.csml:384
+#: csml/esim.csml
 msgctxt "esim"
 msgid ""
 "eSIM Troubleshooting\n"
@@ -409,7 +397,7 @@ msgstr ""
 "\n"
 "[helpInstructions]"
 
-#: csml/esim.csml:369
+#: csml/esim.csml
 msgctxt "esim"
 msgid ""
 "Help\n"
@@ -426,12 +414,12 @@ msgstr ""
 "3. Borrar mi eSIM\n"
 "4. Otro"
 
-#: csml/esim.csml:65
+#: csml/esim.csml
 msgctxt "esim"
 msgid "Incorrect passcode."
 msgstr "Código de acceso incorrecto."
 
-#: csml/esim.csml:144
+#: csml/esim.csml
 msgctxt "esim"
 msgid ""
 "Menu\n"
@@ -456,25 +444,22 @@ msgstr ""
 "\n"
 "Escribe el número"
 
-#: csml/esim.csml:533
+#: csml/esim.csml
 msgctxt "esim"
 msgid "Ok, we will not contact you."
 msgstr "De acuerdo, no te contactaremos."
 
-#: csml/esim.csml:214
-#: csml/esim.csml:277
-#: csml/esim.csml:458
-#: csml/esim.csml:503
+#: csml/esim.csml
 msgctxt "esim"
 msgid "Please contact us again if you need us."
 msgstr "Vuelve a escribirnos si nos necesitas."
 
-#: csml/esim.csml:41
+#: csml/esim.csml
 msgctxt "esim"
 msgid "Please enter your admin passcode now, or reply with 'Exit' to exit administrator mode."
 msgstr "Escribe ahora tu código de acceso de administración, o responde 'Salir' para salir del modo administrador."
 
-#: csml/esim.csml:526
+#: csml/esim.csml
 msgctxt "esim"
 msgid ""
 "Reply 'No' to confirm we will not contact you.\n"
@@ -485,7 +470,7 @@ msgstr ""
 "\n"
 "Responde 'Volver' para ir al menú de opciones anterior"
 
-#: csml/esim.csml:269
+#: csml/esim.csml
 msgctxt "esim"
 msgid ""
 "Sorry, an eSIM won't work for your device.\n"
@@ -496,24 +481,12 @@ msgstr ""
 "    \n"
 "¿Quieres avisar a nuestro equipo? Responde 'Sí' si quieres, o 'No' para terminar esta conversación."
 
-#: csml/esim.csml:129
-#: csml/esim.csml:178
-#: csml/esim.csml:184
-#: csml/esim.csml:218
-#: csml/esim.csml:246
-#: csml/esim.csml:281
-#: csml/esim.csml:293
-#: csml/esim.csml:357
-#: csml/esim.csml:408
-#: csml/esim.csml:438
-#: csml/esim.csml:506
-#: csml/esim.csml:551
-#: csml/esim.csml:90
+#: csml/esim.csml
 msgctxt "esim"
 msgid "Sorry, the bot did not understand 🤖"
 msgstr "Lo siento, el bot no lo ha entendido 🤖"
 
-#: csml/esim.csml:255
+#: csml/esim.csml
 msgctxt "esim"
 msgid ""
 "STEP 1:\n"
@@ -536,7 +509,7 @@ msgstr ""
 "\n"
 "¿Tu dispositivo es compatible con eSIM? Responde 'Sí' o 'No'."
 
-#: csml/esim.csml:333
+#: csml/esim.csml
 msgctxt "esim"
 msgid ""
 "Step 2:\n"
@@ -563,7 +536,7 @@ msgstr ""
 "\n"
 "Si no consigues que funcione, responde 'Ayuda'."
 
-#: csml/esim.csml:100
+#: csml/esim.csml
 msgctxt "esim"
 msgid ""
 "Thank you for contacting [name]. \n"
@@ -582,12 +555,12 @@ msgstr ""
 "\n"
 "Es un sistema de mensajería automatizado para que recibas respuestas más rápido, pero siempre puedes hablar con una persona."
 
-#: csml/esim.csml:521
+#: csml/esim.csml
 msgctxt "esim"
 msgid "Thank you. An admin will continue this conversation. Please note that it might take some time for them to get in touch."
 msgstr "Gracias. Un administrador continuará esta conversación. Ten en cuenta que puede tardar un poco en ponerse en contacto contigo."
 
-#: csml/esim.csml:469
+#: csml/esim.csml
 msgctxt "esim"
 msgid ""
 "Thank you. When you provide contact information, please note that if we have forwarding set up, it will be forwarded to team members' Signal accounts. \n"
@@ -610,17 +583,17 @@ msgstr ""
 "4. Cualquiera\n"
 "5. Ninguno, no me contactéis"
 
-#: csml/esim.csml:511
+#: csml/esim.csml
 msgctxt "esim"
 msgid "Thank you. Your preference is noted. Please share your preferred phone number or Signal username, if applicable."
 msgstr "Gracias. Hemos tomado nota de tu preferencia. Comparte el número de teléfono o el nombre de usuario de Signal que prefieras, si corresponde."
 
-#: csml/esim.csml:428
+#: csml/esim.csml
 msgctxt "esim"
 msgid "Thanks for using this service, we hope your eSIM helps."
 msgstr "Gracias por usar este servicio, esperamos que tu eSIM te sea útil."
 
-#: csml/esim.csml:444
+#: csml/esim.csml
 msgctxt "esim"
 msgid ""
 "We've understood that you have a question not covered by the help section.\n"
@@ -635,13 +608,12 @@ msgstr ""
 "\n"
 "Escribe tu pregunta:"
 
-#: csml/esim.csml:26
-#: csml/esim.csml:50
+#: csml/esim.csml
 msgctxt "esim"
 msgid "Welcome, you are now set up as a bot administrator who can receive messages from people who have asked for human support. You will receive messages from bot users as they come in. Otherwise, send a message that says 'Help' at any time to exit the conversation or delete your data."
 msgstr "Te damos la bienvenida: ahora eres administrador del bot y puedes recibir mensajes de personas que han pedido atención humana. Recibirás los mensajes de los usuarios del bot a medida que lleguen. Si no, envía un mensaje que diga 'Ayuda' en cualquier momento para salir de la conversación o borrar tus datos."
 
-#: csml/esim.csml:414
+#: csml/esim.csml
 msgctxt "esim"
 msgid ""
 "What would you like to do now?\n"
@@ -660,7 +632,7 @@ msgstr ""
 "\n"
 "Responde 'Fin' para terminar este chat por hoy."
 
-#: csml/esim.csml:188
+#: csml/esim.csml
 msgctxt "esim"
 msgid ""
 "What would you like to do now?\n"
@@ -683,7 +655,7 @@ msgstr ""
 "\n"
 "Responde 'Fin' para terminar este chat por hoy."
 
-#: csml/esim.csml:73
+#: csml/esim.csml
 msgctxt "esim"
 msgid ""
 "What would you like to do? Enter a number:\n"
@@ -700,12 +672,12 @@ msgstr ""
 "\n"
 "No tienes que hacer nada más para recibir mensajes."
 
-#: csml/esim.csml:82
+#: csml/esim.csml
 msgctxt "esim"
 msgid "You can send a message that says 'Admin' at any time to return to this menu."
 msgstr "Puedes enviar un mensaje que diga 'Admin' en cualquier momento para volver a este menú."
 
-#: csml/esim.csml:111
+#: csml/esim.csml
 msgctxt "esim"
 msgid ""
 "You have asked that you be removed from the conversation and all your data be deleted from the system.\n"
@@ -724,7 +696,7 @@ msgstr ""
 "\n"
 "Responde 'Volver' para volver al principio."
 
-#: csml/esim.csml:228
+#: csml/esim.csml
 msgctxt "esim"
 msgid ""
 "You have asked that you be removed from the conversation and all your data be deleted from the system.\n"
@@ -743,12 +715,12 @@ msgstr ""
 "  \n"
 "Responde 'Volver' para volver al principio."
 
-#: csml/esim.csml:61
+#: csml/esim.csml
 msgctxt "esim"
 msgid "You have tried to login too many times. Please contact an administrator for help."
 msgstr "Has intentado iniciar sesión demasiadas veces. Contacta con un administrador para pedir ayuda."
 
-#: csml/esim.csml:134
+#: csml/esim.csml
 msgctxt "esim"
 msgid "Your information has been deleted from the bot's system and you will no longer receive messages."
 msgstr "Tu información se ha borrado del sistema del bot y ya no recibirás mensajes."
@@ -797,12 +769,12 @@ msgstr ""
 "\n"
 "Responde con el número."
 
-#: csml/helpdesk.csml:213
+#: csml/helpdesk.csml
 msgctxt "helpdesk"
 msgid "[problems]"
 msgstr "[problems]"
 
-#: csml/helpdesk.csml:375
+#: csml/helpdesk.csml
 msgctxt "helpdesk"
 msgid ""
 "A user had a problem not covered by the helpdesk, and provided the following contact information: Via {{contact_preference}}, contact {{contact_number}}.\n"
@@ -813,7 +785,7 @@ msgstr ""
 "  \n"
 "Este es el problema que tuvo: {{problem}}"
 
-#: csml/helpdesk.csml:393
+#: csml/helpdesk.csml
 msgctxt "helpdesk"
 msgid ""
 "A user had a problem not covered by the helpdesk: {{problem}}.\n"
@@ -824,7 +796,7 @@ msgstr ""
 "    \n"
 "Envió el problema de forma anónima y no quiere que la contacten."
 
-#: csml/helpdesk.csml:240
+#: csml/helpdesk.csml
 msgctxt "helpdesk"
 msgid ""
 "Did that solve your problem?\n"
@@ -835,7 +807,7 @@ msgstr ""
 "\n"
 "Responde 'Sí' o 'No'."
 
-#: csml/helpdesk.csml:267
+#: csml/helpdesk.csml
 msgctxt "helpdesk"
 msgid ""
 "Glad that helped.\n"
@@ -858,12 +830,12 @@ msgstr ""
 "  \n"
 "Recuerda que, si es una conversación delicada, puedes borrarla de la app de Signal."
 
-#: csml/helpdesk.csml:58
+#: csml/helpdesk.csml
 msgctxt "helpdesk"
 msgid "Incorrect passcode."
 msgstr "Código de acceso incorrecto."
 
-#: csml/helpdesk.csml:158
+#: csml/helpdesk.csml
 msgctxt "helpdesk"
 msgid ""
 "My data\n"
@@ -874,12 +846,12 @@ msgstr ""
 "  \n"
 "[privacyPolicy]"
 
-#: csml/helpdesk.csml:391
+#: csml/helpdesk.csml
 msgctxt "helpdesk"
 msgid "Ok, we will not contact you."
 msgstr "De acuerdo, no te contactaremos."
 
-#: csml/helpdesk.csml:100
+#: csml/helpdesk.csml
 msgctxt "helpdesk"
 msgid ""
 "Our helpdesk will ask you to select the problem you're experiencing.\n"
@@ -906,19 +878,17 @@ msgstr ""
 "\n"
 "Para rechazar y terminar la conversación, responde 'Fin'."
 
-#: csml/helpdesk.csml:287
-#: csml/helpdesk.csml:316
-#: csml/helpdesk.csml:359
+#: csml/helpdesk.csml
 msgctxt "helpdesk"
 msgid "Please contact us again if you need us."
 msgstr "Vuelve a escribirnos si nos necesitas."
 
-#: csml/helpdesk.csml:34
+#: csml/helpdesk.csml
 msgctxt "helpdesk"
 msgid "Please enter your admin passcode now, or reply with 'Exit' to exit administrator mode."
 msgstr "Escribe ahora tu código de acceso de administración, o responde 'Salir' para salir del modo administrador."
 
-#: csml/helpdesk.csml:384
+#: csml/helpdesk.csml
 msgctxt "helpdesk"
 msgid ""
 "Reply 'No' to confirm we will not contact you.\n"
@@ -929,7 +899,7 @@ msgstr ""
 "\n"
 "Responde 'Volver' para ir al menú de opciones anterior"
 
-#: csml/helpdesk.csml:161
+#: csml/helpdesk.csml
 msgctxt "helpdesk"
 msgid ""
 "Reply with 'Agree' and continue to the main menu\n"
@@ -940,23 +910,12 @@ msgstr ""
 "  \n"
 "Responde 'Borrar' para borrar tus datos."
 
-#: csml/helpdesk.csml:124
-#: csml/helpdesk.csml:145
-#: csml/helpdesk.csml:176
-#: csml/helpdesk.csml:203
-#: csml/helpdesk.csml:209
-#: csml/helpdesk.csml:231
-#: csml/helpdesk.csml:256
-#: csml/helpdesk.csml:263
-#: csml/helpdesk.csml:292
-#: csml/helpdesk.csml:364
-#: csml/helpdesk.csml:409
-#: csml/helpdesk.csml:83
+#: csml/helpdesk.csml
 msgctxt "helpdesk"
 msgid "Sorry, the bot did not understand 🤖"
 msgstr "Lo siento, el bot no lo ha entendido 🤖"
 
-#: csml/helpdesk.csml:93
+#: csml/helpdesk.csml
 msgctxt "helpdesk"
 msgid ""
 "Thank you for contacting [name]. [description] We use a secure automated messaging system so you can get quicker answers to problems, and our team is on hand to help.\n"
@@ -971,12 +930,12 @@ msgstr ""
 "\n"
 "Si estás en peligro físico inmediato, contacta con [referral]."
 
-#: csml/helpdesk.csml:379
+#: csml/helpdesk.csml
 msgctxt "helpdesk"
 msgid "Thank you. An admin will continue this conversation. They will aim to be in touch with you within [responseTime]."
 msgstr "Gracias. Un administrador continuará esta conversación. Intentará ponerse en contacto contigo en un plazo de [responseTime]."
 
-#: csml/helpdesk.csml:327
+#: csml/helpdesk.csml
 msgctxt "helpdesk"
 msgid ""
 "Thank you. When you provide contact information, please note that if we have forwarding set up, it will be forwarded to team members' Signal accounts. \n"
@@ -999,12 +958,12 @@ msgstr ""
 "4. Cualquiera\n"
 "5. Ninguno, no me contactéis"
 
-#: csml/helpdesk.csml:369
+#: csml/helpdesk.csml
 msgctxt "helpdesk"
 msgid "Thank you. Your preference is noted. Please share your preferred phone number or Signal username, if applicable."
 msgstr "Gracias. Hemos tomado nota de tu preferencia. Comparte el número de teléfono o el nombre de usuario de Signal que prefieras, si corresponde."
 
-#: csml/helpdesk.csml:298
+#: csml/helpdesk.csml
 msgctxt "helpdesk"
 msgid ""
 "We've understood that you have a question not covered above.\n"
@@ -1019,13 +978,12 @@ msgstr ""
 "\n"
 "Escribe tu pregunta:"
 
-#: csml/helpdesk.csml:18
-#: csml/helpdesk.csml:43
+#: csml/helpdesk.csml
 msgctxt "helpdesk"
 msgid "Welcome, you are now set up as a bot administrator who can receive helpdesk messages from people who have asked for human support. You will receive messages from bot users as they come in. Otherwise, send a message that says 'Help' at any time to exit the conversation or delete your data."
 msgstr "Te damos la bienvenida: ahora eres administrador del bot y puedes recibir mensajes del servicio de ayuda de personas que han pedido atención humana. Recibirás los mensajes de los usuarios del bot a medida que lleguen. Si no, envía un mensaje que diga 'Ayuda' en cualquier momento para salir de la conversación o borrar tus datos."
 
-#: csml/helpdesk.csml:66
+#: csml/helpdesk.csml
 msgctxt "helpdesk"
 msgid ""
 "What would you like to do? Enter a number:\n"
@@ -1042,12 +1000,12 @@ msgstr ""
 "\n"
 "No tienes que hacer nada más para recibir mensajes."
 
-#: csml/helpdesk.csml:75
+#: csml/helpdesk.csml
 msgctxt "helpdesk"
 msgid "You can send a message that says 'Admin' at any time to return to this menu."
 msgstr "Puedes enviar un mensaje que diga 'Admin' en cualquier momento para volver a este menú."
 
-#: csml/helpdesk.csml:129
+#: csml/helpdesk.csml
 msgctxt "helpdesk"
 msgid ""
 "You have asked that you be removed from the conversation and all your data be deleted from the system.\n"
@@ -1066,7 +1024,7 @@ msgstr ""
 "\n"
 "Responde 'Volver' para volver al principio."
 
-#: csml/helpdesk.csml:185
+#: csml/helpdesk.csml
 msgctxt "helpdesk"
 msgid ""
 "You have asked that you be removed from the conversation and all your data be deleted from the system.\n"
@@ -1085,352 +1043,149 @@ msgstr ""
 "\n"
 "Responde 'Volver' para volver al menú."
 
-#: csml/helpdesk.csml:54
+#: csml/helpdesk.csml
 msgctxt "helpdesk"
 msgid "You have tried to login too many times. Please contact an administrator for help."
 msgstr "Has intentado iniciar sesión demasiadas veces. Contacta con un administrador para pedir ayuda."
 
-#: csml/helpdesk.csml:150
+#: csml/helpdesk.csml
 msgctxt "helpdesk"
 msgid "Your information has been deleted from the bot's system and you will no longer receive messages."
 msgstr "Tu información se ha borrado del sistema del bot y ya no recibirás mensajes."
 
-#: csml/broadcast.csml:115
-#: csml/broadcast.csml:140
-#: csml/broadcast.csml:170
-#: csml/broadcast.csml:21
-#: csml/broadcast.csml:266
-#: csml/broadcast.csml:302
-#: csml/broadcast.csml:328
-#: csml/broadcast.csml:347
-#: csml/broadcast.csml:355
-#: csml/broadcast.csml:385
-#: csml/broadcast.csml:395
-#: csml/broadcast.csml:421
-#: csml/esim.csml:126
-#: csml/esim.csml:171
-#: csml/esim.csml:207
-#: csml/esim.csml:243
-#: csml/esim.csml:29
-#: csml/esim.csml:290
-#: csml/esim.csml:354
-#: csml/esim.csml:405
-#: csml/esim.csml:435
-#: csml/esim.csml:460
-#: csml/esim.csml:500
-#: csml/esim.csml:548
-#: csml/helpdesk.csml:121
-#: csml/helpdesk.csml:173
-#: csml/helpdesk.csml:200
-#: csml/helpdesk.csml:22
-#: csml/helpdesk.csml:227
-#: csml/helpdesk.csml:253
-#: csml/helpdesk.csml:289
-#: csml/helpdesk.csml:318
-#: csml/helpdesk.csml:361
-#: csml/helpdesk.csml:406
-#: csml/tipline.csml:105
-#: csml/tipline.csml:134
-#: csml/tipline.csml:163
-#: csml/tipline.csml:185
-#: csml/tipline.csml:219
-#: csml/tipline.csml:23
-#: csml/tipline.csml:259
-#: csml/tipline.csml:304
-#: csml/vpn.csml:138
-#: csml/vpn.csml:165
-#: csml/vpn.csml:193
-#: csml/vpn.csml:234
-#: csml/vpn.csml:262
-#: csml/vpn.csml:286
-#: csml/vpn.csml:312
-#: csml/vpn.csml:336
-#: csml/vpn.csml:364
-#: csml/vpn.csml:39
-#: csml/vpn.csml:402
-#: csml/vpn.csml:434
-#: csml/vpn.csml:475
-#: csml/vpn.csml:528
+#: csml/broadcast.csml
+#: csml/esim.csml
+#: csml/helpdesk.csml
+#: csml/tipline.csml
+#: csml/vpn.csml
 msgctxt "keyword"
 msgid "admin"
 msgstr "admin"
 
-#: csml/broadcast.csml:109
-#: csml/helpdesk.csml:115
-#: csml/helpdesk.csml:167
-#: csml/tipline.csml:150
+#: csml/broadcast.csml
+#: csml/helpdesk.csml
+#: csml/tipline.csml
 msgctxt "keyword"
 msgid "agree"
 msgstr "acepto"
 
-#: csml/broadcast.csml:138
-#: csml/broadcast.csml:166
-#: csml/esim.csml:124
-#: csml/esim.csml:241
-#: csml/esim.csml:540
-#: csml/helpdesk.csml:142
-#: csml/helpdesk.csml:198
-#: csml/helpdesk.csml:398
-#: csml/tipline.csml:132
-#: csml/tipline.csml:183
-#: csml/tipline.csml:296
-#: csml/vpn.csml:136
-#: csml/vpn.csml:163
-#: csml/vpn.csml:520
+#: csml/broadcast.csml
+#: csml/esim.csml
+#: csml/helpdesk.csml
+#: csml/tipline.csml
+#: csml/vpn.csml
 msgctxt "keyword"
 msgid "back"
 msgstr "volver"
 
-#: csml/broadcast.csml:134
-#: csml/broadcast.csml:162
-#: csml/broadcast.csml:262
-#: csml/broadcast.csml:298
-#: csml/broadcast.csml:324
-#: csml/broadcast.csml:343
-#: csml/broadcast.csml:381
-#: csml/broadcast.csml:397
-#: csml/broadcast.csml:417
-#: csml/esim.csml:120
-#: csml/esim.csml:173
-#: csml/esim.csml:203
-#: csml/esim.csml:237
-#: csml/esim.csml:286
-#: csml/esim.csml:350
-#: csml/esim.csml:401
-#: csml/esim.csml:431
-#: csml/esim.csml:453
-#: csml/esim.csml:496
-#: csml/esim.csml:544
-#: csml/helpdesk.csml:117
-#: csml/helpdesk.csml:138
-#: csml/helpdesk.csml:169
-#: csml/helpdesk.csml:194
-#: csml/helpdesk.csml:223
-#: csml/helpdesk.csml:249
-#: csml/helpdesk.csml:280
-#: csml/helpdesk.csml:309
-#: csml/helpdesk.csml:354
-#: csml/helpdesk.csml:402
-#: csml/tipline.csml:107
-#: csml/tipline.csml:128
-#: csml/tipline.csml:159
-#: csml/tipline.csml:179
-#: csml/tipline.csml:215
-#: csml/tipline.csml:255
-#: csml/tipline.csml:300
-#: csml/vpn.csml:132
-#: csml/vpn.csml:159
-#: csml/vpn.csml:189
-#: csml/vpn.csml:230
-#: csml/vpn.csml:255
-#: csml/vpn.csml:277
-#: csml/vpn.csml:306
-#: csml/vpn.csml:332
-#: csml/vpn.csml:357
-#: csml/vpn.csml:390
-#: csml/vpn.csml:404
-#: csml/vpn.csml:425
-#: csml/vpn.csml:468
-#: csml/vpn.csml:524
+#: csml/broadcast.csml
+#: csml/esim.csml
+#: csml/helpdesk.csml
+#: csml/tipline.csml
+#: csml/vpn.csml
 msgctxt "keyword"
 msgid "delete"
 msgstr "borrar"
 
-#: csml/broadcast.csml:111
+#: csml/broadcast.csml
 msgctxt "keyword"
 msgid "disagree"
 msgstr "rechazo"
 
-#: csml/esim.csml:213
-#: csml/esim.csml:427
-#: csml/esim.csml:457
-#: csml/esim.csml:502
-#: csml/helpdesk.csml:117
-#: csml/helpdesk.csml:286
-#: csml/helpdesk.csml:315
-#: csml/helpdesk.csml:358
-#: csml/vpn.csml:283
-#: csml/vpn.csml:361
-#: csml/vpn.csml:387
-#: csml/vpn.csml:431
-#: csml/vpn.csml:472
+#: csml/esim.csml
+#: csml/helpdesk.csml
+#: csml/vpn.csml
 msgctxt "keyword"
 msgid "end"
 msgstr "fin"
 
-#: csml/broadcast.csml:44
-#: csml/esim.csml:53
-#: csml/helpdesk.csml:46
-#: csml/tipline.csml:47
-#: csml/vpn.csml:63
+#: csml/broadcast.csml
+#: csml/esim.csml
+#: csml/helpdesk.csml
+#: csml/tipline.csml
+#: csml/vpn.csml
 msgctxt "keyword"
 msgid "exit"
 msgstr "salir"
 
-#: csml/broadcast.csml:339
-#: csml/broadcast.csml:377
-#: csml/helpdesk.csml:198
-#: csml/helpdesk.csml:219
-#: csml/helpdesk.csml:278
+#: csml/broadcast.csml
+#: csml/helpdesk.csml
 msgctxt "keyword"
 msgid "faq"
 msgstr "faq"
 
-#: csml/esim.csml:201
-#: csml/esim.csml:348
-#: csml/esim.csml:423
-#: csml/esim.csml:87
-#: csml/helpdesk.csml:80
-#: csml/tipline.csml:81
-#: csml/vpn.csml:185
-#: csml/vpn.csml:228
-#: csml/vpn.csml:253
-#: csml/vpn.csml:304
-#: csml/vpn.csml:330
-#: csml/vpn.csml:355
-#: csml/vpn.csml:385
-#: csml/vpn.csml:97
+#: csml/esim.csml
+#: csml/helpdesk.csml
+#: csml/tipline.csml
+#: csml/vpn.csml
 msgctxt "keyword"
 msgid "help"
 msgstr "ayuda"
 
-#: csml/esim.csml:211
-#: csml/esim.csml:425
-#: csml/vpn.csml:310
+#: csml/esim.csml
+#: csml/vpn.csml
 msgctxt "keyword"
 msgid "human"
 msgstr "humano"
 
-#: csml/broadcast.csml:136
-#: csml/broadcast.csml:164
-#: csml/broadcast.csml:264
-#: csml/broadcast.csml:300
-#: csml/broadcast.csml:326
-#: csml/broadcast.csml:345
-#: csml/broadcast.csml:383
-#: csml/broadcast.csml:399
-#: csml/broadcast.csml:419
-#: csml/esim.csml:122
-#: csml/esim.csml:175
-#: csml/esim.csml:205
-#: csml/esim.csml:239
-#: csml/esim.csml:288
-#: csml/esim.csml:352
-#: csml/esim.csml:403
-#: csml/esim.csml:433
-#: csml/esim.csml:455
-#: csml/esim.csml:498
-#: csml/esim.csml:546
-#: csml/helpdesk.csml:119
-#: csml/helpdesk.csml:140
-#: csml/helpdesk.csml:171
-#: csml/helpdesk.csml:196
-#: csml/helpdesk.csml:225
-#: csml/helpdesk.csml:251
-#: csml/helpdesk.csml:282
-#: csml/helpdesk.csml:311
-#: csml/helpdesk.csml:356
-#: csml/helpdesk.csml:404
-#: csml/tipline.csml:109
-#: csml/tipline.csml:130
-#: csml/tipline.csml:161
-#: csml/tipline.csml:181
-#: csml/tipline.csml:217
-#: csml/tipline.csml:257
-#: csml/tipline.csml:302
-#: csml/vpn.csml:134
-#: csml/vpn.csml:161
-#: csml/vpn.csml:191
-#: csml/vpn.csml:232
-#: csml/vpn.csml:257
-#: csml/vpn.csml:279
-#: csml/vpn.csml:308
-#: csml/vpn.csml:334
-#: csml/vpn.csml:359
-#: csml/vpn.csml:392
-#: csml/vpn.csml:406
-#: csml/vpn.csml:427
-#: csml/vpn.csml:470
-#: csml/vpn.csml:526
+#: csml/broadcast.csml
+#: csml/esim.csml
+#: csml/helpdesk.csml
+#: csml/tipline.csml
+#: csml/vpn.csml
 msgctxt "keyword"
 msgid "language"
 msgstr "idioma"
 
-#: csml/broadcast.csml:341
-#: csml/broadcast.csml:379
-#: csml/broadcast.csml:415
+#: csml/broadcast.csml
 msgctxt "keyword"
 msgid "main menu"
 msgstr "menú principal"
 
-#: csml/broadcast.csml:113
-#: csml/broadcast.csml:168
-#: csml/broadcast.csml:260
-#: csml/broadcast.csml:296
-#: csml/broadcast.csml:322
-#: csml/broadcast.csml:341
-#: csml/broadcast.csml:379
-#: csml/broadcast.csml:415
-#: csml/esim.csml:199
-#: csml/helpdesk.csml:198
+#: csml/broadcast.csml
+#: csml/esim.csml
+#: csml/helpdesk.csml
 msgctxt "keyword"
 msgid "menu"
 msgstr "menú"
 
-#: csml/esim.csml:209
-#: csml/esim.csml:542
-#: csml/helpdesk.csml:113
-#: csml/helpdesk.csml:221
-#: csml/helpdesk.csml:284
-#: csml/helpdesk.csml:313
-#: csml/helpdesk.csml:400
-#: csml/tipline.csml:103
-#: csml/tipline.csml:213
-#: csml/tipline.csml:253
-#: csml/tipline.csml:298
-#: csml/vpn.csml:281
-#: csml/vpn.csml:429
-#: csml/vpn.csml:522
+#: csml/esim.csml
+#: csml/helpdesk.csml
+#: csml/tipline.csml
+#: csml/vpn.csml
 msgctxt "keyword"
 msgid "my data"
 msgstr "mis datos"
 
-#: csml/broadcast.csml:393
-#: csml/esim.csml:268
-#: csml/esim.csml:276
-#: csml/esim.csml:532
-#: csml/helpdesk.csml:247
-#: csml/helpdesk.csml:390
-#: csml/tipline.csml:205
-#: csml/tipline.csml:287
-#: csml/vpn.csml:274
-#: csml/vpn.csml:400
-#: csml/vpn.csml:508
+#: csml/broadcast.csml
+#: csml/esim.csml
+#: csml/helpdesk.csml
+#: csml/tipline.csml
+#: csml/vpn.csml
 msgctxt "keyword"
 msgid "no"
 msgstr "no"
 
-#: csml/vpn.csml:353
+#: csml/vpn.csml
 msgctxt "keyword"
 msgid "other"
 msgstr "otro"
 
-#: csml/esim.csml:211
+#: csml/esim.csml
 msgctxt "keyword"
 msgid "talk to a human"
 msgstr "hablar con una persona"
 
-#: csml/broadcast.csml:371
-#: csml/esim.csml:266
-#: csml/esim.csml:274
-#: csml/helpdesk.csml:245
-#: csml/tipline.csml:202
-#: csml/vpn.csml:381
+#: csml/broadcast.csml
+#: csml/esim.csml
+#: csml/helpdesk.csml
+#: csml/tipline.csml
+#: csml/vpn.csml
 msgctxt "keyword"
 msgid "yes"
 msgstr "sí"
 
-#: csml/picker.csml:6
+#: csml/picker.csml
 msgctxt "picker"
 msgid ""
 "Please select the number of your preferred language to proceed:\n"
@@ -1445,7 +1200,7 @@ msgstr ""
 "\n"
 "Di 'idioma' en cualquier momento para volver a este menú."
 
-#: csml/tipline.csml:274
+#: csml/tipline.csml
 msgctxt "tipline"
 msgid ""
 "A user sent a tip and provided the following contact information: Via {{contact_preference}}, contact {{contact_number}}.\n"
@@ -1456,8 +1211,7 @@ msgstr ""
 "  \n"
 "Esta es la denuncia que envió: {{tip}}"
 
-#: csml/tipline.csml:208
-#: csml/tipline.csml:290
+#: csml/tipline.csml
 msgctxt "tipline"
 msgid ""
 "A user sent the following anonymous tip: {{tip}}.\n"
@@ -1468,12 +1222,12 @@ msgstr ""
 "    \n"
 "No quiere que la contacten."
 
-#: csml/tipline.csml:59
+#: csml/tipline.csml
 msgctxt "tipline"
 msgid "Incorrect passcode."
 msgstr "Código de acceso incorrecto."
 
-#: csml/tipline.csml:141
+#: csml/tipline.csml
 msgctxt "tipline"
 msgid ""
 "My data\n"
@@ -1484,23 +1238,22 @@ msgstr ""
 "  \n"
 "[privacyPolicy]"
 
-#: csml/tipline.csml:206
-#: csml/tipline.csml:288
+#: csml/tipline.csml
 msgctxt "tipline"
 msgid "Ok, we will not contact you. Thanks again for the tip."
 msgstr "De acuerdo, no te contactaremos. Gracias de nuevo por la denuncia."
 
-#: csml/tipline.csml:35
+#: csml/tipline.csml
 msgctxt "tipline"
 msgid "Please enter your admin passcode now, or reply with 'Exit' to exit administrator mode."
 msgstr "Escribe ahora tu código de acceso de administración, o responde 'Salir' para salir del modo administrador."
 
-#: csml/tipline.csml:151
+#: csml/tipline.csml
 msgctxt "tipline"
 msgid "Please share your tip with us."
 msgstr "Comparte tu denuncia con nosotros."
 
-#: csml/tipline.csml:281
+#: csml/tipline.csml
 msgctxt "tipline"
 msgid ""
 "Reply 'No' to confirm we will not contact you.\n"
@@ -1511,7 +1264,7 @@ msgstr ""
 "\n"
 "Responde 'Volver' para ir al menú de opciones anterior"
 
-#: csml/tipline.csml:144
+#: csml/tipline.csml
 msgctxt "tipline"
 msgid ""
 "Reply with 'Agree' and continue to the main menu.\n"
@@ -1522,18 +1275,12 @@ msgstr ""
 "  \n"
 "Responde 'Borrar' para borrar tus datos."
 
-#: csml/tipline.csml:137
-#: csml/tipline.csml:166
-#: csml/tipline.csml:188
-#: csml/tipline.csml:222
-#: csml/tipline.csml:262
-#: csml/tipline.csml:307
-#: csml/tipline.csml:84
+#: csml/tipline.csml
 msgctxt "tipline"
 msgid "Sorry, the bot did not understand 🤖"
 msgstr "Lo siento, el bot no lo ha entendido 🤖"
 
-#: csml/tipline.csml:92
+#: csml/tipline.csml
 msgctxt "tipline"
 msgid ""
 "Thank you for contacting [name].\n"
@@ -1556,7 +1303,7 @@ msgstr ""
 "    \n"
 "Comparte tu denuncia con nosotros."
 
-#: csml/tipline.csml:197
+#: csml/tipline.csml
 msgctxt "tipline"
 msgid ""
 "Thank you. Our team will look into your tip and assess its suitability for our outlet.\n"
@@ -1567,7 +1314,7 @@ msgstr ""
 "  \n"
 "Puede que queramos hacerte un seguimiento. ¿Nos das permiso para que alguien del equipo te contacte? Puedes responder sí o no."
 
-#: csml/tipline.csml:227
+#: csml/tipline.csml
 msgctxt "tipline"
 msgid ""
 "Thank you. When you provide contact information, please note that if we have forwarding set up, it will be forwarded to team members' Signal accounts. \n"
@@ -1590,23 +1337,22 @@ msgstr ""
 "4. Cualquiera\n"
 "5. Ninguno, no me contactéis"
 
-#: csml/tipline.csml:267
+#: csml/tipline.csml
 msgctxt "tipline"
 msgid "Thank you. Your preference is noted. Please share your preferred phone number or Signal username, if applicable."
 msgstr "Gracias. Hemos tomado nota de tu preferencia. Comparte el número de teléfono o el nombre de usuario de Signal que prefieras, si corresponde."
 
-#: csml/tipline.csml:272
+#: csml/tipline.csml
 msgctxt "tipline"
 msgid "Thanks, we will send your information to our team. Please message us again if you have another tip."
 msgstr "Gracias, enviaremos tu información a nuestro equipo. Vuelve a escribirnos si tienes otra denuncia."
 
-#: csml/tipline.csml:19
-#: csml/tipline.csml:44
+#: csml/tipline.csml
 msgctxt "tipline"
 msgid "Welcome, you are now set up as a bot administrator who will receive tips. You will receive messages from bot users as they come in. Otherwise, send a message that says 'help' at any time to exit the conversation or delete your data."
 msgstr "Te damos la bienvenida: ahora eres administrador del bot y recibirás denuncias. Recibirás los mensajes de los usuarios del bot a medida que lleguen. Si no, envía un mensaje que diga 'ayuda' en cualquier momento para salir de la conversación o borrar tus datos."
 
-#: csml/tipline.csml:67
+#: csml/tipline.csml
 msgctxt "tipline"
 msgid ""
 "What would you like to do? Enter a number:\n"
@@ -1623,12 +1369,12 @@ msgstr ""
 "\n"
 "No tienes que hacer nada más para recibir mensajes."
 
-#: csml/tipline.csml:76
+#: csml/tipline.csml
 msgctxt "tipline"
 msgid "You can send a message that says 'Admin' at any time to return to this menu."
 msgstr "Puedes enviar un mensaje que diga 'Admin' en cualquier momento para volver a este menú."
 
-#: csml/tipline.csml:170
+#: csml/tipline.csml
 msgctxt "tipline"
 msgid ""
 "You have asked that all your data be deleted from the system.\n"
@@ -1647,7 +1393,7 @@ msgstr ""
 "  \n"
 "Responde 'Volver' para volver a los derechos sobre los datos."
 
-#: csml/tipline.csml:119
+#: csml/tipline.csml
 msgctxt "tipline"
 msgid ""
 "You have asked that you be removed from the conversation and all your data be deleted from the system.\n"
@@ -1666,22 +1412,22 @@ msgstr ""
 "  \n"
 "Responde 'Volver' para volver al principio."
 
-#: csml/tipline.csml:55
+#: csml/tipline.csml
 msgctxt "tipline"
 msgid "You have tried to login too many times. Please contact an administrator for help."
 msgstr "Has intentado iniciar sesión demasiadas veces. Contacta con un administrador para pedir ayuda."
 
-#: csml/tipline.csml:192
+#: csml/tipline.csml
 msgctxt "tipline"
 msgid "Your information has been deleted from the bot's system and you will no longer receive messages."
 msgstr "Tu información se ha borrado del sistema del bot y ya no recibirás mensajes."
 
-#: csml/vpn.csml:323
+#: csml/vpn.csml
 msgctxt "vpn"
 msgid "[faq]"
 msgstr "[faq]"
 
-#: csml/vpn.csml:489
+#: csml/vpn.csml
 msgctxt "vpn"
 msgid ""
 "A user had a problem not covered by the help section, and provided the following contact information: Via {{contact_preference}}, contact {{contact_number}}.\n"
@@ -1692,7 +1438,7 @@ msgstr ""
 "  \n"
 "Esta es la información que compartió: {{problem}}"
 
-#: csml/vpn.csml:511
+#: csml/vpn.csml
 msgctxt "vpn"
 msgid ""
 "A user had a problem not covered by the help section: {{problem}}.\n"
@@ -1703,7 +1449,7 @@ msgstr ""
 "    \n"
 "Envió el problema de forma anónima y no quiere que la contacten."
 
-#: csml/vpn.csml:376
+#: csml/vpn.csml
 msgctxt "vpn"
 msgid ""
 "Did that solve your problem?\n"
@@ -1714,7 +1460,7 @@ msgstr ""
 "\n"
 "Responde Sí o No."
 
-#: csml/vpn.csml:217
+#: csml/vpn.csml
 msgctxt "vpn"
 msgid ""
 "Here are instructions on how to activate the VPN codes.\n"
@@ -1725,7 +1471,7 @@ msgstr ""
 "\n"
 "[activationInstructions]"
 
-#: csml/vpn.csml:211
+#: csml/vpn.csml
 msgctxt "vpn"
 msgid ""
 "Here is the list of VPN codes:\n"
@@ -1736,12 +1482,12 @@ msgstr ""
 "  \n"
 "{{codes}}"
 
-#: csml/vpn.csml:117
+#: csml/vpn.csml
 msgctxt "vpn"
 msgid "How many codes do you need? (Note that admin approval is needed for a request higher than [maxCodes] and will take longer.) Please enter the amount:"
 msgstr "¿Cuántos códigos necesitas? (Ten en cuenta que una solicitud de más de [maxCodes] necesita la aprobación de un administrador y tardará más.) Escribe la cantidad:"
 
-#: csml/vpn.csml:221
+#: csml/vpn.csml
 msgctxt "vpn"
 msgid ""
 "If you need further support please type 'Help'\n"
@@ -1752,31 +1498,27 @@ msgstr ""
 "\n"
 "Si no, espera al menos 1 día y escríbenos la próxima vez que necesites códigos VPN."
 
-#: csml/vpn.csml:75
+#: csml/vpn.csml
 msgctxt "vpn"
 msgid "Incorrect passcode."
 msgstr "Código de acceso incorrecto."
 
-#: csml/vpn.csml:509
+#: csml/vpn.csml
 msgctxt "vpn"
 msgid "Ok, we will not contact you."
 msgstr "De acuerdo, no te contactaremos."
 
-#: csml/vpn.csml:284
-#: csml/vpn.csml:362
-#: csml/vpn.csml:388
-#: csml/vpn.csml:432
-#: csml/vpn.csml:473
+#: csml/vpn.csml
 msgctxt "vpn"
 msgid "Please contact us again if you need us."
 msgstr "Vuelve a escribirnos si nos necesitas."
 
-#: csml/vpn.csml:51
+#: csml/vpn.csml
 msgctxt "vpn"
 msgid "Please enter your admin passcode now, or reply with 'Exit' to exit administrator mode."
 msgstr "Escribe ahora tu código de acceso de administración, o responde 'Salir' para salir del modo administrador."
 
-#: csml/vpn.csml:502
+#: csml/vpn.csml
 msgctxt "vpn"
 msgid ""
 "Reply 'No' to confirm we will not contact you.\n"
@@ -1787,25 +1529,17 @@ msgstr ""
 "\n"
 "Responde 'Volver' para ir al menú de opciones anterior"
 
-#: csml/vpn.csml:382
+#: csml/vpn.csml
 msgctxt "vpn"
 msgid "Reply with 'help' to see the list of questions again. You can also say 'End' or 'Delete'"
 msgstr "Responde 'ayuda' para volver a ver la lista de preguntas. También puedes decir 'Fin' o 'Borrar'"
 
-#: csml/vpn.csml:100
-#: csml/vpn.csml:141
-#: csml/vpn.csml:168
-#: csml/vpn.csml:339
-#: csml/vpn.csml:367
-#: csml/vpn.csml:396
-#: csml/vpn.csml:410
-#: csml/vpn.csml:478
-#: csml/vpn.csml:531
+#: csml/vpn.csml
 msgctxt "vpn"
 msgid "Sorry, the bot did not understand 🤖"
 msgstr "Lo siento, el bot no lo ha entendido 🤖"
 
-#: csml/vpn.csml:299
+#: csml/vpn.csml
 msgctxt "vpn"
 msgid ""
 "Sorry, the bot did not understand 🤖\n"
@@ -1816,7 +1550,7 @@ msgstr ""
 "\n"
 "Si quieres contactar directamente con el equipo, responde 'Humano'."
 
-#: csml/vpn.csml:243
+#: csml/vpn.csml
 msgctxt "vpn"
 msgid ""
 "Sorry, your request is higher than the available limit of codes.\n"
@@ -1833,7 +1567,7 @@ msgstr ""
 "o\n"
 "Responder con el número de códigos que quieres pedir, para que un miembro del equipo atienda tu solicitud manualmente."
 
-#: csml/vpn.csml:108
+#: csml/vpn.csml
 msgctxt "vpn"
 msgid ""
 "Thank you for contacting [name].\n"
@@ -1848,12 +1582,12 @@ msgstr ""
 "\n"
 "Usamos un servicio llamado Bitpart para reenviar mensajes, que recoge la misma información que la app de Signal (es decir, la información de la clave pública asociada a cada cuenta, necesaria para cifrar los mensajes entre destinatarios)."
 
-#: csml/vpn.csml:497
+#: csml/vpn.csml
 msgctxt "vpn"
 msgid "Thank you. An admin will continue this conversation. Please note that it might take some time for them to get in touch."
 msgstr "Gracias. Un administrador continuará esta conversación. Ten en cuenta que puede tardar un poco en ponerse en contacto contigo."
 
-#: csml/vpn.csml:441
+#: csml/vpn.csml
 msgctxt "vpn"
 msgid ""
 "Thank you. When you provide contact information, please note that if we have forwarding set up, it will be forwarded to team members' Signal accounts. \n"
@@ -1876,18 +1610,17 @@ msgstr ""
 "4. Cualquiera\n"
 "5. Ninguno, no me contactéis"
 
-#: csml/vpn.csml:483
+#: csml/vpn.csml
 msgctxt "vpn"
 msgid "Thank you. Your preference is noted. Please share your preferred phone number or Signal username, if applicable."
 msgstr "Gracias. Hemos tomado nota de tu preferencia. Comparte el número de teléfono o el nombre de usuario de Signal que prefieras, si corresponde."
 
-#: csml/vpn.csml:494
-#: csml/vpn.csml:516
+#: csml/vpn.csml
 msgctxt "vpn"
 msgid "They requested {{request}} VPN codes."
 msgstr "Pidió {{request}} códigos VPN."
 
-#: csml/vpn.csml:344
+#: csml/vpn.csml
 msgctxt "vpn"
 msgid ""
 "We hope this answers your question.\n"
@@ -1906,7 +1639,7 @@ msgstr ""
 "\n"
 "Responde 'Fin' para terminar la conversación por ahora."
 
-#: csml/vpn.csml:416
+#: csml/vpn.csml
 msgctxt "vpn"
 msgid ""
 "We've understood that you have a question not covered by the help section.\n"
@@ -1921,13 +1654,12 @@ msgstr ""
 "\n"
 "Escribe tu pregunta:"
 
-#: csml/vpn.csml:35
-#: csml/vpn.csml:60
+#: csml/vpn.csml
 msgctxt "vpn"
 msgid "Welcome, you are now set up as a bot administrator who can receive messages from people who have asked for human support. You will receive messages from bot users as they come in. Otherwise, send a message that says 'help' at any time to exit the conversation or delete your data."
 msgstr "Te damos la bienvenida: ahora eres administrador del bot y puedes recibir mensajes de personas que han pedido atención humana. Recibirás los mensajes de los usuarios del bot a medida que lleguen. Si no, envía un mensaje que diga 'ayuda' en cualquier momento para salir de la conversación o borrar tus datos."
 
-#: csml/vpn.csml:83
+#: csml/vpn.csml
 msgctxt "vpn"
 msgid ""
 "What would you like to do? Enter a number:\n"
@@ -1944,22 +1676,22 @@ msgstr ""
 "\n"
 "No tienes que hacer nada más para recibir mensajes."
 
-#: csml/vpn.csml:92
+#: csml/vpn.csml
 msgctxt "vpn"
 msgid "You can send a message that says 'Admin' at any time to return to this menu."
 msgstr "Puedes enviar un mensaje que diga 'Admin' en cualquier momento para volver a este menú."
 
-#: csml/vpn.csml:206
+#: csml/vpn.csml
 msgctxt "vpn"
 msgid "You have asked for {{codesNumber}} codes."
 msgstr "Has pedido {{codesNumber}} códigos."
 
-#: csml/vpn.csml:196
+#: csml/vpn.csml
 msgctxt "vpn"
 msgid "You have asked for {{event}} codes. The limit is [maxCodes]. Please enter a lower number."
 msgstr "Has pedido {{event}} códigos. El límite es [maxCodes]. Escribe un número menor."
 
-#: csml/vpn.csml:123
+#: csml/vpn.csml
 msgctxt "vpn"
 msgid ""
 "You have asked that you be removed from the conversation and all your data be deleted from the system.\n"
@@ -1978,7 +1710,7 @@ msgstr ""
 "\n"
 "Responde 'Volver' para volver al principio."
 
-#: csml/vpn.csml:150
+#: csml/vpn.csml
 msgctxt "vpn"
 msgid ""
 "You have asked that you be removed from the conversation and all your data be deleted from the system.\n"
@@ -1997,17 +1729,17 @@ msgstr ""
 "  \n"
 "Responde 'Volver' para volver al principio."
 
-#: csml/vpn.csml:71
+#: csml/vpn.csml
 msgctxt "vpn"
 msgid "You have tried to login too many times. Please contact an administrator for help."
 msgstr "Has intentado iniciar sesión demasiadas veces. Contacta con un administrador para pedir ayuda."
 
-#: csml/vpn.csml:173
+#: csml/vpn.csml
 msgctxt "vpn"
 msgid "Your information has been deleted from the bot's system and you will no longer receive messages."
 msgstr "Tu información se ha borrado del sistema del bot y ya no recibirás mensajes."
 
-#: csml/vpn.csml:270
+#: csml/vpn.csml
 msgctxt "vpn"
 msgid "Your request will be flagged with the team, who will be in touch as soon as possible (this may take up to [responseTime]) through another Signal account. Is there any additional information you would like to share? Please share now, or reply with 'No' if not."
 msgstr "Tu solicitud se enviará al equipo, que se pondrá en contacto contigo lo antes posible (puede tardar hasta [responseTime]) desde otra cuenta de Signal. ¿Quieres compartir alguna información más? Compártela ahora, o responde 'No' si no."
