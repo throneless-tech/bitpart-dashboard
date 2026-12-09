@@ -132,6 +132,10 @@ msgstr "Acción"
 msgid "Activation instructions"
 msgstr "Instrucciones de activación"
 
+#: app/_components/languageTabs.jsx
+msgid "Add a language"
+msgstr "Añadir un idioma"
+
 #: app/_components/securitySettings.jsx
 msgid "Add a passkey"
 msgstr "Añadir una llave de acceso"
@@ -166,7 +170,6 @@ msgstr "Añade y confirma un correo electrónico antes de activar los códigos d
 msgid "Add FAQ"
 msgstr "Añadir pregunta frecuente"
 
-#: app/_components/languageTabs.jsx
 #: app/_components/languageTabs.jsx
 msgid "Add language"
 msgstr "Añadir idioma"
@@ -1033,6 +1036,10 @@ msgstr "Si no tienes una política de privacidad, este es el momento de pensar e
 msgid "If you have a full privacy policy, we recommend linking to it at the end of your message"
 msgstr "Si tienes una política de privacidad completa, te recomendamos enlazarla al final de tu mensaje"
 
+#: app/_components/createFlow.jsx
+msgid "If you link your personal Signal account, the bot will reply to everyone who messages you."
+msgstr "Si vinculas tu cuenta personal de Signal, el bot responderá a todas las personas que te escriban."
+
 #: app/_components/forms/vpn.jsx
 msgid "If you need Frequently Asked Questions, we recommend four (4) or fewer question/answer combos. Start with your most asked question at the top. Keep in mind Bitpart will automatically add an 'other' question for a freeform ask from a user."
 msgstr "Si necesitas preguntas frecuentes, te recomendamos cuatro (4) o menos pares de pregunta y respuesta. Empieza por la pregunta más habitual. Ten en cuenta que Bitpart añade automáticamente una opción 'otra' para que la persona pregunte libremente."
@@ -1074,10 +1081,6 @@ msgstr "Campos no válidos"
 #: app/_components/settings.jsx
 msgid "Language"
 msgstr "Idioma"
-
-#: app/_components/forms/summary.jsx
-msgid "Languages"
-msgstr "Idiomas"
 
 #: app/_components/securitySettings.jsx
 msgid "Log in with your device's fingerprint, face or screen lock instead of your password. Logging in with a passkey doesn't ask for a code."
@@ -1538,6 +1541,10 @@ msgstr "Guárdalos en un lugar seguro. Cada uno funciona una sola vez, si no pue
 #: app/_components/manageTemplates.jsx
 msgid "Save users"
 msgstr "Guardar usuarios"
+
+#: app/_components/createFlow.jsx
+msgid "Scan this link with the bot's phone, not your own"
+msgstr "Escanea este enlace con el teléfono del bot, no con el tuyo"
 
 #: app/_components/securitySettings.jsx
 msgid "Scan this QR code with your authenticator app, or enter the key by hand. Then enter the 6-digit code it shows."
@@ -2246,6 +2253,10 @@ msgstr "Mientras esté activado, todo el mundo salvo los administradores ve una 
 #: app/_components/manageTemplates.jsx
 msgid "Who can use it"
 msgstr "Quién puede usarla"
+
+#: app/_components/createFlow.jsx
+msgid "Why?"
+msgstr "¿Por qué?"
 
 #: app/_components/manageTemplates.jsx
 msgid "Write [passcode] where the bot's admin code goes; each bot gets its own. The CSML is checked with bitpart before it's saved."

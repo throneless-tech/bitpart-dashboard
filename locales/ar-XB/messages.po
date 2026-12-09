@@ -131,6 +131,10 @@ msgstr ""
 msgid "Activation instructions"
 msgstr ""
 
+#: app/_components/languageTabs.jsx
+msgid "Add a language"
+msgstr ""
+
 #: app/_components/securitySettings.jsx
 msgid "Add a passkey"
 msgstr ""
@@ -165,7 +169,6 @@ msgstr ""
 msgid "Add FAQ"
 msgstr ""
 
-#: app/_components/languageTabs.jsx
 #: app/_components/languageTabs.jsx
 msgid "Add language"
 msgstr ""
@@ -998,6 +1001,10 @@ msgstr ""
 msgid "If you have a full privacy policy, we recommend linking to it at the end of your message"
 msgstr ""
 
+#: app/_components/createFlow.jsx
+msgid "If you link your personal Signal account, the bot will reply to everyone who messages you."
+msgstr ""
+
 #: app/_components/forms/vpn.jsx
 msgid "If you need Frequently Asked Questions, we recommend four (4) or fewer question/answer combos. Start with your most asked question at the top. Keep in mind Bitpart will automatically add an 'other' question for a freeform ask from a user."
 msgstr ""
@@ -1038,10 +1045,6 @@ msgstr ""
 #: app/_components/languageSelect.jsx
 #: app/_components/settings.jsx
 msgid "Language"
-msgstr ""
-
-#: app/_components/forms/summary.jsx
-msgid "Languages"
 msgstr ""
 
 #: app/_components/securitySettings.jsx
@@ -1502,6 +1505,10 @@ msgstr ""
 
 #: app/_components/manageTemplates.jsx
 msgid "Save users"
+msgstr ""
+
+#: app/_components/createFlow.jsx
+msgid "Scan this link with the bot's phone, not your own"
 msgstr ""
 
 #: app/_components/securitySettings.jsx
@@ -2181,6 +2188,10 @@ msgstr ""
 
 #: app/_components/manageTemplates.jsx
 msgid "Who can use it"
+msgstr ""
+
+#: app/_components/createFlow.jsx
+msgid "Why?"
 msgstr ""
 
 #: app/_components/manageTemplates.jsx

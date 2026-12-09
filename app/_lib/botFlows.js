@@ -1,6 +1,6 @@
 import fs from "node:fs/promises";
 import { csmlTranslator } from "@/app/_lib/csmlCatalog.mjs";
-import { localizeCsml, markRtl } from "@/app/_lib/csmlStrings.mjs";
+import { localizeCsml } from "@/app/_lib/csmlStrings.mjs";
 import { localeDir } from "@/app/_i18n/locales";
 import { escapeSpecials } from "@/app/_utils/escapeSpecials";
 import { pickTranslatable } from "@/app/_lib/translatableFields";
@@ -26,6 +26,32 @@ const quote = (text) =>
   `"${String(text).replace(/\\/g, "\\\\").replace(/"/g, '\\"')}"`;
 
 export const PICKER_TEMPLATE = "csml/picker.csml";
+
+const RLM = "\u200F";
+
+const unique = (texts) => [...new Set(texts.filter(Boolean))];
+
+// the picker is shown before anyone has chosen a language, so its text is
+// given in every language: each intro, the list once, then each outro
+export const pickerText = (id, languages) => {
+  const parts = languages.map((code) => {
+    const text = csmlTranslator(code)("picker", id) ?? id;
+    const mark = (part) =>
+      localeDir(code) === "rtl"
+        ? part
+            .split("\n")
+            .map((line) => RLM + line)
+            .join("\n")
+        : part;
+    const [before, after = ""] = text.split("[languageList]");
+    return [mark(before.trim()), mark(after.trim())];
+  });
+  return unique([
+    unique(parts.map(([before]) => before)).join("\n\n"),
+    id.includes("[languageList]") ? "[languageList]" : "",
+    unique(parts.map(([, after]) => after)).join("\n\n"),
+  ]).join("\n\n");
+};
 
 export const pickerCsml = (languages, template) => {
   const remembered = languages
@@ -76,22 +102,21 @@ export const buildFlows = async (data, passcode, format) => {
   const picker = localizeCsml(
     await fs.readFile(PICKER_TEMPLATE, "utf8"),
     "picker",
-    csmlTranslator(languages[0]),
+    (context, id) => (context === "picker" ? pickerText(id, languages) : null),
   );
-  const pickerFlow = pickerCsml(languages, picker);
-  const flows = [
-    flow(
-      "Default",
-      localeDir(languages[0]) === "rtl" ? markRtl(pickerFlow) : pickerFlow,
-    ),
-  ];
+  const flows = [flow("Default", pickerCsml(languages, picker))];
 
   for (const code of languages) {
     const fields =
       code === languages[0]
         ? {}
         : escapeSpecials(pickTranslatable(data.translations?.[code] ?? {}));
-    const csml = await format({ ...data, ...fields }, passcode, code);
+    const csml = await format(
+      { ...data, ...fields },
+      passcode,
+      code,
+      languages[0],
+    );
     flows.push(flow(flowId(code), csml));
   }
 

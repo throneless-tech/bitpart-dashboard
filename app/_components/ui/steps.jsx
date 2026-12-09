@@ -7,7 +7,13 @@ export const StepsItem = React.forwardRef(function StepsItem(props, ref) {
   return (
     <ChakraSteps.Item {...rest} ref={ref}>
       <ChakraSteps.Trigger>
-        <ChakraSteps.Indicator>
+        <ChakraSteps.Indicator
+          _complete={{ bg: "bg.muted", color: "fg.subtle" }}
+          _current={{
+            bg: { base: "purple.600", _dark: "purple.400" },
+            color: { base: "white", _dark: "black" },
+          }}
+        >
           <ChakraSteps.Status
             complete={completedIcon || <Check />}
             incomplete={icon || <ChakraSteps.Number />}
@@ -25,7 +31,9 @@ const StepInfo = (props) => {
   if (title && description) {
     return (
       <Box>
-        <ChakraSteps.Title>{title}</ChakraSteps.Title>
+        <ChakraSteps.Title _complete={{ color: "fg.subtle" }}>
+          {title}
+        </ChakraSteps.Title>
         <ChakraSteps.Description>{description}</ChakraSteps.Description>
       </Box>
     );
@@ -33,7 +41,11 @@ const StepInfo = (props) => {
 
   return (
     <>
-      {title && <ChakraSteps.Title>{title}</ChakraSteps.Title>}
+      {title && (
+        <ChakraSteps.Title _complete={{ color: "fg.subtle" }}>
+          {title}
+        </ChakraSteps.Title>
+      )}
       {description && (
         <ChakraSteps.Description>{description}</ChakraSteps.Description>
       )}

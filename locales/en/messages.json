@@ -88,6 +88,9 @@
     "355cha": ["Connect your bot"],
     "3BGKQ+": ["You need a confirmed email address to get a test."],
     "3IQkKT": ["This email address is already in use."],
+    "3du0gp": [
+      "If you link your personal Signal account, the bot will reply to everyone who messages you."
+    ],
     "4+Omus": [
       "Add and confirm an email address before turning on email sign-in codes."
     ],
@@ -151,6 +154,7 @@
     ],
     "8gQ68u": ["You can <0>return to My Bots</0>."],
     "8zNQ7h": ["Use a description of at most 500 characters."],
+    "9BruTc": ["Why?"],
     "9Emc6h": ["Use a name of at most 100 characters."],
     "9WQ6Ym": [
       "If you have a full privacy policy, we recommend linking to it at the end of your message"
@@ -260,7 +264,6 @@
     "G952CW": [
       "The automated system intentionally does not ask for your phone number or location, to help keep you safe. You will be asked to check if you have a compatible phone, and which mobile networks you can see where you use your phone, in order to give you an eSIM that will work.\n\nWe keep records of which eSIMs are distributed or not, in order to provide you with a valid eSIM. This data may also be associated with the profile information you share on Signal (such as your profile name, username, and/or phone number if it's visible); and with metadata (like timestamps of when you contacted us.)\n\nWe record and store this information <WHERE?>. It is deleted <HOW OFTEN?>"
     ],
-    "GAmD3h": ["Languages"],
     "GB46G9": ["You can delete at most ", ["MAX_DELETE"], " users at once."],
     "GEZh7u": ["Your authenticator app is on."],
     "GHnYxd": ["Email removed."],
@@ -397,6 +400,7 @@
     "PJZYQm": [
       "What is the maximum number of codes a user can request at a time?"
     ],
+    "PKqFpf": ["Scan this link with the bot's phone, not your own"],
     "Pb+JWW": [
       "Unlinked. The phone still lists the linked device until it's removed in Signal's settings."
     ],
@@ -799,6 +803,7 @@
     ],
     "uAQUqI": ["Status"],
     "uCoA0b": ["Your tipline bot has now been created!"],
+    "uLvjiZ": ["Add a language"],
     "uSMfoN": ["Verify"],
     "un/Mha": [
       "We couldn't send a confirmation email right now. If you just requested one, wait a couple of minutes and try again."

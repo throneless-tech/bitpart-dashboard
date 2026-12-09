@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { useRouter } from "next/navigation";
 
 import { Text } from "@chakra-ui/react";
 import { useLingui } from "@lingui/react/macro";
@@ -14,6 +15,7 @@ import {
 export default function LanguageSelect({ account }) {
   const { t } = useLingui();
   const [value, setValue] = useState(account.locale);
+  const router = useRouter();
   const [pending, setPending] = useState(false);
 
   if (!account.locales || account.locales.length < 2) {
@@ -23,8 +25,12 @@ export default function LanguageSelect({ account }) {
   const change = async (next) => {
     setValue(next);
     setPending(true);
-    await setLocale(account.username, next);
-    window.location.reload();
+    try {
+      await setLocale(account.username, next);
+      router.refresh();
+    } finally {
+      setPending(false);
+    }
   };
 
   return (

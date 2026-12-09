@@ -4,6 +4,7 @@ import {
   buildFlows,
   PICKER_TEMPLATE,
   pickerCsml,
+  pickerText,
 } from "./botFlows";
 import fs from "node:fs";
 
@@ -61,7 +62,7 @@ describe("buildFlows", () => {
     expect(flows[1].content).toContain('say "ar-XB:hello"');
     expect(flows[2].content).toContain('say "en:hello (en)"');
     expect(flows[0].content).toContain("goto pick_language_step");
-    expect(flows[0].content).toContain("1. Pseudo RTL\n\u200F2. English");
+    expect(flows[0].content).toContain("1. Pseudo RTL\n2. English");
   });
 });
 
@@ -78,6 +79,23 @@ describe("pickerCsml", () => {
       'event == 2 || event.to_lowercase() == "español" || event.to_lowercase() == "es"',
     );
     expect(csml).toContain('remember language = "es"\n    goto flow lang_es');
+  });
+});
+
+describe("pickerText", () => {
+  const id =
+    "Please select the number of your preferred language to proceed:\n\n[languageList]\n\nSay 'language' at any time to return to this menu.";
+
+  it("gives the intro and outro in every language around one list", () => {
+    expect(pickerText(id, ["es", "en"])).toBe(
+      "Selecciona el número de tu idioma preferido para continuar:\n\nPlease select the number of your preferred language to proceed:\n\n[languageList]\n\nDi 'idioma' en cualquier momento para volver a este menú.\n\nSay 'language' at any time to return to this menu.",
+    );
+  });
+
+  it("marks right-to-left lines and doesn't repeat identical text", () => {
+    const text = pickerText(id, ["ar-XB", "en", "en"]);
+    expect(text.startsWith("\u200F")).toBe(true);
+    expect(text.match(/Please select/g)).toHaveLength(1);
   });
 });
 

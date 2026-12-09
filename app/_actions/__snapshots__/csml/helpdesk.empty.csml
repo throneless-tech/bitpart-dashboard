@@ -301,14 +301,16 @@ human_support_step:
   
 Please note that if we have forwarding set up, your question will be forwarded to team members' Signal accounts.
 
-Please type your question:"
+Reply with 'FAQ' to go back to the list of questions, or type your question:"
 
   hold
 
   remember problem = event
   remember problem_attachments = event.attachments
 
-  if (event.to_lowercase() == "delete") {
+  if (event.to_lowercase() == "faq") {
+    goto menu_step
+  } else if (event.to_lowercase() == "delete") {
     goto delete_data_step
   } else if (event.to_lowercase() == "language") {
     goto select_language_step

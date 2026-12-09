@@ -52,7 +52,12 @@ export const scanCsml = (source) => {
 
 const escape = (text) => text.replace(/\\/g, "\\\\").replace(/"/g, '\\"');
 
-export const localizeCsml = (source, context, translate) => {
+export const localizeCsml = (
+  source,
+  context,
+  translate,
+  extraKeywords = () => [],
+) => {
   let out = "";
   let last = 0;
 
@@ -62,11 +67,17 @@ export const localizeCsml = (source, context, translate) => {
       if (!translated || translated === item.value) continue;
       out += source.slice(last, item.start) + `"${escape(translated)}"`;
     } else {
-      const translated = translate(KEYWORD_CONTEXT, item.value)?.toLowerCase();
-      if (!translated || translated === item.value) continue;
+      const words = [
+        ...new Set([
+          item.value,
+          translate(KEYWORD_CONTEXT, item.value)?.toLowerCase(),
+          ...extraKeywords(item.value),
+        ]),
+      ].filter(Boolean);
+      if (words.length < 2) continue;
       out +=
         source.slice(last, item.start) +
-        `(${item.subject} == "${item.value}" || ${item.subject} == "${escape(translated)}")`;
+        `(${words.map((w) => `${item.subject} == "${escape(w)}"`).join(" || ")})`;
     }
     last = item.end;
   }

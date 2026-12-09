@@ -131,6 +131,10 @@ msgstr "Action"
 msgid "Activation instructions"
 msgstr "Activation instructions"
 
+#: app/_components/languageTabs.jsx
+msgid "Add a language"
+msgstr "Add a language"
+
 #: app/_components/securitySettings.jsx
 msgid "Add a passkey"
 msgstr "Add a passkey"
@@ -165,7 +169,6 @@ msgstr "Add and confirm an email address before turning on email sign-in codes."
 msgid "Add FAQ"
 msgstr "Add FAQ"
 
-#: app/_components/languageTabs.jsx
 #: app/_components/languageTabs.jsx
 msgid "Add language"
 msgstr "Add language"
@@ -1032,6 +1035,10 @@ msgstr "If you do not have a privacy policy, now is the time to think about data
 msgid "If you have a full privacy policy, we recommend linking to it at the end of your message"
 msgstr "If you have a full privacy policy, we recommend linking to it at the end of your message"
 
+#: app/_components/createFlow.jsx
+msgid "If you link your personal Signal account, the bot will reply to everyone who messages you."
+msgstr "If you link your personal Signal account, the bot will reply to everyone who messages you."
+
 #: app/_components/forms/vpn.jsx
 msgid "If you need Frequently Asked Questions, we recommend four (4) or fewer question/answer combos. Start with your most asked question at the top. Keep in mind Bitpart will automatically add an 'other' question for a freeform ask from a user."
 msgstr "If you need Frequently Asked Questions, we recommend four (4) or fewer question/answer combos. Start with your most asked question at the top. Keep in mind Bitpart will automatically add an 'other' question for a freeform ask from a user."
@@ -1073,10 +1080,6 @@ msgstr "Invalid Fields"
 #: app/_components/settings.jsx
 msgid "Language"
 msgstr "Language"
-
-#: app/_components/forms/summary.jsx
-msgid "Languages"
-msgstr "Languages"
 
 #: app/_components/securitySettings.jsx
 msgid "Log in with your device's fingerprint, face or screen lock instead of your password. Logging in with a passkey doesn't ask for a code."
@@ -1537,6 +1540,10 @@ msgstr "Save these somewhere safe. Each one works once, if you can't use your ot
 #: app/_components/manageTemplates.jsx
 msgid "Save users"
 msgstr "Save users"
+
+#: app/_components/createFlow.jsx
+msgid "Scan this link with the bot's phone, not your own"
+msgstr "Scan this link with the bot's phone, not your own"
 
 #: app/_components/securitySettings.jsx
 msgid "Scan this QR code with your authenticator app, or enter the key by hand. Then enter the 6-digit code it shows."
@@ -2245,6 +2252,10 @@ msgstr "While it's on, everyone except admins sees a maintenance page. Admins ca
 #: app/_components/manageTemplates.jsx
 msgid "Who can use it"
 msgstr "Who can use it"
+
+#: app/_components/createFlow.jsx
+msgid "Why?"
+msgstr "Why?"
 
 #: app/_components/manageTemplates.jsx
 msgid "Write [passcode] where the bot's admin code goes; each bot gets its own. The CSML is checked with bitpart before it's saved."

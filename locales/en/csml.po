@@ -164,6 +164,8 @@ msgctxt "broadcast"
 msgid ""
 "We've understood that you have a question not covered by the FAQ. Please reach out to [referral] for support.\n"
 "  \n"
+"Reply with 'FAQ' to go back to the list of questions.\n"
+"\n"
 "At any time, send 'Delete' to stop receiving messages and be removed from this channel."
 msgstr ""
 
@@ -695,7 +697,7 @@ msgid ""
 "  \n"
 "Please note that if we have forwarding set up, your question will be forwarded to team members' Signal accounts.\n"
 "\n"
-"Please type your question:"
+"Reply with 'FAQ' to go back to the list of questions, or type your question:"
 msgstr ""
 
 #: csml/helpdesk.csml
@@ -810,6 +812,7 @@ msgstr ""
 
 #: csml/broadcast.csml
 #: csml/helpdesk.csml
+#: csml/vpn.csml
 msgctxt "keyword"
 msgid "faq"
 msgstr ""
@@ -1234,7 +1237,7 @@ msgid ""
 "\n"
 "Please note that if we have forwarding set up, your question will be forwarded to team members' Signal accounts.\n"
 "\n"
-"Please type your question:"
+"Reply with 'FAQ' to go back to the list of questions, or type your question:"
 msgstr ""
 
 #: csml/vpn.csml

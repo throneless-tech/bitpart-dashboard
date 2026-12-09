@@ -17,7 +17,10 @@ import {
   NativeSelectRoot,
 } from "@/app/_components/ui/native-select";
 import { botSchema } from "@/app/_lib/forms";
-import { pickTranslatable } from "@/app/_lib/translatableFields";
+import {
+  TRANSLATABLE_FIELDS,
+  pickTranslatable,
+} from "@/app/_lib/translatableFields";
 
 export const useTranslationValidation = () => {
   const validators = useRef({});
@@ -75,7 +78,7 @@ function TranslationForm({ code, FormComponent, samples, validators }) {
 
 export default function LanguageTabs({ FormComponent, settings, validators }) {
   const { t } = useLingui();
-  const { control, setValue } = useFormContext();
+  const { control, getValues, setValue } = useFormContext();
   const botType = useWatch({ control, name: "botType" });
   const languages = useWatch({ control, name: "languages" }) ?? ["en"];
   const defaultLanguage =
@@ -89,10 +92,43 @@ export default function LanguageTabs({ FormComponent, settings, validators }) {
     ["en", "English"],
     ...options.map((o) => [o.code, o.name]),
   ]);
-  const addable = options.filter((o) => !languages.includes(o.code));
+  const allCodes = Object.keys(names);
+  const addable = allCodes.filter((code) => !languages.includes(code));
   const extra = languages.filter((code) => code !== defaultLanguage);
   const tabs = [defaultLanguage, ...extra];
   const currentTab = tabs.includes(activeTab) ? activeTab : defaultLanguage;
+
+  // the default language's text lives in the main form, the others in
+  // translations, so changing the default swaps them
+  const changeDefault = (next) => {
+    const current = getValues();
+    const translations = { ...(current.translations ?? {}) };
+    let incoming;
+    let nextLanguages;
+
+    if (languages.includes(next)) {
+      translations[defaultLanguage] = pickTranslatable(current);
+      incoming = translations[next] ?? samplesFor(next);
+      delete translations[next];
+      nextLanguages = languages;
+    } else {
+      const oldSamples = samplesFor(defaultLanguage);
+      incoming = Object.fromEntries(
+        Object.entries(samplesFor(next)).filter(
+          ([field]) => current[field] === oldSamples[field],
+        ),
+      );
+      nextLanguages = languages.map((l) => (l === defaultLanguage ? next : l));
+    }
+
+    for (const field of TRANSLATABLE_FIELDS) {
+      if (incoming[field] !== undefined) setValue(field, incoming[field]);
+    }
+    setValue("translations", translations);
+    setValue("languages", nextLanguages);
+    setValue("defaultLanguage", next);
+    setActiveTab(next);
+  };
 
   const remove = (code) => {
     setActiveTab(tabs[tabs.indexOf(code) - 1] ?? defaultLanguage);
@@ -109,15 +145,15 @@ export default function LanguageTabs({ FormComponent, settings, validators }) {
 
   return (
     <Box>
-      <Stack direction="row" gap={4} marginBottom={4} wrap="wrap">
+      <Stack direction="row" gap={10} marginBottom={4} wrap="nowrap">
         <Field.Root width="auto">
           <Field.Label>{t`Default language`}</Field.Label>
           <NativeSelectRoot size="sm" width="48">
             <NativeSelectField
-              onChange={(e) => setValue("defaultLanguage", e.target.value)}
+              onChange={(e) => changeDefault(e.target.value)}
               value={defaultLanguage}
             >
-              {languages.map((code) => (
+              {allCodes.map((code) => (
                 <option key={code} value={code}>
                   {names[code] ?? code}
                 </option>
@@ -126,35 +162,37 @@ export default function LanguageTabs({ FormComponent, settings, validators }) {
           </NativeSelectRoot>
         </Field.Root>
         {addable.length ? (
-          <Stack alignItems="end" direction="row">
-            <NativeSelectRoot size="sm" width="48">
-              <NativeSelectField
-                aria-label={t`Add language`}
-                onChange={(e) => setAdding(e.target.value)}
-                value={adding}
+          <Field.Root width="auto">
+            <Field.Label>{t`Add a language`}</Field.Label>
+            <Stack direction="row">
+              <NativeSelectRoot size="sm" width="48">
+                <NativeSelectField
+                  onChange={(e) => setAdding(e.target.value)}
+                  value={adding}
+                >
+                  <option value="">{t`Choose a language`}</option>
+                  {addable.map((code) => (
+                    <option key={code} value={code}>
+                      {names[code] ?? code}
+                    </option>
+                  ))}
+                </NativeSelectField>
+              </NativeSelectRoot>
+              <Button
+                color="fg"
+                disabled={!adding}
+                noArrow
+                onClick={() => {
+                  setValue("languages", [...languages, adding]);
+                  setAdding("");
+                }}
+                size="sm"
+                variant="outline"
               >
-                <option value="">{t`Choose a language`}</option>
-                {addable.map((o) => (
-                  <option key={o.code} value={o.code}>
-                    {o.name}
-                  </option>
-                ))}
-              </NativeSelectField>
-            </NativeSelectRoot>
-            <Button
-              color="fg"
-              disabled={!adding}
-              noArrow
-              onClick={() => {
-                setValue("languages", [...languages, adding]);
-                setAdding("");
-              }}
-              size="sm"
-              variant="outline"
-            >
-              {t`Add language`}
-            </Button>
-          </Stack>
+                {t`Add language`}
+              </Button>
+            </Stack>
+          </Field.Root>
         ) : null}
       </Stack>
       <Text color="fg.muted" fontSize="sm" marginBottom={4}>

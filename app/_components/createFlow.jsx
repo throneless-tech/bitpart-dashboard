@@ -31,6 +31,7 @@ import {
 } from "@chakra-ui/react";
 
 // component imports
+import { Alert } from "@/app/_components/ui/alert";
 import { Button } from "@/app/_components/ui/button";
 import { Checkbox } from "@/app/_components/ui/checkbox";
 import { useColorModeValue } from "@/app/_components/ui/color-mode";
@@ -219,11 +220,18 @@ export default function CreateBotFlow({ languageSettings, username }) {
     }
   }, [step]);
 
+  const startLanguage = [
+    "en",
+    ...(languageSettings?.options ?? []).map((o) => o.code),
+  ].includes(i18n.locale)
+    ? i18n.locale
+    : "en";
+
   const methods = useForm({
     defaultValues: {
       botType: "broadcast",
-      languages: ["en"],
-      defaultLanguage: "en",
+      languages: [startLanguage],
+      defaultLanguage: startLanguage,
     },
     mode: "onBlur",
     resolver: yupResolver(botSchema(i18n)),
@@ -589,6 +597,28 @@ export default function CreateBotFlow({ languageSettings, username }) {
               >
                 <Trans>Connect Bitpart to Signal</Trans>
               </Heading>
+              <Alert
+                marginTop={4}
+                status="warning"
+                title={t`Scan this link with the bot's phone, not your own`}
+              >
+                <Text>
+                  <Trans>
+                    If you link your personal Signal account, the bot will reply
+                    to everyone who messages you.
+                  </Trans>{" "}
+                  {links.faq ? (
+                    <Link
+                      color={color}
+                      href={`${links.faq}#why-shouldnt-i-use-my-personal-number`}
+                      target="_blank"
+                      variant="underline"
+                    >
+                      <Trans>Why?</Trans>
+                    </Link>
+                  ) : null}
+                </Text>
+              </Alert>
               <LinkInstructions color={color} qrLink={qrLink} />
             </StepsContent>
             <StepsCompletedContent

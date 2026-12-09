@@ -110,6 +110,10 @@ Reply with 'Agree' or 'Disagree'.")
     goto consent_agree_step
   } else if (event.to_lowercase() == "disagree") {
     goto consent_disagree_step
+  } else if (event.to_lowercase() == "delete") {
+    goto consent_disagree_step
+  } else if (event.to_lowercase() == "language") {
+    goto select_language_step
   } else if (event.to_lowercase() == "menu") {
     goto menu_step
   } else if (event.to_lowercase() == "admin") {
@@ -408,12 +412,16 @@ Reply with 'Menu' to return home.")
 submit_question_step:
   say "We've understood that you have a question not covered by the FAQ. Please reach out to [referral] for support.
   
+Reply with 'FAQ' to go back to the list of questions.
+
 At any time, send 'Delete' to stop receiving messages and be removed from this channel."
   remember count = 0
   hold
 
   if (event.to_lowercase() == "main menu" ||  event.to_lowercase() == "menu") {
       goto menu_step
+  } else if (event.to_lowercase() == "faq") {
+    goto faq_step
   } else if (event.to_lowercase() == "delete") {
     goto consent_disagree_step
   } else if (event.to_lowercase() == "language") {

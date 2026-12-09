@@ -12,6 +12,7 @@ import {
   List,
   Spinner,
   Stack,
+  Tabs,
   Text,
 } from "@chakra-ui/react";
 
@@ -83,6 +84,64 @@ const HIDDEN = [
   "lastCheckOutcome",
   "ownerUsername",
 ];
+
+const SummaryFields = ({ bot }) =>
+  bot && Object.keys(bot).length != 0
+    ? Object.keys(bot)
+        .filter((key) => !LANGUAGE_KEYS.includes(key))
+        .map((key) => (
+          <Text as="div" key={key} marginTop={4}>
+            <Text className={geistMono.className} fontWeight="bold">
+              {(bot[key] && bot[key].length) || key === "expireTimer"
+                ? fieldLabel(key)
+                : null}
+            </Text>
+            {!!bot[key] &&
+            typeof bot[key] !== "string" &&
+            bot[key].length &&
+            key !== "csv" ? (
+              bot[key].map((d, ind) => (
+                <Box key={`innerdata-${ind}`}>
+                  {Object.keys(d).map((k, i) => {
+                    const text = d[k].replace(/\n/g, "\n");
+
+                    return (
+                      <Box key={`${k}-${i}`}>
+                        {/* <Text fontWeight="bold">{`${k.charAt(0).toUpperCase()}${k.slice(1)}`}</Text> */}
+                        <Text
+                          as="div"
+                          className="display-linebreak"
+                          marginBottom={4}
+                        >
+                          {text}
+                        </Text>
+                      </Box>
+                    );
+                  })}
+                </Box>
+              ))
+            ) : bot[key] && key === "csv" ? (
+              Array.from(bot[key]).map((f, i) => (
+                <Box key={`csv-${i}`}>
+                  <Trans>(Uploaded)</Trans>
+                </Box>
+              ))
+            ) : (
+              <Text as="div" className="display-linebreak" marginBottom={4}>
+                {key === "phone" && bot[key] && bot[key].length
+                  ? `+${bot["countryCode"]} ${bot[key]}`
+                  : key === "expireTimer"
+                    ? bot[key] === "custom"
+                      ? formatExpireTimer(expireTimerSeconds(bot) ?? 0)
+                      : formatExpireTimer(bot[key])
+                    : UNLABELLED.has(key)
+                      ? ""
+                      : bot[key]}
+              </Text>
+            )}
+          </Text>
+        ))
+    : null;
 
 export const Summary = ({ data, errors, botId, username }) => {
   const { t } = useLingui();
@@ -213,92 +272,36 @@ export const Summary = ({ data, errors, botId, username }) => {
             </Box>
           </>
         ) : null}
-        {bot && Object.keys(bot).length != 0
-          ? Object.keys(bot)
-              .filter((key) => !LANGUAGE_KEYS.includes(key))
-              .map((key) => (
-                <Text as="div" key={key} marginTop={4}>
-                  <Text className={geistMono.className} fontWeight="bold">
-                    {(bot[key] && bot[key].length) || key === "expireTimer"
-                      ? fieldLabel(key)
-                      : null}
-                  </Text>
-                  {!!bot[key] &&
-                  typeof bot[key] !== "string" &&
-                  bot[key].length &&
-                  key !== "csv" ? (
-                    bot[key].map((d, ind) => (
-                      <Box key={`innerdata-${ind}`}>
-                        {Object.keys(d).map((k, i) => {
-                          const text = d[k].replace(/\n/g, "\n");
-
-                          return (
-                            <Box key={`${k}-${i}`}>
-                              {/* <Text fontWeight="bold">{`${k.charAt(0).toUpperCase()}${k.slice(1)}`}</Text> */}
-                              <Text
-                                as="div"
-                                className="display-linebreak"
-                                marginBottom={4}
-                              >
-                                {text}
-                              </Text>
-                            </Box>
-                          );
-                        })}
-                      </Box>
-                    ))
-                  ) : bot[key] && key === "csv" ? (
-                    Array.from(bot[key]).map((f, i) => (
-                      <Box key={`csv-${i}`}>
-                        <Trans>(Uploaded)</Trans>
-                      </Box>
-                    ))
-                  ) : (
-                    <Text
-                      as="div"
-                      className="display-linebreak"
-                      marginBottom={4}
-                    >
-                      {key === "phone" && bot[key] && bot[key].length
-                        ? `+${bot["countryCode"]} ${bot[key]}`
-                        : key === "expireTimer"
-                          ? bot[key] === "custom"
-                            ? formatExpireTimer(expireTimerSeconds(bot) ?? 0)
-                            : formatExpireTimer(bot[key])
-                          : UNLABELLED.has(key)
-                            ? ""
-                            : bot[key]}
-                    </Text>
-                  )}
-                </Text>
-              ))
-          : null}
         {bot?.languages?.length > 1 ? (
-          <Text as="div" marginTop={4}>
-            <Text className={geistMono.className} fontWeight="bold">
-              <Trans>Languages</Trans>
-            </Text>
-            <Text marginBottom={4}>
-              {bot.languages.map(languageName).join(", ")}
-            </Text>
-            {Object.entries(bot.translations ?? {}).map(([code, fields]) => (
-              <Box key={code} marginTop={4}>
-                <Text className={geistMono.className} fontWeight="bold">
+          <Tabs.Root
+            defaultValue={bot.defaultLanguage}
+            marginTop={4}
+            variant="line"
+          >
+            <Tabs.List>
+              {[
+                bot.defaultLanguage,
+                ...bot.languages.filter((c) => c !== bot.defaultLanguage),
+              ].map((code) => (
+                <Tabs.Trigger key={code} value={code}>
                   {languageName(code)}
-                </Text>
-                {Object.entries(fields ?? {})
-                  .filter(([, value]) => typeof value === "string" && value)
-                  .map(([field, value]) => (
-                    <Box key={field} marginTop={2}>
-                      <Text fontWeight="bold">{fieldLabel(field)}</Text>
-                      <Text as="div" className="display-linebreak">
-                        {value}
-                      </Text>
-                    </Box>
-                  ))}
-              </Box>
+                </Tabs.Trigger>
+              ))}
+            </Tabs.List>
+            {bot.languages.map((code) => (
+              <Tabs.Content key={code} value={code}>
+                <SummaryFields
+                  bot={
+                    code === bot.defaultLanguage
+                      ? bot
+                      : { ...bot, ...(bot.translations?.[code] ?? {}) }
+                  }
+                />
+              </Tabs.Content>
             ))}
-          </Text>
+          </Tabs.Root>
+        ) : bot && Object.keys(bot).length != 0 ? (
+          <SummaryFields bot={bot} />
         ) : null}
       </>
     );

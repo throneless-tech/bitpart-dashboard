@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { useRouter } from "next/navigation";
 import { useLingui } from "@lingui/react/macro";
 
 import {
@@ -12,6 +13,7 @@ import { LOCALE_NAMES, availableLocales } from "@/app/_i18n/locales";
 
 export default function LanguageMenu({ locales = availableLocales() }) {
   const { i18n, t } = useLingui();
+  const router = useRouter();
   const [pending, setPending] = useState(false);
 
   if (locales.length < 2) {
@@ -20,8 +22,12 @@ export default function LanguageMenu({ locales = availableLocales() }) {
 
   const change = async (locale) => {
     setPending(true);
-    await chooseLocale(locale);
-    window.location.reload();
+    try {
+      await chooseLocale(locale);
+      router.refresh();
+    } finally {
+      setPending(false);
+    }
   };
 
   return (

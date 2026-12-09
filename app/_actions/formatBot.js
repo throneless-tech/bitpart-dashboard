@@ -3,7 +3,11 @@ import { errorFields, logger } from "@/app/_lib/logger";
 
 // base imports
 import fs from "node:fs/promises";
-import { localizeCsml, markRtl } from "@/app/_lib/csmlStrings.mjs";
+import {
+  KEYWORD_CONTEXT,
+  localizeCsml,
+  markRtl,
+} from "@/app/_lib/csmlStrings.mjs";
 import { localeDir } from "@/app/_i18n/locales";
 import { csmlTranslator } from "@/app/_lib/csmlCatalog.mjs";
 import {
@@ -57,7 +61,12 @@ export const formatBotName = async (botName, username) => {
 };
 
 // format the csml string for bitpart
-export const formatCsml = async (data, passcode, language = "en") => {
+export const formatCsml = async (
+  data,
+  passcode,
+  language = "en",
+  defaultLanguage = language,
+) => {
   if (data.botType === "custom") {
     const template = data.templateId
       ? await prisma.botTemplate.findUnique({
@@ -88,7 +97,12 @@ export const formatCsml = async (data, passcode, language = "en") => {
   const translate = csmlTranslator(language);
   const tr = (id) => translate("formatBot", id) ?? id;
 
-  csml = localizeCsml(template, data.botType, translate);
+  const fromDefault = csmlTranslator(defaultLanguage);
+  csml = localizeCsml(template, data.botType, translate, (word) =>
+    word === "language"
+      ? [fromDefault(KEYWORD_CONTEXT, word)?.toLowerCase()]
+      : [],
+  );
 
   schema.map((field) => {
     // fill in csml template with data
@@ -155,7 +169,7 @@ export const formatCsml = async (data, passcode, language = "en") => {
             questions =
               questions + `${data[field].length + 1}. ${tr(FAQ_OTHER)}`;
 
-            csml = csml.replace(`[${field}.length]`, length + 1);
+            csml = csml.replaceAll(`[${field}.length]`, length + 1);
             csml = csml.replace(`[${field}.answers]`, answers);
           } else {
             questions = tr(NO_FAQ);

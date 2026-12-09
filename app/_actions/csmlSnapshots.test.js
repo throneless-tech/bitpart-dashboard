@@ -66,4 +66,18 @@ describe("csml in another language", () => {
     );
     expect(csml).toContain('passcode.contains("AB12CD")');
   });
+
+  it("also accepts the default language's word for 'language'", async () => {
+    const csml = await formatCsml(
+      escapeSpecials(fixture("tipline")),
+      "AB12CD",
+      "en",
+      "es",
+    );
+
+    expect(csml).toContain(
+      '(event.to_lowercase() == "language" || event.to_lowercase() == "idioma")',
+    );
+    expect(csml).not.toContain('event.to_lowercase() == "borrar"');
+  });
 });
