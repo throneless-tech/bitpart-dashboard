@@ -1,0 +1,1934 @@
+# Machine translation for testing only — replace before production.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: fr\n"
+
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "broadcast"
+msgid "[faq]"
+msgstr "[faq]"
+
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "broadcast"
+msgid ""
+"Agree - I want to be added to the broadcast channel and consent to receiving messages\n"
+"\n"
+"Disagree - please remove me from the broadcast channel\n"
+"\n"
+"Reply with 'Agree' or 'Disagree'."
+msgstr ""
+"Accepter - je veux être ajouté au canal de diffusion et je consens à recevoir des messages\n"
+"\n"
+"Refuser - veuillez me retirer du canal de diffusion\n"
+"\n"
+"Répondez 'Accepter' ou 'Refuser'."
+
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "broadcast"
+msgid ""
+"Confirmed, we've added you to the channel.\n"
+"\n"
+"Welcome!"
+msgstr ""
+"C'est confirmé, nous vous avons ajouté au canal.\n"
+"\n"
+"Bienvenue !"
+
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "broadcast"
+msgid ""
+"Did that solve your problem?\n"
+"\n"
+"Reply Yes or No."
+msgstr ""
+"Cela a-t-il résolu votre problème ?\n"
+"\n"
+"Répondez Oui ou Non."
+
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "broadcast"
+msgid ""
+"Hi. You have found the broadcast channel [name].\n"
+"\n"
+"We use a service called Bitpart to relay messages, which collects the same information as the Signal app does (namely the public key information associated with each account that is needed to encrypt messages between recipients).  \n"
+"\n"
+"You can agree, and receive periodic messages.   \n"
+"\n"
+"You can disagree, and end the conversation."
+msgstr ""
+"Bonjour. Vous avez trouvé le canal de diffusion [name].\n"
+"\n"
+"Pour relayer les messages, nous utilisons un service appelé Bitpart, qui collecte les mêmes informations que l'application Signal (à savoir les informations de clé publique associées à chaque compte, nécessaires pour chiffrer les messages entre destinataires).  \n"
+"\n"
+"Vous pouvez accepter et recevoir des messages périodiques.   \n"
+"\n"
+"Vous pouvez refuser et mettre fin à la conversation."
+
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "broadcast"
+msgid "Incorrect passcode."
+msgstr "Code d'accès incorrect."
+
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "broadcast"
+msgid ""
+"Menu\n"
+"\n"
+"Reply with the corresponding number:\n"
+"\n"
+"1. About this channel\n"
+"\n"
+"You have the right to be forgotten. At any time, send 'Delete' to stop receiving messages and be removed from this channel.\n"
+"\n"
+"Send 'Menu' at any time to come back to this menu."
+msgstr ""
+"Menu\n"
+"\n"
+"Répondez avec le numéro correspondant :\n"
+"\n"
+"1. À propos de ce canal\n"
+"\n"
+"Vous pouvez demander à être oublié : à tout moment, envoyez 'Supprimer' pour ne plus recevoir de messages et être retiré de ce canal.\n"
+"\n"
+"Envoyez 'Menu' à tout moment pour revenir à ce menu."
+
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "broadcast"
+msgid ""
+"Menu\n"
+"\n"
+"Reply with the corresponding number:\n"
+"\n"
+"1. About this channel\n"
+"2. Frequently asked questions (FAQ)\n"
+"\n"
+"You have the right to be forgotten. At any time, send 'Delete' to stop receiving messages and be removed from this channel.\n"
+"\n"
+"Send 'Menu' at any time to come back to this menu."
+msgstr ""
+"Menu\n"
+"\n"
+"Répondez avec le numéro correspondant :\n"
+"\n"
+"1. À propos de ce canal\n"
+"2. Foire aux questions (FAQ)\n"
+"\n"
+"Vous pouvez demander à être oublié : à tout moment, envoyez 'Supprimer' pour ne plus recevoir de messages et être retiré de ce canal.\n"
+"\n"
+"Envoyez 'Menu' à tout moment pour revenir à ce menu."
+
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "broadcast"
+msgid ""
+"Menu\n"
+"\n"
+"Reply with the corresponding number:\n"
+"\n"
+"1. About this channel\n"
+"2. Safety tips\n"
+"\n"
+"You have the right to be forgotten. At any time, send 'Delete' to stop receiving messages and be removed from this channel.\n"
+"\n"
+"Send 'Menu' at any time to come back to this menu."
+msgstr ""
+"Menu\n"
+"\n"
+"Répondez avec le numéro correspondant :\n"
+"\n"
+"1. À propos de ce canal\n"
+"2. Conseils de sécurité\n"
+"\n"
+"Vous pouvez demander à être oublié : à tout moment, envoyez 'Supprimer' pour ne plus recevoir de messages et être retiré de ce canal.\n"
+"\n"
+"Envoyez 'Menu' à tout moment pour revenir à ce menu."
+
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "broadcast"
+msgid ""
+"Menu\n"
+"\n"
+"Reply with the corresponding number:\n"
+"\n"
+"1. About this channel\n"
+"2. Safety tips\n"
+"3. Frequently asked questions (FAQ)\n"
+"\n"
+"You have the right to be forgotten. At any time, send 'Delete' to stop receiving messages and be removed from this channel.\n"
+"\n"
+"Send 'Menu' at any time to come back to this menu."
+msgstr ""
+"Menu\n"
+"\n"
+"Répondez avec le numéro correspondant :\n"
+"\n"
+"1. À propos de ce canal\n"
+"2. Conseils de sécurité\n"
+"3. Foire aux questions (FAQ)\n"
+"\n"
+"Vous pouvez demander à être oublié : à tout moment, envoyez 'Supprimer' pour ne plus recevoir de messages et être retiré de ce canal.\n"
+"\n"
+"Envoyez 'Menu' à tout moment pour revenir à ce menu."
+
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "broadcast"
+msgid "Please enter your admin passcode now, or reply with 'Exit' to exit administrator mode."
+msgstr "Veuillez saisir maintenant votre code admin, ou répondez 'Quitter' pour quitter le mode administrateur."
+
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "broadcast"
+msgid "Please send me your message now."
+msgstr "Veuillez m'envoyer votre message maintenant."
+
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "broadcast"
+msgid ""
+"Reply with 'FAQ' to see the list of questions.\n"
+"  \n"
+"Reply with 'Menu' to return home."
+msgstr ""
+"Répondez 'FAQ' pour voir la liste des questions.\n"
+"  \n"
+"Répondez 'Menu' pour revenir à l'accueil."
+
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "broadcast"
+msgid ""
+"Reply with 'FAQ' to see the list of questions.\n"
+"    \n"
+"Reply with 'Menu' to return home."
+msgstr ""
+"Répondez 'FAQ' pour voir la liste des questions.\n"
+"    \n"
+"Répondez 'Menu' pour revenir à l'accueil."
+
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "broadcast"
+msgid ""
+"Safety tips\n"
+"\n"
+"[safetyTips]"
+msgstr ""
+"Conseils de sécurité\n"
+"\n"
+"[safetyTips]"
+
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "broadcast"
+msgid "Sorry, the bot did not understand 🤖"
+msgstr "Désolé, le bot n'a pas compris 🤖"
+
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "broadcast"
+msgid ""
+"This is a way to receive messages without being in a group (which can potentially compromise everyone in the group).\n"
+"    \n"
+"[description]"
+msgstr ""
+"C'est un moyen de recevoir des messages sans faire partie d'un groupe (ce qui pourrait compromettre tous ses membres).\n"
+"    \n"
+"[description]"
+
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "broadcast"
+msgid ""
+"We've understood that you have a question not covered by the FAQ. Please reach out to [referral] for support.\n"
+"  \n"
+"Reply with 'FAQ' to go back to the list of questions.\n"
+"\n"
+"At any time, send 'Delete' to stop receiving messages and be removed from this channel."
+msgstr ""
+"Nous avons compris que vous avez une question qui n'est pas couverte par la FAQ. Veuillez contacter [referral] pour obtenir de l'aide.\n"
+"  \n"
+"Répondez 'FAQ' pour revenir à la liste des questions.\n"
+"\n"
+"À tout moment, envoyez 'Supprimer' pour ne plus recevoir de messages et être retiré de ce canal."
+
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "broadcast"
+msgid "Welcome, you are now set up as a bot administrator for [name]. You can now send broadcast messages."
+msgstr "Bienvenue, vous êtes maintenant administrateur du bot [name]. Vous pouvez désormais envoyer des messages de diffusion."
+
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "broadcast"
+msgid "Welcome, you are now set up as a bot administrator who can send broadcast messages."
+msgstr "Bienvenue, vous êtes maintenant administrateur du bot et pouvez envoyer des messages de diffusion."
+
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "broadcast"
+msgid ""
+"What would you like to do? Enter a number:\n"
+"\n"
+"1. Broadcast a message\n"
+"2. Exit this conversation and interact as a bot user\n"
+"3. Delete my data"
+msgstr ""
+"Que souhaitez-vous faire ? Saisissez un numéro :\n"
+"\n"
+"1. Diffuser un message\n"
+"2. Quitter cette conversation et interagir en tant qu'utilisateur du bot\n"
+"3. Supprimer mes données"
+
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "broadcast"
+msgid "You can send a message that says 'Admin' at any time to return to this menu."
+msgstr "Vous pouvez envoyer à tout moment un message disant 'Admin' pour revenir à ce menu."
+
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "broadcast"
+msgid ""
+"You have asked that you be removed from the channel and all your data be deleted from the system.\n"
+"  \n"
+"Once this happens, you will no longer be able to receive messages from this number, unless you send a message to it again.\n"
+"\n"
+"Reply with 'Delete' to confirm.\n"
+"\n"
+"Reply with 'Back' to go back to the beginning."
+msgstr ""
+"Vous avez demandé à être retiré du canal et à ce que toutes vos données soient supprimées du système.\n"
+"  \n"
+"Une fois cela fait, vous ne pourrez plus recevoir de messages de ce numéro, à moins de lui écrire à nouveau.\n"
+"\n"
+"Répondez 'Supprimer' pour confirmer.\n"
+"\n"
+"Répondez 'Retour' pour revenir au début."
+
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "broadcast"
+msgid ""
+"You have asked that you be removed from the conversation and all your data be deleted from the system\n"
+"\n"
+"Once this happens, you will no longer be able to receive messages from this number, unless you send a message to it again.\n"
+"\n"
+"Reply with 'Delete' to confirm.\n"
+"\n"
+"Reply with 'Back' to go back to the beginning."
+msgstr ""
+"Vous avez demandé à être retiré de la conversation et à ce que toutes vos données soient supprimées du système\n"
+"\n"
+"Une fois cela fait, vous ne pourrez plus recevoir de messages de ce numéro, à moins de lui écrire à nouveau.\n"
+"\n"
+"Répondez 'Supprimer' pour confirmer.\n"
+"\n"
+"Répondez 'Retour' pour revenir au début."
+
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "broadcast"
+msgid "You have tried to login too many times. Please contact an administrator for help."
+msgstr "Vous avez essayé de vous connecter trop de fois. Veuillez contacter un administrateur pour obtenir de l'aide."
+
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "broadcast"
+msgid "Your information has been deleted from the bot's system and you will no longer receive messages."
+msgstr "Vos informations ont été supprimées du système du bot et vous ne recevrez plus de messages."
+
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "broadcast"
+msgid "Your message has been sent."
+msgstr "Votre message a été envoyé."
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid "[description]"
+msgstr "[description]"
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid "[privacyPolicy]"
+msgstr "[privacyPolicy]"
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid ""
+"A user had a problem not covered in the help section of the eSIM distribution, and provided the following contact information: Via {{contact_preference}}, contact {{contact_number}}.\n"
+"  \n"
+"Here is the problem they experienced: {{problem}}"
+msgstr ""
+"Un utilisateur a rencontré un problème non couvert par la section d'aide de la distribution d'eSIM et a fourni les coordonnées suivantes : via {{contact_preference}}, contacter {{contact_number}}.\n"
+"  \n"
+"Voici le problème rencontré : {{problem}}"
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid ""
+"A user had the following problem not covered in the help section of the eSIM distribution: {{problem}}.\n"
+"    \n"
+"They sent this problem anonymously and did not wish to be contacted."
+msgstr ""
+"Un utilisateur a rencontré le problème suivant, non couvert par la section d'aide de la distribution d'eSIM : {{problem}}.\n"
+"    \n"
+"Il a envoyé ce problème anonymement et ne souhaite pas être contacté."
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid ""
+"DELETE eSIM\n"
+"\n"
+"Step 1: Open your phone's Settings.\n"
+"2. Tap on 'Connections' (Android)\n"
+"3. Then, choose 'SIM card manager.'\n"
+"4. Pick the eSIM plan you want to delete.\n"
+"5. Turn off the eSIM by toggling the switch. Finally, tap on 'Remove'."
+msgstr ""
+"SUPPRIMER L'eSIM\n"
+"\n"
+"Étape 1 : ouvrez les Paramètres de votre téléphone.\n"
+"2. Appuyez sur 'Connexions' (Android)\n"
+"3. Choisissez ensuite 'Gestionnaire de cartes SIM'.\n"
+"4. Sélectionnez le forfait eSIM que vous voulez supprimer.\n"
+"5. Désactivez l'eSIM à l'aide de l'interrupteur. Enfin, appuyez sur 'Supprimer'."
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid ""
+"eSIM Activation\n"
+"\n"
+"[activationInstructions]"
+msgstr ""
+"Activation de l'eSIM\n"
+"\n"
+"[activationInstructions]"
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid ""
+"eSIM Troubleshooting\n"
+"\n"
+"[helpInstructions]"
+msgstr ""
+"Dépannage de l'eSIM\n"
+"\n"
+"[helpInstructions]"
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid ""
+"Help\n"
+"\n"
+"1. How to activate an eSIM\n"
+"2. My eSIM isn't working\n"
+"3. Delete my eSIM\n"
+"4. Other"
+msgstr ""
+"Aide\n"
+"\n"
+"1. Comment activer une eSIM\n"
+"2. Mon eSIM ne fonctionne pas\n"
+"3. Supprimer mon eSIM\n"
+"4. Autre"
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid "Incorrect passcode."
+msgstr "Code d'accès incorrect."
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid ""
+"Menu\n"
+"\n"
+"What would you like to do?\n"
+"\n"
+"1. Get an eSIM\n"
+"2. Get help with my eSIM\n"
+"3. My data rights\n"
+"4. About us\n"
+"\n"
+"Enter the number"
+msgstr ""
+"Menu\n"
+"\n"
+"Que souhaitez-vous faire ?\n"
+"\n"
+"1. Obtenir une eSIM\n"
+"2. Obtenir de l'aide pour mon eSIM\n"
+"3. Mes droits sur mes données\n"
+"4. À propos de nous\n"
+"\n"
+"Saisissez le numéro"
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid "Ok, we will not contact you."
+msgstr "D'accord, nous ne vous contacterons pas."
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid "Please contact us again if you need us."
+msgstr "N'hésitez pas à nous recontacter si vous avez besoin de nous."
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid "Please enter your admin passcode now, or reply with 'Exit' to exit administrator mode."
+msgstr "Veuillez saisir maintenant votre code admin, ou répondez 'Quitter' pour quitter le mode administrateur."
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid ""
+"Reply 'No' to confirm we will not contact you.\n"
+"\n"
+"Reply 'Back' to go to the previous menu of options"
+msgstr ""
+"Répondez 'Non' pour confirmer que nous ne vous contacterons pas.\n"
+"\n"
+"Répondez 'Retour' pour revenir au menu d'options précédent"
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid ""
+"Sorry, an eSIM won't work for your device.\n"
+"    \n"
+"Would you like to flag this to our team? Reply with 'Yes' if so, or 'No' to end this conversation."
+msgstr ""
+"Désolé, une eSIM ne fonctionnera pas sur votre appareil.\n"
+"    \n"
+"Souhaitez-vous le signaler à notre équipe ? Répondez 'Oui' si c'est le cas, ou 'Non' pour mettre fin à cette conversation."
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid "Sorry, the bot did not understand 🤖"
+msgstr "Désolé, le bot n'a pas compris 🤖"
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid ""
+"STEP 1:\n"
+"\n"
+"First, you need to make sure that your phone is compatible.\n"
+"\n"
+"To do this, please go to your phone's Settings > Connections or SIM Manager. If your device is eSIM compatible you should be able to see if you have the option to add an eSIM.\n"
+"\n"
+"Alternatively open your phone app, dial *#06# and press the call button. If your device is eSIM compatible you should be able to see an EID number.\n"
+"\n"
+"Is your device e-sim compatible? Reply with 'Yes' or 'No'."
+msgstr ""
+"ÉTAPE 1 :\n"
+"\n"
+"Vous devez d'abord vous assurer que votre téléphone est compatible.\n"
+"\n"
+"Pour cela, allez dans Paramètres > Connexions ou Gestionnaire SIM sur votre téléphone. Si votre appareil est compatible eSIM, vous devriez voir l'option permettant d'ajouter une eSIM.\n"
+"\n"
+"Vous pouvez aussi ouvrir l'application Téléphone, composer *#06# et appuyer sur le bouton d'appel. Si votre appareil est compatible eSIM, vous devriez voir un numéro EID.\n"
+"\n"
+"Votre appareil est-il compatible eSIM ? Répondez 'Oui' ou 'Non'."
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid ""
+"Step 2:\n"
+"\n"
+"Here is a unique eSIM code for you:\n"
+"\n"
+"{{esim}}\n"
+"\n"
+"Here are the instructions for it to work:\n"
+"\n"
+"[activationInstructions]\n"
+"\n"
+"If you can't get it to work, reply with 'Help'."
+msgstr ""
+"Étape 2 :\n"
+"\n"
+"Voici un code eSIM unique pour vous :\n"
+"\n"
+"{{esim}}\n"
+"\n"
+"Voici les instructions pour le faire fonctionner :\n"
+"\n"
+"[activationInstructions]\n"
+"\n"
+"Si vous n'y arrivez pas, répondez 'Aide'."
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid ""
+"Thank you for contacting [name]. \n"
+"\n"
+"[description]\n"
+"\n"
+"We use a service called Bitpart to relay messages, which collects the same information as the Signal app does (namely the public key information associated with each account that is needed to encrypt messages between recipients).\n"
+"\n"
+"This is an automated messaging system so you can get quicker responses, but you can always reach a human."
+msgstr ""
+"Merci d'avoir contacté [name]. \n"
+"\n"
+"[description]\n"
+"\n"
+"Pour relayer les messages, nous utilisons un service appelé Bitpart, qui collecte les mêmes informations que l'application Signal (à savoir les informations de clé publique associées à chaque compte, nécessaires pour chiffrer les messages entre destinataires).\n"
+"\n"
+"Il s'agit d'un système de messagerie automatisé qui vous permet d'obtenir des réponses plus rapides, mais vous pouvez toujours joindre un humain."
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid "Thank you. An admin will continue this conversation. Please note that it might take some time for them to get in touch."
+msgstr "Merci. Un admin va poursuivre cette conversation. Notez qu'il peut s'écouler un certain temps avant qu'il ne vous contacte."
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid ""
+"Thank you. When you provide contact information, please note that if we have forwarding set up, it will be forwarded to team members' Signal accounts. \n"
+"\n"
+"How do you prefer we contact you? Please choose the number that corresponds with your preferred method.\n"
+"  \n"
+"1. Signal call\n"
+"2. Signal text message\n"
+"3. Phone call\n"
+"4. Any\n"
+"5. None, don't contact me"
+msgstr ""
+"Merci. Lorsque vous fournissez des coordonnées, notez que si nous avons configuré un transfert, elles seront transférées vers les comptes Signal des membres de l'équipe. \n"
+"\n"
+"Comment préférez-vous que nous vous contactions ? Veuillez choisir le numéro correspondant à votre méthode préférée.\n"
+"  \n"
+"1. Appel Signal\n"
+"2. Message texte Signal\n"
+"3. Appel téléphonique\n"
+"4. Peu importe\n"
+"5. Aucune, ne me contactez pas"
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid "Thank you. Your preference is noted. Please share your preferred phone number or Signal username, if applicable."
+msgstr "Merci. Votre préférence a été notée. Veuillez indiquer votre numéro de téléphone ou votre nom d'utilisateur Signal préféré, le cas échéant."
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid "Thanks for using this service, we hope your eSIM helps."
+msgstr "Merci d'avoir utilisé ce service, nous espérons que votre eSIM vous sera utile."
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid ""
+"We've understood that you have a question not covered by the help section.\n"
+"\n"
+"Please note that if we have forwarding set up, your question will be forwarded to team members' Signal accounts.\n"
+"\n"
+"Please type your question:"
+msgstr ""
+"Nous avons compris que vous avez une question qui n'est pas couverte par la section d'aide.\n"
+"\n"
+"Notez que si nous avons configuré un transfert, votre question sera transférée vers les comptes Signal des membres de l'équipe.\n"
+"\n"
+"Veuillez saisir votre question :"
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid "Welcome, you are now set up as a bot administrator who can receive messages from people who have asked for human support. You will receive messages from bot users as they come in. Otherwise, send a message that says 'Help' at any time to exit the conversation or delete your data."
+msgstr "Bienvenue, vous êtes maintenant administrateur du bot et pouvez recevoir les messages des personnes ayant demandé une assistance humaine. Vous recevrez les messages des utilisateurs du bot au fur et à mesure. Sinon, envoyez à tout moment un message disant 'Aide' pour quitter la conversation ou supprimer vos données."
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid ""
+"What would you like to do now?\n"
+"\n"
+"Reply with 'Help' to go back to the help menu\n"
+"\n"
+"Reply with 'Human' to get more support\n"
+"\n"
+"Reply with 'End' to end this chat for today."
+msgstr ""
+"Que souhaitez-vous faire maintenant ?\n"
+"\n"
+"Répondez 'Aide' pour revenir au menu Aide\n"
+"\n"
+"Répondez 'Humain' pour obtenir davantage de soutien\n"
+"\n"
+"Répondez 'Fin' pour terminer cette discussion pour aujourd'hui."
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid ""
+"What would you like to do now?\n"
+"\n"
+"Reply with 'Menu' to go back to the main menu.\n"
+"\n"
+"Reply with 'Help' to go back to the help menu.\n"
+"\n"
+"Reply with 'Talk to a human' to get more support.\n"
+"\n"
+"Reply with 'End' to end this chat for today."
+msgstr ""
+"Que souhaitez-vous faire maintenant ?\n"
+"\n"
+"Répondez 'Menu' pour revenir au menu principal.\n"
+"\n"
+"Répondez 'Aide' pour revenir au menu Aide.\n"
+"\n"
+"Répondez 'Parler à un humain' pour obtenir davantage de soutien.\n"
+"\n"
+"Répondez 'Fin' pour terminer cette discussion pour aujourd'hui."
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid ""
+"What would you like to do? Enter a number:\n"
+"\n"
+"1. Exit this conversation and interact as a bot user\n"
+"2. Delete my data\n"
+"\n"
+"You do not need to do anything else to receive messages."
+msgstr ""
+"Que souhaitez-vous faire ? Saisissez un numéro :\n"
+"\n"
+"1. Quitter cette conversation et interagir en tant qu'utilisateur du bot\n"
+"2. Supprimer mes données\n"
+"\n"
+"Vous n'avez rien d'autre à faire pour recevoir des messages."
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid "You can send a message that says 'Admin' at any time to return to this menu."
+msgstr "Vous pouvez envoyer à tout moment un message disant 'Admin' pour revenir à ce menu."
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid ""
+"You have asked that you be removed from the conversation and all your data be deleted from the system.\n"
+"  \n"
+"Once this happens, you will no longer be able to receive messages from this number, unless you send a message to it again.\n"
+"\n"
+"Reply with 'Delete' to confirm.\n"
+"\n"
+"Reply with 'Back' to go back to the beginning."
+msgstr ""
+"Vous avez demandé à être retiré de la conversation et à ce que toutes vos données soient supprimées du système.\n"
+"  \n"
+"Une fois cela fait, vous ne pourrez plus recevoir de messages de ce numéro, à moins de lui écrire à nouveau.\n"
+"\n"
+"Répondez 'Supprimer' pour confirmer.\n"
+"\n"
+"Répondez 'Retour' pour revenir au début."
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid ""
+"You have asked that you be removed from the conversation and all your data be deleted from the system.\n"
+"  \n"
+"Once this happens, you will no longer be able to receive messages from this number, unless you send a message to it again.\n"
+"  \n"
+"Reply with 'Delete' to confirm.\n"
+"  \n"
+"Reply with 'Back' to go back to the beginning."
+msgstr ""
+"Vous avez demandé à être retiré de la conversation et à ce que toutes vos données soient supprimées du système.\n"
+"  \n"
+"Une fois cela fait, vous ne pourrez plus recevoir de messages de ce numéro, à moins de lui écrire à nouveau.\n"
+"  \n"
+"Répondez 'Supprimer' pour confirmer.\n"
+"  \n"
+"Répondez 'Retour' pour revenir au début."
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid "You have tried to login too many times. Please contact an administrator for help."
+msgstr "Vous avez essayé de vous connecter trop de fois. Veuillez contacter un administrateur pour obtenir de l'aide."
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid "Your information has been deleted from the bot's system and you will no longer receive messages."
+msgstr "Vos informations ont été supprimées du système du bot et vous ne recevrez plus de messages."
+
+#: app/_actions/formatBot.js
+#, fuzzy
+msgctxt "formatBot"
+msgid "Apologies, no FAQ have been entered for this bot."
+msgstr "Désolé, aucune FAQ n'a été saisie pour ce bot."
+
+#: app/_actions/formatBot.js
+#, fuzzy
+msgctxt "formatBot"
+msgid ""
+"FAQ\n"
+"\n"
+"Here are some frequently asked questions. Does your question fall under one of these?\n"
+""
+msgstr ""
+"FAQ\n"
+"\n"
+"Voici quelques questions fréquentes. Votre question correspond-elle à l'une d'elles ?\n"
+""
+
+#: app/_actions/formatBot.js
+#, fuzzy
+msgctxt "formatBot"
+msgid ""
+"FAQ\n"
+"\n"
+"Here are some frequently asked questions. Does your question fall under one of these? If so, please enter the number:\n"
+"\n"
+""
+msgstr ""
+"FAQ\n"
+"\n"
+"Voici quelques questions fréquentes. Votre question correspond-elle à l'une d'elles ? Si oui, veuillez saisir le numéro :\n"
+"\n"
+""
+
+#: app/_actions/formatBot.js
+#, fuzzy
+msgctxt "formatBot"
+msgid ""
+"Other\n"
+"\n"
+"Reply with the number."
+msgstr ""
+"Autre\n"
+"\n"
+"Répondez avec le numéro."
+
+#: csml/helpdesk.csml
+#, fuzzy
+msgctxt "helpdesk"
+msgid "[problems]"
+msgstr "[problems]"
+
+#: csml/helpdesk.csml
+#, fuzzy
+msgctxt "helpdesk"
+msgid ""
+"A user had a problem not covered by the helpdesk, and provided the following contact information: Via {{contact_preference}}, contact {{contact_number}}.\n"
+"  \n"
+"Here is the problem they experienced: {{problem}}"
+msgstr ""
+"Un utilisateur a rencontré un problème non couvert par le helpdesk et a fourni les coordonnées suivantes : via {{contact_preference}}, contacter {{contact_number}}.\n"
+"  \n"
+"Voici le problème rencontré : {{problem}}"
+
+#: csml/helpdesk.csml
+#, fuzzy
+msgctxt "helpdesk"
+msgid ""
+"A user had a problem not covered by the helpdesk: {{problem}}.\n"
+"    \n"
+"They sent this problem anonymously and did not wish to be contacted."
+msgstr ""
+"Un utilisateur a rencontré un problème non couvert par le helpdesk : {{problem}}.\n"
+"    \n"
+"Il a envoyé ce problème anonymement et ne souhaite pas être contacté."
+
+#: csml/helpdesk.csml
+#, fuzzy
+msgctxt "helpdesk"
+msgid ""
+"Did that solve your problem?\n"
+"\n"
+"Reply 'Yes' or 'No'."
+msgstr ""
+"Cela a-t-il résolu votre problème ?\n"
+"\n"
+"Répondez 'Oui' ou 'Non'."
+
+#: csml/helpdesk.csml
+#, fuzzy
+msgctxt "helpdesk"
+msgid ""
+"Glad that helped.\n"
+"  \n"
+"Reply with 'FAQ' to return to ask further questions.\n"
+"\n"
+"Reply with 'Delete' to delete your data from our system.\n"
+"\n"
+"Reply with 'End' to end this conversation.\n"
+"  \n"
+"Remember that if this is a sensitive conversation you can delete the conversation from the Signal app."
+msgstr ""
+"Ravis que cela vous ait aidé.\n"
+"  \n"
+"Répondez 'FAQ' pour poser de nouvelles questions.\n"
+"\n"
+"Répondez 'Supprimer' pour supprimer vos données de notre système.\n"
+"\n"
+"Répondez 'Fin' pour mettre fin à cette conversation.\n"
+"  \n"
+"N'oubliez pas que s'il s'agit d'une conversation sensible, vous pouvez la supprimer dans l'application Signal."
+
+#: csml/helpdesk.csml
+#, fuzzy
+msgctxt "helpdesk"
+msgid "Incorrect passcode."
+msgstr "Code d'accès incorrect."
+
+#: csml/helpdesk.csml
+#, fuzzy
+msgctxt "helpdesk"
+msgid ""
+"My data\n"
+"  \n"
+"[privacyPolicy]"
+msgstr ""
+"Mes données\n"
+"  \n"
+"[privacyPolicy]"
+
+#: csml/helpdesk.csml
+#, fuzzy
+msgctxt "helpdesk"
+msgid "Ok, we will not contact you."
+msgstr "D'accord, nous ne vous contacterons pas."
+
+#: csml/helpdesk.csml
+#, fuzzy
+msgctxt "helpdesk"
+msgid ""
+"Our helpdesk will ask you to select the problem you're experiencing.\n"
+"\n"
+"[storageAccess]\n"
+"\n"
+"We will not ask you for personal information.\n"
+"\n"
+"For more information at any time, including how to delete your data, you can reply with 'My data'.\n"
+"\n"
+"To continue, reply with 'Agree'.\n"
+"\n"
+"To disagree and end the conversation, reply with 'End'."
+msgstr ""
+"Notre helpdesk vous demandera de sélectionner le problème que vous rencontrez.\n"
+"\n"
+"[storageAccess]\n"
+"\n"
+"Nous ne vous demanderons pas d'informations personnelles.\n"
+"\n"
+"Pour plus d'informations à tout moment, notamment sur la façon de supprimer vos données, vous pouvez répondre 'Mes données'.\n"
+"\n"
+"Pour continuer, répondez 'Accepter'.\n"
+"\n"
+"Pour refuser et mettre fin à la conversation, répondez 'Fin'."
+
+#: csml/helpdesk.csml
+#, fuzzy
+msgctxt "helpdesk"
+msgid "Please contact us again if you need us."
+msgstr "N'hésitez pas à nous recontacter si vous avez besoin de nous."
+
+#: csml/helpdesk.csml
+#, fuzzy
+msgctxt "helpdesk"
+msgid "Please enter your admin passcode now, or reply with 'Exit' to exit administrator mode."
+msgstr "Veuillez saisir maintenant votre code admin, ou répondez 'Quitter' pour quitter le mode administrateur."
+
+#: csml/helpdesk.csml
+#, fuzzy
+msgctxt "helpdesk"
+msgid ""
+"Reply 'No' to confirm we will not contact you.\n"
+"\n"
+"Reply 'Back' to go to the previous menu of options"
+msgstr ""
+"Répondez 'Non' pour confirmer que nous ne vous contacterons pas.\n"
+"\n"
+"Répondez 'Retour' pour revenir au menu d'options précédent"
+
+#: csml/helpdesk.csml
+#, fuzzy
+msgctxt "helpdesk"
+msgid ""
+"Reply with 'Agree' and continue to the main menu\n"
+"  \n"
+"Reply with 'Delete' to delete your data."
+msgstr ""
+"Répondez 'Accepter' pour continuer vers le menu principal\n"
+"  \n"
+"Répondez 'Supprimer' pour supprimer vos données."
+
+#: csml/helpdesk.csml
+#, fuzzy
+msgctxt "helpdesk"
+msgid "Sorry, the bot did not understand 🤖"
+msgstr "Désolé, le bot n'a pas compris 🤖"
+
+#: csml/helpdesk.csml
+#, fuzzy
+msgctxt "helpdesk"
+msgid ""
+"Thank you for contacting [name]. [description] We use a secure automated messaging system so you can get quicker answers to problems, and our team is on hand to help.\n"
+"\n"
+"We use a service called Bitpart to relay messages, which collects the same information as the Signal app does (namely the public key information associated with each account that is needed to encrypt messages between recipients).  \n"
+"\n"
+"If you are in immediate physical danger contact [referral]."
+msgstr ""
+"Merci d'avoir contacté [name]. [description] Nous utilisons un système de messagerie automatisé sécurisé pour que vous obteniez plus rapidement des réponses à vos problèmes, et notre équipe est disponible pour vous aider.\n"
+"\n"
+"Pour relayer les messages, nous utilisons un service appelé Bitpart, qui collecte les mêmes informations que l'application Signal (à savoir les informations de clé publique associées à chaque compte, nécessaires pour chiffrer les messages entre destinataires).  \n"
+"\n"
+"Si vous êtes en danger physique immédiat, contactez [referral]."
+
+#: csml/helpdesk.csml
+#, fuzzy
+msgctxt "helpdesk"
+msgid "Thank you. An admin will continue this conversation. They will aim to be in touch with you within [responseTime]."
+msgstr "Merci. Un admin va poursuivre cette conversation. Il s'efforcera de vous contacter sous [responseTime]."
+
+#: csml/helpdesk.csml
+#, fuzzy
+msgctxt "helpdesk"
+msgid ""
+"Thank you. When you provide contact information, please note that if we have forwarding set up, it will be forwarded to team members' Signal accounts. \n"
+"\n"
+"How do you prefer we contact you? Please choose the number that corresponds with your preferred method.\n"
+"  \n"
+"1. Signal call\n"
+"2. Signal text message\n"
+"3. Phone call\n"
+"4. Any\n"
+"5. None, don't contact me"
+msgstr ""
+"Merci. Lorsque vous fournissez des coordonnées, notez que si nous avons configuré un transfert, elles seront transférées vers les comptes Signal des membres de l'équipe. \n"
+"\n"
+"Comment préférez-vous que nous vous contactions ? Veuillez choisir le numéro correspondant à votre méthode préférée.\n"
+"  \n"
+"1. Appel Signal\n"
+"2. Message texte Signal\n"
+"3. Appel téléphonique\n"
+"4. Peu importe\n"
+"5. Aucune, ne me contactez pas"
+
+#: csml/helpdesk.csml
+#, fuzzy
+msgctxt "helpdesk"
+msgid "Thank you. Your preference is noted. Please share your preferred phone number or Signal username, if applicable."
+msgstr "Merci. Votre préférence a été notée. Veuillez indiquer votre numéro de téléphone ou votre nom d'utilisateur Signal préféré, le cas échéant."
+
+#: csml/helpdesk.csml
+#, fuzzy
+msgctxt "helpdesk"
+msgid ""
+"We've understood that you have a question not covered above.\n"
+"  \n"
+"Please note that if we have forwarding set up, your question will be forwarded to team members' Signal accounts.\n"
+"\n"
+"Reply with 'FAQ' to go back to the list of questions, or type your question:"
+msgstr ""
+"Nous avons compris que vous avez une question qui n'est pas couverte ci-dessus.\n"
+"  \n"
+"Notez que si nous avons configuré un transfert, votre question sera transférée vers les comptes Signal des membres de l'équipe.\n"
+"\n"
+"Répondez 'FAQ' pour revenir à la liste des questions, ou saisissez votre question :"
+
+#: csml/helpdesk.csml
+#, fuzzy
+msgctxt "helpdesk"
+msgid "Welcome, you are now set up as a bot administrator who can receive helpdesk messages from people who have asked for human support. You will receive messages from bot users as they come in. Otherwise, send a message that says 'Help' at any time to exit the conversation or delete your data."
+msgstr "Bienvenue, vous êtes maintenant administrateur du bot et pouvez recevoir les messages du helpdesk envoyés par les personnes ayant demandé une assistance humaine. Vous recevrez les messages des utilisateurs du bot au fur et à mesure. Sinon, envoyez à tout moment un message disant 'Aide' pour quitter la conversation ou supprimer vos données."
+
+#: csml/helpdesk.csml
+#, fuzzy
+msgctxt "helpdesk"
+msgid ""
+"What would you like to do? Enter a number:\n"
+"\n"
+"1. Exit this conversation and interact as a bot user\n"
+"2. Delete my data\n"
+"\n"
+"You do not need to do anything else to receive messages."
+msgstr ""
+"Que souhaitez-vous faire ? Saisissez un numéro :\n"
+"\n"
+"1. Quitter cette conversation et interagir en tant qu'utilisateur du bot\n"
+"2. Supprimer mes données\n"
+"\n"
+"Vous n'avez rien d'autre à faire pour recevoir des messages."
+
+#: csml/helpdesk.csml
+#, fuzzy
+msgctxt "helpdesk"
+msgid "You can send a message that says 'Admin' at any time to return to this menu."
+msgstr "Vous pouvez envoyer à tout moment un message disant 'Admin' pour revenir à ce menu."
+
+#: csml/helpdesk.csml
+#, fuzzy
+msgctxt "helpdesk"
+msgid ""
+"You have asked that you be removed from the conversation and all your data be deleted from the system.\n"
+"  \n"
+"Once this happens, you will no longer be able to receive messages from this number, unless you send a message to it again.\n"
+"\n"
+"Reply with 'Delete' to confirm.\n"
+"\n"
+"Reply with 'Back' to go back to the beginning."
+msgstr ""
+"Vous avez demandé à être retiré de la conversation et à ce que toutes vos données soient supprimées du système.\n"
+"  \n"
+"Une fois cela fait, vous ne pourrez plus recevoir de messages de ce numéro, à moins de lui écrire à nouveau.\n"
+"\n"
+"Répondez 'Supprimer' pour confirmer.\n"
+"\n"
+"Répondez 'Retour' pour revenir au début."
+
+#: csml/helpdesk.csml
+#, fuzzy
+msgctxt "helpdesk"
+msgid ""
+"You have asked that you be removed from the conversation and all your data be deleted from the system.\n"
+"  \n"
+"Once this happens, you will no longer receive messages from this number, unless you send a message to it again.\n"
+"\n"
+"Reply with 'Delete' to confirm.\n"
+"\n"
+"Reply with 'Back' to go back to the menu."
+msgstr ""
+"Vous avez demandé à être retiré de la conversation et à ce que toutes vos données soient supprimées du système.\n"
+"  \n"
+"Une fois cela fait, vous ne recevrez plus de messages de ce numéro, à moins de lui écrire à nouveau.\n"
+"\n"
+"Répondez 'Supprimer' pour confirmer.\n"
+"\n"
+"Répondez 'Retour' pour revenir au menu."
+
+#: csml/helpdesk.csml
+#, fuzzy
+msgctxt "helpdesk"
+msgid "You have tried to login too many times. Please contact an administrator for help."
+msgstr "Vous avez essayé de vous connecter trop de fois. Veuillez contacter un administrateur pour obtenir de l'aide."
+
+#: csml/helpdesk.csml
+#, fuzzy
+msgctxt "helpdesk"
+msgid "Your information has been deleted from the bot's system and you will no longer receive messages."
+msgstr "Vos informations ont été supprimées du système du bot et vous ne recevrez plus de messages."
+
+#. A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in "Reply with 'Delete'". People can always type the English word too.
+#: csml/broadcast.csml
+#: csml/esim.csml
+#: csml/helpdesk.csml
+#: csml/tipline.csml
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "keyword"
+msgid "admin"
+msgstr "admin"
+
+#. A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in "Reply with 'Delete'". People can always type the English word too.
+#: csml/broadcast.csml
+#: csml/helpdesk.csml
+#: csml/tipline.csml
+#, fuzzy
+msgctxt "keyword"
+msgid "agree"
+msgstr "accepter"
+
+#. A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in "Reply with 'Delete'". People can always type the English word too.
+#: csml/broadcast.csml
+#: csml/esim.csml
+#: csml/helpdesk.csml
+#: csml/tipline.csml
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "keyword"
+msgid "back"
+msgstr "retour"
+
+#. A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in "Reply with 'Delete'". People can always type the English word too.
+#: csml/broadcast.csml
+#: csml/esim.csml
+#: csml/helpdesk.csml
+#: csml/tipline.csml
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "keyword"
+msgid "delete"
+msgstr "supprimer"
+
+#. A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in "Reply with 'Delete'". People can always type the English word too.
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "keyword"
+msgid "disagree"
+msgstr "refuser"
+
+#. A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in "Reply with 'Delete'". People can always type the English word too.
+#: csml/esim.csml
+#: csml/helpdesk.csml
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "keyword"
+msgid "end"
+msgstr "fin"
+
+#. A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in "Reply with 'Delete'". People can always type the English word too.
+#: csml/broadcast.csml
+#: csml/esim.csml
+#: csml/helpdesk.csml
+#: csml/tipline.csml
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "keyword"
+msgid "exit"
+msgstr "quitter"
+
+#. A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in "Reply with 'Delete'". People can always type the English word too.
+#: csml/broadcast.csml
+#: csml/helpdesk.csml
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "keyword"
+msgid "faq"
+msgstr "faq"
+
+#. A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in "Reply with 'Delete'". People can always type the English word too.
+#: csml/esim.csml
+#: csml/helpdesk.csml
+#: csml/tipline.csml
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "keyword"
+msgid "help"
+msgstr "aide"
+
+#. A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in "Reply with 'Delete'". People can always type the English word too.
+#: csml/esim.csml
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "keyword"
+msgid "human"
+msgstr "humain"
+
+#. A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in "Reply with 'Delete'". People can always type the English word too.
+#: csml/broadcast.csml
+#: csml/esim.csml
+#: csml/helpdesk.csml
+#: csml/tipline.csml
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "keyword"
+msgid "language"
+msgstr "langue"
+
+#. A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in "Reply with 'Delete'". People can always type the English word too.
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "keyword"
+msgid "main menu"
+msgstr "menu principal"
+
+#. A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in "Reply with 'Delete'". People can always type the English word too.
+#: csml/broadcast.csml
+#: csml/esim.csml
+#: csml/helpdesk.csml
+#, fuzzy
+msgctxt "keyword"
+msgid "menu"
+msgstr "menu"
+
+#. A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in "Reply with 'Delete'". People can always type the English word too.
+#: csml/esim.csml
+#: csml/helpdesk.csml
+#: csml/tipline.csml
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "keyword"
+msgid "my data"
+msgstr "mes données"
+
+#. A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in "Reply with 'Delete'". People can always type the English word too.
+#: csml/broadcast.csml
+#: csml/esim.csml
+#: csml/helpdesk.csml
+#: csml/tipline.csml
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "keyword"
+msgid "no"
+msgstr "non"
+
+#. A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in "Reply with 'Delete'". People can always type the English word too.
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "keyword"
+msgid "other"
+msgstr "autre"
+
+#. A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in "Reply with 'Delete'". People can always type the English word too.
+#: csml/esim.csml
+#, fuzzy
+msgctxt "keyword"
+msgid "talk to a human"
+msgstr "parler à un humain"
+
+#. A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in "Reply with 'Delete'". People can always type the English word too.
+#: csml/broadcast.csml
+#: csml/esim.csml
+#: csml/helpdesk.csml
+#: csml/tipline.csml
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "keyword"
+msgid "yes"
+msgstr "oui"
+
+#: csml/picker.csml
+#, fuzzy
+msgctxt "picker"
+msgid ""
+"Please select the number of your preferred language to proceed:\n"
+"\n"
+"[languageList]\n"
+"\n"
+"Say 'language' at any time to return to this menu."
+msgstr ""
+"Veuillez sélectionner le numéro de votre langue préférée pour continuer :\n"
+"\n"
+"[languageList]\n"
+"\n"
+"Envoyez 'langue' à tout moment pour revenir à ce menu."
+
+#: csml/tipline.csml
+#, fuzzy
+msgctxt "tipline"
+msgid ""
+"A user sent a tip and provided the following contact information: Via {{contact_preference}}, contact {{contact_number}}.\n"
+"  \n"
+"Here is the tip they provided: {{tip}}"
+msgstr ""
+"Un utilisateur a envoyé un signalement et fourni les coordonnées suivantes : via {{contact_preference}}, contacter {{contact_number}}.\n"
+"  \n"
+"Voici le signalement fourni : {{tip}}"
+
+#: csml/tipline.csml
+#, fuzzy
+msgctxt "tipline"
+msgid ""
+"A user sent the following anonymous tip: {{tip}}.\n"
+"    \n"
+"They did not wish to be contacted."
+msgstr ""
+"Un utilisateur a envoyé le signalement anonyme suivant : {{tip}}.\n"
+"    \n"
+"Il ne souhaite pas être contacté."
+
+#: csml/tipline.csml
+#, fuzzy
+msgctxt "tipline"
+msgid "Incorrect passcode."
+msgstr "Code d'accès incorrect."
+
+#: csml/tipline.csml
+#, fuzzy
+msgctxt "tipline"
+msgid ""
+"My data\n"
+"  \n"
+"[privacyPolicy]"
+msgstr ""
+"Mes données\n"
+"  \n"
+"[privacyPolicy]"
+
+#: csml/tipline.csml
+#, fuzzy
+msgctxt "tipline"
+msgid "Ok, we will not contact you. Thanks again for the tip."
+msgstr "D'accord, nous ne vous contacterons pas. Merci encore pour votre signalement."
+
+#: csml/tipline.csml
+#, fuzzy
+msgctxt "tipline"
+msgid "Please enter your admin passcode now, or reply with 'Exit' to exit administrator mode."
+msgstr "Veuillez saisir maintenant votre code admin, ou répondez 'Quitter' pour quitter le mode administrateur."
+
+#: csml/tipline.csml
+#, fuzzy
+msgctxt "tipline"
+msgid "Please share your tip with us."
+msgstr "Veuillez nous faire part de votre signalement."
+
+#: csml/tipline.csml
+#, fuzzy
+msgctxt "tipline"
+msgid ""
+"Reply 'No' to confirm we will not contact you.\n"
+"\n"
+"Reply 'Back' to go to the previous menu of options"
+msgstr ""
+"Répondez 'Non' pour confirmer que nous ne vous contacterons pas.\n"
+"\n"
+"Répondez 'Retour' pour revenir au menu d'options précédent"
+
+#: csml/tipline.csml
+#, fuzzy
+msgctxt "tipline"
+msgid ""
+"Reply with 'Agree' and continue to the main menu.\n"
+"  \n"
+"Reply with 'Delete' to delete your data."
+msgstr ""
+"Répondez 'Accepter' pour continuer vers le menu principal.\n"
+"  \n"
+"Répondez 'Supprimer' pour supprimer vos données."
+
+#: csml/tipline.csml
+#, fuzzy
+msgctxt "tipline"
+msgid "Sorry, the bot did not understand 🤖"
+msgstr "Désolé, le bot n'a pas compris 🤖"
+
+#: csml/tipline.csml
+#, fuzzy
+msgctxt "tipline"
+msgid ""
+"Thank you for contacting [name].\n"
+"\n"
+"We use a service called Bitpart to relay messages, which collects the same information as the Signal app does (namely the public key information associated with each account that is needed to encrypt messages between recipients).  \n"
+"    \n"
+"This is a secure tipline. Messages are visible to our staff. Any information you share is stored on our systems.\n"
+"    \n"
+"For more information at any time, including how to delete your data, send a message with the words 'My data'.\n"
+"    \n"
+"Please share your tip with us."
+msgstr ""
+"Merci d'avoir contacté [name].\n"
+"\n"
+"Pour relayer les messages, nous utilisons un service appelé Bitpart, qui collecte les mêmes informations que l'application Signal (à savoir les informations de clé publique associées à chaque compte, nécessaires pour chiffrer les messages entre destinataires).  \n"
+"    \n"
+"Il s'agit d'une tipline sécurisée. Les messages sont visibles par notre équipe. Toutes les informations que vous partagez sont conservées sur nos systèmes.\n"
+"    \n"
+"Pour en savoir plus à tout moment, notamment sur la suppression de vos données, envoyez un message contenant les mots 'Mes données'.\n"
+"    \n"
+"Veuillez nous faire part de votre signalement."
+
+#: csml/tipline.csml
+#, fuzzy
+msgctxt "tipline"
+msgid ""
+"Thank you. Our team will look into your tip and assess its suitability for our outlet.\n"
+"  \n"
+"We may want to follow up with you. Do you give permission for one of our team to contact you? You can reply with yes or no."
+msgstr ""
+"Merci. Notre équipe va examiner votre signalement et évaluer sa pertinence pour notre média.\n"
+"  \n"
+"Nous pourrions vouloir revenir vers vous. Autorisez-vous un membre de notre équipe à vous contacter ? Vous pouvez répondre oui ou non."
+
+#: csml/tipline.csml
+#, fuzzy
+msgctxt "tipline"
+msgid ""
+"Thank you. When you provide contact information, please note that if we have forwarding set up, it will be forwarded to team members' Signal accounts. \n"
+"\n"
+"How do you prefer we contact you? Please choose the number that corresponds with your preferred method.\n"
+"  \n"
+"1. Signal call\n"
+"2. Signal text message\n"
+"3. Phone call\n"
+"4. Any\n"
+"5. None, don't contact me"
+msgstr ""
+"Merci. Lorsque vous fournissez des coordonnées, notez que si nous avons configuré un transfert, elles seront transférées vers les comptes Signal des membres de l'équipe. \n"
+"\n"
+"Comment préférez-vous que nous vous contactions ? Veuillez choisir le numéro correspondant à votre méthode préférée.\n"
+"  \n"
+"1. Appel Signal\n"
+"2. Message texte Signal\n"
+"3. Appel téléphonique\n"
+"4. Peu importe\n"
+"5. Aucune, ne me contactez pas"
+
+#: csml/tipline.csml
+#, fuzzy
+msgctxt "tipline"
+msgid "Thank you. Your preference is noted. Please share your preferred phone number or Signal username, if applicable."
+msgstr "Merci. Votre préférence a été notée. Veuillez indiquer votre numéro de téléphone ou votre nom d'utilisateur Signal préféré, le cas échéant."
+
+#: csml/tipline.csml
+#, fuzzy
+msgctxt "tipline"
+msgid "Thanks, we will send your information to our team. Please message us again if you have another tip."
+msgstr "Merci, nous allons transmettre vos informations à notre équipe. N'hésitez pas à nous réécrire si vous avez un autre signalement."
+
+#: csml/tipline.csml
+#, fuzzy
+msgctxt "tipline"
+msgid "Welcome, you are now set up as a bot administrator who will receive tips. You will receive messages from bot users as they come in. Otherwise, send a message that says 'help' at any time to exit the conversation or delete your data."
+msgstr "Bienvenue, vous êtes maintenant administrateur du bot et recevrez les signalements. Vous recevrez les messages des utilisateurs du bot au fur et à mesure. Sinon, envoyez à tout moment un message disant 'aide' pour quitter la conversation ou supprimer vos données."
+
+#: csml/tipline.csml
+#, fuzzy
+msgctxt "tipline"
+msgid ""
+"What would you like to do? Enter a number:\n"
+"\n"
+"1. Exit this conversation and interact as a bot user\n"
+"2. Delete my data\n"
+"\n"
+"You do not need to do anything else to receive messages."
+msgstr ""
+"Que souhaitez-vous faire ? Saisissez un numéro :\n"
+"\n"
+"1. Quitter cette conversation et interagir en tant qu'utilisateur du bot\n"
+"2. Supprimer mes données\n"
+"\n"
+"Vous n'avez rien d'autre à faire pour recevoir des messages."
+
+#: csml/tipline.csml
+#, fuzzy
+msgctxt "tipline"
+msgid "You can send a message that says 'Admin' at any time to return to this menu."
+msgstr "Vous pouvez envoyer à tout moment un message disant 'Admin' pour revenir à ce menu."
+
+#: csml/tipline.csml
+#, fuzzy
+msgctxt "tipline"
+msgid ""
+"You have asked that all your data be deleted from the system.\n"
+"  \n"
+"Once this happens, you will no longer receive messages from this number, unless you send a message to it again.\n"
+"  \n"
+"Reply with 'Delete' to confirm.\n"
+"  \n"
+"Reply with 'Back' to go back to the data rights."
+msgstr ""
+"Vous avez demandé que toutes vos données soient supprimées du système.\n"
+"  \n"
+"Une fois cela fait, vous ne recevrez plus de messages de ce numéro, à moins de lui écrire à nouveau.\n"
+"  \n"
+"Répondez 'Supprimer' pour confirmer.\n"
+"  \n"
+"Répondez 'Retour' pour revenir aux droits sur les données."
+
+#: csml/tipline.csml
+#, fuzzy
+msgctxt "tipline"
+msgid ""
+"You have asked that you be removed from the conversation and all your data be deleted from the system.\n"
+"  \n"
+"Once this happens, you will no longer be able to receive messages from this number, unless you send a message to it again.\n"
+"  \n"
+"Reply with 'Delete' to confirm.\n"
+"  \n"
+"Reply with 'Back' to go back to the beginning."
+msgstr ""
+"Vous avez demandé à être retiré de la conversation et à ce que toutes vos données soient supprimées du système.\n"
+"  \n"
+"Une fois cela fait, vous ne pourrez plus recevoir de messages de ce numéro, à moins de lui écrire à nouveau.\n"
+"  \n"
+"Répondez 'Supprimer' pour confirmer.\n"
+"  \n"
+"Répondez 'Retour' pour revenir au début."
+
+#: csml/tipline.csml
+#, fuzzy
+msgctxt "tipline"
+msgid "You have tried to login too many times. Please contact an administrator for help."
+msgstr "Vous avez essayé de vous connecter trop de fois. Veuillez contacter un administrateur pour obtenir de l'aide."
+
+#: csml/tipline.csml
+#, fuzzy
+msgctxt "tipline"
+msgid "Your information has been deleted from the bot's system and you will no longer receive messages."
+msgstr "Vos informations ont été supprimées du système du bot et vous ne recevrez plus de messages."
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid "[faq]"
+msgstr "[faq]"
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid ""
+"A user had a problem not covered by the help section, and provided the following contact information: Via {{contact_preference}}, contact {{contact_number}}.\n"
+"  \n"
+"Here is the information they shared: {{problem}}"
+msgstr ""
+"Un utilisateur a rencontré un problème non couvert par la section d'aide et a fourni les coordonnées suivantes : via {{contact_preference}}, contacter {{contact_number}}.\n"
+"  \n"
+"Voici les informations partagées : {{problem}}"
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid ""
+"A user had a problem not covered by the help section: {{problem}}.\n"
+"    \n"
+"They sent this problem anonymously and did not wish to be contacted."
+msgstr ""
+"Un utilisateur a rencontré un problème non couvert par la section d'aide : {{problem}}.\n"
+"    \n"
+"Il a envoyé ce problème anonymement et ne souhaite pas être contacté."
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid ""
+"Did that solve your problem?\n"
+"\n"
+"Reply Yes or No."
+msgstr ""
+"Cela a-t-il résolu votre problème ?\n"
+"\n"
+"Répondez Oui ou Non."
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid ""
+"Here are instructions on how to activate the VPN codes.\n"
+"\n"
+"[activationInstructions]"
+msgstr ""
+"Voici les instructions pour activer les codes VPN.\n"
+"\n"
+"[activationInstructions]"
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid ""
+"Here is the list of VPN codes:\n"
+"  \n"
+"{{codes}}"
+msgstr ""
+"Voici la liste des codes VPN :\n"
+"  \n"
+"{{codes}}"
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid "How many codes do you need? (Note that admin approval is needed for a request higher than [maxCodes] and will take longer.) Please enter the amount:"
+msgstr "De combien de codes avez-vous besoin ? (Notez qu'une demande supérieure à [maxCodes] nécessite l'approbation d'un admin et prendra plus de temps.) Veuillez saisir la quantité :"
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid ""
+"If you need further support please type 'Help'\n"
+"\n"
+"Otherwise, please wait at least 1 day and message next time you need VPN codes."
+msgstr ""
+"Pour obtenir une aide supplémentaire, envoyez 'Aide'\n"
+"\n"
+"Sinon, veuillez attendre au moins 1 jour et nous écrire la prochaine fois que vous aurez besoin de codes VPN."
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid "Incorrect passcode."
+msgstr "Code d'accès incorrect."
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid "Ok, we will not contact you."
+msgstr "D'accord, nous ne vous contacterons pas."
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid "Please contact us again if you need us."
+msgstr "N'hésitez pas à nous recontacter si vous avez besoin de nous."
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid "Please enter your admin passcode now, or reply with 'Exit' to exit administrator mode."
+msgstr "Veuillez saisir maintenant votre code admin, ou répondez 'Quitter' pour quitter le mode administrateur."
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid ""
+"Reply 'No' to confirm we will not contact you.\n"
+"\n"
+"Reply 'Back' to go to the previous menu of options"
+msgstr ""
+"Répondez 'Non' pour confirmer que nous ne vous contacterons pas.\n"
+"\n"
+"Répondez 'Retour' pour revenir au menu d'options précédent"
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid "Reply with 'help' to see the list of questions again. You can also say 'End' or 'Delete'"
+msgstr "Répondez 'aide' pour revoir la liste des questions. Vous pouvez aussi envoyer 'Fin' ou 'Supprimer'"
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid "Sorry, the bot did not understand 🤖"
+msgstr "Désolé, le bot n'a pas compris 🤖"
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid ""
+"Sorry, the bot did not understand 🤖\n"
+"\n"
+"If you want to contact the team directly, reply with 'Human'."
+msgstr ""
+"Désolé, le bot n'a pas compris 🤖\n"
+"\n"
+"Si vous souhaitez contacter directement l'équipe, répondez 'Humain'."
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid ""
+"Sorry, your request is higher than the available limit of codes.\n"
+"\n"
+"You can either:\n"
+"Send a number lower than [maxCodes]\n"
+"or\n"
+"Reply with the number of codes you would like to request, for a team member to meet your request manually."
+msgstr ""
+"Désolé, votre demande dépasse la limite de codes disponibles.\n"
+"\n"
+"Vous pouvez :\n"
+"envoyer un nombre inférieur à [maxCodes]\n"
+"ou\n"
+"répondre avec le nombre de codes que vous souhaitez demander, pour qu'un membre de l'équipe traite votre demande manuellement."
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid ""
+"Thank you for contacting [name].\n"
+"\n"
+"[description]\n"
+"\n"
+"We use a service called Bitpart to relay messages, which collects the same information as the Signal app does (namely the public key information associated with each account that is needed to encrypt messages between recipients)."
+msgstr ""
+"Merci d'avoir contacté [name].\n"
+"\n"
+"[description]\n"
+"\n"
+"Pour relayer les messages, nous utilisons un service appelé Bitpart, qui collecte les mêmes informations que l'application Signal (à savoir les informations de clé publique associées à chaque compte, nécessaires pour chiffrer les messages entre destinataires)."
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid "Thank you. An admin will continue this conversation. Please note that it might take some time for them to get in touch."
+msgstr "Merci. Un admin va poursuivre cette conversation. Notez qu'il peut s'écouler un certain temps avant qu'il ne vous contacte."
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid ""
+"Thank you. When you provide contact information, please note that if we have forwarding set up, it will be forwarded to team members' Signal accounts. \n"
+"\n"
+"How do you prefer we contact you? Please choose the number that corresponds with your preferred method.\n"
+"  \n"
+"1. Signal call\n"
+"2. Signal text message\n"
+"3. Phone call\n"
+"4. Any\n"
+"5. None, don't contact me"
+msgstr ""
+"Merci. Lorsque vous fournissez des coordonnées, notez que si nous avons configuré un transfert, elles seront transférées vers les comptes Signal des membres de l'équipe. \n"
+"\n"
+"Comment préférez-vous que nous vous contactions ? Veuillez choisir le numéro correspondant à votre méthode préférée.\n"
+"  \n"
+"1. Appel Signal\n"
+"2. Message texte Signal\n"
+"3. Appel téléphonique\n"
+"4. Peu importe\n"
+"5. Aucune, ne me contactez pas"
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid "Thank you. Your preference is noted. Please share your preferred phone number or Signal username, if applicable."
+msgstr "Merci. Votre préférence a été notée. Veuillez indiquer votre numéro de téléphone ou votre nom d'utilisateur Signal préféré, le cas échéant."
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid "They requested {{request}} VPN codes."
+msgstr "Cette personne a demandé {{request}} codes VPN."
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid ""
+"We hope this answers your question.\n"
+"\n"
+"Reply with 'Other' if your question was not answered.\n"
+"\n"
+"Reply with 'Help' to go back to the list of questions.\n"
+"\n"
+"Reply with 'End' to end the conversation for now."
+msgstr ""
+"Nous espérons que cela répond à votre question.\n"
+"\n"
+"Répondez 'Autre' si votre question est restée sans réponse.\n"
+"\n"
+"Répondez 'Aide' pour revenir à la liste des questions.\n"
+"\n"
+"Répondez 'Fin' pour terminer la conversation pour le moment."
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid ""
+"We've understood that you have a question not covered by the help section.\n"
+"\n"
+"Please note that if we have forwarding set up, your question will be forwarded to team members' Signal accounts.\n"
+"\n"
+"Reply with 'FAQ' to go back to the list of questions, or type your question:"
+msgstr ""
+"Nous avons compris que votre question ne figure pas dans la section Aide.\n"
+"\n"
+"Notez que si nous avons configuré un transfert, votre question sera transférée vers les comptes Signal des membres de notre équipe.\n"
+"\n"
+"Répondez 'FAQ' pour revenir à la liste des questions, ou saisissez votre question :"
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid "Welcome, you are now set up as a bot administrator who can receive messages from people who have asked for human support. You will receive messages from bot users as they come in. Otherwise, send a message that says 'help' at any time to exit the conversation or delete your data."
+msgstr "Bienvenue, vous êtes maintenant administrateur du bot et pouvez recevoir les messages des personnes ayant demandé une assistance humaine. Vous recevrez les messages des utilisateurs du bot au fur et à mesure. Sinon, envoyez à tout moment un message disant 'aide' pour quitter la conversation ou supprimer vos données."
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid ""
+"What would you like to do? Enter a number:\n"
+"\n"
+"1. Exit this conversation and interact as a bot user\n"
+"2. Delete my data\n"
+"\n"
+"You do not need to do anything else to receive messages."
+msgstr ""
+"Que souhaitez-vous faire ? Saisissez un numéro :\n"
+"\n"
+"1. Quitter cette conversation et interagir en tant qu'utilisateur du bot\n"
+"2. Supprimer mes données\n"
+"\n"
+"Vous n'avez rien d'autre à faire pour recevoir des messages."
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid "You can send a message that says 'Admin' at any time to return to this menu."
+msgstr "Vous pouvez envoyer à tout moment un message disant 'Admin' pour revenir à ce menu."
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid "You have asked for {{codesNumber}} codes."
+msgstr "Vous avez demandé {{codesNumber}} codes."
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid "You have asked for {{event}} codes. The limit is [maxCodes]. Please enter a lower number."
+msgstr "Vous avez demandé {{event}} codes. La limite est de [maxCodes]. Veuillez saisir un nombre inférieur."
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid ""
+"You have asked that you be removed from the conversation and all your data be deleted from the system.\n"
+"\n"
+"Once this happens, you will no longer be able to receive messages from this number, unless you send a message to it again.\n"
+"\n"
+"Reply with 'Delete' to confirm.\n"
+"\n"
+"Reply with 'Back' to go back to the beginning."
+msgstr ""
+"Vous avez demandé à être retiré de la conversation et à ce que toutes vos données soient supprimées du système.\n"
+"\n"
+"Une fois cela fait, vous ne pourrez plus recevoir de messages de ce numéro, à moins de lui écrire à nouveau.\n"
+"\n"
+"Répondez 'Supprimer' pour confirmer.\n"
+"\n"
+"Répondez 'Retour' pour revenir au début."
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid ""
+"You have asked that you be removed from the conversation and all your data be deleted from the system.\n"
+"  \n"
+"Once this happens, you will no longer be able to receive messages from this number, unless you send a message to it again.\n"
+"  \n"
+"Reply with 'Delete' to confirm.\n"
+"  \n"
+"Reply with 'Back' to go back to the beginning."
+msgstr ""
+"Vous avez demandé à être retiré de la conversation et à ce que toutes vos données soient supprimées du système.\n"
+"  \n"
+"Une fois cela fait, vous ne pourrez plus recevoir de messages de ce numéro, à moins de lui écrire à nouveau.\n"
+"  \n"
+"Répondez 'Supprimer' pour confirmer.\n"
+"  \n"
+"Répondez 'Retour' pour revenir au début."
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid "You have tried to login too many times. Please contact an administrator for help."
+msgstr "Vous avez essayé de vous connecter trop de fois. Veuillez contacter un administrateur pour obtenir de l'aide."
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid "Your information has been deleted from the bot's system and you will no longer receive messages."
+msgstr "Vos informations ont été supprimées du système du bot et vous ne recevrez plus de messages."
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid "Your request will be flagged with the team, who will be in touch as soon as possible (this may take up to [responseTime]) through another Signal account. Is there any additional information you would like to share? Please share now, or reply with 'No' if not."
+msgstr "Votre demande sera signalée à l'équipe, qui vous contactera dès que possible (cela peut prendre jusqu'à [responseTime]) via un autre compte Signal. Souhaitez-vous ajouter des informations ? Si oui, envoyez-les maintenant ; sinon, répondez 'Non'."
+

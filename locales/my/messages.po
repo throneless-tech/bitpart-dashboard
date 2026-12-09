@@ -1,0 +1,3002 @@
+# Machine translation for testing only — replace before production.
+msgid ""
+msgstr ""
+"POT-Creation-Date: 2026-12-09 23:10+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: @lingui/cli\n"
+"Language: my\n"
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Plural-Forms: \n"
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid " The bot will try again after {time}."
+msgstr " ဘော့သည် {time} အကြာတွင် ထပ်မံကြိုးစားပါမည်။"
+
+#: app/_components/forms/fileUpload.jsx
+#, fuzzy
+msgid ".csv files only accepted"
+msgstr ".csv ဖိုင်များကိုသာ လက်ခံပါသည်"
+
+#: app/_components/forms/summary.jsx
+#, fuzzy
+msgid "(Uploaded)"
+msgstr "(အပ်လုဒ်လုပ်ပြီး)"
+
+#. placeholder {0}: template._count.bots
+#: app/_actions/admin.js
+#, fuzzy
+msgid "{0} bots use this template. Delete them first."
+msgstr "ဘော့ {0} ခုက ဤပုံစံခွက်ကို အသုံးပြုနေပါသည်။ ၎င်းတို့ကို အရင်ဖျက်ပါ။"
+
+#. placeholder {0}: server.latencyMs
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "{0} ms"
+msgstr "{0} ms"
+
+#. placeholder {0}: selected.length
+#. placeholder {0}: selection.selected.length
+#: app/_components/manageBots.jsx
+#: app/_components/manageTemplates.jsx
+#: app/_components/manageUsers.jsx
+#, fuzzy
+msgid "{0} selected"
+msgstr "{0} ခု ရွေးထားသည်"
+
+#. placeholder {0}: security.backupCodesRemaining
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "{0} unused backup codes left."
+msgstr "အသုံးမပြုရသေးသော အရန်ကုဒ် {0} ခု ကျန်ပါသည်။"
+
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "{bots} bots use this template, so it can't be deleted."
+msgstr "ဘော့ {bots} ခုက ဤပုံစံခွက်ကို အသုံးပြုနေသောကြောင့် ဖျက်၍မရပါ။"
+
+#: app/_components/manageAudit.jsx
+#: app/_components/manageBots.jsx
+#: app/_components/manageUsers.jsx
+#, fuzzy
+msgid "{label}: any"
+msgstr "{label}: မည်သည့်အရာမဆို"
+
+#: app/_components/managePager.jsx
+#, fuzzy
+msgid "{option} per page"
+msgstr "တစ်မျက်နှာလျှင် {option}"
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "<0>Your data policy<1/></0>If you are part of an organization that has a privacy policy or data policy, include a <2> brief </2> few lines summarising it in <3> plain language </3> and link to the full policy."
+msgstr "<0>သင့်ဒေတာမူဝါဒ<1/></0>ကိုယ်ရေးအချက်အလက်ဆိုင်ရာ မူဝါဒ သို့မဟုတ် ဒေတာမူဝါဒရှိသော အဖွဲ့အစည်းတစ်ခု၏ အစိတ်အပိုင်းဖြစ်ပါက ၎င်းကို <3> ရိုးရှင်းသောဘာသာစကား </3>ဖြင့် အနှစ်ချုပ်ထားသည့် <2> တိုတောင်းသော </2> စာကြောင်းအနည်းငယ်ကို ထည့်သွင်းပြီး မူဝါဒအပြည့်အစုံသို့ လင့်ခ်ချိတ်ပါ။"
+
+#: app/_lib/forms.js
+#, fuzzy
+msgid "A length of time is required"
+msgstr "အချိန်ကာလ လိုအပ်ပါသည်"
+
+#: app/_lib/forms.js
+#, fuzzy
+msgid "A location is required"
+msgstr "တည်နေရာ လိုအပ်ပါသည်"
+
+#: app/_lib/forms.js
+#, fuzzy
+msgid "A problem is required"
+msgstr "ပြဿနာ လိုအပ်ပါသည်"
+
+#: app/_lib/forms.js
+#, fuzzy
+msgid "A referral or emergency contact person or place is required"
+msgstr "လွှဲပြောင်းပေးရန် သို့မဟုတ် အရေးပေါ်ဆက်သွယ်ရန် လူ သို့မဟုတ် နေရာ လိုအပ်ပါသည်"
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "a right to edit and access their own information;"
+msgstr "မိမိ၏ကိုယ်ပိုင်အချက်အလက်များကို ပြင်ဆင်ခွင့်နှင့် ကြည့်ရှုခွင့်၊"
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "a right to privacy;"
+msgstr "ကိုယ်ရေးကိုယ်တာ လုံခြုံခွင့်၊"
+
+#: app/_lib/forms.js
+#, fuzzy
+msgid "A solution is required"
+msgstr "ဖြေရှင်းချက် လိုအပ်ပါသည်"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "A template with this name already exists."
+msgstr "ဤအမည်ဖြင့် ပုံစံခွက်တစ်ခု ရှိနှင့်ပြီးဖြစ်ပါသည်။"
+
+#: app/_actions/register.js
+#, fuzzy
+msgid "A user with these credentials already exists."
+msgstr "ဤအထောက်အထားများဖြင့် အသုံးပြုသူတစ်ဦး ရှိနှင့်ပြီးဖြစ်ပါသည်။"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "A user with this username or email already exists."
+msgstr "ဤအသုံးပြုသူအမည် သို့မဟုတ် အီးမေးလ်ဖြင့် အသုံးပြုသူတစ်ဦး ရှိနှင့်ပြီးဖြစ်ပါသည်။"
+
+#: app/_components/forms/broadcast.jsx
+#: app/_components/forms/esim.jsx
+#: app/_components/forms/helpdesk.jsx
+#: app/_components/forms/vpn.jsx
+#, fuzzy
+msgid "About"
+msgstr "အကြောင်း"
+
+#: app/_components/header.js
+#, fuzzy
+msgid "About Us"
+msgstr "ကျွန်ုပ်တို့အကြောင်း"
+
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "Account"
+msgstr "အကောင့်"
+
+#: app/_components/manageAudit.jsx
+#: app/_components/manageAudit.jsx
+#, fuzzy
+msgid "Action"
+msgstr "လုပ်ဆောင်ချက်"
+
+#: app/_components/forms/esim.jsx
+#: app/_components/forms/vpn.jsx
+#, fuzzy
+msgid "Activation instructions"
+msgstr "အသက်သွင်းရန် လမ်းညွှန်ချက်များ"
+
+#: app/_components/languageTabs.jsx
+#, fuzzy
+msgid "Add a language"
+msgstr "ဘာသာစကား ထည့်ရန်"
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Add a passkey"
+msgstr "passkey ထည့်ရန်"
+
+#: app/_components/forms/broadcast.jsx
+#, fuzzy
+msgid "Add a phone number, Signal username, or email that a person should contact if they need assistance with an issue not covered in the menu or FAQ."
+msgstr "မီနူး သို့မဟုတ် FAQ တွင် မပါဝင်သော ကိစ္စတစ်ခုအတွက် အကူအညီလိုအပ်ပါက ဆက်သွယ်ရမည့် ဖုန်းနံပါတ်၊ Signal အသုံးပြုသူအမည် သို့မဟုတ် အီးမေးလ်ကို ထည့်ပါ။"
+
+#: app/_components/forms/helpdesk.jsx
+#, fuzzy
+msgid "Add a phone number, Signal username, or link to a service that a person should contact if they need emergency assistance. For example, this could be emergency services or your work phone. It depends on your helpdesk as to what is appropriate."
+msgstr "အရေးပေါ်အကူအညီ လိုအပ်ပါက ဆက်သွယ်ရမည့် ဖုန်းနံပါတ်၊ Signal အသုံးပြုသူအမည် သို့မဟုတ် ဝန်ဆောင်မှုတစ်ခု၏ လင့်ခ်ကို ထည့်ပါ။ ဥပမာ အရေးပေါ်ဝန်ဆောင်မှုများ သို့မဟုတ် သင့်အလုပ်ဖုန်း ဖြစ်နိုင်ပါသည်။ မည်သည်က သင့်တော်သည်ဆိုသည်မှာ သင့်အကူအညီဌာနပေါ် မူတည်ပါသည်။"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Add an email address to send a reset link, or set a password."
+msgstr "ပြန်လည်သတ်မှတ်ရန် လင့်ခ်ပို့ရန် အီးမေးလ်လိပ်စာ ထည့်ပါ၊ သို့မဟုတ် စကားဝှက် သတ်မှတ်ပါ။"
+
+#: app/_actions/account.js
+#, fuzzy
+msgid "Add an email address to turn on notifications."
+msgstr "အသိပေးချက်များ ဖွင့်ရန် အီးမေးလ်လိပ်စာ ထည့်ပါ။"
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Add and confirm an email address above to use email sign-in codes."
+msgstr "အီးမေးလ်ဖြင့် ဝင်ရောက်ရန်ကုဒ်များ အသုံးပြုရန် အထက်တွင် အီးမေးလ်လိပ်စာ ထည့်ပြီး အတည်ပြုပါ။"
+
+#: app/_actions/security.js
+#, fuzzy
+msgid "Add and confirm an email address before turning on email sign-in codes."
+msgstr "အီးမေးလ်ဖြင့် ဝင်ရောက်ရန်ကုဒ်များ မဖွင့်မီ အီးမေးလ်လိပ်စာ ထည့်ပြီး အတည်ပြုပါ။"
+
+#: app/_components/forms/broadcast.jsx
+#: app/_components/forms/helpdesk.jsx
+#: app/_components/forms/vpn.jsx
+#, fuzzy
+msgid "Add FAQ"
+msgstr "FAQ ထည့်ရန်"
+
+#: app/_components/languageTabs.jsx
+#, fuzzy
+msgid "Add language"
+msgstr "ဘာသာစကား ထည့်ရန်"
+
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "Add template"
+msgstr "ပုံစံခွက် ထည့်ရန်"
+
+#: app/_components/manageAddUser.jsx
+#: app/_components/manageUsers.jsx
+#, fuzzy
+msgid "Add user"
+msgstr "အသုံးပြုသူ ထည့်ရန်"
+
+#. placeholder {0}: new Date(passkey.createdAt).toLocaleDateString()
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "added {0}"
+msgstr "{0} ထည့်ခဲ့သည်"
+
+#: app/_components/manageUsers.jsx
+#, fuzzy
+msgid "admin"
+msgstr "စီမံသူ"
+
+#: app/_components/manageAudit.jsx
+#: app/_components/manageAudit.jsx
+#, fuzzy
+msgid "Admin"
+msgstr "စီမံသူ"
+
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "Admin code"
+msgstr "စီမံသူကုဒ်"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Admin code changed and the bot re-saved."
+msgstr "စီမံသူကုဒ်ကို ပြောင်းပြီး ဘော့ကို ပြန်လည်သိမ်းဆည်းပြီးပါပြီ။"
+
+#: app/_components/needsSecondFactor.jsx
+#, fuzzy
+msgid "Admin tools need two-step verification. Set up an authenticator app, email codes or a passkey first."
+msgstr "စီမံသူကိရိယာများအတွက် နှစ်ဆင့်အတည်ပြုခြင်း လိုအပ်ပါသည်။ authenticator အက်ပ်၊ အီးမေးလ်ကုဒ်များ သို့မဟုတ် passkey ကို အရင်သတ်မှတ်ပါ။"
+
+#: app/_components/privacyConsent.jsx
+#, fuzzy
+msgid "Agree to Terms of Use and Privacy Policy here"
+msgstr "အသုံးပြုမှုစည်းမျဉ်းများနှင့် ကိုယ်ရေးအချက်အလက်မူဝါဒကို ဤနေရာတွင် သဘောတူပါ"
+
+#: app/_lib/forms.js
+#, fuzzy
+msgid "An amount is required"
+msgstr "အရေအတွက် လိုအပ်ပါသည်"
+
+#: app/_actions/security.js
+#, fuzzy
+msgid "An authenticator app is already set up."
+msgstr "authenticator အက်ပ်ကို သတ်မှတ်ပြီးဖြစ်ပါသည်။"
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "An explanation of why collecting any personal data is required."
+msgstr "ကိုယ်ရေးအချက်အလက် စုဆောင်းရန် အဘယ်ကြောင့် လိုအပ်သည်ကို ရှင်းပြချက်။"
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "and a right to be forgotten (i.e. to erase their data)."
+msgstr "မေ့ပျောက်ခံပိုင်ခွင့် (ဆိုလိုသည်မှာ မိမိ၏ဒေတာကို ဖျက်ပိုင်ခွင့်)။"
+
+#: app/_components/forms/broadcast.jsx
+#: app/_components/forms/helpdesk.jsx
+#: app/_components/forms/vpn.jsx
+#, fuzzy
+msgid "Answer"
+msgstr "အဖြေ"
+
+#: app/_lib/forms.js
+#, fuzzy
+msgid "Answer is required"
+msgstr "အဖြေ လိုအပ်ပါသည်"
+
+#: app/_components/forms/esim.jsx
+#: app/_components/forms/helpdesk.jsx
+#: app/_components/forms/tipline.jsx
+#, fuzzy
+msgid "Anyone interacting or using your bot will be able to send the bot 'My data' to access this information. Customize the above text to reflect your organization's data rights policy."
+msgstr "သင့်ဘော့ကို အသုံးပြုသူ သို့မဟုတ် ဆက်သွယ်သူ မည်သူမဆို ဤအချက်အလက်ကို ကြည့်ရှုရန် ဘော့ထံ 'ကျွန်ုပ်၏ဒေတာ' ဟု ပို့နိုင်ပါမည်။ သင့်အဖွဲ့အစည်း၏ ဒေတာအခွင့်အရေးမူဝါဒနှင့် ကိုက်ညီစေရန် အထက်ပါစာသားကို စိတ်ကြိုက်ပြင်ဆင်ပါ။"
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Anyone who has consented to receive messages from your bot will be able to request to see a menu, which offers them the option to learn about the bot. Fill out these sections below to customize the text."
+msgstr "သင့်ဘော့မှ မက်ဆေ့ချ်များ လက်ခံရန် သဘောတူထားသူ မည်သူမဆို ဘော့အကြောင်း လေ့လာနိုင်သည့် ရွေးချယ်စရာပါသော မီနူးကို ကြည့်ရှုရန် တောင်းဆိုနိုင်ပါမည်။ စာသားကို စိတ်ကြိုက်ပြင်ဆင်ရန် အောက်ပါကဏ္ဍများကို ဖြည့်ပါ။"
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Ask for a code as well as your password when you log in. You can use an authenticator app, codes sent to your email, or both."
+msgstr "ဝင်ရောက်သည့်အခါ သင့်စကားဝှက်အပြင် ကုဒ်တစ်ခုကိုပါ တောင်းပါ။ authenticator အက်ပ်၊ သင့်အီးမေးလ်သို့ ပို့သောကုဒ်များ သို့မဟုတ် နှစ်မျိုးလုံးကို အသုံးပြုနိုင်ပါသည်။"
+
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "Assign to users"
+msgstr "အသုံးပြုသူများထံ သတ်မှတ်ပေးရန်"
+
+#: app/_components/manageAddUser.jsx
+#: app/_components/resetPassword.jsx
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "At least {MIN_PASSWORD_LENGTH} characters."
+msgstr "အနည်းဆုံး စာလုံး {MIN_PASSWORD_LENGTH} လုံး။"
+
+#: app/_components/signup.js
+#, fuzzy
+msgid "At least {MIN_PASSWORD_LENGTH} characters. A few random words strung together make a strong password that's easy to remember."
+msgstr "အနည်းဆုံး စာလုံး {MIN_PASSWORD_LENGTH} လုံး။ ကျပန်းစကားလုံး အနည်းငယ်ကို ဆက်ထားခြင်းဖြင့် မှတ်မိလွယ်ပြီး ခိုင်မာသော စကားဝှက် ဖြစ်စေပါသည်။"
+
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "Audit log"
+msgstr "စစ်ဆေးမှတ်တမ်း"
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Authenticator app"
+msgstr "Authenticator အက်ပ်"
+
+#: app/_components/signup.js
+#: app/_components/signup.js
+#, fuzzy
+msgid "AVeryGoodPassword"
+msgstr "AVeryGoodPassword"
+
+#: app/_components/forgotPassword.jsx
+#, fuzzy
+msgid "Back to login"
+msgstr "ဝင်ရောက်ရန် စာမျက်နှာသို့ ပြန်သွားရန်"
+
+#: app/_components/challenge.jsx
+#, fuzzy
+msgid "Back to My Bots"
+msgstr "ကျွန်ုပ်၏ဘော့များသို့ ပြန်သွားရန်"
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Backup codes"
+msgstr "အရန်ကုဒ်များ"
+
+#: app/_components/header.js
+#, fuzzy
+msgid "Bitpart"
+msgstr "Bitpart"
+
+#: app/(new)/layout.js
+#: app/(returning)/layout.js
+#: app/layout.js
+#, fuzzy
+msgid "Bitpart is a one-to-many messaging tool that plugs into Signal. It was designed with rights defenders, activists and journalists operating in risky or repressive environments, and is intended for anyone needing to communicate with a large network safely over Signal."
+msgstr "Bitpart သည် Signal နှင့် ချိတ်ဆက်အသုံးပြုသော တစ်ဦးမှ လူအများထံ မက်ဆေ့ချ်ပို့သည့် ကိရိယာတစ်ခု ဖြစ်ပါသည်။ ၎င်းကို အန္တရာယ်များသော သို့မဟုတ် ဖိနှိပ်မှုရှိသော ပတ်ဝန်းကျင်များတွင် လုပ်ကိုင်နေသည့် အခွင့်အရေးကာကွယ်သူများ၊ တက်ကြွလှုပ်ရှားသူများနှင့် သတင်းထောက်များနှင့်အတူ ဒီဇိုင်းထုတ်ခဲ့ပြီး Signal မှတစ်ဆင့် ကွန်ရက်ကြီးတစ်ခုနှင့် လုံခြုံစွာ ဆက်သွယ်ရန် လိုအပ်သူ မည်သူမဆိုအတွက် ရည်ရွယ်ပါသည်။"
+
+#. placeholder {0}: validation.error
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Bitpart rejected the CSML: {0}"
+msgstr "Bitpart က CSML ကို ငြင်းပယ်ခဲ့သည်- {0}"
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "Bitpart seeks to minimize the amount of personal information that is collected from you and works to promptly delete that data once it is no longer required. For instance, after you finish a conversation <0> [after X days] </0> we will delete your data from our system."
+msgstr "Bitpart သည် သင့်ထံမှ စုဆောင်းသော ကိုယ်ရေးအချက်အလက် ပမာဏကို အနည်းဆုံးဖြစ်အောင် ကြိုးစားပြီး ထိုဒေတာကို မလိုအပ်တော့သည်နှင့် အမြန်ဖျက်ရန် ဆောင်ရွက်ပါသည်။ ဥပမာ သင် စကားဝိုင်းတစ်ခု ပြီးဆုံးပြီးနောက် <0> [after X days] </0> တွင် ကျွန်ုပ်တို့စနစ်မှ သင့်ဒေတာကို ဖျက်ပါမည်။"
+
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "BITPART_SERVER_HOSTS is not set."
+msgstr "BITPART_SERVER_HOSTS ကို သတ်မှတ်မထားပါ။"
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "Bitpart's data policy"
+msgstr "Bitpart ၏ ဒေတာမူဝါဒ"
+
+#: app/_components/manageEditUser.jsx
+#, fuzzy
+msgid "Bot limit"
+msgstr "ဘော့ ကန့်သတ်ချက်"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Bot limit saved."
+msgstr "ဘော့ ကန့်သတ်ချက်ကို သိမ်းဆည်းပြီးပါပြီ။"
+
+#: app/_components/forms/basics.jsx
+#, fuzzy
+msgid "Bot name"
+msgstr "ဘော့အမည်"
+
+#: app/_lib/forms.js
+#, fuzzy
+msgid "Bot name is required"
+msgstr "ဘော့အမည် လိုအပ်ပါသည်"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Bot re-saved to bitpart."
+msgstr "ဘော့ကို bitpart တွင် ပြန်လည်သိမ်းဆည်းပြီးပါပြီ။"
+
+#: app/_components/edit.jsx
+#, fuzzy
+msgid "Bot specifics"
+msgstr "ဘော့ အသေးစိတ်"
+
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "Bot status"
+msgstr "ဘော့ အခြေအနေ"
+
+#: app/_components/manage.jsx
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "Bots"
+msgstr "ဘော့များ"
+
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "Bots by type"
+msgstr "အမျိုးအစားအလိုက် ဘော့များ"
+
+#. placeholder {0}: bots.owners.join(", ")
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "Bots owned by {0}"
+msgstr "{0} ပိုင်ဆိုင်သော ဘော့များ"
+
+#: app/_components/forms/broadcast.jsx
+#, fuzzy
+msgid "Broadcast channel"
+msgstr "ထုတ်လွှင့်ချန်နယ်"
+
+#: app/_components/edit.jsx
+#: app/_components/manage.jsx
+#: app/_components/manageBots.jsx
+#: app/_components/manageBulk.jsx
+#: app/_components/manageDeleteUsers.jsx
+#: app/_components/manageEditUser.jsx
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "Cancel"
+msgstr "မလုပ်တော့ပါ"
+
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "Cancel email change"
+msgstr "အီးမေးလ်ပြောင်းခြင်းကို ပယ်ဖျက်ရန်"
+
+#: app/_components/challenge.jsx
+#, fuzzy
+msgid "Captcha link"
+msgstr "Captcha လင့်ခ်"
+
+#: app/_actions/linkBot.js
+#, fuzzy
+msgid "Captcha submitted. Your bot should be able to send messages again shortly."
+msgstr "Captcha တင်သွင်းပြီးပါပြီ။ သင့်ဘော့သည် မကြာမီ မက်ဆေ့ချ်များ ထပ်မံပို့နိုင်ပါမည်။"
+
+#: app/_components/challenge.jsx
+#, fuzzy
+msgid "Captchas expire quickly, so paste the link straight away. If Signal rejects it, solve a new one."
+msgstr "Captcha များသည် လျင်မြန်စွာ သက်တမ်းကုန်သောကြောင့် လင့်ခ်ကို ချက်ချင်း ကူးထည့်ပါ။ Signal က ငြင်းပယ်ပါက အသစ်တစ်ခုကို ဖြေရှင်းပါ။"
+
+#: app/_components/manageEditUser.jsx
+#, fuzzy
+msgid "Change"
+msgstr "ပြောင်းရန်"
+
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "Change password"
+msgstr "စကားဝှက် ပြောင်းရန်"
+
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "Changing your password logs you out on every device, including this one."
+msgstr "သင့်စကားဝှက်ကို ပြောင်းခြင်းဖြင့် ဤစက်အပါအဝင် စက်အားလုံးမှ ထွက်သွားပါမည်။"
+
+#: app/_components/botLinkStatus.jsx
+#, fuzzy
+msgid "Checking Signal status..."
+msgstr "Signal အခြေအနေကို စစ်ဆေးနေသည်..."
+
+#: app/_lib/forms.js
+#, fuzzy
+msgid "Choose a bot type"
+msgstr "ဘော့အမျိုးအစား ရွေးပါ"
+
+#: app/_components/languageTabs.jsx
+#, fuzzy
+msgid "Choose a language"
+msgstr "ဘာသာစကား ရွေးပါ"
+
+#: app/_components/resetPassword.jsx
+#, fuzzy
+msgid "Choose a new password"
+msgstr "စကားဝှက်အသစ် ရွေးပါ"
+
+#: app/_components/signup.js
+#, fuzzy
+msgid "Choose a password"
+msgstr "စကားဝှက် ရွေးပါ"
+
+#: app/(new)/signup/page.js
+#, fuzzy
+msgid "Choose a unique username and password, and store this somewhere safe. If you need to change your password, email us: <0>contact@bitp.art</0>"
+msgstr "သီးသန့် အသုံးပြုသူအမည်နှင့် စကားဝှက်ကို ရွေးပြီး လုံခြုံသောနေရာတွင် သိမ်းထားပါ။ သင့်စကားဝှက်ကို ပြောင်းရန် လိုအပ်ပါက ကျွန်ုပ်တို့ထံ အီးမေးလ်ပို့ပါ- <0>contact@bitp.art</0>"
+
+#: app/_components/signup.js
+#, fuzzy
+msgid "Choose a username"
+msgstr "အသုံးပြုသူအမည် ရွေးပါ"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Choose some users to delete."
+msgstr "ဖျက်မည့် အသုံးပြုသူအချို့ကို ရွေးပါ။"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Choose some users."
+msgstr "အသုံးပြုသူအချို့ကို ရွေးပါ။"
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Choose your bot type"
+msgstr "သင့်ဘော့အမျိုးအစားကို ရွေးပါ"
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Choose your bot type:"
+msgstr "သင့်ဘော့အမျိုးအစားကို ရွေးပါ-"
+
+#: app/_components/manageSearch.jsx
+#, fuzzy
+msgid "Clear search"
+msgstr "ရှာဖွေမှုကို ရှင်းရန်"
+
+#: app/_components/manageBots.jsx
+#: app/_components/manageTemplates.jsx
+#: app/_components/manageUsers.jsx
+#, fuzzy
+msgid "Clear selection"
+msgstr "ရွေးချယ်မှုကို ရှင်းရန်"
+
+#: app/_components/manageAddUser.jsx
+#: app/_components/manageBulk.jsx
+#: app/_components/manageDeleteUsers.jsx
+#: app/_components/manageEmailUsers.jsx
+#, fuzzy
+msgid "Close"
+msgstr "ပိတ်ရန်"
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Code"
+msgstr "ကုဒ်"
+
+#: app/_components/verifyEmail.jsx
+#, fuzzy
+msgid "Confirm email address"
+msgstr "အီးမေးလ်လိပ်စာကို အတည်ပြုရန်"
+
+#: app/_components/resetPassword.jsx
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "Confirm new password"
+msgstr "စကားဝှက်အသစ်ကို အတည်ပြုရန်"
+
+#: app/_components/manageAddUser.jsx
+#: app/_components/signup.js
+#, fuzzy
+msgid "Confirm password"
+msgstr "စကားဝှက်ကို အတည်ပြုရန်"
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid "Confirm your Bitpart email address"
+msgstr "သင့် Bitpart အီးမေးလ်လိပ်စာကို အတည်ပြုပါ"
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Confirm your data"
+msgstr "သင့်ဒေတာကို အတည်ပြုပါ"
+
+#: app/_actions/account.js
+#, fuzzy
+msgid "Confirmation email sent. Check your inbox."
+msgstr "အတည်ပြုအီးမေးလ် ပို့ပြီးပါပြီ။ သင့်စာဝင်ပုံးကို စစ်ဆေးပါ။"
+
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "Confirmed email"
+msgstr "အတည်ပြုပြီးသော အီးမေးလ်"
+
+#: app/_components/createFlow.jsx
+#: app/_components/customCreate.jsx
+#, fuzzy
+msgid "Connect Bitpart to Signal"
+msgstr "Bitpart ကို Signal နှင့် ချိတ်ဆက်ရန်"
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Connect your bot"
+msgstr "သင့်ဘော့ကို ချိတ်ဆက်ရန်"
+
+#: app/_components/privacyConsent.jsx
+#, fuzzy
+msgid "Consent to Terms of Use and Privacy Policy"
+msgstr "အသုံးပြုမှုစည်းမျဉ်းများနှင့် ကိုယ်ရေးအချက်အလက်မူဝါဒကို သဘောတူခြင်း"
+
+#: app/_components/forms/broadcast.jsx
+#, fuzzy
+msgid "Contact"
+msgstr "ဆက်သွယ်ရန်"
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "Contact us at <0>contact@bitp.art</0> with any questions"
+msgstr "မေးခွန်းများရှိပါက <0>contact@bitp.art</0> တွင် ကျွန်ုပ်တို့ကို ဆက်သွယ်ပါ"
+
+#: app/_actions/security.js
+#, fuzzy
+msgid "Couldn't remove that passkey."
+msgstr "ထို passkey ကို ဖယ်ရှား၍ မရပါ။"
+
+#: app/_actions/security.js
+#, fuzzy
+msgid "Couldn't rename that passkey."
+msgstr "ထို passkey ကို အမည်ပြောင်း၍ မရပါ။"
+
+#: app/_components/login.js
+#, fuzzy
+msgid "Couldn't send a code. Try again shortly."
+msgstr "ကုဒ် ပို့၍မရပါ။ ခဏနေ ထပ်ကြိုးစားပါ။"
+
+#: app/_components/login.js
+#, fuzzy
+msgid "Couldn't sign in with a passkey."
+msgstr "passkey ဖြင့် ဝင်ရောက်၍ မရပါ။"
+
+#: app/_components/botsList.jsx
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Create a new bot"
+msgstr "ဘော့အသစ် ဖန်တီးရန်"
+
+#: app/_components/customCreate.jsx
+#, fuzzy
+msgid "Create bot"
+msgstr "ဘော့ ဖန်တီးရန်"
+
+#: app/_components/manageAddUser.jsx
+#, fuzzy
+msgid "Create user"
+msgstr "အသုံးပြုသူ ဖန်တီးရန်"
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Creating your bot..."
+msgstr "သင့်ဘော့ကို ဖန်တီးနေသည်..."
+
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "CSML"
+msgstr "CSML"
+
+#: app/_components/securitySettings.jsx
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "Current password"
+msgstr "လက်ရှိ စကားဝှက်"
+
+#: app/_components/forms/basics.jsx
+#, fuzzy
+msgid "Custom"
+msgstr "စိတ်ကြိုက်"
+
+#: app/_components/manageEditUser.jsx
+#, fuzzy
+msgid "Custom bot templates"
+msgstr "စိတ်ကြိုက် ဘော့ပုံစံခွက်များ"
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Customize your bot"
+msgstr "သင့်ဘော့ကို စိတ်ကြိုက်ပြင်ဆင်ပါ"
+
+#: app/_components/forms/helpdesk.jsx
+#, fuzzy
+msgid "Data retention policy"
+msgstr "ဒေတာ သိမ်းဆည်းထားမှု မူဝါဒ"
+
+#: app/_components/forms/esim.jsx
+#: app/_components/forms/helpdesk.jsx
+#: app/_components/forms/tipline.jsx
+#, fuzzy
+msgid "Data rights"
+msgstr "ဒေတာ အခွင့်အရေးများ"
+
+#: app/_components/languageTabs.jsx
+#, fuzzy
+msgid "Default language"
+msgstr "မူလ ဘာသာစကား"
+
+#: app/_components/botCard.jsx
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "Delete"
+msgstr "ဖျက်ရန်"
+
+#: app/_components/manageBots.jsx
+#: app/_components/manageTemplates.jsx
+#: app/_components/manageUsers.jsx
+#, fuzzy
+msgid "Delete selected"
+msgstr "ရွေးထားသည်များကို ဖျက်ရန်"
+
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "Delete template"
+msgstr "ပုံစံခွက်ကို ဖျက်ရန်"
+
+#: app/_components/manageDeleteUsers.jsx
+#, fuzzy
+msgid "Delete users"
+msgstr "အသုံးပြုသူများကို ဖျက်ရန်"
+
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "Delete…"
+msgstr "ဖျက်ရန်…"
+
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "Description"
+msgstr "ဖော်ပြချက်"
+
+#: app/_lib/forms.js
+#, fuzzy
+msgid "Description is required"
+msgstr "ဖော်ပြချက် လိုအပ်ပါသည်"
+
+#: app/_components/manageAudit.jsx
+#, fuzzy
+msgid "Details"
+msgstr "အသေးစိတ်"
+
+#: app/_components/forms/basics.jsx
+#: app/_components/forms/basics.jsx
+#, fuzzy
+msgid "Disappearing messages"
+msgstr "ပျောက်သွားသော မက်ဆေ့ချ်များ"
+
+#: app/_components/privacyConsent.jsx
+#, fuzzy
+msgid "Do you agree to the Terms of Use and Privacy Policy?"
+msgstr "အသုံးပြုမှုစည်းမျဉ်းများနှင့် ကိုယ်ရေးအချက်အလက်မူဝါဒကို သဘောတူပါသလား။"
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Does the above information look correct? If not, go back and update it. If so, click \"Submit\" to create your bot. You will be able to edit your bot again later if needed."
+msgstr "အထက်ပါ အချက်အလက်များ မှန်ကန်ပါသလား။ မမှန်ပါက နောက်သို့ပြန်သွားပြီး ပြင်ဆင်ပါ။ မှန်ပါက သင့်ဘော့ကို ဖန်တီးရန် \"တင်သွင်းရန်\" ကို နှိပ်ပါ။ လိုအပ်ပါက နောက်ပိုင်းတွင် သင့်ဘော့ကို ထပ်မံပြင်ဆင်နိုင်ပါသည်။"
+
+#: app/_components/login.js
+#, fuzzy
+msgid "Don't have an account? <0>Create one here</0>."
+msgstr "အကောင့်မရှိသေးဘူးလား။ <0>ဤနေရာတွင် ဖန်တီးပါ</0>။"
+
+#: app/_components/header.js
+#: app/_components/header.js
+#, fuzzy
+msgid "Donate"
+msgstr "လှူဒါန်းရန်"
+
+#: app/_components/botLinkStatus.jsx
+#: app/_components/forms/summary.jsx
+#, fuzzy
+msgid "Done"
+msgstr "ပြီးပါပြီ"
+
+#: app/_components/forms/esim.jsx
+#: app/_components/forms/vpn.jsx
+#, fuzzy
+msgid "Download template"
+msgstr "ပုံစံခွက်ကို ဒေါင်းလုဒ်လုပ်ရန်"
+
+#: app/_components/forms/fileUpload.jsx
+#, fuzzy
+msgid "Drag and drop files or click here to upload"
+msgstr "ဖိုင်များကို ဆွဲထည့်ပါ သို့မဟုတ် အပ်လုဒ်လုပ်ရန် ဤနေရာကို နှိပ်ပါ"
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "e.g. My laptop"
+msgstr "ဥပမာ ကျွန်ုပ်၏ လက်ပ်တော့"
+
+#: app/_components/manageEmailUsers.jsx
+#, fuzzy
+msgid "Each person gets their own email, starting \"Hi username,\"."
+msgstr "လူတစ်ဦးစီသည် \"မင်္ဂလာပါ username,\" ဖြင့် စတင်သော ကိုယ်ပိုင်အီးမေးလ်ကို လက်ခံရရှိပါမည်။"
+
+#: app/_components/botCard.jsx
+#: app/_components/forms/summary.jsx
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "Edit"
+msgstr "ပြင်ဆင်ရန်"
+
+#. placeholder {0}: bot?.botName
+#: app/_components/edit.jsx
+#, fuzzy
+msgid "Edit {0}"
+msgstr "{0} ကို ပြင်ဆင်ရန်"
+
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "Edit fields"
+msgstr "အကွက်များကို ပြင်ဆင်ရန်"
+
+#: app/_components/manageEditUser.jsx
+#: app/_components/manageUsers.jsx
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "Email"
+msgstr "အီးမေးလ်"
+
+#: app/_components/manageAddUser.jsx
+#, fuzzy
+msgid "Email (optional)"
+msgstr "အီးမေးလ် (မဖြစ်မနေမဟုတ်)"
+
+#: app/_components/manageAddUser.jsx
+#, fuzzy
+msgid "Email a reset link"
+msgstr "ပြန်လည်သတ်မှတ်ရန် လင့်ခ်ကို အီးမေးလ်ပို့ရန်"
+
+#: app/_actions/account.js
+#, fuzzy
+msgid "Email change cancelled."
+msgstr "အီးမေးလ်ပြောင်းခြင်းကို ပယ်ဖျက်ပြီးပါပြီ။"
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Email codes"
+msgstr "အီးမေးလ်ကုဒ်များ"
+
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "Email me when one of my bots has a problem"
+msgstr "ကျွန်ုပ်၏ဘော့တစ်ခုခုတွင် ပြဿနာရှိပါက ကျွန်ုပ်ထံ အီးမေးလ်ပို့ပါ"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Email removed."
+msgstr "အီးမေးလ်ကို ဖယ်ရှားပြီးပါပြီ။"
+
+#: app/_components/manageUsers.jsx
+#, fuzzy
+msgid "Email selected"
+msgstr "ရွေးထားသူများထံ အီးမေးလ်ပို့ရန်"
+
+#: app/_components/manageEmailUsers.jsx
+#, fuzzy
+msgid "Email selected users"
+msgstr "ရွေးထားသော အသုံးပြုသူများထံ အီးမေးလ်ပို့ရန်"
+
+#: app/_actions/security.js
+#, fuzzy
+msgid "Email sign-in codes are already off."
+msgstr "အီးမေးလ်ဖြင့် ဝင်ရောက်ရန်ကုဒ်များ ပိတ်ထားပြီးဖြစ်ပါသည်။"
+
+#: app/_actions/security.js
+#, fuzzy
+msgid "Email sign-in codes are already on."
+msgstr "အီးမေးလ်ဖြင့် ဝင်ရောက်ရန်ကုဒ်များ ဖွင့်ထားပြီးဖြစ်ပါသည်။"
+
+#: app/_actions/security.js
+#, fuzzy
+msgid "Email sign-in codes are off."
+msgstr "အီးမေးလ်ဖြင့် ဝင်ရောက်ရန်ကုဒ်များ ပိတ်ထားပါသည်။"
+
+#: app/_actions/security.js
+#, fuzzy
+msgid "Email sign-in codes are on."
+msgstr "အီးမေးလ်ဖြင့် ဝင်ရောက်ရန်ကုဒ်များ ဖွင့်ထားပါသည်။"
+
+#: app/_components/settings.jsx
+#: app/_components/signup.js
+#, fuzzy
+msgid "email@mail.org"
+msgstr "email@mail.org"
+
+#: app/_components/forms/helpdesk.jsx
+#, fuzzy
+msgid "Emergency support contact"
+msgstr "အရေးပေါ် အကူအညီ ဆက်သွယ်ရန်"
+
+#: app/_components/manageEditUser.jsx
+#, fuzzy
+msgid "End all sessions"
+msgstr "ဆက်ရှင်အားလုံးကို အဆုံးသတ်ရန်"
+
+#: app/_lib/forms.js
+#: app/_lib/forms.js
+#, fuzzy
+msgid "Enter a length of time, in hours, days or weeks etc."
+msgstr "အချိန်ကာလကို နာရီ၊ ရက် သို့မဟုတ် ပတ် စသည်ဖြင့် ထည့်ပါ။"
+
+#: app/_actions/admin.js
+#: app/_actions/security.js
+#, fuzzy
+msgid "Enter a name."
+msgstr "အမည် ထည့်ပါ။"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Enter a subject and a message."
+msgstr "ခေါင်းစဉ်နှင့် မက်ဆေ့ချ် ထည့်ပါ။"
+
+#: app/_lib/forms.js
+#, fuzzy
+msgid "Enter a time"
+msgstr "အချိန် ထည့်ပါ"
+
+#: app/_actions/account.js
+#: app/_actions/admin.js
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Enter a valid email address."
+msgstr "မှန်ကန်သော အီးမေးလ်လိပ်စာ ထည့်ပါ။"
+
+#: app/_lib/forms.js
+#, fuzzy
+msgid "Enter a whole number greater than 0, up to about 68 years"
+msgstr "0 ထက်ကြီးပြီး ခန့်မှန်းခြေ 68 နှစ်အထိရှိသော ကိန်းပြည့်တစ်ခု ထည့်ပါ"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Enter a whole number of 0 or more, or leave it blank."
+msgstr "0 သို့မဟုတ် ထို့ထက်ကြီးသော ကိန်းပြည့်တစ်ခု ထည့်ပါ၊ သို့မဟုတ် အလွတ်ထားပါ။"
+
+#: app/_components/forms/helpdesk.jsx
+#, fuzzy
+msgid "Enter one sentence about who you are and what this helpline offers. This information will be shared in the first message, after the name of the helpdesk. "
+msgstr "သင်မည်သူဖြစ်ကြောင်းနှင့် ဤအကူအညီလိုင်းက ဘာပေးဆောင်သည်ကို ဝါကျတစ်ကြောင်းဖြင့် ထည့်ပါ။ ဤအချက်အလက်ကို ပထမမက်ဆေ့ချ်တွင် အကူအညီဌာန၏ အမည်နောက်တွင် မျှဝေပါမည်။ "
+
+#: app/_components/forms/esim.jsx
+#, fuzzy
+msgid "Enter one sentence describing your group or organization, why you distribute eSIMs or who the eSIM distribution is for. Also include locations where the eSIMs work."
+msgstr "သင့်အဖွဲ့ သို့မဟုတ် အဖွဲ့အစည်း၊ eSIM များကို အဘယ်ကြောင့် ဖြန့်ဝေသည် သို့မဟုတ် eSIM ဖြန့်ဝေမှုသည် မည်သူ့အတွက်ဖြစ်သည်ကို ဝါကျတစ်ကြောင်းဖြင့် ဖော်ပြပါ။ eSIM များ အလုပ်လုပ်သော နေရာများကိုလည်း ထည့်သွင်းပါ။"
+
+#: app/_components/forms/vpn.jsx
+#, fuzzy
+msgid "Enter one sentence describing your group or organization, why you distribute VPNs or who the VPN distribution is for. Also include locations where the VPN codes work."
+msgstr "သင့်အဖွဲ့ သို့မဟုတ် အဖွဲ့အစည်း၊ VPN များကို အဘယ်ကြောင့် ဖြန့်ဝေသည် သို့မဟုတ် VPN ဖြန့်ဝေမှုသည် မည်သူ့အတွက်ဖြစ်သည်ကို ဝါကျတစ်ကြောင်းဖြင့် ဖော်ပြပါ။ VPN ကုဒ်များ အလုပ်လုပ်သော နေရာများကိုလည်း ထည့်သွင်းပါ။"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Enter the CSML."
+msgstr "CSML ကို ထည့်ပါ။"
+
+#: app/_components/forgotPassword.jsx
+#, fuzzy
+msgid "Enter the username or email address for your account. If the account has an email address, we'll send it a link to reset your password. Accounts without an email address can't reset their password."
+msgstr "သင့်အကောင့်၏ အသုံးပြုသူအမည် သို့မဟုတ် အီးမေးလ်လိပ်စာကို ထည့်ပါ။ အကောင့်တွင် အီးမေးလ်လိပ်စာ ရှိပါက သင့်စကားဝှက်ကို ပြန်လည်သတ်မှတ်ရန် လင့်ခ်ကို ပို့ပေးပါမည်။ အီးမေးလ်လိပ်စာမရှိသော အကောင့်များသည် စကားဝှက်ကို ပြန်လည်သတ်မှတ်၍ မရပါ။"
+
+#: app/_components/signup.js
+#, fuzzy
+msgid "Enter your email address"
+msgstr "သင့်အီးမေးလ်လိပ်စာကို ထည့်ပါ"
+
+#: app/_lib/definitions.js
+#: app/_lib/definitions.js
+#, fuzzy
+msgid "Enter your password"
+msgstr "သင့်စကားဝှက်ကို ထည့်ပါ"
+
+#: app/_lib/definitions.js
+#: app/_lib/definitions.js
+#, fuzzy
+msgid "Enter your username"
+msgstr "သင့်အသုံးပြုသူအမည်ကို ထည့်ပါ"
+
+#: app/_actions/account.js
+#, fuzzy
+msgid "Enter your username or email address."
+msgstr "သင့်အသုံးပြုသူအမည် သို့မဟုတ် အီးမေးလ်လိပ်စာကို ထည့်ပါ။"
+
+#: app/_components/forms/esim.jsx
+#, fuzzy
+msgid "eSIM Distributor"
+msgstr "eSIM ဖြန့်ဝေသူ"
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "Everyone who uses Bitpart will have access to this data rights policy by messaging the bot with \"My data.\" This message contains 2 sections: space for your data policy, and information about Bitpart's Privacy policy. See below for our recommendations:"
+msgstr "Bitpart ကို အသုံးပြုသူတိုင်းသည် ဘော့ထံ \"ကျွန်ုပ်၏ဒေတာ\" ဟု မက်ဆေ့ချ်ပို့ခြင်းဖြင့် ဤဒေတာအခွင့်အရေးမူဝါဒကို ကြည့်ရှုနိုင်ပါမည်။ ဤမက်ဆေ့ချ်တွင် ကဏ္ဍ 2 ခု ပါဝင်ပါသည်- သင့်ဒေတာမူဝါဒအတွက် နေရာနှင့် Bitpart ၏ ကိုယ်ရေးအချက်အလက်မူဝါဒဆိုင်ရာ အချက်အလက်။ ကျွန်ုပ်တို့၏ အကြံပြုချက်များကို အောက်တွင် ကြည့်ပါ-"
+
+#: app/_components/forms/broadcast.jsx
+#: app/_components/forms/broadcast.jsx
+#: app/_components/forms/vpn.jsx
+#: app/_components/forms/vpn.jsx
+#: app/_components/header.js
+#, fuzzy
+msgid "FAQ"
+msgstr "FAQ"
+
+#: app/_components/drawer/safetyTips.js
+#, fuzzy
+msgid "For instance, you might want to remind people that they can set a short disappearing message timer in Signal on the messages from this conversation, and direct them to how to do it: <0>https://support.signal.org/hc/en-us/articles/360007320771-Set-and-manage-disappearing-messages</0> Or, that they can use a pseudonym as their profile name on Signal."
+msgstr "ဥပမာ ဤစကားဝိုင်းမှ မက်ဆေ့ချ်များအတွက် Signal တွင် တိုတောင်းသော ပျောက်သွားသည့်မက်ဆေ့ချ် အချိန်မှတ်ကိရိယာကို သတ်မှတ်နိုင်ကြောင်း လူများကို သတိပေးပြီး ပြုလုပ်နည်းကို ညွှန်ပြလိုပေမည်- <0>https://support.signal.org/hc/en-us/articles/360007320771-Set-and-manage-disappearing-messages</0> သို့မဟုတ် Signal တွင် ပရိုဖိုင်အမည်အဖြစ် အမည်ဝှက်ကို အသုံးပြုနိုင်ကြောင်း။"
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "For our full terms of use and privacy policy, see <0>here</0>."
+msgstr "ကျွန်ုပ်တို့၏ အသုံးပြုမှုစည်းမျဉ်းများနှင့် ကိုယ်ရေးအချက်အလက်မူဝါဒ အပြည့်အစုံအတွက် <0>ဤနေရာ</0>တွင် ကြည့်ပါ။"
+
+#: app/_components/login.js
+#, fuzzy
+msgid "Forgot your password?"
+msgstr "စကားဝှက် မေ့နေပါသလား။"
+
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "From the alert poller's last check of each bot."
+msgstr "သတိပေးချက်စစ်ဆေးစနစ်၏ ဘော့တစ်ခုစီအတွက် နောက်ဆုံးစစ်ဆေးမှုမှ။"
+
+#. placeholder {0}: users.length
+#. placeholder {1}: templates.length
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Gave {0} users access to {1} templates."
+msgstr "အသုံးပြုသူ {0} ဦးကို ပုံစံခွက် {1} ခုသို့ ဝင်ရောက်ခွင့် ပေးလိုက်ပါပြီ။"
+
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "Generate"
+msgstr "ထုတ်လုပ်ရန်"
+
+#: app/_components/botLinkStatus.jsx
+#, fuzzy
+msgid "Generating a new QR code..."
+msgstr "QR ကုဒ်အသစ် ထုတ်လုပ်နေသည်..."
+
+#: app/_components/forms/basics.jsx
+#, fuzzy
+msgid "Give your bot a name. This is also the bot's Signal profile name, which is only set when the bot is linked, so changing it later won't update Signal until the bot is re-linked. (Note that special characters are not allowed.)"
+msgstr "သင့်ဘော့ကို အမည်ပေးပါ။ ၎င်းသည် ဘော့၏ Signal ပရိုဖိုင်အမည်လည်း ဖြစ်ပြီး ဘော့ကို ချိတ်ဆက်သည့်အခါမှသာ သတ်မှတ်သောကြောင့် နောက်မှ ပြောင်းလဲပါက ဘော့ကို ပြန်လည်ချိတ်ဆက်သည်အထိ Signal တွင် ပြောင်းလဲမည် မဟုတ်ပါ။ (အထူးသင်္ကေတများကို ခွင့်မပြုကြောင်း သတိပြုပါ။)"
+
+#: app/_components/confirmation/broadcast.js
+#: app/_components/confirmation/esim.js
+#: app/_components/confirmation/helpdesk.js
+#: app/_components/confirmation/tipline.js
+#: app/_components/confirmation/vpn.js
+#, fuzzy
+msgid "Go to <0>My Bots</0> to see your bots and create a new one. You will also be able to find the passcode there."
+msgstr "သင့်ဘော့များကို ကြည့်ရန်နှင့် အသစ်ဖန်တီးရန် <0>ကျွန်ုပ်၏ဘော့များ</0> သို့ သွားပါ။ လျှို့ဝှက်ကုဒ်ကိုလည်း ထိုနေရာတွင် ရှာတွေ့နိုင်ပါမည်။"
+
+#: app/_components/customCreate.jsx
+#, fuzzy
+msgid "Go to My Bots"
+msgstr "ကျွန်ုပ်၏ဘော့များသို့ သွားရန်"
+
+#: app/_components/needsSecondFactor.jsx
+#, fuzzy
+msgid "Go to Settings"
+msgstr "ဆက်တင်များသို့ သွားရန်"
+
+#: app/_components/verifyEmail.jsx
+#, fuzzy
+msgid "Go to your settings"
+msgstr "သင့်ဆက်တင်များသို့ သွားရန်"
+
+#: app/_components/forms/esim.jsx
+#, fuzzy
+msgid "Help section"
+msgstr "အကူအညီကဏ္ဍ"
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Here is your new bot summary:"
+msgstr "သင့်ဘော့အသစ်၏ အကျဉ်းချုပ်မှာ-"
+
+#: app/_lib/sampleTexts.js
+#, fuzzy
+msgid "Here you'll receive messages about <ADD TOPIC> from <WHO? (OPTIONAL)>. We use this channel so that we are not in a group, which can potentially compromise everyone in the group. We promise not to spam you, but you can leave at any time. If you reply to this number, we won't receive it. So if you want to contact us, please message <ADD SIGNAL USERNAME / EMAIL> who runs this group."
+msgstr "ဤနေရာတွင် <WHO? (OPTIONAL)> ထံမှ <ADD TOPIC> အကြောင်း မက်ဆေ့ချ်များကို လက်ခံရရှိပါမည်။ အဖွဲ့ထဲရှိ လူတိုင်းကို အန္တရာယ်ဖြစ်စေနိုင်သော အဖွဲ့ (group) တစ်ခုတွင် မပါဝင်စေရန် ဤချန်နယ်ကို ကျွန်ုပ်တို့ အသုံးပြုပါသည်။ စပမ်းမပို့ရန် ကတိပြုပါသည်၊ သို့သော် အချိန်မရွေး ထွက်ခွာနိုင်ပါသည်။ ဤနံပါတ်သို့ ပြန်စာပို့ပါက ကျွန်ုပ်တို့ လက်ခံရရှိမည် မဟုတ်ပါ။ ထို့ကြောင့် ကျွန်ုပ်တို့ကို ဆက်သွယ်လိုပါက ဤအဖွဲ့ကို လည်ပတ်သူ <ADD SIGNAL USERNAME / EMAIL> ထံ မက်ဆေ့ချ်ပို့ပါ။"
+
+#: app/_components/drawer/safetyTips.js
+#, fuzzy
+msgid "Here, you might want to encourage best digital safety practices that are best for your situation, context, and audience."
+msgstr "ဤနေရာတွင် သင့်အခြေအနေ၊ နောက်ခံနှင့် ပရိသတ်အတွက် အသင့်တော်ဆုံးသော ဒစ်ဂျစ်တယ်လုံခြုံရေး အလေ့အကျင့်ကောင်းများကို အားပေးလိုပေမည်။"
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid ""
+"Hi {username},\n"
+"\n"
+"{text}\n"
+"\n"
+"{footer}"
+msgstr ""
+"မင်္ဂလာပါ {username},\n"
+"\n"
+"{text}\n"
+"\n"
+"{footer}"
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid ""
+"Hi {username},\n"
+"\n"
+"Please confirm this email address for your Bitpart account by opening the link below. The link expires in 24 hours.\n"
+"\n"
+"{link}\n"
+"\n"
+"If you didn't ask for this, you can ignore this email."
+msgstr ""
+"မင်္ဂလာပါ {username},\n"
+"\n"
+"အောက်ပါလင့်ခ်ကို ဖွင့်ခြင်းဖြင့် သင့် Bitpart အကောင့်အတွက် ဤအီးမေးလ်လိပ်စာကို အတည်ပြုပါ။ လင့်ခ်သည် 24 နာရီအတွင်း သက်တမ်းကုန်ပါမည်။\n"
+"\n"
+"{link}\n"
+"\n"
+"သင် ဤသို့ မတောင်းဆိုခဲ့ပါက ဤအီးမေးလ်ကို လျစ်လျူရှုနိုင်ပါသည်။"
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid ""
+"Hi {username},\n"
+"\n"
+"Someone asked to reset the password for your Bitpart account. To choose a new password, open the link below. The link expires in 1 hour.\n"
+"\n"
+"{link}\n"
+"\n"
+"If you didn't ask for this, you can ignore this email. Your password won't change."
+msgstr ""
+"မင်္ဂလာပါ {username},\n"
+"\n"
+"တစ်စုံတစ်ဦးက သင့် Bitpart အကောင့်၏ စကားဝှက်ကို ပြန်လည်သတ်မှတ်ရန် တောင်းဆိုခဲ့ပါသည်။ စကားဝှက်အသစ် ရွေးရန် အောက်ပါလင့်ခ်ကို ဖွင့်ပါ။ လင့်ခ်သည် 1 နာရီအတွင်း သက်တမ်းကုန်ပါမည်။\n"
+"\n"
+"{link}\n"
+"\n"
+"သင် ဤသို့ မတောင်းဆိုခဲ့ပါက ဤအီးမေးလ်ကို လျစ်လျူရှုနိုင်ပါသည်။ သင့်စကားဝှက် ပြောင်းလဲမည် မဟုတ်ပါ။"
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid ""
+"Hi {username},\n"
+"\n"
+"The email address on your Bitpart account was changed to {newEmail}. This address will no longer be used for your account.\n"
+"\n"
+"If you didn't make this change, please contact us at contact@bitp.art."
+msgstr ""
+"မင်္ဂလာပါ {username},\n"
+"\n"
+"သင့် Bitpart အကောင့်ရှိ အီးမေးလ်လိပ်စာကို {newEmail} သို့ ပြောင်းလဲလိုက်ပါပြီ။ ဤလိပ်စာကို သင့်အကောင့်အတွက် အသုံးပြုတော့မည် မဟုတ်ပါ။\n"
+"\n"
+"သင် ဤပြောင်းလဲမှုကို မပြုလုပ်ခဲ့ပါက contact@bitp.art တွင် ကျွန်ုပ်တို့ကို ဆက်သွယ်ပါ။"
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid ""
+"Hi {username},\n"
+"\n"
+"The password for your Bitpart account was just changed, and you've been logged out everywhere.\n"
+"\n"
+"If you didn't make this change, reset your password straight away from the login page, or contact us at contact@bitp.art."
+msgstr ""
+"မင်္ဂလာပါ {username},\n"
+"\n"
+"သင့် Bitpart အကောင့်၏ စကားဝှက်ကို ယခုလေးတင် ပြောင်းလဲလိုက်ပြီး နေရာအားလုံးမှ ထွက်ပြီးပါပြီ။\n"
+"\n"
+"သင် ဤပြောင်းလဲမှုကို မပြုလုပ်ခဲ့ပါက ဝင်ရောက်ရန်စာမျက်နှာမှ သင့်စကားဝှက်ကို ချက်ချင်း ပြန်လည်သတ်မှတ်ပါ၊ သို့မဟုတ် contact@bitp.art တွင် ကျွန်ုပ်တို့ကို ဆက်သွယ်ပါ။"
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid ""
+"Hi {username},\n"
+"\n"
+"Your Bitpart sign-in code is {code}. It expires in {minutes} minutes.\n"
+"\n"
+"If you didn't just try to log in, someone else may know your password. Change it from your settings page."
+msgstr ""
+"မင်္ဂလာပါ {username},\n"
+"\n"
+"သင့် Bitpart ဝင်ရောက်ရန်ကုဒ်မှာ {code} ဖြစ်ပါသည်။ ၎င်းသည် {minutes} မိနစ်အတွင်း သက်တမ်းကုန်ပါမည်။\n"
+"\n"
+"သင် ယခုလေးတင် ဝင်ရောက်ရန် မကြိုးစားခဲ့ပါက အခြားသူတစ်ဦးက သင့်စကားဝှက်ကို သိနေနိုင်ပါသည်။ သင့်ဆက်တင်စာမျက်နှာမှ ၎င်းကို ပြောင်းပါ။"
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "how Bitpart works"
+msgstr "Bitpart အလုပ်လုပ်ပုံ"
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "How can someone using your bot edit or delete their data? <0>(For instance this may be asking you to delete it.)</0>"
+msgstr "သင့်ဘော့ကို အသုံးပြုသူတစ်ဦးသည် မိမိ၏ဒေတာကို မည်သို့ ပြင်ဆင် သို့မဟုတ် ဖျက်နိုင်သနည်း။ <0>(ဥပမာ ဖျက်ပေးရန် သင့်ကို တောင်းဆိုခြင်း ဖြစ်နိုင်ပါသည်။)</0>"
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "How is it processed? <0>(What will you do with the data you collect? How will you be storing it or using it?)</0>"
+msgstr "၎င်းကို မည်သို့ စီမံဆောင်ရွက်သနည်း။ <0>(သင်စုဆောင်းသော ဒေတာကို ဘာလုပ်မည်နည်း။ မည်သို့ သိမ်းဆည်းမည် သို့မဟုတ် အသုံးပြုမည်နည်း။)</0>"
+
+#: app/_components/forms/helpdesk.jsx
+#, fuzzy
+msgid "How long the users' information will be stored by your team, and who will have access to the information stored."
+msgstr "အသုံးပြုသူများ၏ အချက်အလက်ကို သင့်အဖွဲ့က မည်မျှကြာ သိမ်းဆည်းမည်နှင့် သိမ်းဆည်းထားသော အချက်အလက်ကို မည်သူ ကြည့်ရှုခွင့်ရှိမည်။"
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "How long will information be stored and used? <0>(What if someone accesses the information you are collecting, who isn't meant to? It's better to minimise what you have, and one way to do this is to regularly delete data.)</0>"
+msgstr "အချက်အလက်ကို မည်မျှကြာ သိမ်းဆည်းပြီး အသုံးပြုမည်နည်း။ <0>(ကြည့်ရှုခွင့်မရှိသူတစ်ဦးက သင်စုဆောင်းနေသော အချက်အလက်ကို ရယူသွားပါက ဘာဖြစ်မည်နည်း။ သင့်ထံရှိသည့်အရာကို အနည်းဆုံးဖြစ်အောင် ထားခြင်းက ပိုကောင်းပြီး ထိုသို့ပြုလုပ်ရန် နည်းလမ်းတစ်ခုမှာ ဒေတာကို ပုံမှန် ဖျက်ခြင်း ဖြစ်ပါသည်။)</0>"
+
+#: app/_components/forms/vpn.jsx
+#, fuzzy
+msgid "How long your users can expect to have to wait for a reply, eg., '24 hours' or '2 days' or '1 week'."
+msgstr "သင့်အသုံးပြုသူများ ပြန်စာအတွက် မည်မျှကြာ စောင့်ရနိုင်သည်၊ ဥပမာ '24 နာရီ' သို့မဟုတ် '2 ရက်' သို့မဟုတ် '1 ပတ်'။"
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "If possible, provide a way for people to contact you, like an email or phone number"
+msgstr "ဖြစ်နိုင်ပါက အီးမေးလ် သို့မဟုတ် ဖုန်းနံပါတ်ကဲ့သို့ လူများ သင့်ကို ဆက်သွယ်နိုင်မည့် နည်းလမ်းတစ်ခု ပေးပါ"
+
+#: app/_components/drawer/safetyTips.js
+#, fuzzy
+msgid "If you are planning an upcoming action, you may want to remind people to leave their phone at home if possible. If they must bring their phone, to delete photos you do not want others to see, delete messages and chats; delete apps; and set disappearing message times to 1 hour."
+msgstr "လာမည့် လှုပ်ရှားမှုတစ်ခုကို စီစဉ်နေပါက ဖြစ်နိုင်လျှင် ဖုန်းကို အိမ်တွင် ထားခဲ့ရန် လူများကို သတိပေးလိုပေမည်။ ဖုန်းယူလာရမည်ဆိုပါက အခြားသူများ မမြင်စေလိုသော ဓာတ်ပုံများကို ဖျက်ရန်၊ မက်ဆေ့ချ်များနှင့် ချက်တင်များကို ဖျက်ရန်၊ အက်ပ်များကို ဖျက်ရန်နှင့် ပျောက်သွားသည့်မက်ဆေ့ချ် အချိန်ကို 1 နာရီ သတ်မှတ်ရန်။"
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "If you do not have a privacy policy, now is the time to think about data for the chatbot you are building."
+msgstr "သင့်တွင် ကိုယ်ရေးအချက်အလက်မူဝါဒ မရှိပါက သင်တည်ဆောက်နေသော ချက်ဘော့အတွက် ဒေတာအကြောင်း စဉ်းစားရန် အချိန်ကျပြီ ဖြစ်ပါသည်။"
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "If you have a full privacy policy, we recommend linking to it at the end of your message"
+msgstr "သင့်တွင် ကိုယ်ရေးအချက်အလက်မူဝါဒ အပြည့်အစုံ ရှိပါက သင့်မက်ဆေ့ချ်၏ အဆုံးတွင် ၎င်းသို့ လင့်ခ်ချိတ်ရန် အကြံပြုပါသည်"
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "If you link your personal Signal account, the bot will reply to everyone who messages you."
+msgstr "သင့်ကိုယ်ပိုင် Signal အကောင့်ကို ချိတ်ဆက်ပါက သင့်ထံ မက်ဆေ့ချ်ပို့သူတိုင်းကို ဘော့က ပြန်စာပို့ပါမည်။"
+
+#: app/_components/forms/vpn.jsx
+#, fuzzy
+msgid "If you need Frequently Asked Questions, we recommend four (4) or fewer question/answer combos. Start with your most asked question at the top. Keep in mind Bitpart will automatically add an 'other' question for a freeform ask from a user."
+msgstr "မေးလေ့ရှိသော မေးခွန်းများ လိုအပ်ပါက မေးခွန်း/အဖြေ လေး (4) ခု သို့မဟုတ် ထို့ထက်နည်းရန် အကြံပြုပါသည်။ အမေးအများဆုံး မေးခွန်းကို ထိပ်ဆုံးတွင် ထားပါ။ အသုံးပြုသူတစ်ဦး လွတ်လပ်စွာ မေးမြန်းနိုင်ရန် Bitpart က 'အခြား' မေးခွန်းကို အလိုအလျောက် ထည့်ပေးမည်ကို သတိပြုပါ။"
+
+#: app/_components/drawer/tiplineMyData.js
+#, fuzzy
+msgid "If you would like your data deleted from our systems, please contact [ADD CONTACT METHOD]."
+msgstr "သင့်ဒေတာကို ကျွန်ုပ်တို့၏ စနစ်များမှ ဖျက်စေလိုပါက [ADD CONTACT METHOD] ကို ဆက်သွယ်ပါ။"
+
+#: app/_components/forms/broadcast.jsx
+#, fuzzy
+msgid "If your channel needs Frequently Asked Questions, we recommend four (4) or fewer question/answer combos. Start with your most asked question at the top. Keep in mind Bitpart will automatically add an 'other' question for a freeform ask from a user."
+msgstr "သင့်ချန်နယ်အတွက် မေးလေ့ရှိသော မေးခွန်းများ လိုအပ်ပါက မေးခွန်း/အဖြေ လေး (4) ခု သို့မဟုတ် ထို့ထက်နည်းရန် အကြံပြုပါသည်။ အမေးအများဆုံး မေးခွန်းကို ထိပ်ဆုံးတွင် ထားပါ။ အသုံးပြုသူတစ်ဦး လွတ်လပ်စွာ မေးမြန်းနိုင်ရန် Bitpart က 'အခြား' မေးခွန်းကို အလိုအလျောက် ထည့်ပေးမည်ကို သတိပြုပါ။"
+
+#: app/_components/privacyConsent.jsx
+#, fuzzy
+msgid "In addition, we store login and logout information through cookies, which includes your username. This is necessary for us to deliver login and logout functionality."
+msgstr "ထို့အပြင် သင့်အသုံးပြုသူအမည် အပါအဝင် ဝင်ရောက်ခြင်းနှင့် ထွက်ခြင်း အချက်အလက်များကို cookie များမှတစ်ဆင့် သိမ်းဆည်းပါသည်။ ဝင်ရောက်ခြင်းနှင့် ထွက်ခြင်း လုပ်ဆောင်ချက်ကို ပေးဆောင်ရန် ၎င်းသည် လိုအပ်ပါသည်။"
+
+#: app/_components/privacyConsent.jsx
+#, fuzzy
+msgid "In order to use Bitpart, we require active consent to our Terms of Use and Privacy Policy."
+msgstr "Bitpart ကို အသုံးပြုရန် ကျွန်ုပ်တို့၏ အသုံးပြုမှုစည်းမျဉ်းများနှင့် ကိုယ်ရေးအချက်အလက်မူဝါဒကို တက်ကြွစွာ သဘောတူရန် လိုအပ်ပါသည်။"
+
+#: app/_components/forms/esim.jsx
+#, fuzzy
+msgid "Include helpful instructions for what a user should do if their eSIM is not working."
+msgstr "အသုံးပြုသူ၏ eSIM အလုပ်မလုပ်ပါက ဘာလုပ်ရမည်ကို အထောက်အကူဖြစ်သော လမ်းညွှန်ချက်များ ထည့်သွင်းပါ။"
+
+#: app/_components/forms/broadcast.jsx
+#, fuzzy
+msgid "Include safety tips for the recipients, such as what to do in an emergency or best practices for digital security hygiene."
+msgstr "အရေးပေါ်အခြေအနေတွင် ဘာလုပ်ရမည် သို့မဟုတ် ဒစ်ဂျစ်တယ်လုံခြုံရေး အလေ့အကျင့်ကောင်းများကဲ့သို့ လက်ခံသူများအတွက် လုံခြုံရေး အကြံပြုချက်များ ထည့်သွင်းပါ။"
+
+#: app/_components/login.js
+#, fuzzy
+msgid "Invalid credentials. Please try again."
+msgstr "အထောက်အထားများ မမှန်ကန်ပါ။ ထပ်ကြိုးစားပါ။"
+
+#: app/_components/forms/summary.jsx
+#, fuzzy
+msgid "Invalid Fields"
+msgstr "မမှန်ကန်သော အကွက်များ"
+
+#: app/_components/languageMenu.jsx
+#: app/_components/languageSelect.jsx
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "Language"
+msgstr "ဘာသာစကား"
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Log in with your device's fingerprint, face or screen lock instead of your password. Logging in with a passkey doesn't ask for a code."
+msgstr "သင့်စကားဝှက်အစား သင့်စက်၏ လက်ဗွေ၊ မျက်နှာ သို့မဟုတ် မျက်နှာပြင်လော့ခ်ဖြင့် ဝင်ရောက်ပါ။ passkey ဖြင့် ဝင်ရောက်ပါက ကုဒ်မတောင်းပါ။"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Logged out of {count} sessions."
+msgstr "ဆက်ရှင် {count} ခုမှ ထွက်ပြီးပါပြီ။"
+
+#: app/_components/header.js
+#: app/_components/header.js
+#: app/_components/verifyEmail.jsx
+#, fuzzy
+msgid "Login"
+msgstr "ဝင်ရောက်ရန်"
+
+#: app/_components/header.js
+#: app/_components/header.js
+#, fuzzy
+msgid "Logout"
+msgstr "ထွက်ရန်"
+
+#: app/_components/header.js
+#: app/_components/header.js
+#, fuzzy
+msgid "Logout not successful. Contact an administrator."
+msgstr "ထွက်ခြင်း မအောင်မြင်ပါ။ စီမံသူကို ဆက်သွယ်ပါ။"
+
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "Maintenance mode"
+msgstr "ပြုပြင်ထိန်းသိမ်းမှု မုဒ်"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Maintenance mode is off."
+msgstr "ပြုပြင်ထိန်းသိမ်းမှု မုဒ် ပိတ်ထားပါသည်။"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Maintenance mode is on. Only admins can use the dashboard."
+msgstr "ပြုပြင်ထိန်းသိမ်းမှု မုဒ် ဖွင့်ထားပါသည်။ စီမံသူများသာ dashboard ကို အသုံးပြုနိုင်ပါသည်။"
+
+#: app/_components/maintenance.jsx
+#, fuzzy
+msgid "Maintenance mode is on. Only admins can use the dashboard. Turn it off in <0>Manage</0>."
+msgstr "ပြုပြင်ထိန်းသိမ်းမှု မုဒ် ဖွင့်ထားပါသည်။ စီမံသူများသာ dashboard ကို အသုံးပြုနိုင်ပါသည်။ <0>စီမံခန့်ခွဲရန်</0> တွင် ပိတ်ပါ။"
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Make new backup codes"
+msgstr "အရန်ကုဒ်အသစ်များ ပြုလုပ်ရန်"
+
+#: app/_components/header.js
+#: app/_components/header.js
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "Manage"
+msgstr "စီမံခန့်ခွဲရန်"
+
+#: app/_components/manageAddUser.jsx
+#, fuzzy
+msgid "Mark the email as confirmed"
+msgstr "အီးမေးလ်ကို အတည်ပြုပြီးအဖြစ် မှတ်သားရန်"
+
+#: app/_components/forms/vpn.jsx
+#, fuzzy
+msgid "Max downloads"
+msgstr "အများဆုံး ဒေါင်းလုဒ်အရေအတွက်"
+
+#: app/_components/manageEmailUsers.jsx
+#, fuzzy
+msgid "Message"
+msgstr "မက်ဆေ့ချ်"
+
+#. placeholder {0}: props?.passcode
+#: app/_components/confirmation/esim.js
+#, fuzzy
+msgid "Message your bot the following passcode from a Signal account you'd like to use to provide human support: <0>{0}</0>"
+msgstr "လူ၏အကူအညီ ပေးရန် အသုံးပြုလိုသော Signal အကောင့်မှ အောက်ပါ လျှို့ဝှက်ကုဒ်ကို သင့်ဘော့ထံ မက်ဆေ့ချ်ပို့ပါ- <0>{0}</0>"
+
+#. placeholder {0}: props?.passcode
+#: app/_components/confirmation/helpdesk.js
+#, fuzzy
+msgid "Message your bot with the following passcode from a Signal account you'd like to use to provide human support: <0>{0}</0>"
+msgstr "လူ၏အကူအညီ ပေးရန် အသုံးပြုလိုသော Signal အကောင့်မှ အောက်ပါ လျှို့ဝှက်ကုဒ်ဖြင့် သင့်ဘော့ထံ မက်ဆေ့ချ်ပို့ပါ- <0>{0}</0>"
+
+#. placeholder {0}: props?.passcode
+#: app/_components/confirmation/broadcast.js
+#, fuzzy
+msgid "Message your bot with the following passcode to establish you as a broadcaster: <0>{0}</0>"
+msgstr "သင့်ကို ထုတ်လွှင့်သူအဖြစ် သတ်မှတ်ရန် အောက်ပါ လျှို့ဝှက်ကုဒ်ဖြင့် သင့်ဘော့ထံ မက်ဆေ့ချ်ပို့ပါ- <0>{0}</0>"
+
+#. placeholder {0}: props?.passcode
+#: app/_components/confirmation/vpn.js
+#, fuzzy
+msgid "Message your bot with the following passcode to establish you as a provider of human support: <0>{0}</0>"
+msgstr "သင့်ကို လူ၏အကူအညီ ပေးသူအဖြစ် သတ်မှတ်ရန် အောက်ပါ လျှို့ဝှက်ကုဒ်ဖြင့် သင့်ဘော့ထံ မက်ဆေ့ချ်ပို့ပါ- <0>{0}</0>"
+
+#: app/_components/confirmation/broadcast.js
+#: app/_components/confirmation/esim.js
+#: app/_components/confirmation/helpdesk.js
+#: app/_components/confirmation/tipline.js
+#: app/_components/confirmation/vpn.js
+#, fuzzy
+msgid "Message your bot with the word \"Admin\" at any time to enter your passcode."
+msgstr "သင့်လျှို့ဝှက်ကုဒ်ကို ထည့်ရန် \"admin\" ဟူသော စကားလုံးဖြင့် သင့်ဘော့ထံ အချိန်မရွေး မက်ဆေ့ချ်ပို့ပါ။"
+
+#: app/_components/forms/basics.jsx
+#, fuzzy
+msgid "Messages in new conversations with the bot will disappear after this amount of time."
+msgstr "ဘော့နှင့် စကားဝိုင်းအသစ်များရှိ မက်ဆေ့ချ်များသည် ဤအချိန်ကာလ ကြာပြီးနောက် ပျောက်သွားပါမည်။"
+
+#: app/_components/botsList.jsx
+#, fuzzy
+msgid "My bots"
+msgstr "ကျွန်ုပ်၏ဘော့များ"
+
+#: app/_components/header.js
+#: app/_components/header.js
+#, fuzzy
+msgid "My Bots"
+msgstr "ကျွန်ုပ်၏ဘော့များ"
+
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "Name"
+msgstr "အမည်"
+
+#: app/_lib/forms.js
+#, fuzzy
+msgid "Name is required"
+msgstr "အမည် လိုအပ်ပါသည်"
+
+#: app/_components/forms/broadcast.jsx
+#, fuzzy
+msgid "Name your channel. This is the name that is visible to your users. It can mirror the bot name, organization name, or be different."
+msgstr "သင့်ချန်နယ်ကို အမည်ပေးပါ။ ၎င်းသည် သင့်အသုံးပြုသူများ မြင်ရမည့် အမည်ဖြစ်ပါသည်။ ဘော့အမည်၊ အဖွဲ့အစည်းအမည်နှင့် တူနိုင်သလို ကွဲပြားနိုင်ပါသည်။"
+
+#: app/_components/forms/helpdesk.jsx
+#, fuzzy
+msgid "Name your helpdesk. This is the name that is visible to your users. It can mirror the bot name, organization name, or be different."
+msgstr "သင့်အကူအညီဌာနကို အမည်ပေးပါ။ ၎င်းသည် သင့်အသုံးပြုသူများ မြင်ရမည့် အမည်ဖြစ်ပါသည်။ ဘော့အမည်၊ အဖွဲ့အစည်းအမည်နှင့် တူနိုင်သလို ကွဲပြားနိုင်ပါသည်။"
+
+#: app/_components/forms/tipline.jsx
+#, fuzzy
+msgid "Name your tipline. This is the name that is visible to your users. It can mirror the bot name, organization name, or be different."
+msgstr "သင့်သတင်းပေးလိုင်းကို အမည်ပေးပါ။ ၎င်းသည် သင့်အသုံးပြုသူများ မြင်ရမည့် အမည်ဖြစ်ပါသည်။ ဘော့အမည်၊ အဖွဲ့အစည်းအမည်နှင့် တူနိုင်သလို ကွဲပြားနိုင်ပါသည်။"
+
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "New admin code"
+msgstr "စီမံသူကုဒ်အသစ်"
+
+#: app/_actions/security.js
+#, fuzzy
+msgid "New backup codes made. Your old ones no longer work."
+msgstr "အရန်ကုဒ်အသစ်များ ပြုလုပ်ပြီးပါပြီ။ သင့်ကုဒ်ဟောင်းများ အလုပ်မလုပ်တော့ပါ။"
+
+#: app/_components/manageEditUser.jsx
+#, fuzzy
+msgid "New email address"
+msgstr "အီးမေးလ်လိပ်စာအသစ်"
+
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "New password"
+msgstr "စကားဝှက်အသစ်"
+
+#: app/_components/managePager.jsx
+#, fuzzy
+msgid "Next"
+msgstr "ရှေ့သို့"
+
+#: app/_actions/security.js
+#, fuzzy
+msgid "No authenticator app is set up."
+msgstr "authenticator အက်ပ် သတ်မှတ်ထားခြင်း မရှိပါ။"
+
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "No bots match."
+msgstr "ကိုက်ညီသော ဘော့ မရှိပါ။"
+
+#: app/_components/manageEditUser.jsx
+#, fuzzy
+msgid "No passkeys."
+msgstr "passkey မရှိပါ။"
+
+#: app/_components/manageEditUser.jsx
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "No templates yet."
+msgstr "ပုံစံခွက် မရှိသေးပါ။"
+
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "No users chosen yet."
+msgstr "အသုံးပြုသူ မရွေးရသေးပါ။"
+
+#: app/_components/manageUsers.jsx
+#, fuzzy
+msgid "No users match."
+msgstr "ကိုက်ညီသော အသုံးပြုသူ မရှိပါ။"
+
+#: app/_components/privacyConsent.jsx
+#, fuzzy
+msgid "No, take me back"
+msgstr "မဟုတ်ပါ၊ နောက်သို့ ပြန်ပို့ပါ"
+
+#: app/_components/notAuthenticated.jsx
+#, fuzzy
+msgid "Not authenticated"
+msgstr "အထောက်အထား မစစ်ဆေးရသေးပါ"
+
+#: app/_components/manageAudit.jsx
+#, fuzzy
+msgid "Nothing has been logged yet."
+msgstr "မှတ်တမ်းတင်ထားသည့်အရာ မရှိသေးပါ။"
+
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "Notifications"
+msgstr "အသိပေးချက်များ"
+
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "Off"
+msgstr "ပိတ်"
+
+#: app/_components/forms/broadcast.jsx
+#, fuzzy
+msgid "Offer a short description of why you set up this broadcast channel, who manages it, and why messages will be sent."
+msgstr "ဤထုတ်လွှင့်ချန်နယ်ကို အဘယ်ကြောင့် တည်ထောင်ခဲ့သည်၊ မည်သူ စီမံခန့်ခွဲသည်နှင့် မက်ဆေ့ချ်များကို အဘယ်ကြောင့် ပို့မည်ကို အတိုချုပ် ဖော်ပြပါ။"
+
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "On"
+msgstr "ဖွင့်"
+
+#: app/_components/linkInstructions.jsx
+#, fuzzy
+msgid "On your phone, open Signal and navigate to Signal Settings > Linked devices."
+msgstr "သင့်ဖုန်းတွင် Signal ကိုဖွင့်ပြီး Signal Settings > Linked devices သို့ သွားပါ။"
+
+#: app/_components/challenge.jsx
+#, fuzzy
+msgid "Open <0>signalcaptchas.org</0> on a computer and complete the captcha."
+msgstr "ကွန်ပျူတာတစ်လုံးတွင် <0>signalcaptchas.org</0> ကိုဖွင့်ပြီး captcha ကို ဖြေရှင်းပါ။"
+
+#. placeholder {0}: props?.passcode
+#: app/_components/confirmation/tipline.js
+#, fuzzy
+msgid "Optional: If you would like the tips forwarded to a different number than the one to which your bot is connected, send the following passcode from that number: <0>{0}</0>"
+msgstr "ရွေးချယ်နိုင်သည်- သင့်ဘော့ ချိတ်ဆက်ထားသော နံပါတ်မှလွဲ၍ အခြားနံပါတ်တစ်ခုသို့ သတင်းများကို ထပ်ဆင့်ပို့စေလိုပါက ထိုနံပါတ်မှ အောက်ပါ လျှို့ဝှက်ကုဒ်ကို ပို့ပါ- <0>{0}</0>"
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Or start from a custom bot made for you:"
+msgstr "သို့မဟုတ် သင့်အတွက် ပြုလုပ်ထားသော စိတ်ကြိုက်ဘော့တစ်ခုမှ စတင်ပါ-"
+
+#. placeholder {0}: bot.owner
+#. placeholder {1}: bot.instance
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "Owned by {0}, on {1}."
+msgstr "ပိုင်ရှင်- {0}၊ {1} ပေါ်တွင်။"
+
+#: app/_components/managePager.jsx
+#, fuzzy
+msgid "Page {page} of {pages} ({total} total)"
+msgstr "စာမျက်နှာ {page} / {pages} (စုစုပေါင်း {total})"
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Passkey name"
+msgstr "Passkey အမည်"
+
+#: app/_actions/security.js
+#, fuzzy
+msgid "Passkey removed."
+msgstr "Passkey ကို ဖယ်ရှားပြီးပါပြီ။"
+
+#: app/_actions/security.js
+#, fuzzy
+msgid "Passkey renamed."
+msgstr "Passkey ကို အမည်ပြောင်းပြီးပါပြီ။"
+
+#: app/_components/manage.jsx
+#: app/_components/manageEditUser.jsx
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Passkeys"
+msgstr "Passkey များ"
+
+#: app/_components/login.js
+#: app/_components/manageAddUser.jsx
+#: app/_components/manageAddUser.jsx
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "Password"
+msgstr "စကားဝှက်"
+
+#: app/_components/manageEditUser.jsx
+#, fuzzy
+msgid "Password and sessions"
+msgstr "စကားဝှက်နှင့် ဆက်ရှင်များ"
+
+#: app/_lib/definitions.js
+#, fuzzy
+msgid "Password must contain at least {length} characters"
+msgstr "စကားဝှက်တွင် အနည်းဆုံး စာလုံး {length} လုံး ပါဝင်ရမည်"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Password reset link sent."
+msgstr "စကားဝှက် ပြန်လည်သတ်မှတ်ရန် လင့်ခ် ပို့ပြီးပါပြီ။"
+
+#: app/_actions/admin.js
+#: app/_actions/register.js
+#, fuzzy
+msgid "Passwords do not match."
+msgstr "စကားဝှက်များ မကိုက်ညီပါ။"
+
+#: app/_components/challenge.jsx
+#, fuzzy
+msgid "Paste the link below. It starts with"
+msgstr "လင့်ခ်ကို အောက်တွင် ကူးထည့်ပါ။ ၎င်းသည် အောက်ပါဖြင့် စတင်ပါသည်"
+
+#: app/_actions/linkBot.js
+#, fuzzy
+msgid "Paste the whole link from the \"Open Signal\" button. It starts with signalcaptcha://"
+msgstr "\"Open Signal\" ခလုတ်မှ လင့်ခ်တစ်ခုလုံးကို ကူးထည့်ပါ။ ၎င်းသည် signalcaptcha:// ဖြင့် စတင်ပါသည်"
+
+#: app/_components/drawer/tiplineMyData.js
+#, fuzzy
+msgid "Personal data attached to your tip is any information that is visible on your Signal profile (e.g. your profile name, your phone number if you choose to share or username if visible). Remember, you can adjust your Signal profile settings to give you more anonymity."
+msgstr "သင့်သတင်းနှင့် တွဲပါလာသော ကိုယ်ရေးအချက်အလက်ဆိုသည်မှာ သင့် Signal ပရိုဖိုင်တွင် မြင်ရသော မည်သည့်အချက်အလက်မဆို ဖြစ်ပါသည် (ဥပမာ သင့်ပရိုဖိုင်အမည်၊ မျှဝေရန် ရွေးထားပါက သင့်ဖုန်းနံပါတ် သို့မဟုတ် မြင်ရပါက အသုံးပြုသူအမည်)။ အမည်မဖော်နိုင်မှု ပိုမိုရရှိစေရန် သင့် Signal ပရိုဖိုင်ဆက်တင်များကို ချိန်ညှိနိုင်ကြောင်း သတိရပါ။"
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Please <0>return to My Bots</0> and either complete the privacy consent form, or delete a bot if you would like to create a new one."
+msgstr "<0>ကျွန်ုပ်၏ဘော့များသို့ ပြန်သွားပြီး</0> ကိုယ်ရေးအချက်အလက်ဆိုင်ရာ သဘောတူညီချက်ပုံစံကို ဖြည့်ပါ၊ သို့မဟုတ် ဘော့အသစ် ဖန်တီးလိုပါက ဘော့တစ်ခုကို ဖျက်ပါ။"
+
+#: app/_components/forms/esim.jsx
+#, fuzzy
+msgid "Please add instructions for the steps people should take in order to activate their eSIM. The eSIM provider may have instructions you can copy and paste here. If the text is long you could link to a web page, but remember that people in low connectivity settings may be more able to receive a message on Signal than open a web page."
+msgstr "လူများ ၎င်းတို့၏ eSIM ကို အသက်သွင်းရန် လုပ်ဆောင်ရမည့် အဆင့်များအတွက် လမ်းညွှန်ချက်များ ထည့်ပါ။ eSIM ဝန်ဆောင်မှုပေးသူတွင် ဤနေရာသို့ ကူးထည့်နိုင်သော လမ်းညွှန်ချက်များ ရှိနိုင်ပါသည်။ စာသားရှည်ပါက ဝဘ်စာမျက်နှာတစ်ခုသို့ လင့်ခ်ချိတ်နိုင်သော်လည်း အင်တာနက်ချိတ်ဆက်မှု အားနည်းသောနေရာရှိ လူများသည် ဝဘ်စာမျက်နှာဖွင့်ခြင်းထက် Signal တွင် မက်ဆေ့ချ်လက်ခံခြင်းက ပိုလွယ်ကူနိုင်ကြောင်း သတိရပါ။"
+
+#: app/_components/forms/vpn.jsx
+#, fuzzy
+msgid "Please add instructions for the steps people should take in order to use their VPN code. The  VPN provider may have instructions you can copy and paste here. If the text is long you could link to a web page, but remember that people in low connectivity settings may be more able to receive a message on Signal than open a web page."
+msgstr "လူများ ၎င်းတို့၏ VPN ကုဒ်ကို အသုံးပြုရန် လုပ်ဆောင်ရမည့် အဆင့်များအတွက် လမ်းညွှန်ချက်များ ထည့်ပါ။ VPN ဝန်ဆောင်မှုပေးသူတွင် ဤနေရာသို့ ကူးထည့်နိုင်သော လမ်းညွှန်ချက်များ ရှိနိုင်ပါသည်။ စာသားရှည်ပါက ဝဘ်စာမျက်နှာတစ်ခုသို့ လင့်ခ်ချိတ်နိုင်သော်လည်း အင်တာနက်ချိတ်ဆက်မှု အားနည်းသောနေရာရှိ လူများသည် ဝဘ်စာမျက်နှာဖွင့်ခြင်းထက် Signal တွင် မက်ဆေ့ချ်လက်ခံခြင်းက ပိုလွယ်ကူနိုင်ကြောင်း သတိရပါ။"
+
+#: app/_components/maintenance.jsx
+#, fuzzy
+msgid "Please check back soon. Your bots keep running as usual in the meantime."
+msgstr "မကြာမီ ပြန်လာကြည့်ပါ။ ထိုအတောအတွင်း သင့်ဘော့များသည် ပုံမှန်အတိုင်း ဆက်လက်လည်ပတ်နေပါမည်။"
+
+#: app/_components/forms/esim.jsx
+#, fuzzy
+msgid "Please provide a CSV file of your eSIM codes for use. Note that the list should only include the mobile network and the code. You must download the following template, save and export as a .csv, and upload it here. Do not make any changes to the header row."
+msgstr "အသုံးပြုရန် သင့် eSIM ကုဒ်များပါသော CSV ဖိုင်ကို ပေးပါ။ စာရင်းတွင် မိုဘိုင်းကွန်ရက်နှင့် ကုဒ်ကိုသာ ထည့်သွင်းရမည်ကို သတိပြုပါ။ အောက်ပါ ပုံစံခွက်ကို ဒေါင်းလုဒ်လုပ်ပြီး .csv အဖြစ် သိမ်းဆည်း၍ ထုတ်ယူကာ ဤနေရာတွင် အပ်လုဒ်လုပ်ရပါမည်။ ခေါင်းစီးအတန်းကို မည်သည့်ပြောင်းလဲမှုမျှ မပြုလုပ်ပါနှင့်။"
+
+#: app/_components/forms/vpn.jsx
+#, fuzzy
+msgid "Please provide a CSV file of your VPN codes for use. Note that the list should only include the provider and the code. You must download the following template, save and export as a .csv, and upload it here. Do not make any changes to the header row."
+msgstr "အသုံးပြုရန် သင့် VPN ကုဒ်များပါသော CSV ဖိုင်ကို ပေးပါ။ စာရင်းတွင် ဝန်ဆောင်မှုပေးသူနှင့် ကုဒ်ကိုသာ ထည့်သွင်းရမည်ကို သတိပြုပါ။ အောက်ပါ ပုံစံခွက်ကို ဒေါင်းလုဒ်လုပ်ပြီး .csv အဖြစ် သိမ်းဆည်း၍ ထုတ်ယူကာ ဤနေရာတွင် အပ်လုဒ်လုပ်ရပါမည်။ ခေါင်းစီးအတန်းကို မည်သည့်ပြောင်းလဲမှုမျှ မပြုလုပ်ပါနှင့်။"
+
+#: app/_components/verifyEmail.jsx
+#, fuzzy
+msgid "Press the button below to confirm your email address."
+msgstr "သင့်အီးမေးလ်လိပ်စာကို အတည်ပြုရန် အောက်ပါခလုတ်ကို နှိပ်ပါ။"
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Prev"
+msgstr "ယခင်"
+
+#: app/_components/managePager.jsx
+#, fuzzy
+msgid "Previous"
+msgstr "ယခင်"
+
+#: app/_lib/forms.js
+#, fuzzy
+msgid "Privacy policy is required"
+msgstr "ကိုယ်ရေးအချက်အလက်မူဝါဒ လိုအပ်ပါသည်"
+
+#: app/_components/customCreate.jsx
+#: app/_components/forms/broadcast.jsx
+#: app/_components/forms/custom.jsx
+#: app/_components/forms/esim.jsx
+#: app/_components/forms/helpdesk.jsx
+#: app/_components/forms/tipline.jsx
+#: app/_components/forms/vpn.jsx
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "Public name"
+msgstr "အများမြင်အမည်"
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "QR code for your authenticator app"
+msgstr "သင့် authenticator အက်ပ်အတွက် QR ကုဒ်"
+
+#: app/_components/forms/broadcast.jsx
+#: app/_components/forms/helpdesk.jsx
+#: app/_components/forms/vpn.jsx
+#, fuzzy
+msgid "Question"
+msgstr "မေးခွန်း"
+
+#: app/_lib/forms.js
+#, fuzzy
+msgid "Question is required"
+msgstr "မေးခွန်း လိုအပ်ပါသည်"
+
+#. placeholder {0}: bot.botName
+#: app/_components/botLinkStatus.jsx
+#, fuzzy
+msgid "Re-link {0} to Signal"
+msgstr "{0} ကို Signal နှင့် ပြန်လည်ချိတ်ဆက်ရန်"
+
+#: app/_components/botLinkStatus.jsx
+#, fuzzy
+msgid "Re-link this bot"
+msgstr "ဤဘော့ကို ပြန်လည်ချိတ်ဆက်ရန်"
+
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "Re-save selected"
+msgstr "ရွေးထားသည်များကို ပြန်လည်သိမ်းဆည်းရန်"
+
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "Re-save to bitpart"
+msgstr "bitpart တွင် ပြန်လည်သိမ်းဆည်းရန်"
+
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "Relink"
+msgstr "ပြန်လည်ချိတ်ဆက်ရန်"
+
+#: app/_components/manageEditUser.jsx
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Remove"
+msgstr "ဖယ်ရှားရန်"
+
+#: app/_components/manageEditUser.jsx
+#, fuzzy
+msgid "Remove all passkeys"
+msgstr "passkey အားလုံးကို ဖယ်ရှားရန်"
+
+#: app/_components/manageEditUser.jsx
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "Remove email"
+msgstr "အီးမေးလ်ကို ဖယ်ရှားရန်"
+
+#: app/_components/languageTabs.jsx
+#, fuzzy
+msgid "Remove this language"
+msgstr "ဤဘာသာစကားကို ဖယ်ရှားရန်"
+
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "Remove your email address. You won't be able to reset your password if you forget it."
+msgstr "သင့်အီးမေးလ်လိပ်စာကို ဖယ်ရှားပါ။ သင့်စကားဝှက်ကို မေ့သွားပါက ပြန်လည်သတ်မှတ်နိုင်မည် မဟုတ်ပါ။"
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Rename"
+msgstr "အမည်ပြောင်းရန်"
+
+#: app/_components/resetPassword.jsx
+#, fuzzy
+msgid "Request a new link"
+msgstr "လင့်ခ်အသစ် တောင်းဆိုရန်"
+
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "Resend confirmation email"
+msgstr "အတည်ပြုအီးမေးလ်ကို ထပ်ပို့ရန်"
+
+#: app/_components/resetPassword.jsx
+#, fuzzy
+msgid "Reset password"
+msgstr "စကားဝှက် ပြန်လည်သတ်မှတ်ရန်"
+
+#: app/_components/manageEditUser.jsx
+#, fuzzy
+msgid "Reset two-step verification"
+msgstr "နှစ်ဆင့်အတည်ပြုခြင်းကို ပြန်လည်သတ်မှတ်ရန်"
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid "Reset your Bitpart password"
+msgstr "သင့် Bitpart စကားဝှက်ကို ပြန်လည်သတ်မှတ်ပါ"
+
+#: app/_components/resetPassword.jsx
+#, fuzzy
+msgid "Resetting your password logs you out on every device."
+msgstr "သင့်စကားဝှက်ကို ပြန်လည်သတ်မှတ်ခြင်းဖြင့် စက်အားလုံးမှ ထွက်သွားပါမည်။"
+
+#: app/_components/forms/helpdesk.jsx
+#: app/_components/forms/vpn.jsx
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "Response time"
+msgstr "တုံ့ပြန်ချိန်"
+
+#: app/(helpful)/error/page.jsx
+#, fuzzy
+msgid "Return to login"
+msgstr "ဝင်ရောက်ရန် စာမျက်နှာသို့ ပြန်သွားရန်"
+
+#: app/_components/confirmation/tipline.js
+#, fuzzy
+msgid "Review the <0>FAQ</0> for more information on next steps."
+msgstr "နောက်အဆင့်များအကြောင်း နောက်ထပ်အချက်အလက်များအတွက် <0>FAQ</0> ကို ကြည့်ပါ။"
+
+#: app/_components/managePager.jsx
+#, fuzzy
+msgid "Rows per page"
+msgstr "တစ်မျက်နှာလျှင် အတန်းအရေအတွက်"
+
+#: app/_components/forms/broadcast.jsx
+#, fuzzy
+msgid "Safety tips"
+msgstr "လုံခြုံရေး အကြံပြုချက်များ"
+
+#: app/_components/languageSelect.jsx
+#, fuzzy
+msgid "Same as my browser"
+msgstr "ကျွန်ုပ်၏ ဘရောက်ဇာနှင့် တူညီစွာ"
+
+#: app/_components/manageBots.jsx
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Save"
+msgstr "သိမ်းဆည်းရန်"
+
+#: app/_components/manageEditUser.jsx
+#, fuzzy
+msgid "Save limit"
+msgstr "ကန့်သတ်ချက်ကို သိမ်းဆည်းရန်"
+
+#: app/_components/manageEditUser.jsx
+#, fuzzy
+msgid "Save templates"
+msgstr "ပုံစံခွက်များကို သိမ်းဆည်းရန်"
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Save these somewhere safe. Each one works once, if you can't use your other sign-in method. You won't be able to see them again."
+msgstr "ဤကုဒ်များကို လုံခြုံသောနေရာတွင် သိမ်းထားပါ။ သင့်အခြားဝင်ရောက်နည်းကို အသုံးမပြုနိုင်ပါက တစ်ခုစီကို တစ်ကြိမ်သာ အသုံးပြုနိုင်ပါသည်။ ၎င်းတို့ကို ထပ်မံမြင်ရမည် မဟုတ်ပါ။"
+
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "Save users"
+msgstr "အသုံးပြုသူများကို သိမ်းဆည်းရန်"
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Scan this link with the bot's phone, not your own"
+msgstr "ဤလင့်ခ်ကို သင့်ကိုယ်ပိုင်ဖုန်းဖြင့် မဟုတ်ဘဲ ဘော့၏ဖုန်းဖြင့် စကင်ဖတ်ပါ"
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Scan this QR code with your authenticator app, or enter the key by hand. Then enter the 6-digit code it shows."
+msgstr "ဤ QR ကုဒ်ကို သင့် authenticator အက်ပ်ဖြင့် စကင်ဖတ်ပါ၊ သို့မဟုတ် ကီးကို ကိုယ်တိုင်ရိုက်ထည့်ပါ။ ထို့နောက် ၎င်းပြသော ဂဏန်း 6 လုံးကုဒ်ကို ထည့်ပါ။"
+
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "Search bot, public name, id or owner"
+msgstr "ဘော့၊ အများမြင်အမည်၊ id သို့မဟုတ် ပိုင်ရှင်ကို ရှာရန်"
+
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "Search name or description"
+msgstr "အမည် သို့မဟုတ် ဖော်ပြချက်ကို ရှာရန်"
+
+#: app/_components/manageAudit.jsx
+#, fuzzy
+msgid "Search target id"
+msgstr "ပစ်မှတ် id ကို ရှာရန်"
+
+#: app/_components/manageUsers.jsx
+#, fuzzy
+msgid "Search username or email"
+msgstr "အသုံးပြုသူအမည် သို့မဟုတ် အီးမေးလ်ကို ရှာရန်"
+
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "Search users to add"
+msgstr "ထည့်ရန် အသုံးပြုသူများကို ရှာရန်"
+
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "Security"
+msgstr "လုံခြုံရေး"
+
+#: app/_components/forms/countryCodes.jsx
+#, fuzzy
+msgid "Select a country code"
+msgstr "နိုင်ငံကုဒ် ရွေးပါ"
+
+#: app/_components/manageBots.jsx
+#: app/_components/manageTemplates.jsx
+#: app/_components/manageUsers.jsx
+#, fuzzy
+msgid "Select all on this page"
+msgstr "ဤစာမျက်နှာရှိ အားလုံးကို ရွေးရန်"
+
+#: app/_components/manageEditUser.jsx
+#, fuzzy
+msgid "Send password reset link"
+msgstr "စကားဝှက် ပြန်လည်သတ်မှတ်ရန် လင့်ခ် ပို့ရန်"
+
+#: app/_components/forgotPassword.jsx
+#, fuzzy
+msgid "Send reset link"
+msgstr "ပြန်လည်သတ်မှတ်ရန် လင့်ခ် ပို့ရန်"
+
+#: app/_components/manageEmailUsers.jsx
+#, fuzzy
+msgid "Send test to me"
+msgstr "စမ်းသပ်မက်ဆေ့ချ်ကို ကျွန်ုပ်ထံ ပို့ရန်"
+
+#: app/_components/manageEmailUsers.jsx
+#, fuzzy
+msgid "Send to"
+msgstr "ပို့ရန်လိပ်စာ"
+
+#. placeholder {0}: summary.sent
+#. placeholder {1}: summary.failed
+#. placeholder {2}: summary.skipped
+#: app/_components/manageEmailUsers.jsx
+#, fuzzy
+msgid "Sent {0}. Failed {1}. Skipped {2} without a confirmed email address."
+msgstr "{0} ပို့ပြီး။ {1} မအောင်မြင်။ အတည်ပြုပြီးသော အီးမေးလ်လိပ်စာမရှိသော {2} ကို ကျော်ခဲ့သည်။"
+
+#: app/_components/manage.jsx
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "Server"
+msgstr "ဆာဗာ"
+
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "Servers"
+msgstr "ဆာဗာများ"
+
+#: app/_components/manageAddUser.jsx
+#, fuzzy
+msgid "Set it now"
+msgstr "ယခု သတ်မှတ်ရန်"
+
+#: app/_components/manageEditUser.jsx
+#, fuzzy
+msgid "Set password"
+msgstr "စကားဝှက် သတ်မှတ်ရန်"
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Set up a <0>separate Signal account</0>. You may need a separate SIM card and device or an online number. Once the bot is activated, the bot responds to all messages sent to that Signal account. <1>Learn more about why</1> we don't recommend using your personal account."
+msgstr "<0>သီးခြား Signal အကောင့်</0> တစ်ခု သတ်မှတ်ပါ။ သီးခြား SIM ကတ်နှင့် စက် သို့မဟုတ် အွန်လိုင်းနံပါတ်တစ်ခု လိုအပ်နိုင်ပါသည်။ ဘော့ကို အသက်သွင်းပြီးသည်နှင့် ထို Signal အကောင့်သို့ ပို့သော မက်ဆေ့ချ်အားလုံးကို ဘော့က တုံ့ပြန်ပါမည်။ သင့်ကိုယ်ပိုင်အကောင့်ကို အသုံးပြုရန် ကျွန်ုပ်တို့ အဘယ်ကြောင့် အကြံမပြုသည်ကို <1>ပိုမိုလေ့လာပါ</1>။"
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Set up authenticator app"
+msgstr "authenticator အက်ပ်ကို သတ်မှတ်ရန်"
+
+#: app/_components/header.js
+#: app/_components/header.js
+#, fuzzy
+msgid "Settings"
+msgstr "ဆက်တင်များ"
+
+#: app/_components/confirmation/broadcast.js
+#: app/_components/confirmation/esim.js
+#: app/_components/confirmation/helpdesk.js
+#: app/_components/confirmation/tipline.js
+#: app/_components/confirmation/vpn.js
+#, fuzzy
+msgid "Share your bot's Signal contact information with your target audience."
+msgstr "သင့်ဘော့၏ Signal ဆက်သွယ်ရန်အချက်အလက်ကို သင့်ပစ်မှတ်ပရိသတ်နှင့် မျှဝေပါ။"
+
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "Short description"
+msgstr "အတိုချုပ် ဖော်ပြချက်"
+
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "Show all owners"
+msgstr "ပိုင်ရှင်အားလုံးကို ပြရန်"
+
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "Shown to users when they create a bot."
+msgstr "အသုံးပြုသူများ ဘော့ဖန်တီးသည့်အခါ ပြသပါသည်။"
+
+#: app/_components/login.js
+#, fuzzy
+msgid "Sign in"
+msgstr "ဝင်ရောက်ရန်"
+
+#: app/_components/login.js
+#, fuzzy
+msgid "Sign in with a passkey"
+msgstr "passkey ဖြင့် ဝင်ရောက်ရန်"
+
+#: app/_components/signup.js
+#, fuzzy
+msgid "Sign up"
+msgstr "စာရင်းသွင်းရန်"
+
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "Signal"
+msgstr "Signal"
+
+#. placeholder {0}: response.data?.response ?? "unknown error"
+#: app/_actions/linkBot.js
+#, fuzzy
+msgid "Signal didn't accept that captcha: {0}. Solve a new one and try again."
+msgstr "Signal က ထို captcha ကို လက်မခံပါ- {0}။ အသစ်တစ်ခုကို ဖြေရှင်းပြီး ထပ်ကြိုးစားပါ။"
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid ""
+"Signal is asking your bot \"{name}\" to solve a captcha before it can send more messages. Until it's solved, the bot can't send messages.\n"
+"\n"
+"Open the link below for instructions:\n"
+"\n"
+"{link}"
+msgstr ""
+"Signal က သင့်ဘော့ \"{name}\" ကို မက်ဆေ့ချ်များ ထပ်မပို့မီ captcha ဖြေရှင်းရန် တောင်းဆိုနေပါသည်။ ဖြေရှင်းပြီးသည်အထိ ဘော့သည် မက်ဆေ့ချ်များ ပို့၍မရပါ။\n"
+"\n"
+"လမ်းညွှန်ချက်များအတွက် အောက်ပါလင့်ခ်ကို ဖွင့်ပါ-\n"
+"\n"
+"{link}"
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid ""
+"Signal is temporarily limiting how many messages your bot \"{name}\" can send.{retry}\n"
+"\n"
+"You don't need to do anything; this usually clears up by itself. If it keeps happening, the bot may be sending too many messages too quickly."
+msgstr ""
+"Signal က သင့်ဘော့ \"{name}\" ပို့နိုင်သော မက်ဆေ့ချ်အရေအတွက်ကို ယာယီ ကန့်သတ်နေပါသည်။{retry}\n"
+"\n"
+"သင် ဘာမှလုပ်ရန် မလိုပါ၊ ၎င်းသည် များသောအားဖြင့် အလိုအလျောက် ပြေလည်သွားပါသည်။ ဆက်တိုက်ဖြစ်နေပါက ဘော့သည် မက်ဆေ့ချ်များကို အလွန်မြန်မြန် အလွန်များများ ပို့နေနိုင်ပါသည်။"
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "Signal offers' end-to-end encryption and it is important you know that Bitpart acts as an \"end.\" Bitpart works by relaying messages between senders and receivers. In order for that to happen, message content is visible to our server momentarily, but we <0> do not store it</0>."
+msgstr "Signal သည် end-to-end encryption ကို ပေးဆောင်ပြီး Bitpart သည် \"end\" တစ်ခုအဖြစ် လုပ်ဆောင်ကြောင်း သင်သိထားရန် အရေးကြီးပါသည်။ Bitpart သည် ပို့သူများနှင့် လက်ခံသူများအကြား မက်ဆေ့ချ်များကို ပို့ဆောင်ပေးခြင်းဖြင့် အလုပ်လုပ်ပါသည်။ ထိုသို့ဖြစ်စေရန် မက်ဆေ့ချ်အကြောင်းအရာကို ကျွန်ုပ်တို့၏ ဆာဗာက ခဏတာ မြင်ရသော်လည်း ကျွန်ုပ်တို့ <0> ၎င်းကို မသိမ်းဆည်းပါ</0>။"
+
+#: app/_components/botLinkStatus.jsx
+#, fuzzy
+msgid "Signal:"
+msgstr "Signal:"
+
+#: app/_components/challenge.jsx
+#, fuzzy
+msgid "signalcaptcha://"
+msgstr "signalcaptcha://"
+
+#: app/_components/challenge.jsx
+#, fuzzy
+msgid "signalcaptcha://..."
+msgstr "signalcaptcha://..."
+
+#: app/_components/botLinkStatus.jsx
+#, fuzzy
+msgid "Solve captcha"
+msgstr "Captcha ဖြေရှင်းရန်"
+
+#: app/_components/createFlow.jsx
+#: app/_components/createFlow.jsx
+#: app/_components/edit.jsx
+#, fuzzy
+msgid "Some fields in another language need fixing."
+msgstr "အခြားဘာသာစကားရှိ အကွက်အချို့ကို ပြင်ဆင်ရန် လိုအပ်ပါသည်။"
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "Some top tips:"
+msgstr "အရေးကြီးသော အကြံပြုချက်အချို့-"
+
+#: app/(helpful)/error/page.jsx
+#, fuzzy
+msgid "Something went wrong"
+msgstr "တစ်ခုခု မှားယွင်းသွားပါသည်"
+
+#: app/_components/createFlow.jsx
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Something went wrong. Please contact a system administrator: no bot type selected."
+msgstr "တစ်ခုခု မှားယွင်းသွားပါသည်။ စနစ်စီမံသူကို ဆက်သွယ်ပါ- ဘော့အမျိုးအစား ရွေးထားခြင်း မရှိပါ။"
+
+#: app/_components/forms/esim.jsx
+#: app/_components/forms/vpn.jsx
+#, fuzzy
+msgid "Start typing..."
+msgstr "စတင်ရိုက်ပါ..."
+
+#: app/_components/manage.jsx
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "Status"
+msgstr "အခြေအနေ"
+
+#: app/_components/manageEmailUsers.jsx
+#, fuzzy
+msgid "Subject"
+msgstr "ခေါင်းစဉ်"
+
+#: app/_components/edit.jsx
+#, fuzzy
+msgid "Submit"
+msgstr "တင်သွင်းရန်"
+
+#: app/_components/challenge.jsx
+#, fuzzy
+msgid "Submit captcha"
+msgstr "Captcha တင်သွင်းရန်"
+
+#: app/_components/linkInstructions.jsx
+#, fuzzy
+msgid "Tap the blue button: \"Link a new device\""
+msgstr "အပြာရောင်ခလုတ်ကို နှိပ်ပါ- \"Link a new device\""
+
+#: app/_components/manageAudit.jsx
+#: app/_components/manageAudit.jsx
+#, fuzzy
+msgid "Target"
+msgstr "ပစ်မှတ်"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Template deleted."
+msgstr "ပုံစံခွက်ကို ဖျက်ပြီးပါပြီ။"
+
+#: app/_components/forms/custom.jsx
+#, fuzzy
+msgid "template. Saving re-sends the template's current flow to the bot."
+msgstr "ပုံစံခွက်ဖြင့် ပြုလုပ်ထားပါသည်။ သိမ်းဆည်းခြင်းဖြင့် ပုံစံခွက်၏ လက်ရှိ flow ကို ဘော့ထံ ပြန်ပို့ပါသည်။"
+
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "Templates"
+msgstr "ပုံစံခွက်များ"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Templates saved."
+msgstr "ပုံစံခွက်များကို သိမ်းဆည်းပြီးပါပြီ။"
+
+#: app/_components/header.js
+#, fuzzy
+msgid "Terms of Use and Privacy"
+msgstr "အသုံးပြုမှုစည်းမျဉ်းများနှင့် ကိုယ်ရေးအချက်အလက်"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Test sent to your email address."
+msgstr "စမ်းသပ်မက်ဆေ့ချ်ကို သင့်အီးမေးလ်လိပ်စာသို့ ပို့ပြီးပါပြီ။"
+
+#: app/_components/confirmation/broadcast.js
+#: app/_components/confirmation/esim.js
+#: app/_components/confirmation/helpdesk.js
+#: app/_components/confirmation/tipline.js
+#: app/_components/confirmation/vpn.js
+#, fuzzy
+msgid "Test your bot by using a different number to send a Signal message to your bot."
+msgstr "အခြားနံပါတ်တစ်ခုမှ သင့်ဘော့ထံ Signal မက်ဆေ့ချ်ပို့ခြင်းဖြင့် သင့်ဘော့ကို စမ်းသပ်ပါ။"
+
+#. placeholder {0}: state.email
+#: app/_components/verifyEmail.jsx
+#, fuzzy
+msgid "Thanks, {0} is now confirmed for your account."
+msgstr "ကျေးဇူးတင်ပါသည်၊ {0} ကို သင့်အကောင့်အတွက် ယခု အတည်ပြုပြီးပါပြီ။"
+
+#: app/_components/login.js
+#, fuzzy
+msgid "That code didn't work."
+msgstr "ထိုကုဒ် အလုပ်မလုပ်ပါ။"
+
+#: app/_actions/security.js
+#, fuzzy
+msgid "That code didn't work. Check the time on your phone is right, and try the newest code."
+msgstr "ထိုကုဒ် အလုပ်မလုပ်ပါ။ သင့်ဖုန်းရှိ အချိန်မှန်ကန်ကြောင်း စစ်ဆေးပြီး နောက်ဆုံးကုဒ်ကို စမ်းကြည့်ပါ။"
+
+#: app/_lib/sampleTexts.js
+#, fuzzy
+msgid ""
+"The automated system intentionally does not ask for your phone number or location, to help keep you safe. You will be asked to check if you have a compatible phone, and which mobile networks you can see where you use your phone, in order to give you an eSIM that will work.\n"
+"\n"
+"We keep records of which eSIMs are distributed or not, in order to provide you with a valid eSIM. This data may also be associated with the profile information you share on Signal (such as your profile name, username, and/or phone number if it's visible); and with metadata (like timestamps of when you contacted us.)\n"
+"\n"
+"We record and store this information <WHERE?>. It is deleted <HOW OFTEN?>"
+msgstr ""
+"သင့်လုံခြုံရေးအတွက် ကူညီရန် အလိုအလျောက်စနစ်က သင့်ဖုန်းနံပါတ် သို့မဟုတ် တည်နေရာကို ရည်ရွယ်ချက်ရှိရှိ မမေးပါ။ အလုပ်လုပ်မည့် eSIM တစ်ခု ပေးနိုင်ရန် သင့်တွင် ကိုက်ညီသောဖုန်း ရှိမရှိနှင့် သင့်ဖုန်းအသုံးပြုသည့်နေရာတွင် မည်သည့် မိုဘိုင်းကွန်ရက်များကို မြင်ရသည်ကို စစ်ဆေးရန် မေးပါမည်။\n"
+"\n"
+"မှန်ကန်သော eSIM တစ်ခု ပေးနိုင်ရန် မည်သည့် eSIM များကို ဖြန့်ဝေပြီး မဖြန့်ဝေရသေးသည်ကို မှတ်တမ်းထားပါသည်။ ဤဒေတာသည် သင် Signal တွင် မျှဝေသော ပရိုဖိုင်အချက်အလက် (ပရိုဖိုင်အမည်၊ အသုံးပြုသူအမည် နှင့်/သို့မဟုတ် မြင်ရပါက ဖုန်းနံပါတ် ကဲ့သို့) နှင့် မက်တာဒေတာ (ကျွန်ုပ်တို့ကို ဆက်သွယ်ခဲ့သည့် အချိန်မှတ်တမ်းများကဲ့သို့) တို့နှင့်လည်း ဆက်စပ်နိုင်ပါသည်။\n"
+"\n"
+"ဤအချက်အလက်ကို <WHERE?> တွင် မှတ်တမ်းတင် သိမ်းဆည်းပါသည်။ ၎င်းကို <HOW OFTEN?> ဖျက်ပါသည်"
+
+#: app/_lib/sampleTexts.js
+#, fuzzy
+msgid ""
+"The automated system we use for this helpdesk, Bitpart, does not ask you for any personal data.\n"
+"\n"
+"If what you need support with is not covered by the FAQ and you need to speak to a member of our team, we may ask intake questions and questions about the issue you are facing in order to support you. You can refuse to answer these at any time, but we may not be able to provide you with support."
+msgstr ""
+"ဤအကူအညီဌာနအတွက် ကျွန်ုပ်တို့ အသုံးပြုသော အလိုအလျောက်စနစ် Bitpart သည် သင့်ထံမှ မည်သည့် ကိုယ်ရေးအချက်အလက်ကိုမျှ မတောင်းပါ။\n"
+"\n"
+"သင်လိုအပ်သော အကူအညီသည် FAQ တွင် မပါဝင်ဘဲ ကျွန်ုပ်တို့အဖွဲ့ဝင်တစ်ဦးနှင့် စကားပြောရန် လိုအပ်ပါက သင့်ကို ကူညီနိုင်ရန် လက်ခံစစ်ဆေးရေး မေးခွန်းများနှင့် သင်ကြုံတွေ့နေသော ကိစ္စအကြောင်း မေးခွန်းများ မေးနိုင်ပါသည်။ ၎င်းတို့ကို အချိန်မရွေး ဖြေရန် ငြင်းဆိုနိုင်သော်လည်း ကျွန်ုပ်တို့ အကူအညီ မပေးနိုင်မည် ဖြစ်နိုင်ပါသည်။"
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "The Bitpart bot connects to a Signal account to send and receive messages."
+msgstr "Bitpart ဘော့သည် မက်ဆေ့ချ်များ ပို့ရန်နှင့် လက်ခံရန် Signal အကောင့်တစ်ခုနှင့် ချိတ်ဆက်ပါသည်။"
+
+#: app/_components/maintenance.jsx
+#, fuzzy
+msgid "The Bitpart web dashboard is under maintenance"
+msgstr "Bitpart ဝဘ် dashboard ကို ပြုပြင်ထိန်းသိမ်းနေပါသည်"
+
+#: app/_components/languageTabs.jsx
+#, fuzzy
+msgid "The bot name and disappearing messages timer are shared by every language, and the bot's Signal profile uses the default language's public name. People choose a language when they first message the bot, and can send \"language\" to choose again."
+msgstr "ဘော့အမည်နှင့် ပျောက်သွားသည့်မက်ဆေ့ချ် အချိန်မှတ်ကိရိယာကို ဘာသာစကားအားလုံးက မျှဝေအသုံးပြုပြီး ဘော့၏ Signal ပရိုဖိုင်သည် မူလဘာသာစကား၏ အများမြင်အမည်ကို အသုံးပြုပါသည်။ လူများသည် ဘော့ထံ ပထမဆုံး မက်ဆေ့ချ်ပို့သည့်အခါ ဘာသာစကားကို ရွေးပြီး ထပ်မံရွေးရန် \"ဘာသာစကား\" ဟု ပို့နိုင်ပါသည်။"
+
+#: app/_components/login.js
+#: app/_components/login.js
+#: app/_components/login.js
+#: app/_components/maintenance.jsx
+#, fuzzy
+msgid "The dashboard is under maintenance. Only admins can log in right now."
+msgstr "dashboard ကို ပြုပြင်ထိန်းသိမ်းနေပါသည်။ ယခုအချိန်တွင် စီမံသူများသာ ဝင်ရောက်နိုင်ပါသည်။"
+
+#: app/_components/customCreate.jsx
+#: app/_components/forms/custom.jsx
+#, fuzzy
+msgid "The name people see when they message your bot."
+msgstr "သင့်ဘော့ထံ မက်ဆေ့ချ်ပို့သည့်အခါ လူများ မြင်ရမည့် အမည်။"
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "The people who will use your chatbot have rights over their data. They have:"
+msgstr "သင့်ချက်ဘော့ကို အသုံးပြုမည့်သူများသည် ၎င်းတို့၏ဒေတာအပေါ် အခွင့်အရေးများ ရှိပါသည်။ ၎င်းတို့တွင်-"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "The reset link couldn't be sent."
+msgstr "ပြန်လည်သတ်မှတ်ရန် လင့်ခ်ကို ပို့၍မရပါ။"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "The test couldn't be sent."
+msgstr "စမ်းသပ်မက်ဆေ့ချ်ကို ပို့၍မရပါ။"
+
+#: app/_components/drawer/tiplineMyData.js
+#, fuzzy
+msgid "The tips you share is recorded & stored [WHERE?]"
+msgstr "သင်မျှဝေသော သတင်းများကို [WHERE?] တွင် မှတ်တမ်းတင် သိမ်းဆည်းပါသည်"
+
+#: app/(helpful)/error/page.jsx
+#, fuzzy
+msgid "There was a problem when trying to authenticate. Please contact us if this error persists. Unique error code:"
+msgstr "အထောက်အထားစစ်ဆေးရန် ကြိုးစားစဉ် ပြဿနာတစ်ခု ဖြစ်ပေါ်ခဲ့ပါသည်။ ဤအမှား ဆက်ဖြစ်နေပါက ကျွန်ုပ်တို့ကို ဆက်သွယ်ပါ။ သီးသန့် အမှားကုဒ်-"
+
+#: app/_components/manageDeleteUsers.jsx
+#, fuzzy
+msgid "These users and all their bots will be deleted. Their bots are deleted from bitpart too, and this can't be undone."
+msgstr "ဤအသုံးပြုသူများနှင့် ၎င်းတို့၏ဘော့အားလုံးကို ဖျက်ပါမည်။ ၎င်းတို့၏ဘော့များကို bitpart မှလည်း ဖျက်မည်ဖြစ်ပြီး ပြန်ပြင်၍ မရပါ။"
+
+#: app/_actions/admin.js
+#: app/_actions/admin.js
+#: app/_actions/admin.js
+#, fuzzy
+msgid "They don't have an email address."
+msgstr "၎င်းတို့တွင် အီးမေးလ်လိပ်စာ မရှိပါ။"
+
+#. placeholder {0}: user.bots
+#: app/_components/manageEditUser.jsx
+#, fuzzy
+msgid "They have {0} bots. Leave blank for the default."
+msgstr "၎င်းတို့တွင် ဘော့ {0} ခု ရှိပါသည်။ မူလတန်ဖိုးအတွက် အလွတ်ထားပါ။"
+
+#: app/_components/manageAddUser.jsx
+#, fuzzy
+msgid "They'll choose their own password from the link."
+msgstr "၎င်းတို့သည် လင့်ခ်မှတစ်ဆင့် ကိုယ်ပိုင်စကားဝှက်ကို ရွေးပါမည်။"
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "This bot or automated messaging system is built using a tool called Bitpart."
+msgstr "ဤဘော့ သို့မဟုတ် အလိုအလျောက် မက်ဆေ့ချ်စနစ်ကို Bitpart ဟုခေါ်သော ကိရိယာဖြင့် တည်ဆောက်ထားပါသည်။"
+
+#: app/_components/forms/custom.jsx
+#, fuzzy
+msgid "This bot was made from the"
+msgstr "ဤဘော့ကို"
+
+#: app/_actions/account.js
+#: app/_actions/account.js
+#: app/_actions/admin.js
+#, fuzzy
+msgid "This email address is already in use."
+msgstr "ဤအီးမေးလ်လိပ်စာကို အသုံးပြုပြီးဖြစ်ပါသည်။"
+
+#: app/_components/signup.js
+#, fuzzy
+msgid "This field is optional. You may include an email for password recovery. Password recovery will not be possible without an email address."
+msgstr "ဤအကွက်သည် မဖြစ်မနေ မဟုတ်ပါ။ စကားဝှက်ပြန်လည်ရယူရန် အီးမေးလ်တစ်ခု ထည့်နိုင်ပါသည်။ အီးမေးလ်လိပ်စာမရှိဘဲ စကားဝှက်ကို ပြန်လည်ရယူ၍ မရပါ။"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "This is already their email address."
+msgstr "၎င်းသည် ၎င်းတို့၏ အီးမေးလ်လိပ်စာ ဖြစ်နှင့်ပြီးပါပြီ။"
+
+#: app/_actions/account.js
+#, fuzzy
+msgid "This is already your email address."
+msgstr "၎င်းသည် သင့်အီးမေးလ်လိပ်စာ ဖြစ်နှင့်ပြီးပါပြီ။"
+
+#: app/_components/forms/basics.jsx
+#, fuzzy
+msgid "This is set when the bot is created and applies to new conversations."
+msgstr "၎င်းကို ဘော့ဖန်တီးသည့်အခါ သတ်မှတ်ပြီး စကားဝိုင်းအသစ်များတွင် သက်ရောက်ပါသည်။"
+
+#: app/_components/forms/esim.jsx
+#: app/_components/forms/vpn.jsx
+#, fuzzy
+msgid "This is the name that is visible to your users. It can mirror the bot name, organization name, or be different."
+msgstr "၎င်းသည် သင့်အသုံးပြုသူများ မြင်ရမည့် အမည်ဖြစ်ပါသည်။ ဘော့အမည်၊ အဖွဲ့အစည်းအမည်နှင့် တူနိုင်သလို ကွဲပြားနိုင်ပါသည်။"
+
+#: app/_components/forms/helpdesk.jsx
+#, fuzzy
+msgid "This is what your helpdesk will help people with. Keep in mind this will appear as a text message, so we recommend four (4) or fewer question/answer combos."
+msgstr "၎င်းသည် သင့်အကူအညီဌာနက လူများကို ကူညီပေးမည့် အကြောင်းအရာ ဖြစ်ပါသည်။ ၎င်းသည် စာသားမက်ဆေ့ချ်အဖြစ် ပေါ်လာမည်ဖြစ်သောကြောင့် မေးခွန်း/အဖြေ လေး (4) ခု သို့မဟုတ် ထို့ထက်နည်းရန် အကြံပြုပါသည်။"
+
+#: app/_components/resetPassword.jsx
+#, fuzzy
+msgid "This reset link is incomplete. <0>Request a new one</0>."
+msgstr "ဤပြန်လည်သတ်မှတ်ရန် လင့်ခ် မပြည့်စုံပါ။ <0>အသစ်တစ်ခု တောင်းဆိုပါ</0>။"
+
+#: app/_actions/account.js
+#, fuzzy
+msgid "This reset link is invalid or has expired. Please request a new one."
+msgstr "ဤပြန်လည်သတ်မှတ်ရန် လင့်ခ်သည် မမှန်ကန်ပါ သို့မဟုတ် သက်တမ်းကုန်သွားပါပြီ။ အသစ်တစ်ခု တောင်းဆိုပါ။"
+
+#: app/_lib/sampleTexts.js
+#, fuzzy
+msgid ""
+"This tipline does not ask you for any personal data if you want to share a tip.\n"
+"\n"
+"Personal data attached to your tip is any information that is visible on your Signal profile (e.g. your profile name, your phone number or username if visible).\n"
+"\n"
+"Remember, you can adjust your Signal profile settings such as your profile name and image, to give you more anonymity.\n"
+"\n"
+"After sharing a tip, you will be asked if you would like to be contacted, which you can refuse.\n"
+"\n"
+"If you would like to be contacted you have the option to share your Signal username or phone number.\n"
+"\n"
+"Tips are recorded & stored <WHERE?>.\n"
+"\n"
+"We delete tips every <TIMEFRAME?>."
+msgstr ""
+"သင် သတင်းမျှဝေလိုပါက ဤသတင်းပေးလိုင်းသည် သင့်ထံမှ မည်သည့် ကိုယ်ရေးအချက်အလက်ကိုမျှ မတောင်းပါ။\n"
+"\n"
+"သင့်သတင်းနှင့် တွဲပါလာသော ကိုယ်ရေးအချက်အလက်ဆိုသည်မှာ သင့် Signal ပရိုဖိုင်တွင် မြင်ရသော မည်သည့်အချက်အလက်မဆို ဖြစ်ပါသည် (ဥပမာ သင့်ပရိုဖိုင်အမည်၊ မြင်ရပါက သင့်ဖုန်းနံပါတ် သို့မဟုတ် အသုံးပြုသူအမည်)။\n"
+"\n"
+"အမည်မဖော်နိုင်မှု ပိုမိုရရှိစေရန် သင့်ပရိုဖိုင်အမည်နှင့် ပုံကဲ့သို့ Signal ပရိုဖိုင်ဆက်တင်များကို ချိန်ညှိနိုင်ကြောင်း သတိရပါ။\n"
+"\n"
+"သတင်းမျှဝေပြီးနောက် ဆက်သွယ်ခံလိုခြင်း ရှိမရှိ မေးပါမည်၊ ၎င်းကို ငြင်းဆိုနိုင်ပါသည်။\n"
+"\n"
+"ဆက်သွယ်ခံလိုပါက သင့် Signal အသုံးပြုသူအမည် သို့မဟုတ် ဖုန်းနံပါတ်ကို မျှဝေနိုင်ပါသည်။\n"
+"\n"
+"သတင်းများကို <WHERE?> တွင် မှတ်တမ်းတင် သိမ်းဆည်းပါသည်။\n"
+"\n"
+"သတင်းများကို <TIMEFRAME?> တိုင်း ဖျက်ပါသည်။"
+
+#: app/_components/drawer/tiplineMyData.js
+#, fuzzy
+msgid "This tipline does not ask you for any personal data."
+msgstr "ဤသတင်းပေးလိုင်းသည် သင့်ထံမှ မည်သည့် ကိုယ်ရေးအချက်အလက်ကိုမျှ မတောင်းပါ။"
+
+#: app/_actions/register.js
+#, fuzzy
+msgid "This username isn't available."
+msgstr "ဤအသုံးပြုသူအမည်ကို ရယူ၍မရပါ။"
+
+#: app/_components/forms/basics.jsx
+#: app/_components/manageAudit.jsx
+#, fuzzy
+msgid "Time"
+msgstr "အချိန်"
+
+#: app/_components/challenge.jsx
+#, fuzzy
+msgid "To solve it:"
+msgstr "၎င်းကို ဖြေရှင်းရန်-"
+
+#: app/_actions/register.js
+#, fuzzy
+msgid "Too many accounts have been created from your network recently. Please try again later."
+msgstr "မကြာသေးမီက သင့်ကွန်ရက်မှ အကောင့်များ အလွန်များစွာ ဖန်တီးခဲ့ပါသည်။ နောက်မှ ထပ်ကြိုးစားပါ။"
+
+#: app/_components/notAuthenticated.jsx
+#, fuzzy
+msgid "Try <0>logging in</0> or <1>signing up</1>."
+msgstr "<0>ဝင်ရောက်ရန်</0> သို့မဟုတ် <1>စာရင်းသွင်းရန်</1> ကြိုးစားကြည့်ပါ။"
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Turn off authenticator app"
+msgstr "authenticator အက်ပ်ကို ပိတ်ရန်"
+
+#: app/_actions/account.js
+#, fuzzy
+msgid "Turn off email sign-in codes (under Security) before removing your email address."
+msgstr "သင့်အီးမေးလ်လိပ်စာကို မဖယ်ရှားမီ အီးမေးလ်ဖြင့် ဝင်ရောက်ရန်ကုဒ်များကို (လုံခြုံရေး အောက်တွင်) ပိတ်ပါ။"
+
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "Turn off maintenance mode"
+msgstr "ပြုပြင်ထိန်းသိမ်းမှု မုဒ်ကို ပိတ်ရန်"
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Turn on"
+msgstr "ဖွင့်ရန်"
+
+#: app/_actions/security.js
+#, fuzzy
+msgid "Turn on an authenticator app or email codes to get backup codes."
+msgstr "အရန်ကုဒ်များ ရယူရန် authenticator အက်ပ် သို့မဟုတ် အီးမေးလ်ကုဒ်များကို ဖွင့်ပါ။"
+
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "Turn on maintenance mode"
+msgstr "ပြုပြင်ထိန်းသိမ်းမှု မုဒ်ကို ဖွင့်ရန်"
+
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "Turn on maintenance mode? Users will be logged out of the dashboard until it's turned off. Bots keep running."
+msgstr "ပြုပြင်ထိန်းသိမ်းမှု မုဒ်ကို ဖွင့်မလား။ ၎င်းကို ပိတ်သည်အထိ အသုံးပြုသူများသည် dashboard မှ ထွက်သွားပါမည်။ ဘော့များ ဆက်လက်လည်ပတ်နေပါမည်။"
+
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "Turn on maintenance mode…"
+msgstr "ပြုပြင်ထိန်းသိမ်းမှု မုဒ်ကို ဖွင့်ရန်…"
+
+#: app/_components/manageUsers.jsx
+#, fuzzy
+msgid "Two-step"
+msgstr "နှစ်ဆင့်အတည်ပြု"
+
+#: app/_components/manage.jsx
+#: app/_components/manageEditUser.jsx
+#, fuzzy
+msgid "Two-step verification"
+msgstr "နှစ်ဆင့်အတည်ပြုခြင်း"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Two-step verification reset. Passkeys weren't changed."
+msgstr "နှစ်ဆင့်အတည်ပြုခြင်းကို ပြန်လည်သတ်မှတ်ပြီးပါပြီ။ Passkey များကို မပြောင်းလဲပါ။"
+
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "Type"
+msgstr "အမျိုးအစား"
+
+#: app/_components/forms/basics.jsx
+#, fuzzy
+msgid "Unit"
+msgstr "ယူနစ်"
+
+#: app/_components/manageBots.jsx
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "Unlink"
+msgstr "ချိတ်ဆက်မှု ဖြုတ်ရန်"
+
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "Unlink this bot from Signal? It stops sending and receiving messages. The phone will still list the linked device until it's removed in Signal's settings."
+msgstr "ဤဘော့ကို Signal မှ ချိတ်ဆက်မှု ဖြုတ်မလား။ ၎င်းသည် မက်ဆေ့ချ်များ ပို့ခြင်းနှင့် လက်ခံခြင်းကို ရပ်ပါမည်။ Signal ဆက်တင်များတွင် ဖယ်ရှားသည်အထိ ဖုန်းတွင် ချိတ်ဆက်ထားသောစက်ကို ဆက်လက်ပြသနေပါမည်။"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Unlinked. The phone still lists the linked device until it's removed in Signal's settings."
+msgstr "ချိတ်ဆက်မှု ဖြုတ်ပြီးပါပြီ။ Signal ဆက်တင်များတွင် ဖယ်ရှားသည်အထိ ဖုန်းတွင် ချိတ်ဆက်ထားသောစက်ကို ဆက်လက်ပြသနေပါမည်။"
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "Update it regularly and inform the people using your service of any changes"
+msgstr "၎င်းကို ပုံမှန် အပ်ဒိတ်လုပ်ပြီး ပြောင်းလဲမှုများရှိပါက သင့်ဝန်ဆောင်မှုကို အသုံးပြုသူများထံ အသိပေးပါ"
+
+#: app/_components/edit.jsx
+#, fuzzy
+msgid "Updating your bot..."
+msgstr "သင့်ဘော့ကို အပ်ဒိတ်လုပ်နေသည်..."
+
+#: app/_components/forms/esim.jsx
+#, fuzzy
+msgid "Upload eSIM codes"
+msgstr "eSIM ကုဒ်များ အပ်လုဒ်လုပ်ရန်"
+
+#: app/_components/forms/vpn.jsx
+#, fuzzy
+msgid "Upload VPN codes"
+msgstr "VPN ကုဒ်များ အပ်လုဒ်လုပ်ရန်"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Use 4 to 32 letters and numbers."
+msgstr "စာလုံးနှင့် ဂဏန်း 4 မှ 32 လုံး အသုံးပြုပါ။"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Use a description of at most 500 characters."
+msgstr "စာလုံး 500 အထိသာ ရှိသော ဖော်ပြချက်ကို အသုံးပြုပါ။"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Use a name of at most 100 characters."
+msgstr "စာလုံး 100 အထိသာ ရှိသော အမည်ကို အသုံးပြုပါ။"
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "Use simple language"
+msgstr "ရိုးရှင်းသော ဘာသာစကားကို အသုံးပြုပါ"
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Use this"
+msgstr "ဤအရာကို အသုံးပြုရန်"
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Use your bot"
+msgstr "သင့်ဘော့ကို အသုံးပြုပါ"
+
+#: app/_components/linkInstructions.jsx
+#, fuzzy
+msgid "Use your phone to scan the QR code."
+msgstr "QR ကုဒ်ကို စကင်ဖတ်ရန် သင့်ဖုန်းကို အသုံးပြုပါ။"
+
+#: app/_components/languageSelect.jsx
+#, fuzzy
+msgid "Used for the dashboard and the emails we send you."
+msgstr "dashboard နှင့် ကျွန်ုပ်တို့ သင့်ထံပို့သော အီးမေးလ်များအတွက် အသုံးပြုပါသည်။"
+
+#. placeholder {0}: notes.length ? `; ${notes.join(", ")}` : ""
+#: app/_actions/admin.js
+#, fuzzy
+msgid "User {name} created{0}."
+msgstr "အသုံးပြုသူ {name} ကို ဖန်တီးပြီးပါပြီ{0}။"
+
+#: app/_components/manageAddUser.jsx
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "Username"
+msgstr "အသုံးပြုသူအမည်"
+
+#: app/_components/forgotPassword.jsx
+#: app/_components/login.js
+#, fuzzy
+msgid "Username or email"
+msgstr "အသုံးပြုသူအမည် သို့မဟုတ် အီးမေးလ်"
+
+#: app/_components/signup.js
+#, fuzzy
+msgid "username.here"
+msgstr "username.here"
+
+#: app/_components/manageAddUser.jsx
+#, fuzzy
+msgid "Usernames can't be changed later."
+msgstr "အသုံးပြုသူအမည်များကို နောက်မှ ပြောင်း၍မရပါ။"
+
+#: app/_components/manageEditUser.jsx
+#, fuzzy
+msgid "Usernames can't be changed: they're part of each bot's id."
+msgstr "အသုံးပြုသူအမည်များကို ပြောင်း၍မရပါ- ၎င်းတို့သည် ဘော့တစ်ခုစီ၏ id ၏ အစိတ်အပိုင်း ဖြစ်ပါသည်။"
+
+#: app/_components/manage.jsx
+#: app/_components/manage.jsx
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "Users"
+msgstr "အသုံးပြုသူများ"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Users saved."
+msgstr "အသုံးပြုသူများကို သိမ်းဆည်းပြီးပါပြီ။"
+
+#: app/_components/login.js
+#, fuzzy
+msgid "Verify"
+msgstr "အတည်ပြုရန်"
+
+#: app/_components/botCard.jsx
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "View"
+msgstr "ကြည့်ရန်"
+
+#: app/_components/manageUsers.jsx
+#, fuzzy
+msgid "View bots"
+msgstr "ဘော့များကို ကြည့်ရန်"
+
+#: app/_components/botCard.jsx
+#, fuzzy
+msgid "View passcode"
+msgstr "လျှို့ဝှက်ကုဒ်ကို ကြည့်ရန်"
+
+#: app/_components/forms/vpn.jsx
+#, fuzzy
+msgid "VPN Distributor"
+msgstr "VPN ဖြန့်ဝေသူ"
+
+#. placeholder {0}: account.pendingEmail
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "Waiting for you to confirm {0}. Until then, your current email address stays in use."
+msgstr "{0} ကို သင်အတည်ပြုရန် စောင့်နေပါသည်။ ထိုအချိန်အထိ သင့်လက်ရှိ အီးမေးလ်လိပ်စာကို ဆက်လက်အသုံးပြုပါမည်။"
+
+#: app/_components/challenge.jsx
+#, fuzzy
+msgid "We couldn't find that bot."
+msgstr "ထိုဘော့ကို ရှာမတွေ့ပါ။"
+
+#: app/_actions/linkBot.js
+#, fuzzy
+msgid "We couldn't reach the Bitpart server. Please try again in a few minutes."
+msgstr "Bitpart ဆာဗာသို့ ဆက်သွယ်၍မရပါ။ မိနစ်အနည်းငယ်အကြာတွင် ထပ်ကြိုးစားပါ။"
+
+#: app/_actions/account.js
+#, fuzzy
+msgid "We couldn't send a confirmation email right now. If you just requested one, wait a couple of minutes and try again."
+msgstr "ယခုအချိန်တွင် အတည်ပြုအီးမေးလ် ပို့၍မရပါ။ ယခုလေးတင် တောင်းဆိုခဲ့ပါက မိနစ်အနည်းငယ် စောင့်ပြီး ထပ်ကြိုးစားပါ။"
+
+#: app/_components/drawer/tiplineMyData.js
+#, fuzzy
+msgid "We delete tips every [TIMEFRAME?]"
+msgstr "သတင်းများကို [TIMEFRAME?] တိုင်း ဖျက်ပါသည်"
+
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "We'll send a confirmation link to the new address."
+msgstr "လိပ်စာအသစ်သို့ အတည်ပြုလင့်ခ်တစ်ခု ပို့ပါမည်။"
+
+#: app/_components/login.js
+#, fuzzy
+msgid "We've emailed you a code."
+msgstr "သင့်ထံ ကုဒ်တစ်ခု အီးမေးလ်ပို့ပြီးပါပြီ။"
+
+#. placeholder {0}: session?.user?.name
+#: app/_components/dashboard.jsx
+#, fuzzy
+msgid "Welcome, {0}"
+msgstr "ကြိုဆိုပါသည်၊ {0}"
+
+#: app/_components/forms/helpdesk.jsx
+#, fuzzy
+msgid "What do people need help with?"
+msgstr "လူများ ဘာအတွက် အကူအညီ လိုအပ်ပါသလဲ။"
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "What happens after this period? <0>(For instance you may wish to delete data that is more than 6 months old; and set reminders so that you actually do so.)</0>"
+msgstr "ဤကာလ ပြီးဆုံးပြီးနောက် ဘာဖြစ်မည်နည်း။ <0>(ဥပမာ 6 လထက်ကြာသော ဒေတာကို ဖျက်လိုပြီး အမှန်တကယ် ဖျက်ဖြစ်စေရန် သတိပေးချက်များ သတ်မှတ်လိုပေမည်။)</0>"
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "What information is being collected? <0>(For instance are your recording usernames and phone numbers? What are you doing with the contents of messages?)</0>"
+msgstr "မည်သည့် အချက်အလက်များကို စုဆောင်းနေသနည်း။ <0>(ဥပမာ အသုံးပြုသူအမည်များနှင့် ဖုန်းနံပါတ်များကို မှတ်တမ်းတင်နေပါသလား။ မက်ဆေ့ချ်အကြောင်းအရာများကို ဘာလုပ်နေပါသလဲ။)</0>"
+
+#: app/_components/forms/vpn.jsx
+#, fuzzy
+msgid "What is the maximum number of codes a user can request at a time?"
+msgstr "အသုံးပြုသူတစ်ဦး တစ်ကြိမ်လျှင် တောင်းဆိုနိုင်သော အများဆုံး ကုဒ်အရေအတွက်မှာ မည်မျှနည်း။"
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "What is the minimum data needed in order for us to provide the service <0>(Such as helpdesk support or to send an eSIM?)</0>"
+msgstr "ကျွန်ုပ်တို့ ဝန်ဆောင်မှုပေးနိုင်ရန် လိုအပ်သော အနည်းဆုံးဒေတာမှာ ဘာလဲ <0>(အကူအညီဌာန ပံ့ပိုးမှု သို့မဟုတ် eSIM ပို့ခြင်းကဲ့သို့)</0>"
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "What kind of bot do you want to create?"
+msgstr "မည်သည့်ဘော့အမျိုးအစားကို ဖန်တီးလိုပါသလဲ။"
+
+#: app/_components/confirmation/broadcast.js
+#: app/_components/confirmation/esim.js
+#: app/_components/confirmation/helpdesk.js
+#: app/_components/confirmation/tipline.js
+#: app/_components/confirmation/vpn.js
+#, fuzzy
+msgid "What should I do now?"
+msgstr "ယခု ဘာလုပ်ရမလဲ။"
+
+#: app/_components/challenge.jsx
+#, fuzzy
+msgid "When it's done, the page shows an \"Open Signal\" link. Don't click it. Instead, right-click it and choose \"Copy link\" (or \"Copy link address\")."
+msgstr "ပြီးသည့်အခါ စာမျက်နှာတွင် \"Open Signal\" လင့်ခ်ကို ပြပါမည်။ ၎င်းကို မနှိပ်ပါနှင့်။ ၎င်းအစား right-click နှိပ်ပြီး \"Copy link\" (သို့မဟုတ် \"Copy link address\") ကို ရွေးပါ။"
+
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "While it's on, everyone except admins sees a maintenance page. Admins can still log in at /login."
+msgstr "၎င်းဖွင့်ထားစဉ် စီမံသူများမှလွဲ၍ လူတိုင်း ပြုပြင်ထိန်းသိမ်းမှု စာမျက်နှာကို မြင်ရပါမည်။ စီမံသူများသည် /login တွင် ဆက်လက်ဝင်ရောက်နိုင်ပါသည်။"
+
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "Who can use it"
+msgstr "မည်သူ အသုံးပြုနိုင်သနည်း"
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Why?"
+msgstr "အဘယ်ကြောင့်နည်း။"
+
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "Write [passcode] where the bot's admin code goes; each bot gets its own. The CSML is checked with bitpart before it's saved."
+msgstr "ဘော့၏ စီမံသူကုဒ် ထည့်ရမည့်နေရာတွင် [passcode] ဟု ရေးပါ၊ ဘော့တစ်ခုစီသည် ကိုယ်ပိုင်ကုဒ် ရရှိပါသည်။ CSML ကို မသိမ်းဆည်းမီ bitpart ဖြင့် စစ်ဆေးပါသည်။"
+
+#: app/_components/manageEditUser.jsx
+#, fuzzy
+msgid "Yes, do it"
+msgstr "ဟုတ်ကဲ့၊ လုပ်ပါ"
+
+#: app/_components/privacyConsent.jsx
+#, fuzzy
+msgid "Yes, I agree"
+msgstr "ဟုတ်ကဲ့၊ သဘောတူပါသည်"
+
+#: app/_components/notAuthenticated.jsx
+#, fuzzy
+msgid "You are not authorized to view this page."
+msgstr "ဤစာမျက်နှာကို ကြည့်ရှုရန် သင့်တွင် ခွင့်ပြုချက် မရှိပါ။"
+
+#: app/_components/edit.jsx
+#: app/_components/forms/summary.jsx
+#, fuzzy
+msgid "You can <0>return to My Bots</0>."
+msgstr "<0>ကျွန်ုပ်၏ဘော့များသို့ ပြန်သွားနိုင်ပါသည်</0>။"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "You can delete at most {MAX_DELETE} users at once."
+msgstr "အသုံးပြုသူ အများဆုံး {MAX_DELETE} ဦးကိုသာ တစ်ကြိမ်တည်း ဖျက်နိုင်ပါသည်။"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "You can email at most {MAX_RECIPIENTS} users at once."
+msgstr "အသုံးပြုသူ အများဆုံး {MAX_RECIPIENTS} ဦးထံသာ တစ်ကြိမ်တည်း အီးမေးလ်ပို့နိုင်ပါသည်။"
+
+#: app/_components/linkInstructions.jsx
+#, fuzzy
+msgid "You can find more information or troubleshoot by following <0>this link</0>."
+msgstr "<0>ဤလင့်ခ်</0> ကို နှိပ်၍ နောက်ထပ်အချက်အလက်များ ရှာဖွေနိုင်သည် သို့မဟုတ် ပြဿနာဖြေရှင်းနိုင်ပါသည်။"
+
+#: app/_components/privacyConsent.jsx
+#, fuzzy
+msgid "You can read the <0>Terms of Use and Privacy Policy</0> here."
+msgstr "<0>အသုံးပြုမှုစည်းမျဉ်းများနှင့် ကိုယ်ရေးအချက်အလက်မူဝါဒ</0> ကို ဤနေရာတွင် ဖတ်နိုင်ပါသည်။"
+
+#: app/_components/verifyEmail.jsx
+#, fuzzy
+msgid "You can request a new link from your settings page."
+msgstr "သင့်ဆက်တင်စာမျက်နှာမှ လင့်ခ်အသစ် တောင်းဆိုနိုင်ပါသည်။"
+
+#: app/_components/botsList.jsx
+#, fuzzy
+msgid "You can send the word \"Admin\" to your bot at any time to enter the passcode and view your bot as an administrator in Signal."
+msgstr "လျှို့ဝှက်ကုဒ်ကို ထည့်ပြီး Signal တွင် သင့်ဘော့ကို စီမံသူအဖြစ် ကြည့်ရှုရန် \"admin\" ဟူသော စကားလုံးကို သင့်ဘော့ထံ အချိန်မရွေး ပို့နိုင်ပါသည်။"
+
+#: app/_components/edit.jsx
+#: app/_components/forms/summary.jsx
+#, fuzzy
+msgid "You do not have access rights to view or edit this bot."
+msgstr "ဤဘော့ကို ကြည့်ရှုရန် သို့မဟုတ် ပြင်ဆင်ရန် သင့်တွင် ဝင်ရောက်ခွင့် မရှိပါ။"
+
+#: app/_components/botsList.jsx
+#, fuzzy
+msgid "You do not have any bots. Click below to create one."
+msgstr "သင့်တွင် ဘော့ မရှိသေးပါ။ တစ်ခု ဖန်တီးရန် အောက်တွင် နှိပ်ပါ။"
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "You either have not consented to the privacy policy, or have reached the limit on how many bots a user may create."
+msgstr "သင်သည် ကိုယ်ရေးအချက်အလက်မူဝါဒကို သဘောမတူရသေးခြင်း သို့မဟုတ် အသုံးပြုသူတစ်ဦး ဖန်တီးနိုင်သော ဘော့အရေအတွက် ကန့်သတ်ချက်သို့ ရောက်ရှိနေခြင်း ဖြစ်ပါသည်။"
+
+#: app/_components/botsList.jsx
+#, fuzzy
+msgid "You have reached the limit on how many bots a user may create. Please delete a bot if you would like to create a new one."
+msgstr "အသုံးပြုသူတစ်ဦး ဖန်တီးနိုင်သော ဘော့အရေအတွက် ကန့်သတ်ချက်သို့ ရောက်ရှိနေပါပြီ။ ဘော့အသစ် ဖန်တီးလိုပါက ဘော့တစ်ခုကို ဖျက်ပါ။"
+
+#: app/_components/toastalert.js
+#, fuzzy
+msgid "You have successfully logged out"
+msgstr "သင် အောင်မြင်စွာ ထွက်ပြီးပါပြီ"
+
+#: app/_actions/account.js
+#: app/_actions/account.js
+#: app/_actions/account.js
+#: app/_actions/account.js
+#, fuzzy
+msgid "You must be logged in to do this."
+msgstr "ဤသို့ပြုလုပ်ရန် သင် ဝင်ရောက်ထားရပါမည်။"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "You need a confirmed email address to get a test."
+msgstr "စမ်းသပ်မက်ဆေ့ချ် ရယူရန် အတည်ပြုပြီးသော အီးမေးလ်လိပ်စာ လိုအပ်ပါသည်။"
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "You'll get backup codes when you turn on an authenticator app or email codes."
+msgstr "authenticator အက်ပ် သို့မဟုတ် အီးမေးလ်ကုဒ်များကို ဖွင့်သည့်အခါ အရန်ကုဒ်များ ရရှိပါမည်။"
+
+#. placeholder {0}: bot.ownerUsername
+#: app/_components/edit.jsx
+#, fuzzy
+msgid "You're editing {0}'s bot as an admin."
+msgstr "သင်သည် {0} ၏ဘော့ကို စီမံသူအဖြစ် ပြင်ဆင်နေပါသည်။"
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid ""
+"You're getting this because bot problem emails are turned on for your Bitpart account. You can turn them off on your settings page:\n"
+"\n"
+"{link}"
+msgstr ""
+"သင့် Bitpart အကောင့်အတွက် ဘော့ပြဿနာ အီးမေးလ်များကို ဖွင့်ထားသောကြောင့် ဤအီးမေးလ်ကို လက်ခံရရှိခြင်း ဖြစ်ပါသည်။ ၎င်းတို့ကို သင့်ဆက်တင်စာမျက်နှာတွင် ပိတ်နိုင်ပါသည်-\n"
+"\n"
+"{link}"
+
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "Your account has no email address. Without one, you won't be able to reset your password if you forget it."
+msgstr "သင့်အကောင့်တွင် အီးမေးလ်လိပ်စာ မရှိပါ။ မရှိပါက သင့်စကားဝှက်ကို မေ့သွားသည့်အခါ ပြန်လည်သတ်မှတ်နိုင်မည် မဟုတ်ပါ။"
+
+#: app/_components/login.js
+#, fuzzy
+msgid "Your account has two-factor authentication on. Enter a code to finish signing in."
+msgstr "သင့်အကောင့်တွင် နှစ်ဆင့်အထောက်အထားစစ်ဆေးခြင်း ဖွင့်ထားပါသည်။ ဝင်ရောက်ခြင်း ပြီးဆုံးရန် ကုဒ်တစ်ခု ထည့်ပါ။"
+
+#: app/_components/login.js
+#, fuzzy
+msgid "Your account needs a second factor, but none can be used. Contact us at contact@bitp.art."
+msgstr "သင့်အကောင့်အတွက် ဒုတိယအဆင့် အတည်ပြုချက် လိုအပ်သော်လည်း မည်သည့်နည်းကိုမျှ အသုံးမပြုနိုင်ပါ။ contact@bitp.art တွင် ကျွန်ုပ်တို့ကို ဆက်သွယ်ပါ။"
+
+#: app/_actions/security.js
+#, fuzzy
+msgid "Your authenticator app is off."
+msgstr "သင့် authenticator အက်ပ် ပိတ်ထားပါသည်။"
+
+#: app/_actions/security.js
+#, fuzzy
+msgid "Your authenticator app is on."
+msgstr "သင့် authenticator အက်ပ် ဖွင့်ထားပါသည်။"
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Your backup codes"
+msgstr "သင့်အရန်ကုဒ်များ"
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid "Your Bitpart bot \"{name}\" couldn't send a message"
+msgstr "သင့် Bitpart ဘော့ \"{name}\" သည် မက်ဆေ့ချ်တစ်ခု ပို့၍မရခဲ့ပါ"
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid "Your Bitpart bot \"{name}\" is being rate limited by Signal"
+msgstr "သင့် Bitpart ဘော့ \"{name}\" ကို Signal က နှုန်းကန့်သတ်နေပါသည်"
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid "Your Bitpart bot \"{name}\" is no longer linked to Signal"
+msgstr "သင့် Bitpart ဘော့ \"{name}\" သည် Signal နှင့် ချိတ်ဆက်မှု မရှိတော့ပါ"
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid "Your Bitpart bot \"{name}\" needs a captcha solved"
+msgstr "သင့် Bitpart ဘော့ \"{name}\" အတွက် captcha ဖြေရှင်းရန် လိုအပ်ပါသည်"
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid "Your Bitpart email address was changed"
+msgstr "သင့် Bitpart အီးမေးလ်လိပ်စာကို ပြောင်းလဲလိုက်ပါပြီ"
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid "Your Bitpart password was changed"
+msgstr "သင့် Bitpart စကားဝှက်ကို ပြောင်းလဲလိုက်ပါပြီ"
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid "Your Bitpart sign-in code"
+msgstr "သင့် Bitpart ဝင်ရောက်ရန်ကုဒ်"
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid ""
+"Your bot \"{name}\" failed the last time it tried to send a message on Signal.\n"
+"\n"
+"If this keeps happening, check the bot's status on My Bots, and try re-linking it:\n"
+"\n"
+"{link}"
+msgstr ""
+"သင့်ဘော့ \"{name}\" သည် Signal တွင် မက်ဆေ့ချ်ပို့ရန် နောက်ဆုံးကြိုးစားခဲ့စဉ် မအောင်မြင်ခဲ့ပါ။\n"
+"\n"
+"ဤသို့ ဆက်ဖြစ်နေပါက ကျွန်ုပ်၏ဘော့များတွင် ဘော့၏အခြေအနေကို စစ်ဆေးပြီး ပြန်လည်ချိတ်ဆက်ကြည့်ပါ-\n"
+"\n"
+"{link}"
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid ""
+"Your bot \"{name}\" has stopped being linked to its Signal account, so it can't send or receive messages.\n"
+"\n"
+"To fix this, open My Bots and choose \"Re-link this bot\" on the bot's card, then scan the QR code with Signal:\n"
+"\n"
+"{link}"
+msgstr ""
+"သင့်ဘော့ \"{name}\" သည် ၎င်း၏ Signal အကောင့်နှင့် ချိတ်ဆက်မှု ရပ်တန့်သွားသောကြောင့် မက်ဆေ့ချ်များ ပို့ခြင်း သို့မဟုတ် လက်ခံခြင်း မပြုနိုင်ပါ။\n"
+"\n"
+"ဤပြဿနာကို ဖြေရှင်းရန် ကျွန်ုပ်၏ဘော့များကို ဖွင့်ပြီး ဘော့၏ကတ်တွင် \"ဤဘော့ကို ပြန်လည်ချိတ်ဆက်ရန်\" ကို ရွေးပါ၊ ထို့နောက် Signal ဖြင့် QR ကုဒ်ကို စကင်ဖတ်ပါ-\n"
+"\n"
+"{link}"
+
+#. placeholder {0}: created.passcode
+#: app/_components/customCreate.jsx
+#, fuzzy
+msgid "Your bot's admin code is <0>{0}</0>. You can also find it in My Bots."
+msgstr "သင့်ဘော့၏ စီမံသူကုဒ်မှာ <0>{0}</0> ဖြစ်ပါသည်။ ၎င်းကို ကျွန်ုပ်၏ဘော့များတွင်လည်း ရှာတွေ့နိုင်ပါသည်။"
+
+#: app/_components/confirmation/broadcast.js
+#, fuzzy
+msgid "Your broadcast channel has now been created!"
+msgstr "သင့်ထုတ်လွှင့်ချန်နယ်ကို ယခု ဖန်တီးပြီးပါပြီ!"
+
+#: app/_actions/account.js
+#, fuzzy
+msgid "Your email address has been removed."
+msgstr "သင့်အီးမေးလ်လိပ်စာကို ဖယ်ရှားပြီးပါပြီ။"
+
+#: app/_components/confirmation/esim.js
+#, fuzzy
+msgid "Your eSIM distribution bot has now been created!"
+msgstr "သင့် eSIM ဖြန့်ဝေရေးဘော့ကို ယခု ဖန်တီးပြီးပါပြီ!"
+
+#: app/_components/forms/summary.jsx
+#, fuzzy
+msgid "Your form has some errors. Please go back and fix the following fields before submitting this form:"
+msgstr "သင့်ပုံစံတွင် အမှားအချို့ ရှိပါသည်။ ဤပုံစံကို မတင်သွင်းမီ နောက်သို့ပြန်သွားပြီး အောက်ပါအကွက်များကို ပြင်ဆင်ပါ-"
+
+#: app/_components/confirmation/helpdesk.js
+#, fuzzy
+msgid "Your helpdesk bot has now been created!"
+msgstr "သင့်အကူအညီဌာနဘော့ကို ယခု ဖန်တီးပြီးပါပြီ!"
+
+#: app/_components/confirmation/tipline.js
+#, fuzzy
+msgid "Your tipline bot has now been created!"
+msgstr "သင့်သတင်းပေးလိုင်းဘော့ကို ယခု ဖန်တီးပြီးပါပြီ!"
+
+#: app/_components/confirmation/vpn.js
+#, fuzzy
+msgid "Your VPN code distribution bot has now been created!"
+msgstr "သင့် VPN ကုဒ်ဖြန့်ဝေရေးဘော့ကို ယခု ဖန်တီးပြီးပါပြီ!"

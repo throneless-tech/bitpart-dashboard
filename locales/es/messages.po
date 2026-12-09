@@ -81,22 +81,22 @@ msgstr "<0>Tu política de datos<1/></0>Si formas parte de una organización que
 #: app/_lib/forms.js
 #, fuzzy
 msgid "A length of time is required"
-msgstr "Se necesita un periodo de tiempo"
+msgstr "Indica un periodo de tiempo"
 
 #: app/_lib/forms.js
 #, fuzzy
 msgid "A location is required"
-msgstr "Se necesita una ubicación"
+msgstr "Indica una ubicación"
 
 #: app/_lib/forms.js
 #, fuzzy
 msgid "A problem is required"
-msgstr "Se necesita un problema"
+msgstr "Indica un problema"
 
 #: app/_lib/forms.js
 #, fuzzy
 msgid "A referral or emergency contact person or place is required"
-msgstr "Se necesita una persona o lugar de derivación o de contacto de emergencia"
+msgstr "Indica una persona o un lugar de derivación o de contacto de emergencia"
 
 #: app/_components/drawer/privacyPolicy.js
 #, fuzzy
@@ -111,7 +111,7 @@ msgstr "derecho a la privacidad;"
 #: app/_lib/forms.js
 #, fuzzy
 msgid "A solution is required"
-msgstr "Se necesita una solución"
+msgstr "Indica una solución"
 
 #: app/_actions/admin.js
 #, fuzzy
@@ -261,7 +261,7 @@ msgstr "Acepta aquí los Términos de uso y la Política de privacidad"
 #: app/_lib/forms.js
 #, fuzzy
 msgid "An amount is required"
-msgstr "Se necesita una cantidad"
+msgstr "Indica una cantidad"
 
 #: app/_actions/security.js
 #, fuzzy
@@ -288,7 +288,7 @@ msgstr "Respuesta"
 #: app/_lib/forms.js
 #, fuzzy
 msgid "Answer is required"
-msgstr "Se necesita una respuesta"
+msgstr "La respuesta es obligatoria"
 
 #: app/_components/forms/esim.jsx
 #: app/_components/forms/helpdesk.jsx
@@ -365,7 +365,7 @@ msgstr "Bitpart"
 #: app/layout.js
 #, fuzzy
 msgid "Bitpart is a one-to-many messaging tool that plugs into Signal. It was designed with rights defenders, activists and journalists operating in risky or repressive environments, and is intended for anyone needing to communicate with a large network safely over Signal."
-msgstr "Bitpart es una herramienta de mensajería de uno a muchos que se conecta a Signal. Se diseñó para defensores de derechos, activistas y periodistas que trabajan en entornos peligrosos o represivos, y está pensada para cualquiera que necesite comunicarse de forma segura con una red grande a través de Signal."
+msgstr "Bitpart es una herramienta de mensajería de uno a muchos que se conecta a Signal. Se diseñó pensando en defensores de derechos, activistas y periodistas que trabajan en entornos peligrosos o represivos, y está pensada para cualquiera que necesite comunicarse con una red grande de forma segura por Signal."
 
 #. placeholder {0}: validation.error
 #: app/_actions/admin.js
@@ -406,7 +406,7 @@ msgstr "Nombre del bot"
 #: app/_lib/forms.js
 #, fuzzy
 msgid "Bot name is required"
-msgstr "Se necesita el nombre del bot"
+msgstr "El nombre del bot es obligatorio"
 
 #: app/_actions/admin.js
 #, fuzzy
@@ -754,7 +754,7 @@ msgstr "Descripción"
 #: app/_lib/forms.js
 #, fuzzy
 msgid "Description is required"
-msgstr "Se necesita una descripción"
+msgstr "La descripción es obligatoria"
 
 #: app/_components/manageAudit.jsx
 #, fuzzy
@@ -1034,7 +1034,7 @@ msgstr "Consulta nuestros términos de uso y política de privacidad completos <
 #: app/_components/login.js
 #, fuzzy
 msgid "Forgot your password?"
-msgstr "¿Olvidaste tu contraseña?"
+msgstr "¿Has olvidado tu contraseña?"
 
 #: app/_components/manage.jsx
 #, fuzzy
@@ -1263,7 +1263,7 @@ msgstr "Si vinculas tu cuenta personal de Signal, el bot responderá a todas las
 #: app/_components/forms/vpn.jsx
 #, fuzzy
 msgid "If you need Frequently Asked Questions, we recommend four (4) or fewer question/answer combos. Start with your most asked question at the top. Keep in mind Bitpart will automatically add an 'other' question for a freeform ask from a user."
-msgstr "Si necesitas preguntas frecuentes, te recomendamos cuatro (4) o menos pares de pregunta y respuesta. Empieza por la pregunta más habitual. Ten en cuenta que Bitpart añade automáticamente una opción 'otra' para que la persona pregunte libremente."
+msgstr "Si necesitas preguntas frecuentes, te recomendamos cuatro (4) o menos pares de pregunta y respuesta. Empieza por la pregunta más habitual. Ten en cuenta que Bitpart añade automáticamente una opción 'Otro' para que la persona pregunte libremente."
 
 #: app/_components/drawer/tiplineMyData.js
 #, fuzzy
@@ -1273,7 +1273,7 @@ msgstr "Si quieres que eliminemos tus datos de nuestros sistemas, contacta con [
 #: app/_components/forms/broadcast.jsx
 #, fuzzy
 msgid "If your channel needs Frequently Asked Questions, we recommend four (4) or fewer question/answer combos. Start with your most asked question at the top. Keep in mind Bitpart will automatically add an 'other' question for a freeform ask from a user."
-msgstr "Si tu canal necesita preguntas frecuentes, te recomendamos cuatro (4) o menos pares de pregunta y respuesta. Empieza por la pregunta más habitual. Ten en cuenta que Bitpart añade automáticamente una opción 'otra' para que la persona pregunte libremente."
+msgstr "Si tu canal necesita preguntas frecuentes, te recomendamos cuatro (4) o menos pares de pregunta y respuesta. Empieza por la pregunta más habitual. Ten en cuenta que Bitpart añade automáticamente una opción 'Otro' para que la persona pregunte libremente."
 
 #: app/_components/privacyConsent.jsx
 #, fuzzy
@@ -1445,7 +1445,7 @@ msgstr "Nombre"
 #: app/_lib/forms.js
 #, fuzzy
 msgid "Name is required"
-msgstr "Se necesita un nombre"
+msgstr "El nombre es obligatorio"
 
 #: app/_components/forms/broadcast.jsx
 #, fuzzy
@@ -1561,7 +1561,7 @@ msgstr "En tu teléfono, abre Signal y ve a Ajustes de Signal > Dispositivos vin
 #: app/_components/challenge.jsx
 #, fuzzy
 msgid "Open <0>signalcaptchas.org</0> on a computer and complete the captcha."
-msgstr "Abre <0>signalcaptchas.org</0> en una computadora y resuelve el captcha."
+msgstr "Abre <0>signalcaptchas.org</0> en un ordenador y resuelve el captcha."
 
 #. placeholder {0}: props?.passcode
 #: app/_components/confirmation/tipline.js
@@ -1700,7 +1700,7 @@ msgstr "Anterior"
 #: app/_lib/forms.js
 #, fuzzy
 msgid "Privacy policy is required"
-msgstr "Se necesita una política de privacidad"
+msgstr "La política de privacidad es obligatoria"
 
 #: app/_components/customCreate.jsx
 #: app/_components/forms/broadcast.jsx
@@ -1729,7 +1729,7 @@ msgstr "Pregunta"
 #: app/_lib/forms.js
 #, fuzzy
 msgid "Question is required"
-msgstr "Se necesita una pregunta"
+msgstr "La pregunta es obligatoria"
 
 #. placeholder {0}: bot.botName
 #: app/_components/botLinkStatus.jsx
@@ -2164,7 +2164,7 @@ msgstr "Plantilla eliminada."
 #: app/_components/forms/custom.jsx
 #, fuzzy
 msgid "template. Saving re-sends the template's current flow to the bot."
-msgstr "Al guardar se vuelve a enviar al bot el flujo actual de la plantilla."
+msgstr "y, al guardar, se vuelve a enviar al bot el flujo actual de la plantilla."
 
 #: app/_components/manage.jsx
 #, fuzzy
@@ -2255,6 +2255,7 @@ msgstr "El nombre del bot y el temporizador de mensajes temporales son comunes a
 #: app/_components/login.js
 #: app/_components/login.js
 #: app/_components/login.js
+#: app/_components/maintenance.jsx
 #, fuzzy
 msgid "The dashboard is under maintenance. Only admins can log in right now."
 msgstr "El panel está en mantenimiento. Ahora mismo solo los administradores pueden iniciar sesión."
@@ -2359,7 +2360,7 @@ msgstr "Es el nombre que verán tus usuarios. Puede coincidir con el nombre del 
 #: app/_components/forms/helpdesk.jsx
 #, fuzzy
 msgid "This is what your helpdesk will help people with. Keep in mind this will appear as a text message, so we recommend four (4) or fewer question/answer combos."
-msgstr "Esto es con lo que tu servicio de ayuda ayudará a la gente. Ten en cuenta que aparecerá como mensaje de texto, así que te recomendamos cuatro (4) o menos pares de pregunta y respuesta."
+msgstr "Estos son los temas con los que tu servicio de ayuda echará una mano a la gente. Ten en cuenta que aparecerá como mensaje de texto, así que te recomendamos cuatro (4) o menos pares de pregunta y respuesta."
 
 #: app/_components/resetPassword.jsx
 #, fuzzy
@@ -2827,7 +2828,7 @@ msgstr "Has llegado al límite de bots que puede crear una persona. Elimina un b
 #: app/_components/toastalert.js
 #, fuzzy
 msgid "You have successfully logged out"
-msgstr "Cerraste sesión correctamente"
+msgstr "Has cerrado sesión correctamente"
 
 #: app/_actions/account.js
 #: app/_actions/account.js

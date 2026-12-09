@@ -1,0 +1,939 @@
+{
+  "messages": {
+    "++iUa0": ["Credenciais inválidas. Tente novamente."],
+    "++tTXH": [
+      "Se você não tem uma política de privacidade, este é o momento de pensar nos dados do chatbot que você está criando."
+    ],
+    "+8g4R2": ["modelo. Salvar reenvia o fluxo atual do modelo para o bot."],
+    "+DfBjl": [
+      "Peça um código além da sua senha ao fazer login. Você pode usar um aplicativo autenticador, códigos enviados para o seu e-mail ou ambos."
+    ],
+    "+REhtR": [
+      "Guarde-os em um lugar seguro. Cada um funciona uma vez, caso você não possa usar seu outro método de login. Você não poderá vê-los novamente."
+    ],
+    "+Rq8QK": ["Já existe um modelo com este nome."],
+    "+Tb89g": [
+      "O Bitpart procura minimizar a quantidade de informações pessoais coletadas de você e trabalha para apagar esses dados prontamente quando não forem mais necessários. Por exemplo, depois que você termina uma conversa, <0> [after X days] </0> apagaremos seus dados do nosso sistema."
+    ],
+    "+WltLB": ["Escolha uma senha"],
+    "+b63Gd": ["Use linguagem simples"],
+    "+ea/0l": ["UmaSenhaMuitoBoa"],
+    "+n7qKG": [
+      "As pessoas que usarão seu chatbot têm direitos sobre seus dados. Elas têm:"
+    ],
+    "+rAg73": ["Vincular ", ["0"], " ao Signal novamente"],
+    "+zBvQc": ["Aceite os Termos de Uso e a Política de Privacidade aqui"],
+    "+zy2Nq": ["Tipo"],
+    "/4YF+m": ["A senha deve ter pelo menos ", ["length"], " caracteres"],
+    "/7VNKg": [
+      "Seu formulário tem alguns erros. Volte e corrija os seguintes campos antes de enviar este formulário:"
+    ],
+    "/EsjyQ": ["Usar este"],
+    "/NXWPw": ["Personalize seu bot"],
+    "/QNdfw": ["Bots de ", ["0"]],
+    "/ZEcYc": [
+      "O modo de manutenção está ativado. Apenas admins podem usar o dashboard."
+    ],
+    "/hmUGb": ["Modo de manutenção"],
+    "/lDBHm": ["Perguntas frequentes"],
+    "/nT6AE": ["Nova senha"],
+    "/yUi6k": ["Os códigos de login por e-mail estão desativados."],
+    "/zP+q/": [
+      "Como eles são processados? <0>(O que você fará com os dados que coletar? Como irá armazená-los ou usá-los?)</0>"
+    ],
+    "0/64oy": ["É necessário informar uma solução"],
+    "00ogDx": ["Distribuidor de eSIM"],
+    "07wOr3": ["BITPART_SERVER_HOSTS não está definido."],
+    "0CJc9P": [
+      "Por quanto tempo as informações serão armazenadas e usadas? <0>(E se alguém que não deveria acessar as informações que você coleta conseguir acessá-las? É melhor minimizar o que você tem, e uma forma de fazer isso é apagar os dados regularmente.)</0>"
+    ],
+    "0Npa5k": [
+      "Isto é definido quando o bot é criado e se aplica a novas conversas."
+    ],
+    "0SDiJN": ["Você está editando o bot de ", ["0"], " como admin."],
+    "0jsjAr": ["ex.: Meu notebook"],
+    "0qtBwr": [
+      "Para usar o Bitpart, exigimos o consentimento ativo com nossos Termos de Uso e Política de Privacidade."
+    ],
+    "13joF3": [
+      "Inclua dicas de segurança para os destinatários, como o que fazer em uma emergência ou boas práticas de higiene de segurança digital."
+    ],
+    "186FWD": ["Link de redefinição de senha enviado."],
+    "1DspqM": [
+      "Os dados pessoais vinculados à sua denúncia são todas as informações visíveis no seu perfil do Signal (por exemplo, seu nome de perfil, seu número de telefone se você optar por compartilhá-lo ou seu nome de usuário, se visível). Lembre-se: você pode ajustar as configurações do seu perfil do Signal para ter mais anonimato."
+    ],
+    "1Kh1dW": [
+      "Adicione um endereço de e-mail para enviar um link de redefinição ou defina uma senha."
+    ],
+    "1LIeGT": ["Pesquisar nome de usuário ou e-mail"],
+    "1TbrzP": ["Para resolver:"],
+    "1UWtOr": ["Seção de ajuda"],
+    "1jhVEt": [
+      "Este campo é opcional. Você pode incluir um e-mail para recuperação de senha. A recuperação de senha não será possível sem um endereço de e-mail."
+    ],
+    "1lZAFu": [
+      "Qualquer pessoa que tenha consentido em receber mensagens do seu bot poderá pedir para ver um menu, que oferece a opção de saber mais sobre o bot. Preencha as seções abaixo para personalizar o texto."
+    ],
+    "1n4yHR": ["É necessário informar uma quantidade"],
+    "1wdDm9": ["Adicionar idioma"],
+    "1yZ1JX": [
+      "Você receberá códigos de backup ao ativar um aplicativo autenticador ou códigos por e-mail."
+    ],
+    "2d/OiW": ["Informe seu nome de usuário"],
+    "2rcYGA": ["Baixar modelo"],
+    "2tOJhP": ["Política de retenção de dados"],
+    "2wxgft": ["Renomear"],
+    "2y3n4h": ["Cole o link abaixo. Ele começa com"],
+    "30OlB/": [
+      "Dê um nome ao seu bot. Este também é o nome de perfil do bot no Signal, que só é definido quando o bot é vinculado; portanto, alterá-lo depois não atualizará o Signal até que o bot seja vinculado novamente. (Observe que caracteres especiais não são permitidos.)"
+    ],
+    "355cha": ["Conecte seu bot"],
+    "3BGKQ+": [
+      "Você precisa de um endereço de e-mail confirmado para receber um teste."
+    ],
+    "3IQkKT": ["Este endereço de e-mail já está em uso."],
+    "3du0gp": [
+      "Se você vincular sua conta pessoal do Signal, o bot responderá a todas as pessoas que enviarem mensagens para você."
+    ],
+    "4+Omus": [
+      "Adicione e confirme um endereço de e-mail antes de ativar os códigos de login por e-mail."
+    ],
+    "4HCx8p": [["0"], " usuários receberam acesso a ", ["1"], " modelos."],
+    "4Jvw4q": ["Servidores"],
+    "4cCpR3": [
+      "Olá, ",
+      ["username"],
+      ",\n\nO endereço de e-mail da sua conta do Bitpart foi alterado para ",
+      ["newEmail"],
+      ". Este endereço não será mais usado para a sua conta.\n\nSe você não fez esta alteração, entre em contato conosco em contact@bitp.art."
+    ],
+    "4k+DkU": ["Editar campos"],
+    "4kHJqE": ["Configurar aplicativo autenticador"],
+    "4xBHUg": ["Resposta"],
+    "5E4MzW": ["Nome de usuário ou e-mail"],
+    "5Hpr/3": [
+      "Faça login com a impressão digital, o rosto ou o bloqueio de tela do seu dispositivo em vez da senha. Fazer login com uma chave de acesso não pede código."
+    ],
+    "5b1PT3": ["Informe um horário"],
+    "5eBRjn": ["Informe seu nome de usuário ou endereço de e-mail."],
+    "5lWFkC": ["Entrar"],
+    "628R14": ["Este nome de usuário não está disponível."],
+    "69rimn": [
+      "Envie ao seu bot o seguinte código de acesso a partir de uma conta do Signal que você queira usar para oferecer atendimento humano: <0>",
+      ["0"],
+      "</0>"
+    ],
+    "6MDj8K": ["Comece a digitar..."],
+    "6YtxFj": ["Nome"],
+    "6dvIbw": ["Desvincular"],
+    "6rwPTz": ["Nenhum bot corresponde."],
+    "7Oc3Lo": ["Gerando um novo código QR..."],
+    "7a+heq": [
+      "Abra <0>signalcaptchas.org</0> em um computador e resolva o captcha."
+    ],
+    "7bW0SR": ["Mensagens temporárias"],
+    "7fAqZs": [
+      "Quais são os dados mínimos necessários para prestarmos o serviço <0>(como suporte de helpdesk ou envio de um eSIM)?</0>"
+    ],
+    "7hhxV9": [
+      "Envie ao seu bot o seguinte código de acesso para se registrar como responsável pelas transmissões: <0>",
+      ["0"],
+      "</0>"
+    ],
+    "7iyff+": [" O bot tentará novamente após ", ["time"], "."],
+    "7sNhEz": ["Nome de usuário"],
+    "8+xXUn": ["Enviar link de redefinição de senha"],
+    "8/brI5": ["O nome é obrigatório"],
+    "89T8K3": ["(Enviado)"],
+    "8SHrg0": [
+      "Seu bot \"",
+      ["name"],
+      "\" falhou na última vez que tentou enviar uma mensagem no Signal.\n\nSe isso continuar acontecendo, verifique o status do bot em Meus Bots e tente vinculá-lo novamente:\n\n",
+      ["link"]
+    ],
+    "8Tg/JR": ["Personalizado"],
+    "8ZsakT": ["Senha"],
+    "8bu9AE": [
+      "As informações acima estão corretas? Se não, volte e atualize-as. Se sim, clique em \"Enviar\" para criar seu bot. Você poderá editar seu bot novamente mais tarde, se necessário."
+    ],
+    "8gQ68u": ["Você pode <0>voltar para Meus Bots</0>."],
+    "8zNQ7h": ["Use uma descrição de no máximo 500 caracteres."],
+    "9BruTc": ["Por quê?"],
+    "9Emc6h": ["Use um nome de no máximo 100 caracteres."],
+    "9WQ6Ym": [
+      "Se você tem uma política de privacidade completa, recomendamos incluir um link para ela no final da sua mensagem"
+    ],
+    "9zLVe1": ["Seu endereço de e-mail do Bitpart foi alterado"],
+    "A01WVJ": [
+      "Além disso, armazenamos informações de login e logout por meio de cookies, incluindo seu nome de usuário. Isso é necessário para oferecermos a funcionalidade de login e logout."
+    ],
+    "APYEUg": ["Marcar o e-mail como confirmado"],
+    "AUeQhR": [
+      "Desvincular este bot do Signal? Ele deixará de enviar e receber mensagens. O telefone continuará listando o dispositivo vinculado até que ele seja removido nas configurações do Signal."
+    ],
+    "AZNY1w": ["A política de privacidade é obrigatória"],
+    "AeXO77": ["Conta"],
+    "AsX5am": [
+      "<0>Volte para Meus Bots</0> e preencha o formulário de consentimento de privacidade ou apague um bot se quiser criar um novo."
+    ],
+    "AvmCge": [
+      "As denúncias que você compartilha são registradas e armazenadas [WHERE?]"
+    ],
+    "B9I+6+": ["Pesquisar bot, nome público, id ou proprietário"],
+    "BBJ34f": ["Enviar captcha"],
+    "BCqFZJ": [
+      "Dê um nome ao seu canal. Este é o nome visível para os seus usuários. Pode ser igual ao nome do bot, ao nome da organização ou diferente."
+    ],
+    "BIDT9R": ["Bots"],
+    "BPBLPY": [
+      "Dê um nome ao seu helpdesk. Este é o nome visível para os seus usuários. Pode ser igual ao nome do bot, ao nome da organização ou diferente."
+    ],
+    "Bb3+NK": [
+      "Por quanto tempo as informações dos usuários serão armazenadas pela sua equipe e quem terá acesso às informações armazenadas."
+    ],
+    "Bc9NwP": ["Termos de Uso e Privacidade"],
+    "BmWXal": ["o direito de editar e acessar suas próprias informações;"],
+    "Bu9d3t": ["signalcaptcha://..."],
+    "C0LCKN": ["Quem somos"],
+    "C2MHqJ": ["O nome do bot é obrigatório"],
+    "C37Zkt": ["Enviar para"],
+    "CCoDaF": ["CSML"],
+    "CMk9KM": ["Nome público"],
+    "CP0Ut/": ["Distribuidor de VPN"],
+    "CT4HOn": ["Canal de transmissão"],
+    "CVXUIc": [
+      "O Signal está pedindo que seu bot \"",
+      ["name"],
+      "\" resolva um captcha antes de poder enviar mais mensagens. Até que seja resolvido, o bot não poderá enviar mensagens.\n\nAbra o link abaixo para ver as instruções:\n\n",
+      ["link"]
+    ],
+    "CaVbwB": [
+      "Adicione um número de telefone, nome de usuário do Signal ou e-mail que uma pessoa deve contatar se precisar de ajuda com um problema não abordado no menu ou nas perguntas frequentes."
+    ],
+    "Cdcioq": ["Pesquisar usuários para adicionar"],
+    "Ce+QqS": ["A pessoa escolherá a própria senha pelo link."],
+    "Cou9ZA": ["Desativar modo de manutenção"],
+    "CpauHc": ["Algumas dicas importantes:"],
+    "CrAjEy": ["Com o que as pessoas precisam de ajuda?"],
+    "DFjdv0": ["Apagar modelo"],
+    "DHhJ7s": ["Anterior"],
+    "DPfwMq": ["Concluído"],
+    "DcbGD7": ["Não foi possível renomear essa chave de acesso."],
+    "DeyqfZ": [
+      "Captcha enviado. Seu bot deve conseguir enviar mensagens novamente em breve."
+    ],
+    "Dk0a1d": ["Meus bots"],
+    "Dnb7aI": ["Que tipo de bot você quer criar?"],
+    "Dvc6it": [
+      "Para ver nossos termos de uso e política de privacidade completos, clique <0>aqui</0>."
+    ],
+    "E14hKK": ["Chave de acesso renomeada."],
+    "EEeTLL": [
+      "Escreva uma frase sobre quem vocês são e o que esta linha de ajuda oferece. Esta informação será compartilhada na primeira mensagem, após o nome do helpdesk. "
+    ],
+    "EGm34e": ["Reenviar e-mail de confirmação"],
+    "EIv0t6": [
+      "Da última verificação de cada bot feita pelo monitor de alertas."
+    ],
+    "EJ8FSd": ["Redefina sua senha do Bitpart"],
+    "ELnO/Z": ["Seu canal de transmissão foi criado!"],
+    "EWPtMO": ["Código"],
+    "EbctTN": [
+      "Cole o link completo do botão \"Abrir Signal\". Ele começa com signalcaptcha://"
+    ],
+    "EkfauZ": ["Não foi possível remover essa chave de acesso."],
+    "EqJyTm": [
+      "Esse código não funcionou. Verifique se o horário do seu telefone está correto e tente o código mais recente."
+    ],
+    "F0v9J3": ["Você aceita os Termos de Uso e a Política de Privacidade?"],
+    "F4yp7s": [
+      "O Bitpart é uma ferramenta de mensagens de um para muitos que se conecta ao Signal. Foi projetado pensando em defensores de direitos, ativistas e jornalistas que atuam em ambientes arriscados ou repressivos, e destina-se a qualquer pessoa que precise se comunicar com segurança com uma grande rede pelo Signal."
+    ],
+    "F5OMFV": [
+      "Informe um número inteiro igual ou maior que 0, ou deixe em branco."
+    ],
+    "FBIuPX": ["Limpar seleção"],
+    "FFP3kS": ["Boas-vindas, ", ["0"]],
+    "Ffg+nG": ["Instruções de ativação"],
+    "Fhb7hr": [
+      "Quais informações estão sendo coletadas? <0>(Por exemplo, você está registrando nomes de usuário e números de telefone? O que está fazendo com o conteúdo das mensagens?)</0>"
+    ],
+    "FiCv/m": ["Máximo de downloads"],
+    "FknJOv": [["0"], " bots usam este modelo. Apague-os primeiro."],
+    "FlF/L8": [
+      "Acesse <0>Meus Bots</0> para ver seus bots e criar um novo. Você também encontrará o código de acesso lá."
+    ],
+    "Frc1XB": [
+      "Este bot ou sistema de mensagens automatizado foi criado com uma ferramenta chamada Bitpart."
+    ],
+    "Fsg6e0": ["Escolha o tipo do seu bot:"],
+    "Fx2uVX": ["Seu aplicativo autenticador está desativado."],
+    "G0xn4O": [
+      "Adicione um número de telefone, nome de usuário do Signal ou link para um serviço que uma pessoa deve contatar se precisar de ajuda de emergência. Por exemplo, podem ser os serviços de emergência ou o seu telefone de trabalho. O que é apropriado depende do seu helpdesk."
+    ],
+    "G952CW": [
+      "O sistema automatizado intencionalmente não pede seu número de telefone nem sua localização, para ajudar a manter você em segurança. Perguntaremos se você tem um telefone compatível e quais redes móveis aparecem onde você usa o telefone, para que possamos fornecer um eSIM que funcione.\n\nMantemos registros de quais eSIMs foram distribuídos ou não, para fornecer a você um eSIM válido. Esses dados também podem estar associados às informações de perfil que você compartilha no Signal (como seu nome de perfil, nome de usuário e/ou número de telefone, se estiver visível) e a metadados (como os horários em que você entrou em contato conosco).\n\nRegistramos e armazenamos essas informações <WHERE?>. Elas são apagadas <HOW OFTEN?>"
+    ],
+    "GB46G9": [
+      "Você pode apagar no máximo ",
+      ["MAX_DELETE"],
+      " usuários de uma vez."
+    ],
+    "GEZh7u": ["Seu aplicativo autenticador está ativado."],
+    "GHnYxd": ["E-mail removido."],
+    "Ghyaqx": [
+      "O modo de manutenção está ativado. Apenas admins podem usar o dashboard. Desative-o em <0>Gerenciar</0>."
+    ],
+    "GjGDuB": ["Ver código de acesso"],
+    "Gjt/py": ["Cancelar alteração de e-mail"],
+    "GmyiDI": [
+      "Você pode encontrar mais informações ou resolver problemas acessando <0>este link</0>."
+    ],
+    "GptGxg": ["Alterar senha"],
+    "Gz3Xk+": ["como o Bitpart funciona"],
+    "H7qgYQ": ["Aplicativo autenticador"],
+    "HHa3V/": ["Você precisa estar logado para fazer isso."],
+    "HbYMUm": [
+      "Se o seu canal precisar de perguntas frequentes, recomendamos quatro (4) ou menos combinações de pergunta/resposta. Comece com a pergunta mais feita no topo. Lembre-se de que o Bitpart adicionará automaticamente uma opção 'outro' para uma pergunta livre do usuário."
+    ],
+    "HvOWW4": [
+      "É com isso que o seu helpdesk ajudará as pessoas. Lembre-se de que isso aparecerá como uma mensagem de texto, por isso recomendamos quatro (4) ou menos combinações de pergunta/resposta."
+    ],
+    "HwX2ZF": ["Usuário ", ["name"], " criado", ["0"], "."],
+    "I/E5nT": ["Um aplicativo autenticador já está configurado."],
+    "I2KcHx": ["Enviar e-mail aos usuários selecionados"],
+    "IMQAG2": ["Nenhum aplicativo autenticador está configurado."],
+    "IQ73p6": [
+      "Dê um nome à sua tipline. Este é o nome visível para os seus usuários. Pode ser igual ao nome do bot, ao nome da organização ou diferente."
+    ],
+    "IU+70d": [
+      "Olá, ",
+      ["username"],
+      ",\n\nAlguém pediu para redefinir a senha da sua conta do Bitpart. Para escolher uma nova senha, abra o link abaixo. O link expira em 1 hora.\n\n",
+      ["link"],
+      "\n\nSe você não fez este pedido, pode ignorar este e-mail. Sua senha não será alterada."
+    ],
+    "IlQs2I": ["nome.de.usuario"],
+    "ImK9tj": [
+      "Sua conta tem a autenticação de dois fatores ativada. Informe um código para concluir o login."
+    ],
+    "IvtqQH": [
+      "Inclua instruções úteis sobre o que o usuário deve fazer se o eSIM não estiver funcionando."
+    ],
+    "JEPMXN": ["Solicitar um novo link"],
+    "JRLn+d": [
+      "Olá, ",
+      ["username"],
+      ",\n\nSeu código de login do Bitpart é ",
+      ["code"],
+      ". Ele expira em ",
+      ["minutes"],
+      " minutos.\n\nSe você não acabou de tentar fazer login, outra pessoa pode saber sua senha. Altere-a na sua página de configurações."
+    ],
+    "JRQitQ": ["Confirmar nova senha"],
+    "JYFDF7": [
+      "Seu bot do Bitpart \"",
+      ["name"],
+      "\" precisa que um captcha seja resolvido"
+    ],
+    "Jb6/SB": ["Apagar…"],
+    "JdpRBC": [
+      "Envie um arquivo CSV com os códigos de eSIM a serem usados. Observe que a lista deve incluir apenas a rede móvel e o código. Você deve baixar o modelo a seguir, salvá-lo e exportá-lo como .csv e enviá-lo aqui. Não faça nenhuma alteração na linha de cabeçalho."
+    ],
+    "JfXrgu": ["Exibido aos usuários quando eles criam um bot."],
+    "Jg/43L": [
+      "Sua conta não tem endereço de e-mail. Sem um, você não poderá redefinir sua senha se a esquecer."
+    ],
+    "JuxVG8": ["É necessário informar um problema"],
+    "Jvx5tW": [
+      "Se você precisar de perguntas frequentes, recomendamos quatro (4) ou menos combinações de pergunta/resposta. Comece com a pergunta mais feita no topo. Lembre-se de que o Bitpart adicionará automaticamente uma opção 'outro' para uma pergunta livre do usuário."
+    ],
+    "KNxK5c": [
+      "Ativar o modo de manutenção? Os usuários serão desconectados do dashboard até que ele seja desativado. Os bots continuam funcionando."
+    ],
+    "KOu+H0": [
+      "Qualquer pessoa que interaja com seu bot ou o use poderá enviar 'Meus dados' ao bot para acessar estas informações. Personalize o texto acima para refletir a política de direitos sobre dados da sua organização."
+    ],
+    "KaOlFn": ["Os códigos de login por e-mail já estão ativados."],
+    "Kaymhv": ["É necessário informar um local"],
+    "KmFagX": ["Informe um nome."],
+    "KpcQkW": [
+      "Volte em breve. Enquanto isso, seus bots continuam funcionando normalmente."
+    ],
+    "KqLvxg": ["Códigos por e-mail"],
+    "KqvruN": ["Ativar modo de manutenção…"],
+    "KzXe9R": [
+      "Os nomes de usuário não podem ser alterados: eles fazem parte do id de cada bot."
+    ],
+    "L5wq3q": ["Os códigos de login por e-mail estão ativados."],
+    "L6XSjX": ["Sim, aceito"],
+    "LG2Q9w": ["Obrigado, ", ["0"], " agora está confirmado para a sua conta."],
+    "LIBb0P": ["adicionou ", ["0"]],
+    "LUUMfp": [
+      "Essa pessoa tem ",
+      ["0"],
+      " bots. Deixe em branco para usar o padrão."
+    ],
+    "LbIbgd": ["Adicionar modelo"],
+    "Lfpy5Y": [
+      "Escolha um nome de usuário e uma senha únicos e guarde-os em um lugar seguro. Se precisar alterar sua senha, envie um e-mail para: <0>contact@bitp.art</0>"
+    ],
+    "LhMjLm": ["Horário"],
+    "LjZVak": [
+      "As ferramentas de admin exigem verificação em duas etapas. Configure primeiro um aplicativo autenticador, códigos por e-mail ou uma chave de acesso."
+    ],
+    "M2cci0": ["Códigos de backup"],
+    "MPLIit": [
+      "Configure uma <0>conta do Signal separada</0>. Talvez você precise de um chip e um dispositivo separados ou de um número on-line. Depois que o bot for ativado, ele responderá a todas as mensagens enviadas para essa conta do Signal. <1>Saiba mais sobre por que</1> não recomendamos usar sua conta pessoal."
+    ],
+    "Mh7khZ": ["Sim, continuar"],
+    "Mpa2eG": ["Não conseguimos encontrar esse bot."],
+    "MscxnU": [
+      "Novos códigos de backup gerados. Os antigos não funcionam mais."
+    ],
+    "Mw/LeG": [
+      "Adicione e confirme um endereço de e-mail acima para usar códigos de login por e-mail."
+    ],
+    "MxF0wr": ["Política de dados do Bitpart"],
+    "N66xs4": ["Código QR para seu aplicativo autenticador"],
+    "N6j2JH": ["Editar ", ["0"]],
+    "NOA+UE": ["Remover e-mail"],
+    "NPhInt": ["Alteração de e-mail cancelada."],
+    "NS/EIG": ["Adicione um endereço de e-mail para ativar as notificações."],
+    "Ng063n": ["Doar"],
+    "NgaR6B": ["Informe sua senha"],
+    "Nj1hzT": [
+      "Enviados: ",
+      ["0"],
+      ". Falhas: ",
+      ["1"],
+      ". Ignorados: ",
+      ["2"],
+      " sem endereço de e-mail confirmado."
+    ],
+    "Nu4oKW": ["Descrição"],
+    "O3oNi5": ["E-mail"],
+    "OTHEOs": ["Selecione um código de país"],
+    "Oa4IM+": ["Adicionar uma chave de acesso"],
+    "OenGwo": ["Novo endereço de e-mail"],
+    "Ok6LbB": [
+      "Aqui você receberá mensagens sobre <ADD TOPIC> de <WHO? (OPTIONAL)>. Usamos este canal para não estarmos em um grupo, o que pode comprometer todas as pessoas do grupo. Prometemos não enviar spam, e você pode sair a qualquer momento. Se você responder a este número, não receberemos a mensagem. Então, se quiser falar conosco, envie uma mensagem para <ADD SIGNAL USERNAME / EMAIL>, que administra este grupo."
+    ],
+    "OzkaJp": [
+      "Os captchas expiram rapidamente, então cole o link imediatamente. Se o Signal rejeitá-lo, resolva um novo."
+    ],
+    "P5rpzP": ["Signal:"],
+    "PJZYQm": [
+      "Qual é o número máximo de códigos que um usuário pode solicitar de uma vez?"
+    ],
+    "PKqFpf": ["Escaneie este link com o telefone do bot, não com o seu"],
+    "Pb+JWW": [
+      "Desvinculado. O telefone continua listando o dispositivo vinculado até que ele seja removido nas configurações do Signal."
+    ],
+    "Pdw5fh": ["Esta tipline não pede nenhum dado pessoal."],
+    "Pfh6/f": ["Sua senha do Bitpart foi alterada"],
+    "Pn2B7/": ["Senha atual"],
+    "PqZx8z": [
+      "Estes usuários e todos os seus bots serão apagados. Os bots deles também serão apagados do bitpart, e isso não pode ser desfeito."
+    ],
+    "Pv6Z7r": ["De ", ["0"], ", em ", ["1"], "."],
+    "PvprFB": ["Anterior"],
+    "QEazml": ["Apagar selecionados"],
+    "QchA/G": ["E-mail (opcional)"],
+    "Qf00Gv": ["Atualizando seu bot..."],
+    "QlBjyu": [
+      "Você atingiu o limite de bots que um usuário pode criar. Apague um bot se quiser criar um novo."
+    ],
+    "Qtrcli": ["Não foi possível enviar o teste."],
+    "R1Nv4j": ["Conectar o Bitpart ao Signal"],
+    "R4vNrH": ["Usuários salvos."],
+    "R6a+Cb": ["Não foi possível enviar o link de redefinição."],
+    "R87LhG": ["Limite de bots salvo."],
+    "RFtRvq": ["Nome do bot"],
+    "RNWeR+": [
+      "Você pode enviar a palavra \"Admin\" ao seu bot a qualquer momento para informar o código de acesso e ver seu bot como administrador no Signal."
+    ],
+    "RfwZxd": ["Redefinir senha"],
+    "RkM9ZJ": ["Signal"],
+    "S0vg55": ["Escolha o tipo do seu bot"],
+    "S9jp7f": ["Não tem uma conta? <0>Crie uma aqui</0>."],
+    "SHKMgo": ["Use de 4 a 32 letras e números."],
+    "SONh5v": ["Você saiu com sucesso"],
+    "SPP1FB": ["Salvar modelos"],
+    "SYK+J2": [
+      "Seu bot \"",
+      ["name"],
+      "\" deixou de estar vinculado à sua conta do Signal, então não pode enviar nem receber mensagens.\n\nPara corrigir isso, abra Meus Bots e escolha \"Vincular este bot novamente\" no cartão do bot; depois, escaneie o código QR com o Signal:\n\n",
+      ["link"]
+    ],
+    "SrcySB": [
+      "O dashboard está em manutenção. Apenas admins podem fazer login no momento."
+    ],
+    "Sw8AMu": ["Ver bots"],
+    "Sxm8rQ": ["Usuários"],
+    "T4hQ3F": ["Ativar modo de manutenção"],
+    "TCy5IE": [
+      "Adicione instruções com os passos que as pessoas devem seguir para ativar o eSIM. O provedor do eSIM pode ter instruções que você pode copiar e colar aqui. Se o texto for longo, você pode incluir um link para uma página da web, mas lembre-se de que pessoas com pouca conectividade podem ter mais facilidade para receber uma mensagem no Signal do que para abrir uma página da web."
+    ],
+    "TKe+DJ": ["Seu bot de helpdesk foi criado!"],
+    "TWr1GK": ["Campos inválidos"],
+    "TX2dp/": ["Modelos de bot personalizados"],
+    "Tjq7Wj": ["A resposta é obrigatória"],
+    "TxaGxh": [
+      "Ou você não consentiu com a política de privacidade, ou atingiu o limite de bots que um usuário pode criar."
+    ],
+    "Tz0i8g": ["Configurações"],
+    "U3pytU": ["Admin"],
+    "U8kF5B": [["0"], " ms"],
+    "U9PfwN": ["Idioma padrão"],
+    "UJmAAK": ["Assunto"],
+    "URmyfc": ["Detalhes"],
+    "UZKLEA": ["Chaves de acesso"],
+    "UbwSmF": ["Adicionar usuário"],
+    "UcSCMi": ["Modelo apagado."],
+    "UyJYzV": ["Ir para Meus Bots"],
+    "V8yTm6": ["Limpar pesquisa"],
+    "VCoEm+": ["Voltar ao login"],
+    "VH3MTN": ["Voltar para Meus Bots"],
+    "VLl4F3": ["Nenhuma chave de acesso."],
+    "VN4OKi": ["Novo código de admin"],
+    "VnTb2l": [
+      ["bots"],
+      " bots usam este modelo, então ele não pode ser apagado."
+    ],
+    "Vr0CdG": [
+      "Desative os códigos de login por e-mail (em Segurança) antes de remover seu endereço de e-mail."
+    ],
+    "WHfIba": ["O dashboard web do Bitpart está em manutenção"],
+    "WYXh0/": [
+      "O Signal não aceitou esse captcha: ",
+      ["0"],
+      ". Resolva um novo e tente novamente."
+    ],
+    "WaqaCM": ["Entrar com uma chave de acesso"],
+    "WmIJVE": [
+      "Enquanto estiver ativado, todos, exceto admins, verão uma página de manutenção. Os admins ainda podem fazer login em /login."
+    ],
+    "Wo/X51": [
+      "Quando terminar, a página mostrará um link \"Abrir Signal\". Não clique nele. Em vez disso, clique com o botão direito e escolha \"Copiar link\" (ou \"Copiar endereço do link\")."
+    ],
+    "WtxyJh": ["Salvar limite"],
+    "X0ZoAH": ["Os nomes de usuário não podem ser alterados depois."],
+    "X42+2n": [
+      "Seu bot do Bitpart \"",
+      ["name"],
+      "\" não está mais vinculado ao Signal"
+    ],
+    "XF58Js": ["Os códigos de login por e-mail já estão desativados."],
+    "XKt7ZI": ["A pergunta é obrigatória"],
+    "XNJ+rq": ["Limite de bots"],
+    "XYYomJ": ["Alguns campos em outro idioma precisam ser corrigidos."],
+    "XwR7nm": ["Seu bot de distribuição de eSIM foi criado!"],
+    "Xxhrrr": ["Ou comece a partir de um bot personalizado feito para você:"],
+    "YA/qAK": ["Essa pessoa não tem endereço de e-mail."],
+    "YCRwUh": ["Seus códigos de backup"],
+    "YKvT3U": [
+      "Pelo menos ",
+      ["MIN_PASSWORD_LENGTH"],
+      " caracteres. Algumas palavras aleatórias juntas formam uma senha forte e fácil de lembrar."
+    ],
+    "YnnEPT": [
+      "Teste seu bot usando um número diferente para enviar uma mensagem do Signal para ele."
+    ],
+    "Yrrg+y": ["Alvo"],
+    "Yz9kRU": ["Desconectado de ", ["count"], " sessões."],
+    "Z5HWHd": ["Ativado"],
+    "ZE9Anq": ["Você não tem nenhum bot. Clique abaixo para criar um."],
+    "ZHxAMR": ["Informe um período de tempo, em horas, dias, semanas etc."],
+    "ZObjGi": ["Confirme seu endereço de e-mail do Bitpart"],
+    "ZYCQZA": ["Remover todas as chaves de acesso"],
+    "ZhwGu6": ["Escolha alguns usuários para apagar."],
+    "ZtNIH2": ["Vincular novamente"],
+    "a3LDKx": ["Segurança"],
+    "a6Gh2O": ["Olá, ", ["username"], ",\n\n", ["text"], "\n\n", ["footer"]],
+    "aAlLcs": ["Use seu telefone para escanear o código QR."],
+    "aDBJ0d": [
+      "E-mail de confirmação enviado. Verifique sua caixa de entrada."
+    ],
+    "aM5TiL": ["Pelo menos ", ["MIN_PASSWORD_LENGTH"], " caracteres."],
+    "aOWA7S": ["Contato de suporte de emergência"],
+    "aSwfbR": ["Unidade"],
+    "allrsB": ["Clique no botão abaixo para confirmar seu endereço de e-mail."],
+    "az8lvo": ["Desativado"],
+    "b07+Sm": ["Detalhes do bot"],
+    "b3SOFQ": [
+      "Olá, ",
+      ["username"],
+      ",\n\nConfirme este endereço de e-mail para sua conta do Bitpart abrindo o link abaixo. O link expira em 24 horas.\n\n",
+      ["link"],
+      "\n\nSe você não fez este pedido, pode ignorar este e-mail."
+    ],
+    "b5DFtH": ["Definir senha"],
+    "b5sWju": [
+      "Entre em contato conosco em <0>contact@bitp.art</0> se tiver dúvidas"
+    ],
+    "bAk9JU": ["Seu endereço de e-mail foi removido."],
+    "bd+odO": ["Teste enviado para o seu endereço de e-mail."],
+    "bfgr/e": ["Pergunta"],
+    "bgsEAD": ["Você não tem permissão para ver ou editar este bot."],
+    "bwRvnp": ["Ação"],
+    "c0ZCsv": ["Senha e sessões"],
+    "c1u9IY": [
+      "Houve um problema ao tentar autenticar. Entre em contato conosco se o erro persistir. Código de erro único:"
+    ],
+    "c2dWI3": [
+      "Aqui, você pode incentivar as boas práticas de segurança digital mais adequadas à sua situação, contexto e público."
+    ],
+    "c8qWPP": [
+      "Muitas contas foram criadas a partir da sua rede recentemente. Tente novamente mais tarde."
+    ],
+    "cNhFwk": ["Enviar e-mail aos selecionados"],
+    "cTn1t1": [
+      "Escreva uma frase descrevendo seu grupo ou organização, por que vocês distribuem eSIMs ou para quem é a distribuição de eSIMs. Inclua também os locais onde os eSIMs funcionam."
+    ],
+    "cmWQ/E": [
+      "Sua conta precisa de um segundo fator, mas nenhum pode ser usado. Entre em contato conosco em contact@bitp.art."
+    ],
+    "cnGeoo": ["Apagar"],
+    "cpDyUd": [
+      "Este link de redefinição está incompleto. <0>Solicite um novo</0>."
+    ],
+    "cvlRmv": [
+      "Se você estiver planejando uma ação, pode lembrar as pessoas de deixarem o telefone em casa, se possível. Se precisarem levar o telefone, que apaguem fotos que não querem que outras pessoas vejam, apaguem mensagens e conversas, apaguem aplicativos e definam o tempo das mensagens temporárias para 1 hora."
+    ],
+    "cyFpA+": ["Ir para suas configurações"],
+    "cyLJM2": ["admin"],
+    "d1DWsb": ["Ainda não há modelos."],
+    "d1GvKB": ["Esse código não funcionou."],
+    "d3m4BR": ["Remover este idioma"],
+    "d4qJ7A": [
+      "O código de admin do seu bot é <0>",
+      ["0"],
+      "</0>. Você também pode encontrá-lo em Meus Bots."
+    ],
+    "d52cRN": [
+      "Remova seu endereço de e-mail. Você não poderá redefinir sua senha se a esquecer."
+    ],
+    "dEgA5A": ["Cancelar"],
+    "dHIEL+": ["Este já é o endereço de e-mail dessa pessoa."],
+    "dLRg2w": ["Criar um novo bot"],
+    "dRuoag": [
+      "Verificação em duas etapas redefinida. As chaves de acesso não foram alteradas."
+    ],
+    "dXBrHp": [
+      "O sistema automatizado que usamos para este helpdesk, o Bitpart, não pede nenhum dado pessoal.\n\nSe o que você precisa não estiver nas perguntas frequentes e você precisar falar com alguém da nossa equipe, podemos fazer perguntas iniciais e perguntas sobre o problema que você está enfrentando para poder ajudar. Você pode se recusar a responder a qualquer momento, mas talvez não consigamos oferecer suporte."
+    ],
+    "dj0NMc": ["Restam ", ["0"], " códigos de backup não usados."],
+    "dy091a": ["Seu código de login do Bitpart"],
+    "e+RpCP": ["Cadastrar-se"],
+    "e2w4WZ": ["É necessário informar um período de tempo"],
+    "e7jXM0": [
+      "Aguardando você confirmar ",
+      ["0"],
+      ". Até lá, seu endereço de e-mail atual continua em uso."
+    ],
+    "eF/BzH": ["O Bitpart rejeitou o CSML: ", ["0"]],
+    "ePK91l": ["Editar"],
+    "eQ4O9e": ["A descrição é obrigatória"],
+    "eSh9qD": ["Pesquisar id do alvo"],
+    "eaUTwS": ["Enviar link de redefinição"],
+    "efEPns": ["Este já é o seu endereço de e-mail."],
+    "efUTLZ": [
+      "Não foi possível enviar um código. Tente novamente em instantes."
+    ],
+    "ei4v6L": ["Desativar aplicativo autenticador"],
+    "etvYt8": ["Enviar um link de redefinição por e-mail"],
+    "fDGOiR": ["As senhas não coincidem."],
+    "fE9efX": ["Você não tem autorização para ver esta página."],
+    "fI1ImV": ["Direitos sobre dados"],
+    "fO3h/e": ["Salvar novamente no bitpart"],
+    "fdadZs": ["Chave de acesso removida."],
+    "fjVzBk": [
+      "Envie ao seu bot o seguinte código de acesso para se tornar responsável pelo atendimento humano: <0>",
+      ["0"],
+      "</0>"
+    ],
+    "fvImQM": [["0"], " selecionado(s)"],
+    "gHGfqo": ["Mostrar todos os proprietários"],
+    "gTZrLQ": [
+      "<0>Sua política de dados<1/></0>Se você faz parte de uma organização que tem uma política de privacidade ou de dados, inclua <2> algumas poucas </2> linhas resumindo-a em <3> linguagem simples </3> e um link para a política completa."
+    ],
+    "gaI/5W": ["Definir agora"],
+    "ghNyRu": ["Modelos salvos."],
+    "glx6on": ["Esqueceu sua senha?"],
+    "h/z0Ia": ["Não foi possível entrar com uma chave de acesso."],
+    "h7bAIy": [
+      "Escaneie este código QR com seu aplicativo autenticador ou digite a chave manualmente. Depois, informe o código de 6 dígitos exibido."
+    ],
+    "hFr8Dp": ["Aqui está o resumo do seu novo bot:"],
+    "hQRttt": ["Enviar"],
+    "hXzOVo": ["Próximo"],
+    "heIJjk": [
+      "Escreva uma breve descrição de por que você criou este canal de transmissão, quem o gerencia e por que as mensagens serão enviadas."
+    ],
+    "hii+0X": [
+      "O nome do bot e o temporizador de mensagens temporárias são compartilhados por todos os idiomas, e o perfil do bot no Signal usa o nome público do idioma padrão. As pessoas escolhem um idioma ao enviar a primeira mensagem ao bot e podem enviar \"idioma\" para escolher novamente."
+    ],
+    "hl4G41": [
+      "Você pode enviar e-mail para no máximo ",
+      ["MAX_RECIPIENTS"],
+      " usuários de uma vez."
+    ],
+    "i0Z3sp": [
+      "Não conseguimos acessar o servidor do Bitpart. Tente novamente em alguns minutos."
+    ],
+    "iD0dl0": [
+      "Opcional: se você quiser que as denúncias sejam encaminhadas para um número diferente daquele ao qual seu bot está conectado, envie o seguinte código de acesso a partir desse número: <0>",
+      ["0"],
+      "</0>"
+    ],
+    "iDNBZe": ["Notificações"],
+    "iMkWoF": ["Ativar"],
+    "iTylMl": ["Modelos"],
+    "iWqaIS": [
+      "As mensagens em novas conversas com o bot desaparecerão após este período."
+    ],
+    "ierYlt": [
+      "O Signal oferece criptografia de ponta a ponta, e é importante que você saiba que o Bitpart atua como uma \"ponta\". O Bitpart funciona retransmitindo mensagens entre remetentes e destinatários. Para que isso aconteça, o conteúdo das mensagens fica visível para o nosso servidor momentaneamente, mas nós <0> não o armazenamos</0>."
+    ],
+    "imu2E6": ["Descrição curta"],
+    "ioj1mb": [
+      "Se você quiser que seus dados sejam apagados dos nossos sistemas, entre em contato por [ADD CONTACT METHOD]."
+    ],
+    "iuosd9": ["signalcaptcha://"],
+    "ivKAuh": ["Redefinir verificação em duas etapas"],
+    "jDMmxS": ["E-mail confirmado"],
+    "jGrTH0": ["Não autenticado"],
+    "jJsgtT": [
+      "Esta tipline não pede nenhum dado pessoal se você quiser compartilhar uma denúncia.\n\nOs dados pessoais vinculados à sua denúncia são todas as informações visíveis no seu perfil do Signal (por exemplo, seu nome de perfil, seu número de telefone ou nome de usuário, se visíveis).\n\nLembre-se: você pode ajustar as configurações do seu perfil do Signal, como nome e foto de perfil, para ter mais anonimato.\n\nDepois de compartilhar uma denúncia, perguntaremos se você gostaria de ser contatado, e você pode recusar.\n\nSe quiser ser contatado, você terá a opção de compartilhar seu nome de usuário do Signal ou seu número de telefone.\n\nAs denúncias são registradas e armazenadas <WHERE?>.\n\nApagamos as denúncias a cada <TIMEFRAME?>."
+    ],
+    "jNOZTW": ["Use seu bot"],
+    "jVtEAs": ["Redefinir sua senha desconecta você de todos os dispositivos."],
+    "jdRvcv": [
+      "É necessário informar uma pessoa ou local de encaminhamento ou de contato de emergência"
+    ],
+    "jfC/xh": ["Contato"],
+    "jogQNT": ["Escolha uma nova senha"],
+    "jpctdh": ["Ver"],
+    "jzDJqZ": ["e o direito ao esquecimento (ou seja, de apagar seus dados)."],
+    "khEQ02": ["Escolha um nome de usuário"],
+    "kna7e0": ["Nenhum usuário escolhido ainda."],
+    "ksFbun": ["Atribuir a usuários"],
+    "lUocpm": ["Verificando o status do Signal..."],
+    "ldTa/H": ["Tente <0>fazer login</0> ou <1>se cadastrar</1>."],
+    "letWWU": [["label"], ": qualquer"],
+    "lfdhoS": [
+      "Página ",
+      ["page"],
+      " de ",
+      ["pages"],
+      " (",
+      ["total"],
+      " no total)"
+    ],
+    "lnutYM": [
+      "O nome que as pessoas veem quando enviam mensagens ao seu bot."
+    ],
+    "lv/O11": ["Apenas arquivos .csv são aceitos"],
+    "mT57+Q": ["Ir para Configurações"],
+    "mg1w/8": ["Bots por tipo"],
+    "mh3tiF": [
+      "Informe o nome de usuário ou o endereço de e-mail da sua conta. Se a conta tiver um endereço de e-mail, enviaremos para ele um link para redefinir sua senha. Contas sem endereço de e-mail não podem redefinir a senha."
+    ],
+    "mqTB+Z": [
+      "Você pode ler os <0>Termos de Uso e a Política de Privacidade</0> aqui."
+    ],
+    "ms/Cu8": ["Nenhum usuário corresponde."],
+    "n63NBz": ["Código de admin"],
+    "n992Ne": ["Enviar códigos de VPN"],
+    "nAUTg5": [
+      "Este é o nome visível para os seus usuários. Pode ser igual ao nome do bot, ao nome da organização ou diferente."
+    ],
+    "nCrniI": ["Pesquisar nome ou descrição"],
+    "nG3FJ7": ["Duas etapas"],
+    "nJfuf2": ["Criando seu bot..."],
+    "nLtonA": ["Não foi possível sair. Entre em contato com um administrador."],
+    "nOhz3x": ["Sair"],
+    "njPNPY": ["O que devo fazer agora?"],
+    "nq+TeX": ["Verificação em duas etapas"],
+    "nrb+R5": [
+      "Cada pessoa recebe seu próprio e-mail, começando com \"Olá, nome de usuário,\"."
+    ],
+    "nwtY4N": ["Algo deu errado"],
+    "o+XJ9D": ["Alterar"],
+    "o3zg7K": ["Bitpart"],
+    "o5RVi4": [
+      "Se possível, ofereça uma forma de as pessoas entrarem em contato com você, como um e-mail ou número de telefone"
+    ],
+    "oAxr3f": ["Informe o CSML."],
+    "oIJ1mv": [
+      "Uma explicação do motivo pelo qual é necessário coletar quaisquer dados pessoais."
+    ],
+    "oLbYlG": [
+      "Envie a palavra \"Admin\" ao seu bot a qualquer momento para informar seu código de acesso."
+    ],
+    "oOiiHe": [
+      "Consulte as <0>perguntas frequentes</0> para mais informações sobre os próximos passos."
+    ],
+    "oXCtAC": ["Tempo de resposta"],
+    "oarUY5": ["Apagamos as denúncias a cada [TIMEFRAME?]"],
+    "ostdp6": ["Não, quero voltar"],
+    "p307gt": [
+      "Seu bot do Bitpart \"",
+      ["name"],
+      "\" não conseguiu enviar uma mensagem"
+    ],
+    "p9QKHX": ["Escolha um tipo de bot"],
+    "pIocUE": [
+      "O Signal está limitando temporariamente quantas mensagens seu bot \"",
+      ["name"],
+      "\" pode enviar.",
+      ["retry"],
+      "\n\nVocê não precisa fazer nada; isso costuma se resolver sozinho. Se continuar acontecendo, o bot pode estar enviando mensagens demais em pouco tempo."
+    ],
+    "pV4KKD": ["Selecionar todos nesta página"],
+    "pVGjjU": ["Igual ao meu navegador"],
+    "ph79Bz": ["Criar usuário"],
+    "pjW70h": [
+      "Olá, ",
+      ["username"],
+      ",\n\nA senha da sua conta do Bitpart acabou de ser alterada, e você foi desconectado de todos os lugares.\n\nSe você não fez esta alteração, redefina sua senha imediatamente na página de login ou entre em contato conosco em contact@bitp.art."
+    ],
+    "plVisn": ["Salvar novamente os selecionados"],
+    "pzH3ah": ["Bot salvo novamente no bitpart."],
+    "qBGnhE": [
+      "Envie um arquivo CSV com os códigos de VPN a serem usados. Observe que a lista deve incluir apenas o provedor e o código. Você deve baixar o modelo a seguir, salvá-lo e exportá-lo como .csv e enviá-lo aqui. Não faça nenhuma alteração na linha de cabeçalho."
+    ],
+    "qJXwwy": ["Link do captcha"],
+    "qYD3uH": [
+      "Você pode solicitar um novo link na sua página de configurações."
+    ],
+    "qm1HsX": ["Informe um assunto e uma mensagem."],
+    "quXw+K": [
+      "Compartilhe as informações de contato do Signal do seu bot com seu público-alvo."
+    ],
+    "qucGwo": ["Já existe um usuário com este nome de usuário ou e-mail."],
+    "qz7mwn": ["Nome da chave de acesso"],
+    "r/WaEo": ["email@mail.org"],
+    "r2Qodc": ["Confirmar endereço de e-mail"],
+    "r8OZT6": ["Escolha alguns usuários."],
+    "rCdS1H": [
+      "O bot do Bitpart se conecta a uma conta do Signal para enviar e receber mensagens."
+    ],
+    "rCgdKn": [
+      "Envie ao seu bot o seguinte código de acesso a partir de uma conta do Signal que você queira usar para oferecer atendimento humano: <0>",
+      ["0"],
+      "</0>"
+    ],
+    "rDch4V": ["Seu bot de distribuição de códigos de VPN foi criado!"],
+    "rFqdNr": [
+      "Seu bot do Bitpart \"",
+      ["name"],
+      "\" está com envio limitado pelo Signal"
+    ],
+    "rL2epf": [
+      "Ative um aplicativo autenticador ou códigos por e-mail para obter códigos de backup."
+    ],
+    "rVz/Lk": ["Receber um e-mail quando um dos meus bots tiver um problema"],
+    "rnp0Mj": ["Resolver captcha"],
+    "rwb0vL": [
+      "Alterar sua senha desconecta você de todos os dispositivos, incluindo este."
+    ],
+    "s2oWpP": ["Escolha um idioma"],
+    "sE1vzV": [
+      "Consentimento com os Termos de Uso e a Política de Privacidade"
+    ],
+    "sGH11W": ["Servidor"],
+    "sHzXML": [
+      "Escreva [passcode] onde vai o código de admin do bot; cada bot recebe o seu. O CSML é verificado com o bitpart antes de ser salvo."
+    ],
+    "spW1L9": [
+      "Por exemplo, você pode lembrar as pessoas de que elas podem definir um temporizador curto de mensagens temporárias no Signal para as mensagens desta conversa, e indicar como fazer isso: <0>https://support.signal.org/hc/en-us/articles/360007320771-Set-and-manage-disappearing-messages</0> Ou que podem usar um pseudônimo como nome de perfil no Signal."
+    ],
+    "t/YqKh": ["Remover"],
+    "tAI5k5": ["Já existe um usuário com essas credenciais."],
+    "tV9ZWO": ["Enviamos um código para o seu e-mail."],
+    "tYo7XI": ["Apagar usuários"],
+    "tfDRzk": ["Salvar"],
+    "tjRzN2": ["Encerrar todas as sessões"],
+    "tkLsRh": ["Voltar ao login"],
+    "tm143O": ["O modo de manutenção está desativado."],
+    "tzcKcd": ["Confirme seus dados"],
+    "u41YBL": [
+      "No seu telefone, abra o Signal e vá em Configurações do Signal > Dispositivos vinculados."
+    ],
+    "uAQUqI": ["Status"],
+    "uCoA0b": ["Sua tipline foi criada!"],
+    "uLvjiZ": ["Adicionar um idioma"],
+    "uSMfoN": ["Verificar"],
+    "un/Mha": [
+      "Não conseguimos enviar um e-mail de confirmação agora. Se você acabou de solicitar um, aguarde alguns minutos e tente novamente."
+    ],
+    "unqx8n": [
+      "Usado para o dashboard e para os e-mails que enviamos para você."
+    ],
+    "uttLk8": [
+      "Adicione instruções com os passos que as pessoas devem seguir para usar o código de VPN. O provedor da VPN pode ter instruções que você pode copiar e colar aqui. Se o texto for longo, você pode incluir um link para uma página da web, mas lembre-se de que pessoas com pouca conectividade podem ter mais facilidade para receber uma mensagem no Signal do que para abrir uma página da web."
+    ],
+    "uyJsf6": ["Sobre"],
+    "v1kxui": [
+      "Você está recebendo isto porque os e-mails sobre problemas com bots estão ativados na sua conta do Bitpart. Você pode desativá-los na sua página de configurações:\n\n",
+      ["link"]
+    ],
+    "vLjdYg": ["Enviar teste para mim"],
+    "vT57gL": [
+      "O que acontece após esse período? <0>(Por exemplo, você pode querer apagar dados com mais de 6 meses e definir lembretes para realmente fazer isso.)</0>"
+    ],
+    "vXIe7J": ["Idioma"],
+    "vcVVFM": [["option"], " por página"],
+    "wRz9E/": ["Dicas de segurança"],
+    "wTcjQo": ["Registro de auditoria"],
+    "wX4nEr": [
+      "Escreva uma frase descrevendo seu grupo ou organização, por que vocês distribuem VPNs ou para quem é a distribuição de VPNs. Inclua também os locais onde os códigos de VPN funcionam."
+    ],
+    "wXzNSD": ["Enviar códigos de eSIM"],
+    "wckWOP": ["Gerenciar"],
+    "wiN3yv": ["Toque no botão azul: \"Vincular novo dispositivo\""],
+    "wsf/GR": ["Salvar usuários"],
+    "wwLgkC": ["o direito à privacidade;"],
+    "x/ujuP": ["Criar bot"],
+    "xDAtGP": ["Mensagem"],
+    "xJui+A": ["Vincular este bot novamente"],
+    "xQThjm": ["Adicionar pergunta frequente"],
+    "xRPn3U": ["Informe seu endereço de e-mail"],
+    "xb3lR2": ["Enviaremos um link de confirmação para o novo endereço."],
+    "xnWESi": ["Confirmar senha"],
+    "xoqD/n": ["Informe um endereço de e-mail válido."],
+    "xpgPPI": ["Meus Bots"],
+    "xtV8y3": ["Nada foi registrado ainda."],
+    "xxCtZv": ["Linhas por página"],
+    "y/NCrb": ["Informe um número inteiro maior que 0, até cerca de 68 anos"],
+    "yEPv9S": [
+      "Algo deu errado. Entre em contato com um administrador do sistema: nenhum tipo de bot selecionado."
+    ],
+    "yMmkKG": [
+      "Quanto tempo seus usuários devem esperar por uma resposta, por exemplo, '24 horas', '2 dias' ou '1 semana'."
+    ],
+    "yR+tfP": [
+      "Este link de redefinição é inválido ou expirou. Solicite um novo."
+    ],
+    "yWGcVI": ["Status do bot"],
+    "yXFXoT": ["Quem pode usar"],
+    "ytnlvt": ["Gerar novos códigos de backup"],
+    "yxUOaT": ["Código de admin alterado e bot salvo novamente."],
+    "yz7wBu": ["Fechar"],
+    "z0t9bb": ["Login"],
+    "zLIsUs": [
+      "Todos que usam o Bitpart terão acesso a esta política de direitos sobre dados enviando \"Meus dados\" ao bot. Esta mensagem contém 2 seções: espaço para a sua política de dados e informações sobre a Política de Privacidade do Bitpart. Veja abaixo nossas recomendações:"
+    ],
+    "zZC5fu": ["Este bot foi criado a partir do"],
+    "zfwjEJ": [
+      "Como alguém que usa seu bot pode editar ou apagar seus dados? <0>(Por exemplo, pode ser pedindo a você que os apague.)</0>"
+    ],
+    "zhwvdE": [
+      "Atualize-a regularmente e informe as pessoas que usam seu serviço sobre quaisquer alterações"
+    ],
+    "ziAjHi": ["Gerar"],
+    "zmLqaj": ["Arraste e solte arquivos ou clique aqui para enviar"]
+  }
+}

@@ -1855,6 +1855,7 @@ msgstr "The bot name and disappearing messages timer are shared by every languag
 #: app/_components/login.js
 #: app/_components/login.js
 #: app/_components/login.js
+#: app/_components/maintenance.jsx
 msgid "The dashboard is under maintenance. Only admins can log in right now."
 msgstr "The dashboard is under maintenance. Only admins can log in right now."
 

@@ -88,7 +88,7 @@ describe("pickerText", () => {
 
   it("gives the intro and outro in every language around one list", () => {
     expect(pickerText(id, ["es", "en"])).toBe(
-      "Selecciona el número de tu idioma preferido para continuar:\n\nPlease select the number of your preferred language to proceed:\n\n[languageList]\n\nDi 'idioma' en cualquier momento para volver a este menú.\n\nSay 'language' at any time to return to this menu.",
+      "Selecciona el número de tu idioma preferido para continuar:\n\nPlease select the number of your preferred language to proceed:\n\n[languageList]\n\nEscribe 'idioma' en cualquier momento para volver a este menú.\n\nSay 'language' at any time to return to this menu.",
     );
   });
 

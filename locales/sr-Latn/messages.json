@@ -1,0 +1,905 @@
+{
+  "messages": {
+    "++iUa0": ["Nevažeći podaci za prijavu. Pokušaj ponovo."],
+    "++tTXH": [
+      "Ako nemaš politiku privatnosti, sada je vreme da razmisliš o podacima za čet-bota kojeg praviš."
+    ],
+    "+8g4R2": ["šablona. Čuvanje ponovo šalje trenutni tok šablona botu."],
+    "+DfBjl": [
+      "Traži kod uz lozinku prilikom prijave. Možeš da koristiš aplikaciju za autentifikaciju, kodove poslate na tvoj imejl ili oboje."
+    ],
+    "+REhtR": [
+      "Sačuvaj ih negde na bezbednom mestu. Svaki radi jednom, ako ne možeš da koristiš drugi način prijave. Nećeš moći ponovo da ih vidiš."
+    ],
+    "+Rq8QK": ["Šablon sa ovim nazivom već postoji."],
+    "+Tb89g": [
+      "Bitpart nastoji da svede na najmanju meru količinu ličnih podataka koji se prikupljaju od tebe i trudi se da te podatke brzo obriše kada više nisu potrebni. Na primer, nakon što završiš razgovor <0> [after X days] </0> obrisaćemo tvoje podatke iz našeg sistema."
+    ],
+    "+WltLB": ["Izaberi lozinku"],
+    "+b63Gd": ["Koristi jednostavan jezik"],
+    "+ea/0l": ["VeomaDobraLozinka"],
+    "+n7qKG": [
+      "Ljudi koji će koristiti tvog čet-bota imaju prava nad svojim podacima. Oni imaju:"
+    ],
+    "+rAg73": ["Ponovo poveži ", ["0"], " sa Signal-om"],
+    "+zBvQc": ["Prihvati Uslove korišćenja i Politiku privatnosti ovde"],
+    "+zy2Nq": ["Tip"],
+    "/4YF+m": ["Lozinka mora da sadrži najmanje ", ["length"], " karaktera"],
+    "/7VNKg": [
+      "Tvoj obrazac ima neke greške. Vrati se i ispravi sledeća polja pre slanja obrasca:"
+    ],
+    "/EsjyQ": ["Koristi ovo"],
+    "/NXWPw": ["Prilagodi svog bota"],
+    "/QNdfw": ["Botovi korisnika ", ["0"]],
+    "/ZEcYc": [
+      "Režim održavanja je uključen. Samo admini mogu da koriste kontrolnu tablu."
+    ],
+    "/hmUGb": ["Režim održavanja"],
+    "/lDBHm": ["Česta pitanja"],
+    "/nT6AE": ["Nova lozinka"],
+    "/yUi6k": ["Kodovi za prijavu putem imejla su isključeni."],
+    "/zP+q/": [
+      "Kako se obrađuju? <0>(Šta ćeš raditi sa podacima koje prikupljaš? Kako ćeš ih čuvati ili koristiti?)</0>"
+    ],
+    "0/64oy": ["Potrebno je rešenje"],
+    "00ogDx": ["Distributer eSIM kartica"],
+    "07wOr3": ["BITPART_SERVER_HOSTS nije podešen."],
+    "0CJc9P": [
+      "Koliko dugo će se informacije čuvati i koristiti? <0>(Šta ako neko ko ne bi trebalo pristupi informacijama koje prikupljaš? Bolje je imati što manje podataka, a jedan način za to je redovno brisanje podataka.)</0>"
+    ],
+    "0Npa5k": ["Ovo se podešava kada se bot napravi i važi za nove razgovore."],
+    "0SDiJN": ["Uređuješ bota korisnika ", ["0"], " kao admin."],
+    "0jsjAr": ["npr. Moj laptop"],
+    "0qtBwr": [
+      "Da bi koristio Bitpart, potreban nam je tvoj aktivan pristanak na naše Uslove korišćenja i Politiku privatnosti."
+    ],
+    "13joF3": [
+      "Uključi bezbednosne savete za primaoce, na primer šta da urade u hitnom slučaju ili najbolje prakse digitalne bezbednosti."
+    ],
+    "186FWD": ["Link za resetovanje lozinke je poslat."],
+    "1DspqM": [
+      "Lični podaci povezani sa tvojom dojavom su sve informacije vidljive na tvom Signal profilu (npr. ime profila, broj telefona ako odlučiš da ga deliš ili korisničko ime ako je vidljivo). Zapamti, možeš da prilagodiš podešavanja Signal profila da bi imao veću anonimnost."
+    ],
+    "1Kh1dW": [
+      "Dodaj imejl adresu za slanje linka za resetovanje ili postavi lozinku."
+    ],
+    "1LIeGT": ["Pretraži korisničko ime ili imejl"],
+    "1TbrzP": ["Da to rešiš:"],
+    "1UWtOr": ["Odeljak za pomoć"],
+    "1jhVEt": [
+      "Ovo polje je opciono. Možeš da uneseš imejl za oporavak lozinke. Oporavak lozinke neće biti moguć bez imejl adrese."
+    ],
+    "1lZAFu": [
+      "Svako ko je pristao da prima poruke od tvog bota moći će da zatraži meni, koji im nudi mogućnost da saznaju više o botu. Popuni odeljke ispod da prilagodiš tekst."
+    ],
+    "1n4yHR": ["Potreban je iznos"],
+    "1wdDm9": ["Dodaj jezik"],
+    "1yZ1JX": [
+      "Dobićeš rezervne kodove kada uključiš aplikaciju za autentifikaciju ili kodove putem imejla."
+    ],
+    "2d/OiW": ["Unesi svoje korisničko ime"],
+    "2rcYGA": ["Preuzmi šablon"],
+    "2tOJhP": ["Politika čuvanja podataka"],
+    "2wxgft": ["Preimenuj"],
+    "2y3n4h": ["Nalepi link ispod. Počinje sa"],
+    "30OlB/": [
+      "Daj ime svom botu. Ovo je i ime Signal profila bota, koje se postavlja samo kada se bot poveže, pa njegova kasnija promena neće ažurirati Signal dok se bot ponovo ne poveže. (Napomena: specijalni karakteri nisu dozvoljeni.)"
+    ],
+    "355cha": ["Poveži svog bota"],
+    "3BGKQ+": ["Potrebna ti je potvrđena imejl adresa da bi dobio test."],
+    "3IQkKT": ["Ova imejl adresa je već u upotrebi."],
+    "3du0gp": [
+      "Ako povežeš svoj lični Signal nalog, bot će odgovarati svima koji ti pišu."
+    ],
+    "4+Omus": [
+      "Dodaj i potvrdi imejl adresu pre nego što uključiš kodove za prijavu putem imejla."
+    ],
+    "4HCx8p": [["0"], " korisnika dobilo je pristup šablonima (", ["1"], ")."],
+    "4Jvw4q": ["Serveri"],
+    "4cCpR3": [
+      "Zdravo, ",
+      ["username"],
+      ",\n\nImejl adresa na tvom Bitpart nalogu promenjena je u ",
+      ["newEmail"],
+      ". Ova adresa se više neće koristiti za tvoj nalog.\n\nAko nisi ti napravio ovu promenu, kontaktiraj nas na contact@bitp.art."
+    ],
+    "4k+DkU": ["Uredi polja"],
+    "4kHJqE": ["Podesi aplikaciju za autentifikaciju"],
+    "4xBHUg": ["Odgovor"],
+    "5E4MzW": ["Korisničko ime ili imejl"],
+    "5Hpr/3": [
+      "Prijavljuj se otiskom prsta, licem ili zaključavanjem ekrana svog uređaja umesto lozinkom. Prijava pristupnim ključem ne traži kod."
+    ],
+    "5b1PT3": ["Unesi vreme"],
+    "5eBRjn": ["Unesi svoje korisničko ime ili imejl adresu."],
+    "5lWFkC": ["Prijavi se"],
+    "628R14": ["Ovo korisničko ime nije dostupno."],
+    "69rimn": [
+      "Pošalji svom botu sledeći pristupni kod sa Signal naloga koji želiš da koristiš za pružanje podrške uživo: <0>",
+      ["0"],
+      "</0>"
+    ],
+    "6MDj8K": ["Počni da kucaš..."],
+    "6YtxFj": ["Ime"],
+    "6dvIbw": ["Prekini vezu"],
+    "6rwPTz": ["Nijedan bot ne odgovara."],
+    "7Oc3Lo": ["Generisanje novog QR koda..."],
+    "7a+heq": ["Otvori <0>signalcaptchas.org</0> na računaru i reši captcha."],
+    "7bW0SR": ["Nestajuće poruke"],
+    "7fAqZs": [
+      "Koji su minimalni podaci potrebni da bismo pružili uslugu <0>(kao što je podrška helpdeska ili slanje eSIM-a?)</0>"
+    ],
+    "7hhxV9": [
+      "Pošalji svom botu sledeći pristupni kod da se registruješ kao emiter: <0>",
+      ["0"],
+      "</0>"
+    ],
+    "7iyff+": [" Bot će pokušati ponovo nakon ", ["time"], "."],
+    "7sNhEz": ["Korisničko ime"],
+    "8+xXUn": ["Pošalji link za resetovanje lozinke"],
+    "8/brI5": ["Ime je obavezno"],
+    "89T8K3": ["(Otpremljeno)"],
+    "8SHrg0": [
+      "Tvoj bot „",
+      ["name"],
+      "“ nije uspeo poslednji put kada je pokušao da pošalje poruku na Signal-u.\n\nAko se ovo ponavlja, proveri status bota u odeljku Moji botovi i pokušaj da ga ponovo povežeš:\n\n",
+      ["link"]
+    ],
+    "8Tg/JR": ["Prilagođeno"],
+    "8ZsakT": ["Lozinka"],
+    "8bu9AE": [
+      "Da li gore navedene informacije izgledaju tačno? Ako nisu, vrati se i ažuriraj ih. Ako jesu, klikni „Pošalji“ da napraviš svog bota. Kasnije ćeš moći ponovo da uređuješ bota ako bude potrebno."
+    ],
+    "8gQ68u": ["Možeš da se <0>vratiš na Moje botove</0>."],
+    "8zNQ7h": ["Koristi opis od najviše 500 karaktera."],
+    "9BruTc": ["Zašto?"],
+    "9Emc6h": ["Koristi ime od najviše 100 karaktera."],
+    "9WQ6Ym": [
+      "Ako imaš punu politiku privatnosti, preporučujemo da staviš link ka njoj na kraju poruke"
+    ],
+    "9zLVe1": ["Tvoja Bitpart imejl adresa je promenjena"],
+    "A01WVJ": [
+      "Pored toga, čuvamo informacije o prijavi i odjavi putem kolačića, što uključuje tvoje korisničko ime. Ovo nam je neophodno da bismo omogućili funkciju prijave i odjave."
+    ],
+    "APYEUg": ["Označi imejl kao potvrđen"],
+    "AUeQhR": [
+      "Prekinuti vezu ovog bota sa Signal-om? Prestaće da šalje i prima poruke. Telefon će i dalje prikazivati povezani uređaj dok se ne ukloni u Signal podešavanjima."
+    ],
+    "AZNY1w": ["Politika privatnosti je obavezna"],
+    "AeXO77": ["Nalog"],
+    "AsX5am": [
+      "<0>Vrati se na Moje botove</0> i popuni obrazac za pristanak na privatnost ili obriši nekog bota ako želiš da napraviš novog."
+    ],
+    "AvmCge": ["Dojave koje deliš beleže se i čuvaju [WHERE?]"],
+    "B9I+6+": ["Pretraži bota, javno ime, ID ili vlasnika"],
+    "BBJ34f": ["Pošalji captcha"],
+    "BCqFZJ": [
+      "Daj ime svom kanalu. Ovo je ime koje vide tvoji korisnici. Može biti isto kao naziv bota, naziv organizacije ili drugačije."
+    ],
+    "BIDT9R": ["Botovi"],
+    "BPBLPY": [
+      "Daj ime svom helpdesku. Ovo je ime koje vide tvoji korisnici. Može biti isto kao naziv bota, naziv organizacije ili drugačije."
+    ],
+    "Bb3+NK": [
+      "Koliko dugo će tvoj tim čuvati informacije korisnika i ko će imati pristup sačuvanim informacijama."
+    ],
+    "Bc9NwP": ["Uslovi korišćenja i privatnost"],
+    "BmWXal": ["pravo da menjaju i pristupaju svojim podacima;"],
+    "Bu9d3t": ["signalcaptcha://..."],
+    "C0LCKN": ["O nama"],
+    "C2MHqJ": ["Naziv bota je obavezan"],
+    "C37Zkt": ["Pošalji na"],
+    "CCoDaF": ["CSML"],
+    "CMk9KM": ["Javno ime"],
+    "CP0Ut/": ["Distributer VPN-a"],
+    "CT4HOn": ["Kanal za emitovanje"],
+    "CVXUIc": [
+      "Signal traži od tvog bota „",
+      ["name"],
+      "“ da reši captcha pre nego što bude mogao da šalje još poruka. Dok se ne reši, bot ne može da šalje poruke.\n\nOtvori link ispod za uputstva:\n\n",
+      ["link"]
+    ],
+    "CaVbwB": [
+      "Dodaj broj telefona, Signal korisničko ime ili imejl koji osoba treba da kontaktira ako joj je potrebna pomoć oko pitanja koje nije obuhvaćeno menijem ili čestim pitanjima."
+    ],
+    "Cdcioq": ["Pretraži korisnike za dodavanje"],
+    "Ce+QqS": ["Sami će izabrati lozinku preko linka."],
+    "Cou9ZA": ["Isključi režim održavanja"],
+    "CpauHc": ["Nekoliko najvažnijih saveta:"],
+    "CrAjEy": ["Oko čega je ljudima potrebna pomoć?"],
+    "DFjdv0": ["Obriši šablon"],
+    "DHhJ7s": ["Prethodno"],
+    "DPfwMq": ["Gotovo"],
+    "DcbGD7": ["Nije moguće preimenovati taj pristupni ključ."],
+    "DeyqfZ": [
+      "Captcha je poslata. Tvoj bot bi uskoro trebalo ponovo da može da šalje poruke."
+    ],
+    "Dk0a1d": ["Moji botovi"],
+    "Dnb7aI": ["Kakav bot želiš da napraviš?"],
+    "Dvc6it": [
+      "Za naše pune uslove korišćenja i politiku privatnosti pogledaj <0>ovde</0>."
+    ],
+    "E14hKK": ["Pristupni ključ je preimenovan."],
+    "EEeTLL": [
+      "Unesi jednu rečenicu o tome ko ste i šta ova linija za pomoć nudi. Ova informacija će biti prikazana u prvoj poruci, nakon naziva helpdeska. "
+    ],
+    "EGm34e": ["Ponovo pošalji imejl za potvrdu"],
+    "EIv0t6": [
+      "Prema poslednjoj proveri svakog bota koju je obavio sistem za upozorenja."
+    ],
+    "EJ8FSd": ["Resetuj svoju Bitpart lozinku"],
+    "ELnO/Z": ["Tvoj kanal za emitovanje je napravljen!"],
+    "EWPtMO": ["Kod"],
+    "EbctTN": [
+      "Nalepi ceo link sa dugmeta „Open Signal“. Počinje sa signalcaptcha://"
+    ],
+    "EkfauZ": ["Nije moguće ukloniti taj pristupni ključ."],
+    "EqJyTm": [
+      "Taj kod nije uspeo. Proveri da li je vreme na telefonu tačno i probaj najnoviji kod."
+    ],
+    "F0v9J3": ["Da li prihvataš Uslove korišćenja i Politiku privatnosti?"],
+    "F4yp7s": [
+      "Bitpart je alat za slanje poruka jednog ka mnogima koji se povezuje sa Signal-om. Osmišljen je za branioce ljudskih prava, aktiviste i novinare koji rade u rizičnim ili represivnim okruženjima, i namenjen je svima kojima je potrebno da bezbedno komuniciraju sa velikom mrežom putem Signal-a."
+    ],
+    "F5OMFV": ["Unesi ceo broj 0 ili veći, ili ostavi prazno."],
+    "FBIuPX": ["Poništi izbor"],
+    "FFP3kS": ["Dobro došao/došla, ", ["0"]],
+    "Ffg+nG": ["Uputstva za aktivaciju"],
+    "Fhb7hr": [
+      "Koje informacije se prikupljaju? <0>(Na primer, da li beležiš korisnička imena i brojeve telefona? Šta radiš sa sadržajem poruka?)</0>"
+    ],
+    "FiCv/m": ["Maksimalan broj preuzimanja"],
+    "FknJOv": [["0"], " botova koristi ovaj šablon. Prvo ih obriši."],
+    "FlF/L8": [
+      "Idi na <0>Moji botovi</0> da vidiš svoje botove i napraviš novog. Tamo ćeš naći i pristupni kod."
+    ],
+    "Frc1XB": [
+      "Ovaj bot ili automatizovani sistem za slanje poruka napravljen je pomoću alata Bitpart."
+    ],
+    "Fsg6e0": ["Izaberi tip svog bota:"],
+    "Fx2uVX": ["Tvoja aplikacija za autentifikaciju je isključena."],
+    "G0xn4O": [
+      "Dodaj broj telefona, Signal korisničko ime ili link ka službi koju osoba treba da kontaktira ako joj je potrebna hitna pomoć. Na primer, to mogu biti hitne službe ili tvoj poslovni telefon. Šta je prikladno zavisi od tvog helpdeska."
+    ],
+    "G952CW": [
+      "Automatizovani sistem namerno ne traži tvoj broj telefona ili lokaciju, kako bi ti pomogao da ostaneš bezbedan. Bićeš upitan da proveriš da li imaš kompatibilan telefon i koje mobilne mreže vidiš tamo gde koristiš telefon, kako bismo ti dali eSIM koji će raditi.\n\nVodimo evidenciju o tome koji eSIM-ovi su podeljeni, a koji nisu, kako bismo ti obezbedili važeći eSIM. Ovi podaci mogu biti povezani i sa informacijama profila koje deliš na Signal-u (kao što su ime profila, korisničko ime i/ili broj telefona ako je vidljiv) i sa metapodacima (kao što su vremenske oznake kada si nas kontaktirao).\n\nOve informacije beležimo i čuvamo <WHERE?>. Brišu se <HOW OFTEN?>"
+    ],
+    "GB46G9": [
+      "Možeš da obrišeš najviše ",
+      ["MAX_DELETE"],
+      " korisnika odjednom."
+    ],
+    "GEZh7u": ["Tvoja aplikacija za autentifikaciju je uključena."],
+    "GHnYxd": ["Imejl je uklonjen."],
+    "Ghyaqx": [
+      "Režim održavanja je uključen. Samo admini mogu da koriste kontrolnu tablu. Isključi ga u odeljku <0>Upravljanje</0>."
+    ],
+    "GjGDuB": ["Prikaži pristupni kod"],
+    "Gjt/py": ["Otkaži promenu imejla"],
+    "GmyiDI": [
+      "Više informacija ili rešavanje problema možeš naći preko <0>ovog linka</0>."
+    ],
+    "GptGxg": ["Promeni lozinku"],
+    "Gz3Xk+": ["kako Bitpart funkcioniše"],
+    "H7qgYQ": ["Aplikacija za autentifikaciju"],
+    "HHa3V/": ["Moraš biti prijavljen da bi ovo uradio."],
+    "HbYMUm": [
+      "Ako su tvom kanalu potrebna česta pitanja, preporučujemo četiri (4) ili manje parova pitanje/odgovor. Počni sa najčešćim pitanjem na vrhu. Imaj na umu da će Bitpart automatski dodati pitanje 'drugo' za slobodno pitanje korisnika."
+    ],
+    "HvOWW4": [
+      "Ovo je ono oko čega će tvoj helpdesk pomagati ljudima. Imaj na umu da će se ovo pojaviti kao tekstualna poruka, pa preporučujemo četiri (4) ili manje parova pitanje/odgovor."
+    ],
+    "HwX2ZF": ["Korisnik ", ["name"], " je napravljen", ["0"], "."],
+    "I/E5nT": ["Aplikacija za autentifikaciju je već podešena."],
+    "I2KcHx": ["Pošalji imejl izabranim korisnicima"],
+    "IMQAG2": ["Aplikacija za autentifikaciju nije podešena."],
+    "IQ73p6": [
+      "Daj ime svojoj liniji za dojave. Ovo je ime koje vide tvoji korisnici. Može biti isto kao naziv bota, naziv organizacije ili drugačije."
+    ],
+    "IU+70d": [
+      "Zdravo, ",
+      ["username"],
+      ",\n\nNeko je zatražio resetovanje lozinke za tvoj Bitpart nalog. Da izabereš novu lozinku, otvori link ispod. Link ističe za 1 sat.\n\n",
+      ["link"],
+      "\n\nAko ovo nisi tražio, možeš da zanemariš ovaj imejl. Tvoja lozinka se neće promeniti."
+    ],
+    "IlQs2I": ["korisnicko.ime"],
+    "ImK9tj": [
+      "Tvoj nalog ima uključenu dvofaktorsku autentifikaciju. Unesi kod da završiš prijavu."
+    ],
+    "IvtqQH": [
+      "Uključi korisna uputstva šta korisnik treba da uradi ako njegov eSIM ne radi."
+    ],
+    "JEPMXN": ["Zatraži novi link"],
+    "JRLn+d": [
+      "Zdravo, ",
+      ["username"],
+      ",\n\nTvoj Bitpart kod za prijavu je ",
+      ["code"],
+      ". Ističe za ",
+      ["minutes"],
+      " minuta.\n\nAko upravo nisi pokušao da se prijaviš, neko drugi možda zna tvoju lozinku. Promeni je na stranici podešavanja."
+    ],
+    "JRQitQ": ["Potvrdi novu lozinku"],
+    "JYFDF7": ["Tvoj Bitpart bot „", ["name"], "“ treba da reši captcha"],
+    "Jb6/SB": ["Obriši…"],
+    "JdpRBC": [
+      "Dostavi CSV datoteku sa svojim eSIM kodovima. Imaj na umu da lista treba da sadrži samo mobilnu mrežu i kod. Moraš da preuzmeš sledeći šablon, sačuvaš ga i izvezeš kao .csv i otpremiš ovde. Ne menjaj red sa zaglavljem."
+    ],
+    "JfXrgu": ["Prikazuje se korisnicima kada prave bota."],
+    "Jg/43L": [
+      "Tvoj nalog nema imejl adresu. Bez nje nećeš moći da resetuješ lozinku ako je zaboraviš."
+    ],
+    "JuxVG8": ["Potreban je problem"],
+    "Jvx5tW": [
+      "Ako su ti potrebna česta pitanja, preporučujemo četiri (4) ili manje parova pitanje/odgovor. Počni sa najčešćim pitanjem na vrhu. Imaj na umu da će Bitpart automatski dodati pitanje 'drugo' za slobodno pitanje korisnika."
+    ],
+    "KNxK5c": [
+      "Uključiti režim održavanja? Korisnici će biti odjavljeni sa kontrolne table dok se ne isključi. Botovi nastavljaju da rade."
+    ],
+    "KOu+H0": [
+      "Svako ko komunicira sa tvojim botom ili ga koristi moći će da pošalje botu 'Moji podaci' da bi pristupio ovim informacijama. Prilagodi gornji tekst tako da odražava politiku prava na podatke tvoje organizacije."
+    ],
+    "KaOlFn": ["Kodovi za prijavu putem imejla su već uključeni."],
+    "Kaymhv": ["Potrebna je lokacija"],
+    "KmFagX": ["Unesi ime."],
+    "KpcQkW": [
+      "Proveri ponovo uskoro. Tvoji botovi u međuvremenu rade kao i obično."
+    ],
+    "KqLvxg": ["Kodovi putem imejla"],
+    "KqvruN": ["Uključi režim održavanja…"],
+    "KzXe9R": [
+      "Korisnička imena ne mogu da se menjaju: deo su ID-ja svakog bota."
+    ],
+    "L5wq3q": ["Kodovi za prijavu putem imejla su uključeni."],
+    "L6XSjX": ["Da, prihvatam"],
+    "LG2Q9w": ["Hvala, ", ["0"], " je sada potvrđen za tvoj nalog."],
+    "LIBb0P": ["dodato ", ["0"]],
+    "LUUMfp": [
+      "Imaju ",
+      ["0"],
+      " botova. Ostavi prazno za podrazumevanu vrednost."
+    ],
+    "LbIbgd": ["Dodaj šablon"],
+    "Lfpy5Y": [
+      "Izaberi jedinstveno korisničko ime i lozinku i sačuvaj ih negde na bezbednom mestu. Ako treba da promeniš lozinku, piši nam: <0>contact@bitp.art</0>"
+    ],
+    "LhMjLm": ["Vreme"],
+    "LjZVak": [
+      "Admin alati zahtevaju verifikaciju u dva koraka. Prvo podesi aplikaciju za autentifikaciju, kodove putem imejla ili pristupni ključ."
+    ],
+    "M2cci0": ["Rezervni kodovi"],
+    "MPLIit": [
+      "Podesi <0>zaseban Signal nalog</0>. Možda će ti trebati zasebna SIM kartica i uređaj ili onlajn broj. Kada se bot aktivira, odgovara na sve poruke poslate na taj Signal nalog. <1>Saznaj više o tome zašto</1> ne preporučujemo korišćenje ličnog naloga."
+    ],
+    "Mh7khZ": ["Da, uradi to"],
+    "Mpa2eG": ["Nismo mogli da pronađemo tog bota."],
+    "MscxnU": ["Novi rezervni kodovi su napravljeni. Stari više ne rade."],
+    "Mw/LeG": [
+      "Dodaj i potvrdi imejl adresu iznad da bi koristio kodove za prijavu putem imejla."
+    ],
+    "MxF0wr": ["Bitpart politika podataka"],
+    "N66xs4": ["QR kod za tvoju aplikaciju za autentifikaciju"],
+    "N6j2JH": ["Uredi ", ["0"]],
+    "NOA+UE": ["Ukloni imejl"],
+    "NPhInt": ["Promena imejla je otkazana."],
+    "NS/EIG": ["Dodaj imejl adresu da uključiš obaveštenja."],
+    "Ng063n": ["Doniraj"],
+    "NgaR6B": ["Unesi svoju lozinku"],
+    "Nj1hzT": [
+      "Poslato: ",
+      ["0"],
+      ". Neuspelo: ",
+      ["1"],
+      ". Preskočeno (bez potvrđene imejl adrese): ",
+      ["2"],
+      "."
+    ],
+    "Nu4oKW": ["Opis"],
+    "O3oNi5": ["Imejl"],
+    "OTHEOs": ["Izaberi pozivni broj zemlje"],
+    "Oa4IM+": ["Dodaj pristupni ključ"],
+    "OenGwo": ["Nova imejl adresa"],
+    "Ok6LbB": [
+      "Ovde ćeš primati poruke o <ADD TOPIC> od <WHO? (OPTIONAL)>. Koristimo ovaj kanal da ne bismo bili u grupi, što potencijalno može da ugrozi sve članove grupe. Obećavamo da te nećemo zatrpavati porukama, a možeš da izađeš u bilo kom trenutku. Ako odgovoriš na ovaj broj, nećemo primiti poruku. Ako želiš da nas kontaktiraš, piši osobi koja vodi ovu grupu: <ADD SIGNAL USERNAME / EMAIL>."
+    ],
+    "OzkaJp": [
+      "Captcha brzo ističe, pa odmah nalepi link. Ako ga Signal odbije, reši novu."
+    ],
+    "P5rpzP": ["Signal:"],
+    "PJZYQm": [
+      "Koji je najveći broj kodova koje korisnik može da zatraži odjednom?"
+    ],
+    "PKqFpf": ["Skeniraj ovaj link telefonom bota, a ne svojim"],
+    "Pb+JWW": [
+      "Veza je prekinuta. Telefon i dalje prikazuje povezani uređaj dok se ne ukloni u Signal podešavanjima."
+    ],
+    "Pdw5fh": ["Ova linija za dojave ne traži od tebe nikakve lične podatke."],
+    "Pfh6/f": ["Tvoja Bitpart lozinka je promenjena"],
+    "Pn2B7/": ["Trenutna lozinka"],
+    "PqZx8z": [
+      "Ovi korisnici i svi njihovi botovi biće obrisani. Njihovi botovi se brišu i iz bitpart-a, i ovo ne može da se poništi."
+    ],
+    "Pv6Z7r": ["Vlasnik: ", ["0"], ", na ", ["1"], "."],
+    "PvprFB": ["Preth."],
+    "QEazml": ["Obriši izabrano"],
+    "QchA/G": ["Imejl (opciono)"],
+    "Qf00Gv": ["Ažuriranje tvog bota..."],
+    "QlBjyu": [
+      "Dostigao si ograničenje broja botova koje korisnik može da napravi. Obriši nekog bota ako želiš da napraviš novog."
+    ],
+    "Qtrcli": ["Test nije mogao da bude poslat."],
+    "R1Nv4j": ["Poveži Bitpart sa Signal-om"],
+    "R4vNrH": ["Korisnici su sačuvani."],
+    "R6a+Cb": ["Link za resetovanje nije mogao da bude poslat."],
+    "R87LhG": ["Ograničenje broja botova je sačuvano."],
+    "RFtRvq": ["Naziv bota"],
+    "RNWeR+": [
+      "Možeš u bilo kom trenutku da pošalješ reč „Admin“ svom botu da uneseš pristupni kod i vidiš bota kao administrator u Signal-u."
+    ],
+    "RfwZxd": ["Resetuj lozinku"],
+    "RkM9ZJ": ["Signal"],
+    "S0vg55": ["Izaberi tip svog bota"],
+    "S9jp7f": ["Nemaš nalog? <0>Napravi ga ovde</0>."],
+    "SHKMgo": ["Koristi od 4 do 32 slova i brojeva."],
+    "SONh5v": ["Uspešno si se odjavio"],
+    "SPP1FB": ["Sačuvaj šablone"],
+    "SYK+J2": [
+      "Tvoj bot „",
+      ["name"],
+      "“ više nije povezan sa svojim Signal nalogom, pa ne može da šalje ni prima poruke.\n\nDa ovo popraviš, otvori odeljak Moji botovi i izaberi „Ponovo poveži ovog bota“ na kartici bota, a zatim skeniraj QR kod u Signal-u:\n\n",
+      ["link"]
+    ],
+    "SrcySB": [
+      "Kontrolna tabla je na održavanju. Trenutno samo admini mogu da se prijave."
+    ],
+    "Sw8AMu": ["Prikaži botove"],
+    "Sxm8rQ": ["Korisnici"],
+    "T4hQ3F": ["Uključi režim održavanja"],
+    "TCy5IE": [
+      "Dodaj uputstva o koracima koje ljudi treba da preduzmu da bi aktivirali svoj eSIM. Pružalac eSIM usluge možda ima uputstva koja možeš da kopiraš i nalepiš ovde. Ako je tekst dugačak, možeš da staviš link ka veb-stranici, ali imaj na umu da ljudi sa slabom vezom lakše mogu da prime poruku na Signal-u nego da otvore veb-stranicu."
+    ],
+    "TKe+DJ": ["Tvoj helpdesk bot je napravljen!"],
+    "TWr1GK": ["Nevažeća polja"],
+    "TX2dp/": ["Prilagođeni šabloni botova"],
+    "Tjq7Wj": ["Odgovor je obavezan"],
+    "TxaGxh": [
+      "Ili nisi pristao na politiku privatnosti ili si dostigao ograničenje broja botova koje korisnik može da napravi."
+    ],
+    "Tz0i8g": ["Podešavanja"],
+    "U3pytU": ["Admin"],
+    "U8kF5B": [["0"], " ms"],
+    "U9PfwN": ["Podrazumevani jezik"],
+    "UJmAAK": ["Naslov"],
+    "URmyfc": ["Detalji"],
+    "UZKLEA": ["Pristupni ključevi"],
+    "UbwSmF": ["Dodaj korisnika"],
+    "UcSCMi": ["Šablon je obrisan."],
+    "UyJYzV": ["Idi na Moje botove"],
+    "V8yTm6": ["Obriši pretragu"],
+    "VCoEm+": ["Nazad na prijavu"],
+    "VH3MTN": ["Nazad na Moje botove"],
+    "VLl4F3": ["Nema pristupnih ključeva."],
+    "VN4OKi": ["Novi admin kod"],
+    "VnTb2l": [
+      ["bots"],
+      " botova koristi ovaj šablon, pa ne može da se obriše."
+    ],
+    "Vr0CdG": [
+      "Isključi kodove za prijavu putem imejla (u odeljku Bezbednost) pre uklanjanja imejl adrese."
+    ],
+    "WHfIba": ["Bitpart veb kontrolna tabla je na održavanju"],
+    "WYXh0/": [
+      "Signal nije prihvatio tu captcha: ",
+      ["0"],
+      ". Reši novu i pokušaj ponovo."
+    ],
+    "WaqaCM": ["Prijavi se pristupnim ključem"],
+    "WmIJVE": [
+      "Dok je uključen, svi osim admina vide stranicu o održavanju. Admini i dalje mogu da se prijave na /login."
+    ],
+    "Wo/X51": [
+      "Kada završiš, stranica prikazuje link „Open Signal“. Nemoj da klikneš na njega. Umesto toga, klikni desnim tasterom i izaberi „Kopiraj link“ (ili „Kopiraj adresu linka“)."
+    ],
+    "WtxyJh": ["Sačuvaj ograničenje"],
+    "X0ZoAH": ["Korisnička imena ne mogu kasnije da se menjaju."],
+    "X42+2n": [
+      "Tvoj Bitpart bot „",
+      ["name"],
+      "“ više nije povezan sa Signal-om"
+    ],
+    "XF58Js": ["Kodovi za prijavu putem imejla su već isključeni."],
+    "XKt7ZI": ["Pitanje je obavezno"],
+    "XNJ+rq": ["Ograničenje broja botova"],
+    "XYYomJ": ["Neka polja na drugom jeziku treba ispraviti."],
+    "XwR7nm": ["Tvoj bot za podelu eSIM kartica je napravljen!"],
+    "Xxhrrr": ["Ili počni od prilagođenog bota napravljenog za tebe:"],
+    "YA/qAK": ["Nemaju imejl adresu."],
+    "YCRwUh": ["Tvoji rezervni kodovi"],
+    "YKvT3U": [
+      "Najmanje ",
+      ["MIN_PASSWORD_LENGTH"],
+      " karaktera. Nekoliko nasumičnih reči spojenih zajedno čini jaku lozinku koju je lako zapamtiti."
+    ],
+    "YnnEPT": [
+      "Testiraj svog bota tako što ćeš sa drugog broja poslati Signal poruku svom botu."
+    ],
+    "Yrrg+y": ["Cilj"],
+    "Yz9kRU": ["Odjavljeno iz ", ["count"], " sesija."],
+    "Z5HWHd": ["Uključeno"],
+    "ZE9Anq": ["Nemaš nijednog bota. Klikni ispod da ga napraviš."],
+    "ZHxAMR": ["Unesi trajanje, u satima, danima, nedeljama itd."],
+    "ZObjGi": ["Potvrdi svoju Bitpart imejl adresu"],
+    "ZYCQZA": ["Ukloni sve pristupne ključeve"],
+    "ZhwGu6": ["Izaberi korisnike za brisanje."],
+    "ZtNIH2": ["Ponovo poveži"],
+    "a3LDKx": ["Bezbednost"],
+    "a6Gh2O": ["Zdravo, ", ["username"], ",\n\n", ["text"], "\n\n", ["footer"]],
+    "aAlLcs": ["Skeniraj QR kod telefonom."],
+    "aDBJ0d": ["Imejl za potvrdu je poslat. Proveri prijemno sanduče."],
+    "aM5TiL": ["Najmanje ", ["MIN_PASSWORD_LENGTH"], " karaktera."],
+    "aOWA7S": ["Kontakt za hitnu podršku"],
+    "aSwfbR": ["Jedinica"],
+    "allrsB": ["Pritisni dugme ispod da potvrdiš svoju imejl adresu."],
+    "az8lvo": ["Isključeno"],
+    "b07+Sm": ["Detalji bota"],
+    "b3SOFQ": [
+      "Zdravo, ",
+      ["username"],
+      ",\n\nMolimo te da potvrdiš ovu imejl adresu za svoj Bitpart nalog otvaranjem linka ispod. Link ističe za 24 sata.\n\n",
+      ["link"],
+      "\n\nAko ovo nisi tražio, možeš da zanemariš ovaj imejl."
+    ],
+    "b5DFtH": ["Postavi lozinku"],
+    "b5sWju": ["Kontaktiraj nas na <0>contact@bitp.art</0> ako imaš pitanja"],
+    "bAk9JU": ["Tvoja imejl adresa je uklonjena."],
+    "bd+odO": ["Test je poslat na tvoju imejl adresu."],
+    "bfgr/e": ["Pitanje"],
+    "bgsEAD": ["Nemaš pravo pristupa da vidiš ili uređuješ ovog bota."],
+    "bwRvnp": ["Radnja"],
+    "c0ZCsv": ["Lozinka i sesije"],
+    "c1u9IY": [
+      "Došlo je do problema pri autentifikaciji. Kontaktiraj nas ako se ova greška ponavlja. Jedinstveni kod greške:"
+    ],
+    "c2dWI3": [
+      "Ovde možeš da podstakneš najbolje prakse digitalne bezbednosti koje najviše odgovaraju tvojoj situaciji, kontekstu i publici."
+    ],
+    "c8qWPP": [
+      "Sa tvoje mreže je nedavno napravljeno previše naloga. Pokušaj ponovo kasnije."
+    ],
+    "cNhFwk": ["Pošalji imejl izabranima"],
+    "cTn1t1": [
+      "Unesi jednu rečenicu koja opisuje tvoju grupu ili organizaciju, zašto delite eSIM kartice ili kome je namenjena podela eSIM kartica. Navedi i lokacije na kojima eSIM kartice rade."
+    ],
+    "cmWQ/E": [
+      "Tvom nalogu je potreban drugi faktor, ali nijedan ne može da se koristi. Kontaktiraj nas na contact@bitp.art."
+    ],
+    "cnGeoo": ["Obriši"],
+    "cpDyUd": ["Ovaj link za resetovanje nije potpun. <0>Zatraži novi</0>."],
+    "cvlRmv": [
+      "Ako planiraš predstojeću akciju, možda želiš da podsetiš ljude da, ako je moguće, ostave telefon kod kuće. Ako moraju da ponesu telefon, neka obrišu fotografije koje ne žele da drugi vide, obrišu poruke i ćaskanja, obrišu aplikacije i podese nestajuće poruke na 1 sat."
+    ],
+    "cyFpA+": ["Idi na svoja podešavanja"],
+    "cyLJM2": ["admin"],
+    "d1DWsb": ["Još nema šablona."],
+    "d1GvKB": ["Taj kod nije uspeo."],
+    "d3m4BR": ["Ukloni ovaj jezik"],
+    "d4qJ7A": [
+      "Admin kod tvog bota je <0>",
+      ["0"],
+      "</0>. Možeš da ga nađeš i u odeljku Moji botovi."
+    ],
+    "d52cRN": [
+      "Ukloni svoju imejl adresu. Nećeš moći da resetuješ lozinku ako je zaboraviš."
+    ],
+    "dEgA5A": ["Otkaži"],
+    "dHIEL+": ["Ovo je već njihova imejl adresa."],
+    "dLRg2w": ["Napravi novog bota"],
+    "dRuoag": [
+      "Verifikacija u dva koraka je resetovana. Pristupni ključevi nisu promenjeni."
+    ],
+    "dXBrHp": [
+      "Automatizovani sistem koji koristimo za ovaj helpdesk, Bitpart, ne traži od tebe nikakve lične podatke.\n\nAko ono oko čega ti je potrebna podrška nije obuhvaćeno čestim pitanjima i treba da razgovaraš sa članom našeg tima, možda ćemo ti postaviti uvodna pitanja i pitanja o problemu sa kojim se suočavaš da bismo ti pomogli. Možeš da odbiješ da odgovoriš na njih u bilo kom trenutku, ali tada možda nećemo moći da ti pružimo podršku."
+    ],
+    "dj0NMc": ["Preostalo neiskorišćenih rezervnih kodova: ", ["0"], "."],
+    "dy091a": ["Tvoj Bitpart kod za prijavu"],
+    "e+RpCP": ["Registruj se"],
+    "e2w4WZ": ["Potrebno je trajanje"],
+    "e7jXM0": [
+      "Čeka se da potvrdiš ",
+      ["0"],
+      ". Do tada se koristi tvoja trenutna imejl adresa."
+    ],
+    "eF/BzH": ["Bitpart je odbio CSML: ", ["0"]],
+    "ePK91l": ["Uredi"],
+    "eQ4O9e": ["Opis je obavezan"],
+    "eSh9qD": ["Pretraži ID cilja"],
+    "eaUTwS": ["Pošalji link za resetovanje"],
+    "efEPns": ["Ovo je već tvoja imejl adresa."],
+    "efUTLZ": ["Nije moguće poslati kod. Pokušaj ponovo uskoro."],
+    "ei4v6L": ["Isključi aplikaciju za autentifikaciju"],
+    "etvYt8": ["Pošalji link za resetovanje imejlom"],
+    "fDGOiR": ["Lozinke se ne poklapaju."],
+    "fE9efX": ["Nemaš ovlašćenje da vidiš ovu stranicu."],
+    "fI1ImV": ["Prava na podatke"],
+    "fO3h/e": ["Ponovo sačuvaj u bitpart"],
+    "fdadZs": ["Pristupni ključ je uklonjen."],
+    "fjVzBk": [
+      "Pošalji svom botu sledeći pristupni kod da se registruješ kao pružalac podrške uživo: <0>",
+      ["0"],
+      "</0>"
+    ],
+    "fvImQM": ["Izabrano: ", ["0"]],
+    "gHGfqo": ["Prikaži sve vlasnike"],
+    "gTZrLQ": [
+      "<0>Tvoja politika podataka<1/></0>Ako si deo organizacije koja ima politiku privatnosti ili politiku podataka, uključi <2> kratak </2> sažetak od nekoliko redova <3> jednostavnim jezikom </3> i link ka celoj politici."
+    ],
+    "gaI/5W": ["Postavi sada"],
+    "ghNyRu": ["Šabloni su sačuvani."],
+    "glx6on": ["Zaboravio si lozinku?"],
+    "h/z0Ia": ["Nije moguće prijaviti se pristupnim ključem."],
+    "h7bAIy": [
+      "Skeniraj ovaj QR kod aplikacijom za autentifikaciju ili ručno unesi ključ. Zatim unesi šestocifreni kod koji ona prikaže."
+    ],
+    "hFr8Dp": ["Evo rezimea tvog novog bota:"],
+    "hQRttt": ["Pošalji"],
+    "hXzOVo": ["Dalje"],
+    "heIJjk": [
+      "Ukratko opiši zašto si pokrenuo ovaj kanal za emitovanje, ko njime upravlja i zašto će se slati poruke."
+    ],
+    "hii+0X": [
+      "Naziv bota i tajmer nestajućih poruka zajednički su za sve jezike, a Signal profil bota koristi javno ime na podrazumevanom jeziku. Ljudi biraju jezik kada prvi put pišu botu i mogu da pošalju „jezik“ da ponovo izaberu."
+    ],
+    "hl4G41": [
+      "Možeš da pošalješ imejl najviše ",
+      ["MAX_RECIPIENTS"],
+      " korisnika odjednom."
+    ],
+    "i0Z3sp": [
+      "Nismo mogli da se povežemo sa Bitpart serverom. Pokušaj ponovo za nekoliko minuta."
+    ],
+    "iD0dl0": [
+      "Opciono: ako želiš da se dojave prosleđuju na drugi broj, a ne na onaj sa kojim je tvoj bot povezan, pošalji sledeći pristupni kod sa tog broja: <0>",
+      ["0"],
+      "</0>"
+    ],
+    "iDNBZe": ["Obaveštenja"],
+    "iMkWoF": ["Uključi"],
+    "iTylMl": ["Šabloni"],
+    "iWqaIS": [
+      "Poruke u novim razgovorima sa botom nestaće nakon ovog vremena."
+    ],
+    "ierYlt": [
+      "Signal nudi enkripciju s kraja na kraj i važno je da znaš da Bitpart deluje kao jedan „kraj“. Bitpart radi tako što prenosi poruke između pošiljalaca i primalaca. Da bi se to desilo, sadržaj poruke je nakratko vidljiv našem serveru, ali ga <0> ne čuvamo</0>."
+    ],
+    "imu2E6": ["Kratak opis"],
+    "ioj1mb": [
+      "Ako želiš da tvoji podaci budu obrisani iz naših sistema, kontaktiraj [ADD CONTACT METHOD]."
+    ],
+    "iuosd9": ["signalcaptcha://"],
+    "ivKAuh": ["Resetuj verifikaciju u dva koraka"],
+    "jDMmxS": ["Potvrđen imejl"],
+    "jGrTH0": ["Nisi autentifikovan"],
+    "jJsgtT": [
+      "Ova linija za dojave ne traži od tebe nikakve lične podatke ako želiš da podeliš dojavu.\n\nLični podaci povezani sa tvojom dojavom su sve informacije vidljive na tvom Signal profilu (npr. ime profila, broj telefona ili korisničko ime ako su vidljivi).\n\nZapamti, možeš da prilagodiš podešavanja Signal profila, kao što su ime i slika profila, da bi imao veću anonimnost.\n\nNakon što podeliš dojavu, bićeš upitan da li želiš da te kontaktiramo, što možeš da odbiješ.\n\nAko želiš da te kontaktiramo, možeš da podeliš svoje Signal korisničko ime ili broj telefona.\n\nDojave se beleže i čuvaju <WHERE?>.\n\nDojave brišemo svakih <TIMEFRAME?>."
+    ],
+    "jNOZTW": ["Koristi svog bota"],
+    "jVtEAs": ["Resetovanje lozinke te odjavljuje na svakom uređaju."],
+    "jdRvcv": ["Potrebna je osoba ili mesto za upućivanje ili hitni kontakt"],
+    "jfC/xh": ["Kontakt"],
+    "jogQNT": ["Izaberi novu lozinku"],
+    "jpctdh": ["Prikaži"],
+    "jzDJqZ": ["i pravo na zaborav (tj. na brisanje svojih podataka)."],
+    "khEQ02": ["Izaberi korisničko ime"],
+    "kna7e0": ["Još nisu izabrani korisnici."],
+    "ksFbun": ["Dodeli korisnicima"],
+    "lUocpm": ["Provera Signal statusa..."],
+    "ldTa/H": ["Pokušaj da se <0>prijaviš</0> ili <1>registruješ</1>."],
+    "letWWU": [["label"], ": bilo šta"],
+    "lfdhoS": [
+      "Stranica ",
+      ["page"],
+      " od ",
+      ["pages"],
+      " (ukupno ",
+      ["total"],
+      ")"
+    ],
+    "lnutYM": ["Ime koje ljudi vide kada pišu tvom botu."],
+    "lv/O11": ["Prihvataju se samo .csv datoteke"],
+    "mT57+Q": ["Idi na Podešavanja"],
+    "mg1w/8": ["Botovi po tipu"],
+    "mh3tiF": [
+      "Unesi korisničko ime ili imejl adresu svog naloga. Ako nalog ima imejl adresu, poslaćemo na nju link za resetovanje lozinke. Nalozi bez imejl adrese ne mogu da resetuju lozinku."
+    ],
+    "mqTB+Z": [
+      "<0>Uslove korišćenja i Politiku privatnosti</0> možeš pročitati ovde."
+    ],
+    "ms/Cu8": ["Nijedan korisnik ne odgovara."],
+    "n63NBz": ["Admin kod"],
+    "n992Ne": ["Otpremi VPN kodove"],
+    "nAUTg5": [
+      "Ovo je ime koje vide tvoji korisnici. Može biti isto kao naziv bota, naziv organizacije ili drugačije."
+    ],
+    "nCrniI": ["Pretraži naziv ili opis"],
+    "nG3FJ7": ["Dva koraka"],
+    "nJfuf2": ["Pravljenje tvog bota..."],
+    "nLtonA": ["Odjava nije uspela. Kontaktiraj administratora."],
+    "nOhz3x": ["Odjava"],
+    "njPNPY": ["Šta sada da radim?"],
+    "nq+TeX": ["Verifikacija u dva koraka"],
+    "nrb+R5": [
+      "Svaka osoba dobija svoj imejl koji počinje sa „Zdravo, korisničko ime,“."
+    ],
+    "nwtY4N": ["Nešto nije u redu"],
+    "o+XJ9D": ["Promeni"],
+    "o3zg7K": ["Bitpart"],
+    "o5RVi4": [
+      "Ako je moguće, navedi način na koji ljudi mogu da te kontaktiraju, kao što je imejl ili broj telefona"
+    ],
+    "oAxr3f": ["Unesi CSML."],
+    "oIJ1mv": [
+      "Objašnjenje zašto je potrebno prikupljanje bilo kakvih ličnih podataka."
+    ],
+    "oLbYlG": [
+      "Pošalji svom botu reč „Admin“ u bilo kom trenutku da uneseš pristupni kod."
+    ],
+    "oOiiHe": [
+      "Pogledaj <0>Česta pitanja</0> za više informacija o sledećim koracima."
+    ],
+    "oXCtAC": ["Vreme odgovora"],
+    "oarUY5": ["Dojave brišemo svakih [TIMEFRAME?]"],
+    "ostdp6": ["Ne, vrati me nazad"],
+    "p307gt": [
+      "Tvoj Bitpart bot „",
+      ["name"],
+      "“ nije mogao da pošalje poruku"
+    ],
+    "p9QKHX": ["Izaberi tip bota"],
+    "pIocUE": [
+      "Signal privremeno ograničava koliko poruka tvoj bot „",
+      ["name"],
+      "“ može da pošalje.",
+      ["retry"],
+      "\n\nNe moraš ništa da radiš; ovo obično prođe samo od sebe. Ako se stalno ponavlja, bot možda šalje previše poruka prebrzo."
+    ],
+    "pV4KKD": ["Izaberi sve na ovoj stranici"],
+    "pVGjjU": ["Isto kao moj pregledač"],
+    "ph79Bz": ["Napravi korisnika"],
+    "pjW70h": [
+      "Zdravo, ",
+      ["username"],
+      ",\n\nLozinka za tvoj Bitpart nalog je upravo promenjena i odjavljen si svuda.\n\nAko nisi ti napravio ovu promenu, odmah resetuj lozinku sa stranice za prijavu ili nas kontaktiraj na contact@bitp.art."
+    ],
+    "plVisn": ["Ponovo sačuvaj izabrano"],
+    "pzH3ah": ["Bot je ponovo sačuvan u bitpart."],
+    "qBGnhE": [
+      "Dostavi CSV datoteku sa svojim VPN kodovima. Imaj na umu da lista treba da sadrži samo pružaoca usluge i kod. Moraš da preuzmeš sledeći šablon, sačuvaš ga i izvezeš kao .csv i otpremiš ovde. Ne menjaj red sa zaglavljem."
+    ],
+    "qJXwwy": ["Captcha link"],
+    "qYD3uH": ["Novi link možeš da zatražiš na stranici podešavanja."],
+    "qm1HsX": ["Unesi naslov i poruku."],
+    "quXw+K": [
+      "Podeli Signal kontakt podatke svog bota sa svojom ciljnom publikom."
+    ],
+    "qucGwo": ["Korisnik sa ovim korisničkim imenom ili imejlom već postoji."],
+    "qz7mwn": ["Naziv pristupnog ključa"],
+    "r/WaEo": ["email@mail.org"],
+    "r2Qodc": ["Potvrdi imejl adresu"],
+    "r8OZT6": ["Izaberi korisnike."],
+    "rCdS1H": [
+      "Bitpart bot se povezuje sa Signal nalogom da bi slao i primao poruke."
+    ],
+    "rCgdKn": [
+      "Pošalji svom botu sledeći pristupni kod sa Signal naloga koji želiš da koristiš za pružanje podrške uživo: <0>",
+      ["0"],
+      "</0>"
+    ],
+    "rDch4V": ["Tvoj bot za podelu VPN kodova je napravljen!"],
+    "rFqdNr": [
+      "Signal ograničava brzinu slanja tvom Bitpart botu „",
+      ["name"],
+      "“"
+    ],
+    "rL2epf": [
+      "Uključi aplikaciju za autentifikaciju ili kodove putem imejla da dobiješ rezervne kodove."
+    ],
+    "rVz/Lk": ["Pošalji mi imejl kada neki od mojih botova ima problem"],
+    "rnp0Mj": ["Reši captcha"],
+    "rwb0vL": [
+      "Promena lozinke te odjavljuje na svakom uređaju, uključujući i ovaj."
+    ],
+    "s2oWpP": ["Izaberi jezik"],
+    "sE1vzV": ["Pristanak na Uslove korišćenja i Politiku privatnosti"],
+    "sGH11W": ["Server"],
+    "sHzXML": [
+      "Napiši [passcode] na mesto admin koda bota; svaki bot dobija svoj. CSML se proverava u bitpart-u pre čuvanja."
+    ],
+    "spW1L9": [
+      "Na primer, možda želiš da podsetiš ljude da u Signal-u mogu da podese kratak tajmer za nestajuće poruke za poruke iz ovog razgovora i uputiš ih kako to da urade: <0>https://support.signal.org/hc/en-us/articles/360007320771-Set-and-manage-disappearing-messages</0> Ili da mogu da koriste pseudonim kao ime profila na Signal-u."
+    ],
+    "t/YqKh": ["Ukloni"],
+    "tAI5k5": ["Korisnik sa ovim podacima za prijavu već postoji."],
+    "tV9ZWO": ["Poslali smo ti kod imejlom."],
+    "tYo7XI": ["Obriši korisnike"],
+    "tfDRzk": ["Sačuvaj"],
+    "tjRzN2": ["Završi sve sesije"],
+    "tkLsRh": ["Vrati se na prijavu"],
+    "tm143O": ["Režim održavanja je isključen."],
+    "tzcKcd": ["Potvrdi svoje podatke"],
+    "u41YBL": [
+      "Na telefonu otvori Signal i idi na Signal podešavanja > Povezani uređaji."
+    ],
+    "uAQUqI": ["Status"],
+    "uCoA0b": ["Tvoj bot za liniju za dojave je napravljen!"],
+    "uLvjiZ": ["Dodaj jezik"],
+    "uSMfoN": ["Potvrdi"],
+    "un/Mha": [
+      "Trenutno nismo mogli da pošaljemo imejl za potvrdu. Ako si ga upravo zatražio, sačekaj nekoliko minuta i pokušaj ponovo."
+    ],
+    "unqx8n": ["Koristi se za kontrolnu tablu i imejlove koje ti šaljemo."],
+    "uttLk8": [
+      "Dodaj uputstva o koracima koje ljudi treba da preduzmu da bi koristili svoj VPN kod. Pružalac VPN usluge možda ima uputstva koja možeš da kopiraš i nalepiš ovde. Ako je tekst dugačak, možeš da staviš link ka veb-stranici, ali imaj na umu da ljudi sa slabom vezom lakše mogu da prime poruku na Signal-u nego da otvore veb-stranicu."
+    ],
+    "uyJsf6": ["O nama"],
+    "v1kxui": [
+      "Ovo primaš jer su imejlovi o problemima sa botovima uključeni za tvoj Bitpart nalog. Možeš da ih isključiš na stranici podešavanja:\n\n",
+      ["link"]
+    ],
+    "vLjdYg": ["Pošalji test meni"],
+    "vT57gL": [
+      "Šta se dešava nakon ovog perioda? <0>(Na primer, možda želiš da brišeš podatke starije od 6 meseci i postaviš podsetnike da to zaista i uradiš.)</0>"
+    ],
+    "vXIe7J": ["Jezik"],
+    "vcVVFM": [["option"], " po stranici"],
+    "wRz9E/": ["Bezbednosni saveti"],
+    "wTcjQo": ["Dnevnik revizije"],
+    "wX4nEr": [
+      "Unesi jednu rečenicu koja opisuje tvoju grupu ili organizaciju, zašto delite VPN ili kome je namenjena podela VPN-a. Navedi i lokacije na kojima VPN kodovi rade."
+    ],
+    "wXzNSD": ["Otpremi eSIM kodove"],
+    "wckWOP": ["Upravljanje"],
+    "wiN3yv": ["Dodirni plavo dugme: „Poveži novi uređaj“"],
+    "wsf/GR": ["Sačuvaj korisnike"],
+    "wwLgkC": ["pravo na privatnost;"],
+    "x/ujuP": ["Napravi bota"],
+    "xDAtGP": ["Poruka"],
+    "xJui+A": ["Ponovo poveži ovog bota"],
+    "xQThjm": ["Dodaj česta pitanja"],
+    "xRPn3U": ["Unesi svoju imejl adresu"],
+    "xb3lR2": ["Poslaćemo link za potvrdu na novu adresu."],
+    "xnWESi": ["Potvrdi lozinku"],
+    "xoqD/n": ["Unesi važeću imejl adresu."],
+    "xpgPPI": ["Moji botovi"],
+    "xtV8y3": ["Još ništa nije zabeleženo."],
+    "xxCtZv": ["Redova po stranici"],
+    "y/NCrb": ["Unesi ceo broj veći od 0, do oko 68 godina"],
+    "yEPv9S": [
+      "Nešto nije u redu. Kontaktiraj sistemskog administratora: nije izabran tip bota."
+    ],
+    "yMmkKG": [
+      "Koliko dugo korisnici mogu da očekuju da čekaju na odgovor, npr. '24 sata', '2 dana' ili '1 nedelja'."
+    ],
+    "yR+tfP": [
+      "Ovaj link za resetovanje nije važeći ili je istekao. Zatraži novi."
+    ],
+    "yWGcVI": ["Status bota"],
+    "yXFXoT": ["Ko može da ga koristi"],
+    "ytnlvt": ["Napravi nove rezervne kodove"],
+    "yxUOaT": ["Admin kod je promenjen i bot je ponovo sačuvan."],
+    "yz7wBu": ["Zatvori"],
+    "z0t9bb": ["Prijava"],
+    "zLIsUs": [
+      "Svi koji koriste Bitpart imaće pristup ovoj politici prava na podatke tako što će botu poslati „Moji podaci“. Ova poruka sadrži 2 odeljka: prostor za tvoju politiku podataka i informacije o Bitpart politici privatnosti. Pogledaj naše preporuke ispod:"
+    ],
+    "zZC5fu": ["Ovaj bot je napravljen na osnovu"],
+    "zfwjEJ": [
+      "Kako neko ko koristi tvog bota može da izmeni ili obriše svoje podatke? <0>(Na primer, tako što će tebe zamoliti da ih obrišeš.)</0>"
+    ],
+    "zhwvdE": [
+      "Redovno je ažuriraj i obaveštavaj ljude koji koriste tvoju uslugu o svim promenama"
+    ],
+    "ziAjHi": ["Generiši"],
+    "zmLqaj": ["Prevuci i ispusti datoteke ili klikni ovde za otpremanje"]
+  }
+}

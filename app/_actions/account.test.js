@@ -621,14 +621,23 @@ describe("setBotIssueNotifications", () => {
 describe("language setting", () => {
   it("only offers locales with a catalog, and the RTL test locale outside production", async () => {
     vi.stubEnv("NODE_ENV", "production");
-    expect((await getAccountSettings("alice")).locales).toEqual([
-      { code: "en", name: "English" },
-      { code: "es", name: "Español" },
-    ]);
+    const shipped = [
+      "en",
+      "es",
+      "fr",
+      "pt-BR",
+      "ar",
+      "sr-Cyrl",
+      "sr-Latn",
+      "my",
+    ];
+    const prod = (await getAccountSettings("alice")).locales;
+    expect(prod.map((l) => l.code)).toEqual(shipped);
+    expect(prod[1]).toEqual({ code: "es", name: "Español" });
     vi.stubEnv("NODE_ENV", "development");
     expect(
       (await getAccountSettings("alice")).locales.map((l) => l.code),
-    ).toEqual(["en", "es", "ar-XB"]);
+    ).toEqual([...shipped, "ar-XB"]);
     vi.unstubAllEnvs();
   });
 });

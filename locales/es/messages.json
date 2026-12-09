@@ -5,7 +5,7 @@
       "Si no tienes una política de privacidad, este es el momento de pensar en los datos del chatbot que estás creando."
     ],
     "+8g4R2": [
-      "Al guardar se vuelve a enviar al bot el flujo actual de la plantilla."
+      "y, al guardar, se vuelve a enviar al bot el flujo actual de la plantilla."
     ],
     "+DfBjl": [
       "Pide un código además de tu contraseña al iniciar sesión. Puedes usar una app de autenticación, códigos enviados a tu correo, o ambos."
@@ -43,7 +43,7 @@
     "/zP+q/": [
       "¿Cómo se procesan? <0>(¿Qué harás con los datos que recojas? ¿Cómo los guardarás o usarás?)</0>"
     ],
-    "0/64oy": ["Se necesita una solución"],
+    "0/64oy": ["Indica una solución"],
     "00ogDx": ["Distribuidor de eSIM"],
     "07wOr3": ["BITPART_SERVER_HOSTS no está configurado."],
     "0CJc9P": [
@@ -76,7 +76,7 @@
     "1lZAFu": [
       "Cualquier persona que haya aceptado recibir mensajes de tu bot podrá pedir un menú con la opción de conocer el bot. Rellena las secciones de abajo para personalizar el texto."
     ],
-    "1n4yHR": ["Se necesita una cantidad"],
+    "1n4yHR": ["Indica una cantidad"],
     "1wdDm9": ["Añadir idioma"],
     "1yZ1JX": [
       "Recibirás códigos de respaldo cuando actives una app de autenticación o los códigos por correo."
@@ -135,7 +135,7 @@
     "6rwPTz": ["Ningún bot coincide."],
     "7Oc3Lo": ["Generando un código QR nuevo..."],
     "7a+heq": [
-      "Abre <0>signalcaptchas.org</0> en una computadora y resuelve el captcha."
+      "Abre <0>signalcaptchas.org</0> en un ordenador y resuelve el captcha."
     ],
     "7bW0SR": ["Mensajes temporales"],
     "7fAqZs": [
@@ -149,7 +149,7 @@
     "7iyff+": [" El bot volverá a intentarlo después de ", ["time"], "."],
     "7sNhEz": ["Nombre de usuario"],
     "8+xXUn": ["Enviar enlace para restablecer la contraseña"],
-    "8/brI5": ["Se necesita un nombre"],
+    "8/brI5": ["El nombre es obligatorio"],
     "89T8K3": ["(Subido)"],
     "8SHrg0": [
       "Tu bot \"",
@@ -177,7 +177,7 @@
     "AUeQhR": [
       "¿Desvincular este bot de Signal? Dejará de enviar y recibir mensajes. El teléfono seguirá mostrando el dispositivo vinculado hasta que se quite en los ajustes de Signal."
     ],
-    "AZNY1w": ["Se necesita una política de privacidad"],
+    "AZNY1w": ["La política de privacidad es obligatoria"],
     "AeXO77": ["Cuenta"],
     "AsX5am": [
       "<0>Vuelve a Mis bots</0> y completa el formulario de consentimiento de privacidad, o elimina un bot si quieres crear uno nuevo."
@@ -201,7 +201,7 @@
     "BmWXal": ["derecho a editar y acceder a su propia información;"],
     "Bu9d3t": ["signalcaptcha://..."],
     "C0LCKN": ["Quiénes somos"],
-    "C2MHqJ": ["Se necesita el nombre del bot"],
+    "C2MHqJ": ["El nombre del bot es obligatorio"],
     "C37Zkt": ["Enviar a"],
     "CCoDaF": ["CSML"],
     "CMk9KM": ["Nombre público"],
@@ -253,7 +253,7 @@
     ],
     "F0v9J3": ["¿Aceptas los Términos de uso y la Política de privacidad?"],
     "F4yp7s": [
-      "Bitpart es una herramienta de mensajería de uno a muchos que se conecta a Signal. Se diseñó para defensores de derechos, activistas y periodistas que trabajan en entornos peligrosos o represivos, y está pensada para cualquiera que necesite comunicarse de forma segura con una red grande a través de Signal."
+      "Bitpart es una herramienta de mensajería de uno a muchos que se conecta a Signal. Se diseñó pensando en defensores de derechos, activistas y periodistas que trabajan en entornos peligrosos o represivos, y está pensada para cualquiera que necesite comunicarse con una red grande de forma segura por Signal."
     ],
     "F5OMFV": [
       "Escribe un número entero igual o mayor que 0, o déjalo en blanco."
@@ -300,10 +300,10 @@
     "H7qgYQ": ["App de autenticación"],
     "HHa3V/": ["Debes iniciar sesión para hacer esto."],
     "HbYMUm": [
-      "Si tu canal necesita preguntas frecuentes, te recomendamos cuatro (4) o menos pares de pregunta y respuesta. Empieza por la pregunta más habitual. Ten en cuenta que Bitpart añade automáticamente una opción 'otra' para que la persona pregunte libremente."
+      "Si tu canal necesita preguntas frecuentes, te recomendamos cuatro (4) o menos pares de pregunta y respuesta. Empieza por la pregunta más habitual. Ten en cuenta que Bitpart añade automáticamente una opción 'Otro' para que la persona pregunte libremente."
     ],
     "HvOWW4": [
-      "Esto es con lo que tu servicio de ayuda ayudará a la gente. Ten en cuenta que aparecerá como mensaje de texto, así que te recomendamos cuatro (4) o menos pares de pregunta y respuesta."
+      "Estos son los temas con los que tu servicio de ayuda echará una mano a la gente. Ten en cuenta que aparecerá como mensaje de texto, así que te recomendamos cuatro (4) o menos pares de pregunta y respuesta."
     ],
     "HwX2ZF": ["Usuario ", ["name"], " creado", ["0"], "."],
     "I/E5nT": ["Ya hay una app de autenticación configurada."],
@@ -350,9 +350,9 @@
     "Jg/43L": [
       "Tu cuenta no tiene correo electrónico. Sin él, no podrás restablecer tu contraseña si la olvidas."
     ],
-    "JuxVG8": ["Se necesita un problema"],
+    "JuxVG8": ["Indica un problema"],
     "Jvx5tW": [
-      "Si necesitas preguntas frecuentes, te recomendamos cuatro (4) o menos pares de pregunta y respuesta. Empieza por la pregunta más habitual. Ten en cuenta que Bitpart añade automáticamente una opción 'otra' para que la persona pregunte libremente."
+      "Si necesitas preguntas frecuentes, te recomendamos cuatro (4) o menos pares de pregunta y respuesta. Empieza por la pregunta más habitual. Ten en cuenta que Bitpart añade automáticamente una opción 'Otro' para que la persona pregunte libremente."
     ],
     "KNxK5c": [
       "¿Activar el modo de mantenimiento? Los usuarios no podrán usar el panel hasta que se desactive. Los bots siguen funcionando."
@@ -361,7 +361,7 @@
       "Cualquier persona que use tu bot podrá enviarle 'Mis datos' para ver esta información. Personaliza el texto de arriba según la política de derechos sobre los datos de tu organización."
     ],
     "KaOlFn": ["Los códigos de acceso por correo ya están activados."],
-    "Kaymhv": ["Se necesita una ubicación"],
+    "Kaymhv": ["Indica una ubicación"],
     "KmFagX": ["Escribe un nombre."],
     "KpcQkW": [
       "Vuelve a intentarlo pronto. Mientras tanto, tus bots siguen funcionando con normalidad."
@@ -464,7 +464,7 @@
     "S0vg55": ["Elige el tipo de bot"],
     "S9jp7f": ["¿No tienes cuenta? <0>Crea una aquí</0>."],
     "SHKMgo": ["Usa de 4 a 32 letras y números."],
-    "SONh5v": ["Cerraste sesión correctamente"],
+    "SONh5v": ["Has cerrado sesión correctamente"],
     "SPP1FB": ["Guardar plantillas"],
     "SYK+J2": [
       "Tu bot \"",
@@ -484,7 +484,7 @@
     "TKe+DJ": ["¡Tu bot de servicio de ayuda ya está creado!"],
     "TWr1GK": ["Campos no válidos"],
     "TX2dp/": ["Plantillas de bots personalizados"],
-    "Tjq7Wj": ["Se necesita una respuesta"],
+    "Tjq7Wj": ["La respuesta es obligatoria"],
     "TxaGxh": [
       "No has aceptado la política de privacidad o has llegado al límite de bots que puede crear una persona."
     ],
@@ -531,7 +531,7 @@
       "\" ya no está vinculado a Signal"
     ],
     "XF58Js": ["Los códigos de acceso por correo ya están desactivados."],
-    "XKt7ZI": ["Se necesita una pregunta"],
+    "XKt7ZI": ["La pregunta es obligatoria"],
     "XNJ+rq": ["Límite de bots"],
     "XYYomJ": ["Hay campos en otro idioma que necesitan corregirse."],
     "XwR7nm": ["¡Tu bot de distribución de eSIM ya está creado!"],
@@ -628,7 +628,7 @@
     "dj0NMc": ["Quedan ", ["0"], " códigos de respaldo sin usar."],
     "dy091a": ["Tu código de acceso de Bitpart"],
     "e+RpCP": ["Registrarse"],
-    "e2w4WZ": ["Se necesita un periodo de tiempo"],
+    "e2w4WZ": ["Indica un periodo de tiempo"],
     "e7jXM0": [
       "Esperando a que confirmes ",
       ["0"],
@@ -636,7 +636,7 @@
     ],
     "eF/BzH": ["Bitpart rechazó el CSML: ", ["0"]],
     "ePK91l": ["Editar"],
-    "eQ4O9e": ["Se necesita una descripción"],
+    "eQ4O9e": ["La descripción es obligatoria"],
     "eSh9qD": ["Buscar id del objetivo"],
     "eaUTwS": ["Enviar enlace de restablecimiento"],
     "efEPns": ["Este ya es tu correo electrónico."],
@@ -662,7 +662,7 @@
     ],
     "gaI/5W": ["Establecerla ahora"],
     "ghNyRu": ["Plantillas guardadas."],
-    "glx6on": ["¿Olvidaste tu contraseña?"],
+    "glx6on": ["¿Has olvidado tu contraseña?"],
     "h/z0Ia": ["No se pudo iniciar sesión con una llave de acceso."],
     "h7bAIy": [
       "Escanea este código QR con tu app de autenticación, o escribe la clave a mano. Después escribe el código de 6 dígitos que muestre."
@@ -714,7 +714,7 @@
       "Al restablecer tu contraseña se cierra tu sesión en todos los dispositivos."
     ],
     "jdRvcv": [
-      "Se necesita una persona o lugar de derivación o de contacto de emergencia"
+      "Indica una persona o un lugar de derivación o de contacto de emergencia"
     ],
     "jfC/xh": ["Contacto"],
     "jogQNT": ["Elige una contraseña nueva"],

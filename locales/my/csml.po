@@ -1,0 +1,1934 @@
+# Machine translation for testing only — replace before production.
+msgid ""
+msgstr ""
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: my\n"
+
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "broadcast"
+msgid "[faq]"
+msgstr "[faq]"
+
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "broadcast"
+msgid ""
+"Agree - I want to be added to the broadcast channel and consent to receiving messages\n"
+"\n"
+"Disagree - please remove me from the broadcast channel\n"
+"\n"
+"Reply with 'Agree' or 'Disagree'."
+msgstr ""
+"သဘောတူ - ထုတ်လွှင့်ချန်နယ်သို့ ထည့်သွင်းခံရန်နှင့် မက်ဆေ့ချ်များ လက်ခံရယူရန် သဘောတူပါသည်\n"
+"\n"
+"သဘောမတူ - ထုတ်လွှင့်ချန်နယ်မှ ကျွန်ုပ်ကို ဖယ်ရှားပေးပါ\n"
+"\n"
+"'သဘောတူ' သို့မဟုတ် 'သဘောမတူ' ဟု ပြန်စာပို့ပါ။"
+
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "broadcast"
+msgid ""
+"Confirmed, we've added you to the channel.\n"
+"\n"
+"Welcome!"
+msgstr ""
+"အတည်ပြုပြီးပါပြီ၊ သင့်ကို ချန်နယ်သို့ ထည့်သွင်းပြီးပါပြီ။\n"
+"\n"
+"ကြိုဆိုပါသည်!"
+
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "broadcast"
+msgid ""
+"Did that solve your problem?\n"
+"\n"
+"Reply Yes or No."
+msgstr ""
+"၎င်းက သင့်ပြဿနာကို ဖြေရှင်းပေးနိုင်ခဲ့ပါသလား။\n"
+"\n"
+"'ဟုတ်' သို့မဟုတ် 'မဟုတ်' ဟု ပြန်စာပို့ပါ။"
+
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "broadcast"
+msgid ""
+"Hi. You have found the broadcast channel [name].\n"
+"\n"
+"We use a service called Bitpart to relay messages, which collects the same information as the Signal app does (namely the public key information associated with each account that is needed to encrypt messages between recipients).  \n"
+"\n"
+"You can agree, and receive periodic messages.   \n"
+"\n"
+"You can disagree, and end the conversation."
+msgstr ""
+"မင်္ဂလာပါ။ သင်သည် [name] ထုတ်လွှင့်ချန်နယ်ကို ရောက်ရှိလာပါပြီ။\n"
+"\n"
+"မက်ဆေ့ချ်များကို ပို့ဆောင်ရန် Bitpart ဟုခေါ်သော ဝန်ဆောင်မှုကို ကျွန်ုပ်တို့ အသုံးပြုပါသည်။ ၎င်းသည် Signal အက်ပ် စုဆောင်းသည့် အချက်အလက်များအတိုင်းသာ စုဆောင်းပါသည် (လက်ခံသူများအကြား မက်ဆေ့ချ်များကို ကုဒ်ဝှက်ရန် လိုအပ်သော အကောင့်တစ်ခုစီနှင့် ဆက်စပ်သည့် public key အချက်အလက်)။  \n"
+"\n"
+"သဘောတူပြီး အခါအားလျော်စွာ မက်ဆေ့ချ်များ လက်ခံရယူနိုင်ပါသည်။   \n"
+"\n"
+"သဘောမတူဘဲ စကားဝိုင်းကို အဆုံးသတ်နိုင်ပါသည်။"
+
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "broadcast"
+msgid "Incorrect passcode."
+msgstr "လျှို့ဝှက်ကုဒ် မှားနေပါသည်။"
+
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "broadcast"
+msgid ""
+"Menu\n"
+"\n"
+"Reply with the corresponding number:\n"
+"\n"
+"1. About this channel\n"
+"\n"
+"You have the right to be forgotten. At any time, send 'Delete' to stop receiving messages and be removed from this channel.\n"
+"\n"
+"Send 'Menu' at any time to come back to this menu."
+msgstr ""
+"မီနူး\n"
+"\n"
+"သက်ဆိုင်ရာ နံပါတ်ဖြင့် ပြန်စာပို့ပါ-\n"
+"\n"
+"1. ဤချန်နယ်အကြောင်း\n"
+"\n"
+"သင့်တွင် မေ့ပျောက်ခံပိုင်ခွင့် ရှိပါသည်။ မက်ဆေ့ချ်များ လက်ခံခြင်းကို ရပ်ပြီး ဤချန်နယ်မှ ဖယ်ရှားခံရန် 'ဖျက်' ကို အချိန်မရွေး ပို့ပါ။\n"
+"\n"
+"ဤမီနူးသို့ ပြန်လာရန် 'မီနူး' ကို အချိန်မရွေး ပို့ပါ။"
+
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "broadcast"
+msgid ""
+"Menu\n"
+"\n"
+"Reply with the corresponding number:\n"
+"\n"
+"1. About this channel\n"
+"2. Frequently asked questions (FAQ)\n"
+"\n"
+"You have the right to be forgotten. At any time, send 'Delete' to stop receiving messages and be removed from this channel.\n"
+"\n"
+"Send 'Menu' at any time to come back to this menu."
+msgstr ""
+"မီနူး\n"
+"\n"
+"သက်ဆိုင်ရာ နံပါတ်ဖြင့် ပြန်စာပို့ပါ-\n"
+"\n"
+"1. ဤချန်နယ်အကြောင်း\n"
+"2. မေးလေ့ရှိသော မေးခွန်းများ (FAQ)\n"
+"\n"
+"သင့်တွင် မေ့ပျောက်ခံပိုင်ခွင့် ရှိပါသည်။ မက်ဆေ့ချ်များ လက်ခံခြင်းကို ရပ်ပြီး ဤချန်နယ်မှ ဖယ်ရှားခံရန် 'ဖျက်' ကို အချိန်မရွေး ပို့ပါ။\n"
+"\n"
+"ဤမီနူးသို့ ပြန်လာရန် 'မီနူး' ကို အချိန်မရွေး ပို့ပါ။"
+
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "broadcast"
+msgid ""
+"Menu\n"
+"\n"
+"Reply with the corresponding number:\n"
+"\n"
+"1. About this channel\n"
+"2. Safety tips\n"
+"\n"
+"You have the right to be forgotten. At any time, send 'Delete' to stop receiving messages and be removed from this channel.\n"
+"\n"
+"Send 'Menu' at any time to come back to this menu."
+msgstr ""
+"မီနူး\n"
+"\n"
+"သက်ဆိုင်ရာ နံပါတ်ဖြင့် ပြန်စာပို့ပါ-\n"
+"\n"
+"1. ဤချန်နယ်အကြောင်း\n"
+"2. လုံခြုံရေး အကြံပြုချက်များ\n"
+"\n"
+"သင့်တွင် မေ့ပျောက်ခံပိုင်ခွင့် ရှိပါသည်။ မက်ဆေ့ချ်များ လက်ခံခြင်းကို ရပ်ပြီး ဤချန်နယ်မှ ဖယ်ရှားခံရန် 'ဖျက်' ကို အချိန်မရွေး ပို့ပါ။\n"
+"\n"
+"ဤမီနူးသို့ ပြန်လာရန် 'မီနူး' ကို အချိန်မရွေး ပို့ပါ။"
+
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "broadcast"
+msgid ""
+"Menu\n"
+"\n"
+"Reply with the corresponding number:\n"
+"\n"
+"1. About this channel\n"
+"2. Safety tips\n"
+"3. Frequently asked questions (FAQ)\n"
+"\n"
+"You have the right to be forgotten. At any time, send 'Delete' to stop receiving messages and be removed from this channel.\n"
+"\n"
+"Send 'Menu' at any time to come back to this menu."
+msgstr ""
+"မီနူး\n"
+"\n"
+"သက်ဆိုင်ရာ နံပါတ်ဖြင့် ပြန်စာပို့ပါ-\n"
+"\n"
+"1. ဤချန်နယ်အကြောင်း\n"
+"2. လုံခြုံရေး အကြံပြုချက်များ\n"
+"3. မေးလေ့ရှိသော မေးခွန်းများ (FAQ)\n"
+"\n"
+"သင့်တွင် မေ့ပျောက်ခံပိုင်ခွင့် ရှိပါသည်။ မက်ဆေ့ချ်များ လက်ခံခြင်းကို ရပ်ပြီး ဤချန်နယ်မှ ဖယ်ရှားခံရန် 'ဖျက်' ကို အချိန်မရွေး ပို့ပါ။\n"
+"\n"
+"ဤမီနူးသို့ ပြန်လာရန် 'မီနူး' ကို အချိန်မရွေး ပို့ပါ။"
+
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "broadcast"
+msgid "Please enter your admin passcode now, or reply with 'Exit' to exit administrator mode."
+msgstr "သင့် စီမံသူ လျှို့ဝှက်ကုဒ်ကို ယခု ထည့်ပါ၊ သို့မဟုတ် စီမံသူမုဒ်မှ ထွက်ရန် 'ထွက်' ဟု ပြန်စာပို့ပါ။"
+
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "broadcast"
+msgid "Please send me your message now."
+msgstr "သင့်မက်ဆေ့ချ်ကို ယခု ပို့ပေးပါ။"
+
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "broadcast"
+msgid ""
+"Reply with 'FAQ' to see the list of questions.\n"
+"  \n"
+"Reply with 'Menu' to return home."
+msgstr ""
+"မေးခွန်းစာရင်းကို ကြည့်ရန် 'FAQ' ဟု ပြန်စာပို့ပါ။\n"
+"  \n"
+"ပင်မမီနူးသို့ ပြန်သွားရန် 'မီနူး' ဟု ပြန်စာပို့ပါ။"
+
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "broadcast"
+msgid ""
+"Reply with 'FAQ' to see the list of questions.\n"
+"    \n"
+"Reply with 'Menu' to return home."
+msgstr ""
+"မေးခွန်းစာရင်းကို ကြည့်ရန် 'FAQ' ဟု ပြန်စာပို့ပါ။\n"
+"    \n"
+"ပင်မမီနူးသို့ ပြန်သွားရန် 'မီနူး' ဟု ပြန်စာပို့ပါ။"
+
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "broadcast"
+msgid ""
+"Safety tips\n"
+"\n"
+"[safetyTips]"
+msgstr ""
+"လုံခြုံရေး အကြံပြုချက်များ\n"
+"\n"
+"[safetyTips]"
+
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "broadcast"
+msgid "Sorry, the bot did not understand 🤖"
+msgstr "တောင်းပန်ပါသည်၊ ဘော့က နားမလည်ပါ 🤖"
+
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "broadcast"
+msgid ""
+"This is a way to receive messages without being in a group (which can potentially compromise everyone in the group).\n"
+"    \n"
+"[description]"
+msgstr ""
+"၎င်းသည် အဖွဲ့ (group) ထဲတွင် မပါဝင်ဘဲ မက်ဆေ့ချ်များ လက်ခံရယူနိုင်သော နည်းလမ်းဖြစ်ပါသည် (အဖွဲ့ထဲတွင် ပါဝင်ခြင်းက အဖွဲ့ဝင်အားလုံးကို အန္တရာယ်ဖြစ်စေနိုင်ပါသည်)။\n"
+"    \n"
+"[description]"
+
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "broadcast"
+msgid ""
+"We've understood that you have a question not covered by the FAQ. Please reach out to [referral] for support.\n"
+"  \n"
+"Reply with 'FAQ' to go back to the list of questions.\n"
+"\n"
+"At any time, send 'Delete' to stop receiving messages and be removed from this channel."
+msgstr ""
+"FAQ တွင် မပါဝင်သော မေးခွန်းတစ်ခု သင့်တွင် ရှိကြောင်း နားလည်ပါသည်။ အကူအညီအတွက် [referral] ကို ဆက်သွယ်ပါ။\n"
+"  \n"
+"မေးခွန်းစာရင်းသို့ ပြန်သွားရန် 'FAQ' ဟု ပြန်စာပို့ပါ။\n"
+"\n"
+"မက်ဆေ့ချ်များ လက်ခံခြင်းကို ရပ်ပြီး ဤချန်နယ်မှ ဖယ်ရှားခံရန် 'ဖျက်' ကို အချိန်မရွေး ပို့ပါ။"
+
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "broadcast"
+msgid "Welcome, you are now set up as a bot administrator for [name]. You can now send broadcast messages."
+msgstr "ကြိုဆိုပါသည်၊ သင်သည် ယခု [name] အတွက် ဘော့စီမံသူအဖြစ် သတ်မှတ်ခံရပါပြီ။ ယခု ထုတ်လွှင့်မက်ဆေ့ချ်များ ပို့နိုင်ပါပြီ။"
+
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "broadcast"
+msgid "Welcome, you are now set up as a bot administrator who can send broadcast messages."
+msgstr "ကြိုဆိုပါသည်၊ သင်သည် ယခု ထုတ်လွှင့်မက်ဆေ့ချ်များ ပို့နိုင်သော ဘော့စီမံသူအဖြစ် သတ်မှတ်ခံရပါပြီ။"
+
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "broadcast"
+msgid ""
+"What would you like to do? Enter a number:\n"
+"\n"
+"1. Broadcast a message\n"
+"2. Exit this conversation and interact as a bot user\n"
+"3. Delete my data"
+msgstr ""
+"သင် ဘာလုပ်လိုပါသလဲ။ နံပါတ်တစ်ခု ထည့်ပါ-\n"
+"\n"
+"1. မက်ဆေ့ချ်တစ်ခု ထုတ်လွှင့်ရန်\n"
+"2. ဤစကားဝိုင်းမှ ထွက်ပြီး ဘော့အသုံးပြုသူအဖြစ် ဆက်သွယ်ရန်\n"
+"3. ကျွန်ုပ်၏ဒေတာကို ဖျက်ရန်"
+
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "broadcast"
+msgid "You can send a message that says 'Admin' at any time to return to this menu."
+msgstr "ဤမီနူးသို့ ပြန်လာရန် 'Admin' ဟု ရေးထားသော မက်ဆေ့ချ်ကို အချိန်မရွေး ပို့နိုင်ပါသည်။"
+
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "broadcast"
+msgid ""
+"You have asked that you be removed from the channel and all your data be deleted from the system.\n"
+"  \n"
+"Once this happens, you will no longer be able to receive messages from this number, unless you send a message to it again.\n"
+"\n"
+"Reply with 'Delete' to confirm.\n"
+"\n"
+"Reply with 'Back' to go back to the beginning."
+msgstr ""
+"ချန်နယ်မှ သင့်ကို ဖယ်ရှားပြီး သင့်ဒေတာအားလုံးကို စနစ်မှ ဖျက်ပေးရန် သင် တောင်းဆိုထားပါသည်။\n"
+"  \n"
+"ဤသို့ ပြီးသည်နှင့် ဤနံပါတ်သို့ မက်ဆေ့ချ် ထပ်မံ မပို့မချင်း ဤနံပါတ်မှ မက်ဆေ့ချ်များကို လက်ခံရရှိနိုင်တော့မည် မဟုတ်ပါ။\n"
+"\n"
+"အတည်ပြုရန် 'ဖျက်' ဟု ပြန်စာပို့ပါ။\n"
+"\n"
+"အစသို့ ပြန်သွားရန် 'နောက်သို့' ဟု ပြန်စာပို့ပါ။"
+
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "broadcast"
+msgid ""
+"You have asked that you be removed from the conversation and all your data be deleted from the system\n"
+"\n"
+"Once this happens, you will no longer be able to receive messages from this number, unless you send a message to it again.\n"
+"\n"
+"Reply with 'Delete' to confirm.\n"
+"\n"
+"Reply with 'Back' to go back to the beginning."
+msgstr ""
+"စကားဝိုင်းမှ သင့်ကို ဖယ်ရှားပြီး သင့်ဒေတာအားလုံးကို စနစ်မှ ဖျက်ပေးရန် သင် တောင်းဆိုထားပါသည်။\n"
+"\n"
+"ဤသို့ ပြီးသည်နှင့် ဤနံပါတ်သို့ မက်ဆေ့ချ် ထပ်မံ မပို့မချင်း ဤနံပါတ်မှ မက်ဆေ့ချ်များကို လက်ခံရရှိနိုင်တော့မည် မဟုတ်ပါ။\n"
+"\n"
+"အတည်ပြုရန် 'ဖျက်' ဟု ပြန်စာပို့ပါ။\n"
+"\n"
+"အစသို့ ပြန်သွားရန် 'နောက်သို့' ဟု ပြန်စာပို့ပါ။"
+
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "broadcast"
+msgid "You have tried to login too many times. Please contact an administrator for help."
+msgstr "သင် ဝင်ရောက်ရန် အကြိမ်များလွန်းစွာ ကြိုးစားခဲ့ပါသည်။ အကူအညီအတွက် စီမံသူကို ဆက်သွယ်ပါ။"
+
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "broadcast"
+msgid "Your information has been deleted from the bot's system and you will no longer receive messages."
+msgstr "သင့်အချက်အလက်များကို ဘော့၏စနစ်မှ ဖျက်ပြီးပါပြီ၊ မက်ဆေ့ချ်များကို လက်ခံရရှိတော့မည် မဟုတ်ပါ။"
+
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "broadcast"
+msgid "Your message has been sent."
+msgstr "သင့်မက်ဆေ့ချ်ကို ပို့ပြီးပါပြီ။"
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid "[description]"
+msgstr "[description]"
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid "[privacyPolicy]"
+msgstr "[privacyPolicy]"
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid ""
+"A user had a problem not covered in the help section of the eSIM distribution, and provided the following contact information: Via {{contact_preference}}, contact {{contact_number}}.\n"
+"  \n"
+"Here is the problem they experienced: {{problem}}"
+msgstr ""
+"အသုံးပြုသူတစ်ဦးသည် eSIM ဖြန့်ဝေမှု၏ အကူအညီကဏ္ဍတွင် မပါဝင်သော ပြဿနာတစ်ခု ကြုံတွေ့ခဲ့ပြီး အောက်ပါ ဆက်သွယ်ရန် အချက်အလက်ကို ပေးထားပါသည်- {{contact_preference}} မှတစ်ဆင့် {{contact_number}} ကို ဆက်သွယ်ပါ။\n"
+"  \n"
+"သူတို့ ကြုံတွေ့ခဲ့သော ပြဿနာမှာ- {{problem}}"
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid ""
+"A user had the following problem not covered in the help section of the eSIM distribution: {{problem}}.\n"
+"    \n"
+"They sent this problem anonymously and did not wish to be contacted."
+msgstr ""
+"အသုံးပြုသူတစ်ဦးသည် eSIM ဖြန့်ဝေမှု၏ အကူအညီကဏ္ဍတွင် မပါဝင်သော အောက်ပါပြဿနာကို ကြုံတွေ့ခဲ့ပါသည်- {{problem}}။\n"
+"    \n"
+"သူတို့သည် ဤပြဿနာကို အမည်မဖော်ဘဲ ပို့ခဲ့ပြီး ဆက်သွယ်ခံရန် မလိုလားပါ။"
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid ""
+"DELETE eSIM\n"
+"\n"
+"Step 1: Open your phone's Settings.\n"
+"2. Tap on 'Connections' (Android)\n"
+"3. Then, choose 'SIM card manager.'\n"
+"4. Pick the eSIM plan you want to delete.\n"
+"5. Turn off the eSIM by toggling the switch. Finally, tap on 'Remove'."
+msgstr ""
+"eSIM ဖျက်ရန်\n"
+"\n"
+"အဆင့် 1: သင့်ဖုန်း၏ Settings ကို ဖွင့်ပါ။\n"
+"2. 'Connections' (Android) ကို နှိပ်ပါ\n"
+"3. ထို့နောက် 'SIM card manager' ကို ရွေးပါ။\n"
+"4. ဖျက်လိုသော eSIM အစီအစဉ်ကို ရွေးပါ။\n"
+"5. ခလုတ်ကို ပိတ်၍ eSIM ကို ပိတ်ပါ။ နောက်ဆုံးတွင် 'Remove' ကို နှိပ်ပါ။"
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid ""
+"eSIM Activation\n"
+"\n"
+"[activationInstructions]"
+msgstr ""
+"eSIM အသက်သွင်းခြင်း\n"
+"\n"
+"[activationInstructions]"
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid ""
+"eSIM Troubleshooting\n"
+"\n"
+"[helpInstructions]"
+msgstr ""
+"eSIM ပြဿနာဖြေရှင်းခြင်း\n"
+"\n"
+"[helpInstructions]"
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid ""
+"Help\n"
+"\n"
+"1. How to activate an eSIM\n"
+"2. My eSIM isn't working\n"
+"3. Delete my eSIM\n"
+"4. Other"
+msgstr ""
+"အကူအညီ\n"
+"\n"
+"1. eSIM ကို အသက်သွင်းနည်း\n"
+"2. ကျွန်ုပ်၏ eSIM အလုပ်မလုပ်ပါ\n"
+"3. ကျွန်ုပ်၏ eSIM ကို ဖျက်ရန်\n"
+"4. အခြား"
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid "Incorrect passcode."
+msgstr "လျှို့ဝှက်ကုဒ် မှားနေပါသည်။"
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid ""
+"Menu\n"
+"\n"
+"What would you like to do?\n"
+"\n"
+"1. Get an eSIM\n"
+"2. Get help with my eSIM\n"
+"3. My data rights\n"
+"4. About us\n"
+"\n"
+"Enter the number"
+msgstr ""
+"မီနူး\n"
+"\n"
+"သင် ဘာလုပ်လိုပါသလဲ။\n"
+"\n"
+"1. eSIM ရယူရန်\n"
+"2. ကျွန်ုပ်၏ eSIM အတွက် အကူအညီရယူရန်\n"
+"3. ကျွန်ုပ်၏ ဒေတာအခွင့်အရေးများ\n"
+"4. ကျွန်ုပ်တို့အကြောင်း\n"
+"\n"
+"နံပါတ်ကို ထည့်ပါ"
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid "Ok, we will not contact you."
+msgstr "ကောင်းပါပြီ၊ သင့်ကို ဆက်သွယ်မည် မဟုတ်ပါ။"
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid "Please contact us again if you need us."
+msgstr "လိုအပ်ပါက ကျွန်ုပ်တို့ကို ထပ်မံ ဆက်သွယ်ပါ။"
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid "Please enter your admin passcode now, or reply with 'Exit' to exit administrator mode."
+msgstr "သင့် စီမံသူ လျှို့ဝှက်ကုဒ်ကို ယခု ထည့်ပါ၊ သို့မဟုတ် စီမံသူမုဒ်မှ ထွက်ရန် 'ထွက်' ဟု ပြန်စာပို့ပါ။"
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid ""
+"Reply 'No' to confirm we will not contact you.\n"
+"\n"
+"Reply 'Back' to go to the previous menu of options"
+msgstr ""
+"သင့်ကို မဆက်သွယ်ရန် အတည်ပြုရန် 'မဟုတ်' ဟု ပြန်စာပို့ပါ။\n"
+"\n"
+"ယခင် ရွေးချယ်စရာမီနူးသို့ ပြန်သွားရန် 'နောက်သို့' ဟု ပြန်စာပို့ပါ"
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid ""
+"Sorry, an eSIM won't work for your device.\n"
+"    \n"
+"Would you like to flag this to our team? Reply with 'Yes' if so, or 'No' to end this conversation."
+msgstr ""
+"တောင်းပန်ပါသည်၊ သင့်စက်တွင် eSIM အလုပ်မလုပ်ပါ။\n"
+"    \n"
+"ဤကိစ္စကို ကျွန်ုပ်တို့အဖွဲ့ထံ အသိပေးလိုပါသလား။ အသိပေးလိုပါက 'ဟုတ်' ဟု၊ ဤစကားဝိုင်းကို အဆုံးသတ်လိုပါက 'မဟုတ်' ဟု ပြန်စာပို့ပါ။"
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid "Sorry, the bot did not understand 🤖"
+msgstr "တောင်းပန်ပါသည်၊ ဘော့က နားမလည်ပါ 🤖"
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid ""
+"STEP 1:\n"
+"\n"
+"First, you need to make sure that your phone is compatible.\n"
+"\n"
+"To do this, please go to your phone's Settings > Connections or SIM Manager. If your device is eSIM compatible you should be able to see if you have the option to add an eSIM.\n"
+"\n"
+"Alternatively open your phone app, dial *#06# and press the call button. If your device is eSIM compatible you should be able to see an EID number.\n"
+"\n"
+"Is your device e-sim compatible? Reply with 'Yes' or 'No'."
+msgstr ""
+"အဆင့် 1:\n"
+"\n"
+"ပထမဦးစွာ သင့်ဖုန်းသည် eSIM နှင့် ကိုက်ညီမှု ရှိမရှိ စစ်ဆေးရန် လိုအပ်ပါသည်။\n"
+"\n"
+"ထိုသို့ စစ်ဆေးရန် သင့်ဖုန်း၏ Settings > Connections သို့မဟုတ် SIM Manager သို့ သွားပါ။ သင့်စက်သည် eSIM နှင့် ကိုက်ညီပါက eSIM ထည့်ရန် ရွေးချယ်စရာကို တွေ့ရပါမည်။\n"
+"\n"
+"တစ်နည်းအားဖြင့် သင့်ဖုန်းအက်ပ်ကို ဖွင့်ပြီး *#06# ကို နှိပ်ကာ ခေါ်ဆိုရန်ခလုတ်ကို နှိပ်ပါ။ သင့်စက်သည် eSIM နှင့် ကိုက်ညီပါက EID နံပါတ်တစ်ခုကို တွေ့ရပါမည်။\n"
+"\n"
+"သင့်စက်သည် eSIM နှင့် ကိုက်ညီပါသလား။ 'ဟုတ်' သို့မဟုတ် 'မဟုတ်' ဟု ပြန်စာပို့ပါ။"
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid ""
+"Step 2:\n"
+"\n"
+"Here is a unique eSIM code for you:\n"
+"\n"
+"{{esim}}\n"
+"\n"
+"Here are the instructions for it to work:\n"
+"\n"
+"[activationInstructions]\n"
+"\n"
+"If you can't get it to work, reply with 'Help'."
+msgstr ""
+"အဆင့် 2:\n"
+"\n"
+"သင့်အတွက် သီးသန့် eSIM ကုဒ်မှာ-\n"
+"\n"
+"{{esim}}\n"
+"\n"
+"အသုံးပြုနိုင်ရန် လမ်းညွှန်ချက်များမှာ-\n"
+"\n"
+"[activationInstructions]\n"
+"\n"
+"အလုပ်မလုပ်ပါက 'အကူအညီ' ဟု ပြန်စာပို့ပါ။"
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid ""
+"Thank you for contacting [name]. \n"
+"\n"
+"[description]\n"
+"\n"
+"We use a service called Bitpart to relay messages, which collects the same information as the Signal app does (namely the public key information associated with each account that is needed to encrypt messages between recipients).\n"
+"\n"
+"This is an automated messaging system so you can get quicker responses, but you can always reach a human."
+msgstr ""
+"[name] ကို ဆက်သွယ်သည့်အတွက် ကျေးဇူးတင်ပါသည်။ \n"
+"\n"
+"[description]\n"
+"\n"
+"မက်ဆေ့ချ်များကို ပို့ဆောင်ရန် Bitpart ဟုခေါ်သော ဝန်ဆောင်မှုကို ကျွန်ုပ်တို့ အသုံးပြုပါသည်။ ၎င်းသည် Signal အက်ပ် စုဆောင်းသည့် အချက်အလက်များအတိုင်းသာ စုဆောင်းပါသည် (လက်ခံသူများအကြား မက်ဆေ့ချ်များကို ကုဒ်ဝှက်ရန် လိုအပ်သော အကောင့်တစ်ခုစီနှင့် ဆက်စပ်သည့် public key အချက်အလက်)။\n"
+"\n"
+"ဤသည်မှာ အလိုအလျောက် မက်ဆေ့ချ်စနစ် ဖြစ်သောကြောင့် အဖြေများကို ပိုမိုမြန်ဆန်စွာ ရရှိနိုင်ပါသည်၊ သို့သော် လူတစ်ဦးနှင့် အမြဲ ဆက်သွယ်နိုင်ပါသည်။"
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid "Thank you. An admin will continue this conversation. Please note that it might take some time for them to get in touch."
+msgstr "ကျေးဇူးတင်ပါသည်။ စီမံသူတစ်ဦးက ဤစကားဝိုင်းကို ဆက်လက်ဆောင်ရွက်ပါမည်။ သူတို့ ဆက်သွယ်လာရန် အချိန်အနည်းငယ် ကြာနိုင်ကြောင်း သတိပြုပါ။"
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid ""
+"Thank you. When you provide contact information, please note that if we have forwarding set up, it will be forwarded to team members' Signal accounts. \n"
+"\n"
+"How do you prefer we contact you? Please choose the number that corresponds with your preferred method.\n"
+"  \n"
+"1. Signal call\n"
+"2. Signal text message\n"
+"3. Phone call\n"
+"4. Any\n"
+"5. None, don't contact me"
+msgstr ""
+"ကျေးဇူးတင်ပါသည်။ ဆက်သွယ်ရန် အချက်အလက် ပေးသည့်အခါ ကျွန်ုပ်တို့က ထပ်ဆင့်ပို့ခြင်း (forwarding) သတ်မှတ်ထားပါက ၎င်းကို အဖွဲ့ဝင်များ၏ Signal အကောင့်များသို့ ထပ်ဆင့်ပို့မည်ဖြစ်ကြောင်း သတိပြုပါ။ \n"
+"\n"
+"သင့်ကို မည်သို့ ဆက်သွယ်စေလိုပါသလဲ။ သင်နှစ်သက်သော နည်းလမ်းနှင့် သက်ဆိုင်သည့် နံပါတ်ကို ရွေးပါ။\n"
+"  \n"
+"1. Signal ဖုန်းခေါ်ဆိုမှု\n"
+"2. Signal စာသားမက်ဆေ့ချ်\n"
+"3. ဖုန်းခေါ်ဆိုမှု\n"
+"4. မည်သည့်နည်းမဆို\n"
+"5. မဆက်သွယ်ပါနှင့်"
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid "Thank you. Your preference is noted. Please share your preferred phone number or Signal username, if applicable."
+msgstr "ကျေးဇူးတင်ပါသည်။ သင့်ရွေးချယ်မှုကို မှတ်သားထားပါပြီ။ သက်ဆိုင်ပါက သင်နှစ်သက်သော ဖုန်းနံပါတ် သို့မဟုတ် Signal အသုံးပြုသူအမည်ကို မျှဝေပါ။"
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid "Thanks for using this service, we hope your eSIM helps."
+msgstr "ဤဝန်ဆောင်မှုကို အသုံးပြုသည့်အတွက် ကျေးဇူးတင်ပါသည်၊ သင့် eSIM က အထောက်အကူဖြစ်မည်ဟု မျှော်လင့်ပါသည်။"
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid ""
+"We've understood that you have a question not covered by the help section.\n"
+"\n"
+"Please note that if we have forwarding set up, your question will be forwarded to team members' Signal accounts.\n"
+"\n"
+"Please type your question:"
+msgstr ""
+"အကူအညီကဏ္ဍတွင် မပါဝင်သော မေးခွန်းတစ်ခု သင့်တွင် ရှိကြောင်း နားလည်ပါသည်။\n"
+"\n"
+"ကျွန်ုပ်တို့က ထပ်ဆင့်ပို့ခြင်း သတ်မှတ်ထားပါက သင့်မေးခွန်းကို အဖွဲ့ဝင်များ၏ Signal အကောင့်များသို့ ထပ်ဆင့်ပို့မည်ဖြစ်ကြောင်း သတိပြုပါ။\n"
+"\n"
+"သင့်မေးခွန်းကို ရိုက်ထည့်ပါ-"
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid "Welcome, you are now set up as a bot administrator who can receive messages from people who have asked for human support. You will receive messages from bot users as they come in. Otherwise, send a message that says 'Help' at any time to exit the conversation or delete your data."
+msgstr "ကြိုဆိုပါသည်၊ သင်သည် ယခု လူ၏အကူအညီ တောင်းခံထားသူများထံမှ မက်ဆေ့ချ်များ လက်ခံနိုင်သော ဘော့စီမံသူအဖြစ် သတ်မှတ်ခံရပါပြီ။ ဘော့အသုံးပြုသူများ၏ မက်ဆေ့ချ်များ ရောက်လာသည်နှင့် လက်ခံရရှိပါမည်။ သို့မဟုတ်ပါက စကားဝိုင်းမှ ထွက်ရန် သို့မဟုတ် သင့်ဒေတာကို ဖျက်ရန် 'အကူအညီ' ဟု ရေးထားသော မက်ဆေ့ချ်ကို အချိန်မရွေး ပို့ပါ။"
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid ""
+"What would you like to do now?\n"
+"\n"
+"Reply with 'Help' to go back to the help menu\n"
+"\n"
+"Reply with 'Human' to get more support\n"
+"\n"
+"Reply with 'End' to end this chat for today."
+msgstr ""
+"ယခု သင် ဘာလုပ်လိုပါသလဲ။\n"
+"\n"
+"အကူအညီမီနူးသို့ ပြန်သွားရန် 'အကူအညီ' ဟု ပြန်စာပို့ပါ\n"
+"\n"
+"နောက်ထပ် အကူအညီ ရယူရန် 'လူ' ဟု ပြန်စာပို့ပါ\n"
+"\n"
+"ယနေ့အတွက် ဤချက်တင်ကို အဆုံးသတ်ရန် 'ပြီးပြီ' ဟု ပြန်စာပို့ပါ။"
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid ""
+"What would you like to do now?\n"
+"\n"
+"Reply with 'Menu' to go back to the main menu.\n"
+"\n"
+"Reply with 'Help' to go back to the help menu.\n"
+"\n"
+"Reply with 'Talk to a human' to get more support.\n"
+"\n"
+"Reply with 'End' to end this chat for today."
+msgstr ""
+"ယခု သင် ဘာလုပ်လိုပါသလဲ။\n"
+"\n"
+"ပင်မမီနူးသို့ ပြန်သွားရန် 'မီနူး' ဟု ပြန်စာပို့ပါ။\n"
+"\n"
+"အကူအညီမီနူးသို့ ပြန်သွားရန် 'အကူအညီ' ဟု ပြန်စာပို့ပါ။\n"
+"\n"
+"နောက်ထပ် အကူအညီ ရယူရန် 'လူနှင့်စကားပြောရန်' ဟု ပြန်စာပို့ပါ။\n"
+"\n"
+"ယနေ့အတွက် ဤချက်တင်ကို အဆုံးသတ်ရန် 'ပြီးပြီ' ဟု ပြန်စာပို့ပါ။"
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid ""
+"What would you like to do? Enter a number:\n"
+"\n"
+"1. Exit this conversation and interact as a bot user\n"
+"2. Delete my data\n"
+"\n"
+"You do not need to do anything else to receive messages."
+msgstr ""
+"သင် ဘာလုပ်လိုပါသလဲ။ နံပါတ်တစ်ခု ထည့်ပါ-\n"
+"\n"
+"1. ဤစကားဝိုင်းမှ ထွက်ပြီး ဘော့အသုံးပြုသူအဖြစ် ဆက်သွယ်ရန်\n"
+"2. ကျွန်ုပ်၏ဒေတာကို ဖျက်ရန်\n"
+"\n"
+"မက်ဆေ့ချ်များ လက်ခံရရှိရန် အခြားဘာမှ လုပ်ဆောင်ရန် မလိုအပ်ပါ။"
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid "You can send a message that says 'Admin' at any time to return to this menu."
+msgstr "ဤမီနူးသို့ ပြန်လာရန် 'Admin' ဟု ရေးထားသော မက်ဆေ့ချ်ကို အချိန်မရွေး ပို့နိုင်ပါသည်။"
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid ""
+"You have asked that you be removed from the conversation and all your data be deleted from the system.\n"
+"  \n"
+"Once this happens, you will no longer be able to receive messages from this number, unless you send a message to it again.\n"
+"\n"
+"Reply with 'Delete' to confirm.\n"
+"\n"
+"Reply with 'Back' to go back to the beginning."
+msgstr ""
+"စကားဝိုင်းမှ သင့်ကို ဖယ်ရှားပြီး သင့်ဒေတာအားလုံးကို စနစ်မှ ဖျက်ပေးရန် သင် တောင်းဆိုထားပါသည်။\n"
+"  \n"
+"ဤသို့ ပြီးသည်နှင့် ဤနံပါတ်သို့ မက်ဆေ့ချ် ထပ်မံ မပို့မချင်း ဤနံပါတ်မှ မက်ဆေ့ချ်များကို လက်ခံရရှိနိုင်တော့မည် မဟုတ်ပါ။\n"
+"\n"
+"အတည်ပြုရန် 'ဖျက်' ဟု ပြန်စာပို့ပါ။\n"
+"\n"
+"အစသို့ ပြန်သွားရန် 'နောက်သို့' ဟု ပြန်စာပို့ပါ။"
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid ""
+"You have asked that you be removed from the conversation and all your data be deleted from the system.\n"
+"  \n"
+"Once this happens, you will no longer be able to receive messages from this number, unless you send a message to it again.\n"
+"  \n"
+"Reply with 'Delete' to confirm.\n"
+"  \n"
+"Reply with 'Back' to go back to the beginning."
+msgstr ""
+"စကားဝိုင်းမှ သင့်ကို ဖယ်ရှားပြီး သင့်ဒေတာအားလုံးကို စနစ်မှ ဖျက်ပေးရန် သင် တောင်းဆိုထားပါသည်။\n"
+"  \n"
+"ဤသို့ ပြီးသည်နှင့် ဤနံပါတ်သို့ မက်ဆေ့ချ် ထပ်မံ မပို့မချင်း ဤနံပါတ်မှ မက်ဆေ့ချ်များကို လက်ခံရရှိနိုင်တော့မည် မဟုတ်ပါ။\n"
+"  \n"
+"အတည်ပြုရန် 'ဖျက်' ဟု ပြန်စာပို့ပါ။\n"
+"  \n"
+"အစသို့ ပြန်သွားရန် 'နောက်သို့' ဟု ပြန်စာပို့ပါ။"
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid "You have tried to login too many times. Please contact an administrator for help."
+msgstr "သင် ဝင်ရောက်ရန် အကြိမ်များလွန်းစွာ ကြိုးစားခဲ့ပါသည်။ အကူအညီအတွက် စီမံသူကို ဆက်သွယ်ပါ။"
+
+#: csml/esim.csml
+#, fuzzy
+msgctxt "esim"
+msgid "Your information has been deleted from the bot's system and you will no longer receive messages."
+msgstr "သင့်အချက်အလက်များကို ဘော့၏စနစ်မှ ဖျက်ပြီးပါပြီ၊ မက်ဆေ့ချ်များကို လက်ခံရရှိတော့မည် မဟုတ်ပါ။"
+
+#: app/_actions/formatBot.js
+#, fuzzy
+msgctxt "formatBot"
+msgid "Apologies, no FAQ have been entered for this bot."
+msgstr "တောင်းပန်ပါသည်၊ ဤဘော့အတွက် FAQ များ ထည့်သွင်းထားခြင်း မရှိသေးပါ။"
+
+#: app/_actions/formatBot.js
+#, fuzzy
+msgctxt "formatBot"
+msgid ""
+"FAQ\n"
+"\n"
+"Here are some frequently asked questions. Does your question fall under one of these?\n"
+""
+msgstr ""
+"FAQ\n"
+"\n"
+"မေးလေ့ရှိသော မေးခွန်းအချို့မှာ အောက်ပါအတိုင်း ဖြစ်ပါသည်။ သင့်မေးခွန်းသည် ယင်းတို့ထဲမှ တစ်ခုခုနှင့် သက်ဆိုင်ပါသလား။\n"
+""
+
+#: app/_actions/formatBot.js
+#, fuzzy
+msgctxt "formatBot"
+msgid ""
+"FAQ\n"
+"\n"
+"Here are some frequently asked questions. Does your question fall under one of these? If so, please enter the number:\n"
+"\n"
+""
+msgstr ""
+"FAQ\n"
+"\n"
+"မေးလေ့ရှိသော မေးခွန်းအချို့မှာ အောက်ပါအတိုင်း ဖြစ်ပါသည်။ သင့်မေးခွန်းသည် ယင်းတို့ထဲမှ တစ်ခုခုနှင့် သက်ဆိုင်ပါသလား။ သက်ဆိုင်ပါက နံပါတ်ကို ထည့်ပါ-\n"
+"\n"
+""
+
+#: app/_actions/formatBot.js
+#, fuzzy
+msgctxt "formatBot"
+msgid ""
+"Other\n"
+"\n"
+"Reply with the number."
+msgstr ""
+"အခြား\n"
+"\n"
+"နံပါတ်ဖြင့် ပြန်စာပို့ပါ။"
+
+#: csml/helpdesk.csml
+#, fuzzy
+msgctxt "helpdesk"
+msgid "[problems]"
+msgstr "[problems]"
+
+#: csml/helpdesk.csml
+#, fuzzy
+msgctxt "helpdesk"
+msgid ""
+"A user had a problem not covered by the helpdesk, and provided the following contact information: Via {{contact_preference}}, contact {{contact_number}}.\n"
+"  \n"
+"Here is the problem they experienced: {{problem}}"
+msgstr ""
+"အသုံးပြုသူတစ်ဦးသည် အကူအညီဌာနတွင် မပါဝင်သော ပြဿနာတစ်ခု ကြုံတွေ့ခဲ့ပြီး အောက်ပါ ဆက်သွယ်ရန် အချက်အလက်ကို ပေးထားပါသည်- {{contact_preference}} မှတစ်ဆင့် {{contact_number}} ကို ဆက်သွယ်ပါ။\n"
+"  \n"
+"သူတို့ ကြုံတွေ့ခဲ့သော ပြဿနာမှာ- {{problem}}"
+
+#: csml/helpdesk.csml
+#, fuzzy
+msgctxt "helpdesk"
+msgid ""
+"A user had a problem not covered by the helpdesk: {{problem}}.\n"
+"    \n"
+"They sent this problem anonymously and did not wish to be contacted."
+msgstr ""
+"အသုံးပြုသူတစ်ဦးသည် အကူအညီဌာနတွင် မပါဝင်သော အောက်ပါပြဿနာကို ကြုံတွေ့ခဲ့ပါသည်- {{problem}}။\n"
+"    \n"
+"သူတို့သည် ဤပြဿနာကို အမည်မဖော်ဘဲ ပို့ခဲ့ပြီး ဆက်သွယ်ခံရန် မလိုလားပါ။"
+
+#: csml/helpdesk.csml
+#, fuzzy
+msgctxt "helpdesk"
+msgid ""
+"Did that solve your problem?\n"
+"\n"
+"Reply 'Yes' or 'No'."
+msgstr ""
+"၎င်းက သင့်ပြဿနာကို ဖြေရှင်းပေးနိုင်ခဲ့ပါသလား။\n"
+"\n"
+"'ဟုတ်' သို့မဟုတ် 'မဟုတ်' ဟု ပြန်စာပို့ပါ။"
+
+#: csml/helpdesk.csml
+#, fuzzy
+msgctxt "helpdesk"
+msgid ""
+"Glad that helped.\n"
+"  \n"
+"Reply with 'FAQ' to return to ask further questions.\n"
+"\n"
+"Reply with 'Delete' to delete your data from our system.\n"
+"\n"
+"Reply with 'End' to end this conversation.\n"
+"  \n"
+"Remember that if this is a sensitive conversation you can delete the conversation from the Signal app."
+msgstr ""
+"အထောက်အကူဖြစ်သည့်အတွက် ဝမ်းသာပါသည်။\n"
+"  \n"
+"နောက်ထပ် မေးခွန်းများ မေးရန် 'FAQ' ဟု ပြန်စာပို့ပါ။\n"
+"\n"
+"ကျွန်ုပ်တို့စနစ်မှ သင့်ဒေတာကို ဖျက်ရန် 'ဖျက်' ဟု ပြန်စာပို့ပါ။\n"
+"\n"
+"ဤစကားဝိုင်းကို အဆုံးသတ်ရန် 'ပြီးပြီ' ဟု ပြန်စာပို့ပါ။\n"
+"  \n"
+"ဤသည်မှာ အရေးကြီးသော စကားဝိုင်းဖြစ်ပါက Signal အက်ပ်မှ စကားဝိုင်းကို ဖျက်နိုင်ကြောင်း သတိရပါ။"
+
+#: csml/helpdesk.csml
+#, fuzzy
+msgctxt "helpdesk"
+msgid "Incorrect passcode."
+msgstr "လျှို့ဝှက်ကုဒ် မှားနေပါသည်။"
+
+#: csml/helpdesk.csml
+#, fuzzy
+msgctxt "helpdesk"
+msgid ""
+"My data\n"
+"  \n"
+"[privacyPolicy]"
+msgstr ""
+"ကျွန်ုပ်၏ဒေတာ\n"
+"  \n"
+"[privacyPolicy]"
+
+#: csml/helpdesk.csml
+#, fuzzy
+msgctxt "helpdesk"
+msgid "Ok, we will not contact you."
+msgstr "ကောင်းပါပြီ၊ သင့်ကို ဆက်သွယ်မည် မဟုတ်ပါ။"
+
+#: csml/helpdesk.csml
+#, fuzzy
+msgctxt "helpdesk"
+msgid ""
+"Our helpdesk will ask you to select the problem you're experiencing.\n"
+"\n"
+"[storageAccess]\n"
+"\n"
+"We will not ask you for personal information.\n"
+"\n"
+"For more information at any time, including how to delete your data, you can reply with 'My data'.\n"
+"\n"
+"To continue, reply with 'Agree'.\n"
+"\n"
+"To disagree and end the conversation, reply with 'End'."
+msgstr ""
+"ကျွန်ုပ်တို့၏ အကူအညီဌာနက သင်ကြုံတွေ့နေသော ပြဿနာကို ရွေးချယ်ရန် တောင်းဆိုပါမည်။\n"
+"\n"
+"[storageAccess]\n"
+"\n"
+"သင့်ထံမှ ကိုယ်ရေးကိုယ်တာ အချက်အလက်များ တောင်းမည် မဟုတ်ပါ။\n"
+"\n"
+"သင့်ဒေတာကို ဖျက်နည်း အပါအဝင် နောက်ထပ် အချက်အလက်များအတွက် 'ကျွန်ုပ်၏ဒေတာ' ဟု အချိန်မရွေး ပြန်စာပို့နိုင်ပါသည်။\n"
+"\n"
+"ဆက်လက်ရန် 'သဘောတူ' ဟု ပြန်စာပို့ပါ။\n"
+"\n"
+"သဘောမတူဘဲ စကားဝိုင်းကို အဆုံးသတ်ရန် 'ပြီးပြီ' ဟု ပြန်စာပို့ပါ။"
+
+#: csml/helpdesk.csml
+#, fuzzy
+msgctxt "helpdesk"
+msgid "Please contact us again if you need us."
+msgstr "လိုအပ်ပါက ကျွန်ုပ်တို့ကို ထပ်မံ ဆက်သွယ်ပါ။"
+
+#: csml/helpdesk.csml
+#, fuzzy
+msgctxt "helpdesk"
+msgid "Please enter your admin passcode now, or reply with 'Exit' to exit administrator mode."
+msgstr "သင့် စီမံသူ လျှို့ဝှက်ကုဒ်ကို ယခု ထည့်ပါ၊ သို့မဟုတ် စီမံသူမုဒ်မှ ထွက်ရန် 'ထွက်' ဟု ပြန်စာပို့ပါ။"
+
+#: csml/helpdesk.csml
+#, fuzzy
+msgctxt "helpdesk"
+msgid ""
+"Reply 'No' to confirm we will not contact you.\n"
+"\n"
+"Reply 'Back' to go to the previous menu of options"
+msgstr ""
+"သင့်ကို မဆက်သွယ်ရန် အတည်ပြုရန် 'မဟုတ်' ဟု ပြန်စာပို့ပါ။\n"
+"\n"
+"ယခင် ရွေးချယ်စရာမီနူးသို့ ပြန်သွားရန် 'နောက်သို့' ဟု ပြန်စာပို့ပါ"
+
+#: csml/helpdesk.csml
+#, fuzzy
+msgctxt "helpdesk"
+msgid ""
+"Reply with 'Agree' and continue to the main menu\n"
+"  \n"
+"Reply with 'Delete' to delete your data."
+msgstr ""
+"ပင်မမီနူးသို့ ဆက်သွားရန် 'သဘောတူ' ဟု ပြန်စာပို့ပါ\n"
+"  \n"
+"သင့်ဒေတာကို ဖျက်ရန် 'ဖျက်' ဟု ပြန်စာပို့ပါ။"
+
+#: csml/helpdesk.csml
+#, fuzzy
+msgctxt "helpdesk"
+msgid "Sorry, the bot did not understand 🤖"
+msgstr "တောင်းပန်ပါသည်၊ ဘော့က နားမလည်ပါ 🤖"
+
+#: csml/helpdesk.csml
+#, fuzzy
+msgctxt "helpdesk"
+msgid ""
+"Thank you for contacting [name]. [description] We use a secure automated messaging system so you can get quicker answers to problems, and our team is on hand to help.\n"
+"\n"
+"We use a service called Bitpart to relay messages, which collects the same information as the Signal app does (namely the public key information associated with each account that is needed to encrypt messages between recipients).  \n"
+"\n"
+"If you are in immediate physical danger contact [referral]."
+msgstr ""
+"[name] ကို ဆက်သွယ်သည့်အတွက် ကျေးဇူးတင်ပါသည်။ [description] ပြဿနာများအတွက် အဖြေများကို ပိုမိုမြန်ဆန်စွာ ရရှိနိုင်ရန် လုံခြုံသော အလိုအလျောက် မက်ဆေ့ချ်စနစ်ကို ကျွန်ုပ်တို့ အသုံးပြုပြီး ကျွန်ုပ်တို့အဖွဲ့ကလည်း ကူညီရန် အသင့်ရှိပါသည်။\n"
+"\n"
+"မက်ဆေ့ချ်များကို ပို့ဆောင်ရန် Bitpart ဟုခေါ်သော ဝန်ဆောင်မှုကို ကျွန်ုပ်တို့ အသုံးပြုပါသည်။ ၎င်းသည် Signal အက်ပ် စုဆောင်းသည့် အချက်အလက်များအတိုင်းသာ စုဆောင်းပါသည် (လက်ခံသူများအကြား မက်ဆေ့ချ်များကို ကုဒ်ဝှက်ရန် လိုအပ်သော အကောင့်တစ်ခုစီနှင့် ဆက်စပ်သည့် public key အချက်အလက်)။  \n"
+"\n"
+"သင် ချက်ချင်း ရုပ်ပိုင်းဆိုင်ရာ အန္တရာယ်ကြုံနေပါက [referral] ကို ဆက်သွယ်ပါ။"
+
+#: csml/helpdesk.csml
+#, fuzzy
+msgctxt "helpdesk"
+msgid "Thank you. An admin will continue this conversation. They will aim to be in touch with you within [responseTime]."
+msgstr "ကျေးဇူးတင်ပါသည်။ စီမံသူတစ်ဦးက ဤစကားဝိုင်းကို ဆက်လက်ဆောင်ရွက်ပါမည်။ သူတို့သည် [responseTime] အတွင်း သင့်ကို ဆက်သွယ်ရန် ကြိုးစားပါမည်။"
+
+#: csml/helpdesk.csml
+#, fuzzy
+msgctxt "helpdesk"
+msgid ""
+"Thank you. When you provide contact information, please note that if we have forwarding set up, it will be forwarded to team members' Signal accounts. \n"
+"\n"
+"How do you prefer we contact you? Please choose the number that corresponds with your preferred method.\n"
+"  \n"
+"1. Signal call\n"
+"2. Signal text message\n"
+"3. Phone call\n"
+"4. Any\n"
+"5. None, don't contact me"
+msgstr ""
+"ကျေးဇူးတင်ပါသည်။ ဆက်သွယ်ရန် အချက်အလက် ပေးသည့်အခါ ကျွန်ုပ်တို့က ထပ်ဆင့်ပို့ခြင်း (forwarding) သတ်မှတ်ထားပါက ၎င်းကို အဖွဲ့ဝင်များ၏ Signal အကောင့်များသို့ ထပ်ဆင့်ပို့မည်ဖြစ်ကြောင်း သတိပြုပါ။ \n"
+"\n"
+"သင့်ကို မည်သို့ ဆက်သွယ်စေလိုပါသလဲ။ သင်နှစ်သက်သော နည်းလမ်းနှင့် သက်ဆိုင်သည့် နံပါတ်ကို ရွေးပါ။\n"
+"  \n"
+"1. Signal ဖုန်းခေါ်ဆိုမှု\n"
+"2. Signal စာသားမက်ဆေ့ချ်\n"
+"3. ဖုန်းခေါ်ဆိုမှု\n"
+"4. မည်သည့်နည်းမဆို\n"
+"5. မဆက်သွယ်ပါနှင့်"
+
+#: csml/helpdesk.csml
+#, fuzzy
+msgctxt "helpdesk"
+msgid "Thank you. Your preference is noted. Please share your preferred phone number or Signal username, if applicable."
+msgstr "ကျေးဇူးတင်ပါသည်။ သင့်ရွေးချယ်မှုကို မှတ်သားထားပါပြီ။ သက်ဆိုင်ပါက သင်နှစ်သက်သော ဖုန်းနံပါတ် သို့မဟုတ် Signal အသုံးပြုသူအမည်ကို မျှဝေပါ။"
+
+#: csml/helpdesk.csml
+#, fuzzy
+msgctxt "helpdesk"
+msgid ""
+"We've understood that you have a question not covered above.\n"
+"  \n"
+"Please note that if we have forwarding set up, your question will be forwarded to team members' Signal accounts.\n"
+"\n"
+"Reply with 'FAQ' to go back to the list of questions, or type your question:"
+msgstr ""
+"အထက်တွင် မပါဝင်သော မေးခွန်းတစ်ခု သင့်တွင် ရှိကြောင်း နားလည်ပါသည်။\n"
+"  \n"
+"ကျွန်ုပ်တို့က ထပ်ဆင့်ပို့ခြင်း သတ်မှတ်ထားပါက သင့်မေးခွန်းကို အဖွဲ့ဝင်များ၏ Signal အကောင့်များသို့ ထပ်ဆင့်ပို့မည်ဖြစ်ကြောင်း သတိပြုပါ။\n"
+"\n"
+"မေးခွန်းစာရင်းသို့ ပြန်သွားရန် 'FAQ' ဟု ပြန်စာပို့ပါ၊ သို့မဟုတ် သင့်မေးခွန်းကို ရိုက်ထည့်ပါ-"
+
+#: csml/helpdesk.csml
+#, fuzzy
+msgctxt "helpdesk"
+msgid "Welcome, you are now set up as a bot administrator who can receive helpdesk messages from people who have asked for human support. You will receive messages from bot users as they come in. Otherwise, send a message that says 'Help' at any time to exit the conversation or delete your data."
+msgstr "ကြိုဆိုပါသည်၊ သင်သည် ယခု လူ၏အကူအညီ တောင်းခံထားသူများထံမှ အကူအညီဌာန မက်ဆေ့ချ်များ လက်ခံနိုင်သော ဘော့စီမံသူအဖြစ် သတ်မှတ်ခံရပါပြီ။ ဘော့အသုံးပြုသူများ၏ မက်ဆေ့ချ်များ ရောက်လာသည်နှင့် လက်ခံရရှိပါမည်။ သို့မဟုတ်ပါက စကားဝိုင်းမှ ထွက်ရန် သို့မဟုတ် သင့်ဒေတာကို ဖျက်ရန် 'အကူအညီ' ဟု ရေးထားသော မက်ဆေ့ချ်ကို အချိန်မရွေး ပို့ပါ။"
+
+#: csml/helpdesk.csml
+#, fuzzy
+msgctxt "helpdesk"
+msgid ""
+"What would you like to do? Enter a number:\n"
+"\n"
+"1. Exit this conversation and interact as a bot user\n"
+"2. Delete my data\n"
+"\n"
+"You do not need to do anything else to receive messages."
+msgstr ""
+"သင် ဘာလုပ်လိုပါသလဲ။ နံပါတ်တစ်ခု ထည့်ပါ-\n"
+"\n"
+"1. ဤစကားဝိုင်းမှ ထွက်ပြီး ဘော့အသုံးပြုသူအဖြစ် ဆက်သွယ်ရန်\n"
+"2. ကျွန်ုပ်၏ဒေတာကို ဖျက်ရန်\n"
+"\n"
+"မက်ဆေ့ချ်များ လက်ခံရရှိရန် အခြားဘာမှ လုပ်ဆောင်ရန် မလိုအပ်ပါ။"
+
+#: csml/helpdesk.csml
+#, fuzzy
+msgctxt "helpdesk"
+msgid "You can send a message that says 'Admin' at any time to return to this menu."
+msgstr "ဤမီနူးသို့ ပြန်လာရန် 'Admin' ဟု ရေးထားသော မက်ဆေ့ချ်ကို အချိန်မရွေး ပို့နိုင်ပါသည်။"
+
+#: csml/helpdesk.csml
+#, fuzzy
+msgctxt "helpdesk"
+msgid ""
+"You have asked that you be removed from the conversation and all your data be deleted from the system.\n"
+"  \n"
+"Once this happens, you will no longer be able to receive messages from this number, unless you send a message to it again.\n"
+"\n"
+"Reply with 'Delete' to confirm.\n"
+"\n"
+"Reply with 'Back' to go back to the beginning."
+msgstr ""
+"စကားဝိုင်းမှ သင့်ကို ဖယ်ရှားပြီး သင့်ဒေတာအားလုံးကို စနစ်မှ ဖျက်ပေးရန် သင် တောင်းဆိုထားပါသည်။\n"
+"  \n"
+"ဤသို့ ပြီးသည်နှင့် ဤနံပါတ်သို့ မက်ဆေ့ချ် ထပ်မံ မပို့မချင်း ဤနံပါတ်မှ မက်ဆေ့ချ်များကို လက်ခံရရှိနိုင်တော့မည် မဟုတ်ပါ။\n"
+"\n"
+"အတည်ပြုရန် 'ဖျက်' ဟု ပြန်စာပို့ပါ။\n"
+"\n"
+"အစသို့ ပြန်သွားရန် 'နောက်သို့' ဟု ပြန်စာပို့ပါ။"
+
+#: csml/helpdesk.csml
+#, fuzzy
+msgctxt "helpdesk"
+msgid ""
+"You have asked that you be removed from the conversation and all your data be deleted from the system.\n"
+"  \n"
+"Once this happens, you will no longer receive messages from this number, unless you send a message to it again.\n"
+"\n"
+"Reply with 'Delete' to confirm.\n"
+"\n"
+"Reply with 'Back' to go back to the menu."
+msgstr ""
+"စကားဝိုင်းမှ သင့်ကို ဖယ်ရှားပြီး သင့်ဒေတာအားလုံးကို စနစ်မှ ဖျက်ပေးရန် သင် တောင်းဆိုထားပါသည်။\n"
+"  \n"
+"ဤသို့ ပြီးသည်နှင့် ဤနံပါတ်သို့ မက်ဆေ့ချ် ထပ်မံ မပို့မချင်း ဤနံပါတ်မှ မက်ဆေ့ချ်များကို လက်ခံရရှိတော့မည် မဟုတ်ပါ။\n"
+"\n"
+"အတည်ပြုရန် 'ဖျက်' ဟု ပြန်စာပို့ပါ။\n"
+"\n"
+"မီနူးသို့ ပြန်သွားရန် 'နောက်သို့' ဟု ပြန်စာပို့ပါ။"
+
+#: csml/helpdesk.csml
+#, fuzzy
+msgctxt "helpdesk"
+msgid "You have tried to login too many times. Please contact an administrator for help."
+msgstr "သင် ဝင်ရောက်ရန် အကြိမ်များလွန်းစွာ ကြိုးစားခဲ့ပါသည်။ အကူအညီအတွက် စီမံသူကို ဆက်သွယ်ပါ။"
+
+#: csml/helpdesk.csml
+#, fuzzy
+msgctxt "helpdesk"
+msgid "Your information has been deleted from the bot's system and you will no longer receive messages."
+msgstr "သင့်အချက်အလက်များကို ဘော့၏စနစ်မှ ဖျက်ပြီးပါပြီ၊ မက်ဆေ့ချ်များကို လက်ခံရရှိတော့မည် မဟုတ်ပါ။"
+
+#. A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in "Reply with 'Delete'". People can always type the English word too.
+#: csml/broadcast.csml
+#: csml/esim.csml
+#: csml/helpdesk.csml
+#: csml/tipline.csml
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "keyword"
+msgid "admin"
+msgstr "admin"
+
+#. A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in "Reply with 'Delete'". People can always type the English word too.
+#: csml/broadcast.csml
+#: csml/helpdesk.csml
+#: csml/tipline.csml
+#, fuzzy
+msgctxt "keyword"
+msgid "agree"
+msgstr "သဘောတူ"
+
+#. A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in "Reply with 'Delete'". People can always type the English word too.
+#: csml/broadcast.csml
+#: csml/esim.csml
+#: csml/helpdesk.csml
+#: csml/tipline.csml
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "keyword"
+msgid "back"
+msgstr "နောက်သို့"
+
+#. A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in "Reply with 'Delete'". People can always type the English word too.
+#: csml/broadcast.csml
+#: csml/esim.csml
+#: csml/helpdesk.csml
+#: csml/tipline.csml
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "keyword"
+msgid "delete"
+msgstr "ဖျက်"
+
+#. A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in "Reply with 'Delete'". People can always type the English word too.
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "keyword"
+msgid "disagree"
+msgstr "သဘောမတူ"
+
+#. A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in "Reply with 'Delete'". People can always type the English word too.
+#: csml/esim.csml
+#: csml/helpdesk.csml
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "keyword"
+msgid "end"
+msgstr "ပြီးပြီ"
+
+#. A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in "Reply with 'Delete'". People can always type the English word too.
+#: csml/broadcast.csml
+#: csml/esim.csml
+#: csml/helpdesk.csml
+#: csml/tipline.csml
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "keyword"
+msgid "exit"
+msgstr "ထွက်"
+
+#. A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in "Reply with 'Delete'". People can always type the English word too.
+#: csml/broadcast.csml
+#: csml/helpdesk.csml
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "keyword"
+msgid "faq"
+msgstr "faq"
+
+#. A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in "Reply with 'Delete'". People can always type the English word too.
+#: csml/esim.csml
+#: csml/helpdesk.csml
+#: csml/tipline.csml
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "keyword"
+msgid "help"
+msgstr "အကူအညီ"
+
+#. A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in "Reply with 'Delete'". People can always type the English word too.
+#: csml/esim.csml
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "keyword"
+msgid "human"
+msgstr "လူ"
+
+#. A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in "Reply with 'Delete'". People can always type the English word too.
+#: csml/broadcast.csml
+#: csml/esim.csml
+#: csml/helpdesk.csml
+#: csml/tipline.csml
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "keyword"
+msgid "language"
+msgstr "ဘာသာစကား"
+
+#. A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in "Reply with 'Delete'". People can always type the English word too.
+#: csml/broadcast.csml
+#, fuzzy
+msgctxt "keyword"
+msgid "main menu"
+msgstr "ပင်မမီနူး"
+
+#. A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in "Reply with 'Delete'". People can always type the English word too.
+#: csml/broadcast.csml
+#: csml/esim.csml
+#: csml/helpdesk.csml
+#, fuzzy
+msgctxt "keyword"
+msgid "menu"
+msgstr "မီနူး"
+
+#. A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in "Reply with 'Delete'". People can always type the English word too.
+#: csml/esim.csml
+#: csml/helpdesk.csml
+#: csml/tipline.csml
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "keyword"
+msgid "my data"
+msgstr "ကျွန်ုပ်၏ဒေတာ"
+
+#. A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in "Reply with 'Delete'". People can always type the English word too.
+#: csml/broadcast.csml
+#: csml/esim.csml
+#: csml/helpdesk.csml
+#: csml/tipline.csml
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "keyword"
+msgid "no"
+msgstr "မဟုတ်"
+
+#. A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in "Reply with 'Delete'". People can always type the English word too.
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "keyword"
+msgid "other"
+msgstr "အခြား"
+
+#. A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in "Reply with 'Delete'". People can always type the English word too.
+#: csml/esim.csml
+#, fuzzy
+msgctxt "keyword"
+msgid "talk to a human"
+msgstr "လူနှင့်စကားပြောရန်"
+
+#. A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in "Reply with 'Delete'". People can always type the English word too.
+#: csml/broadcast.csml
+#: csml/esim.csml
+#: csml/helpdesk.csml
+#: csml/tipline.csml
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "keyword"
+msgid "yes"
+msgstr "ဟုတ်"
+
+#: csml/picker.csml
+#, fuzzy
+msgctxt "picker"
+msgid ""
+"Please select the number of your preferred language to proceed:\n"
+"\n"
+"[languageList]\n"
+"\n"
+"Say 'language' at any time to return to this menu."
+msgstr ""
+"ဆက်လက်ရန် သင်နှစ်သက်သော ဘာသာစကား၏ နံပါတ်ကို ရွေးပါ-\n"
+"\n"
+"[languageList]\n"
+"\n"
+"ဤမီနူးသို့ ပြန်လာရန် 'ဘာသာစကား' ဟု အချိန်မရွေး ပို့ပါ။"
+
+#: csml/tipline.csml
+#, fuzzy
+msgctxt "tipline"
+msgid ""
+"A user sent a tip and provided the following contact information: Via {{contact_preference}}, contact {{contact_number}}.\n"
+"  \n"
+"Here is the tip they provided: {{tip}}"
+msgstr ""
+"အသုံးပြုသူတစ်ဦးသည် သတင်းတစ်ခု ပို့ခဲ့ပြီး အောက်ပါ ဆက်သွယ်ရန် အချက်အလက်ကို ပေးထားပါသည်- {{contact_preference}} မှတစ်ဆင့် {{contact_number}} ကို ဆက်သွယ်ပါ။\n"
+"  \n"
+"သူတို့ ပေးခဲ့သော သတင်းမှာ- {{tip}}"
+
+#: csml/tipline.csml
+#, fuzzy
+msgctxt "tipline"
+msgid ""
+"A user sent the following anonymous tip: {{tip}}.\n"
+"    \n"
+"They did not wish to be contacted."
+msgstr ""
+"အသုံးပြုသူတစ်ဦးသည် အောက်ပါ အမည်မဖော်သော သတင်းကို ပို့ခဲ့ပါသည်- {{tip}}။\n"
+"    \n"
+"သူတို့သည် ဆက်သွယ်ခံရန် မလိုလားပါ။"
+
+#: csml/tipline.csml
+#, fuzzy
+msgctxt "tipline"
+msgid "Incorrect passcode."
+msgstr "လျှို့ဝှက်ကုဒ် မှားနေပါသည်။"
+
+#: csml/tipline.csml
+#, fuzzy
+msgctxt "tipline"
+msgid ""
+"My data\n"
+"  \n"
+"[privacyPolicy]"
+msgstr ""
+"ကျွန်ုပ်၏ဒေတာ\n"
+"  \n"
+"[privacyPolicy]"
+
+#: csml/tipline.csml
+#, fuzzy
+msgctxt "tipline"
+msgid "Ok, we will not contact you. Thanks again for the tip."
+msgstr "ကောင်းပါပြီ၊ သင့်ကို ဆက်သွယ်မည် မဟုတ်ပါ။ သတင်းပေးသည့်အတွက် ထပ်မံ ကျေးဇူးတင်ပါသည်။"
+
+#: csml/tipline.csml
+#, fuzzy
+msgctxt "tipline"
+msgid "Please enter your admin passcode now, or reply with 'Exit' to exit administrator mode."
+msgstr "သင့် စီမံသူ လျှို့ဝှက်ကုဒ်ကို ယခု ထည့်ပါ၊ သို့မဟုတ် စီမံသူမုဒ်မှ ထွက်ရန် 'ထွက်' ဟု ပြန်စာပို့ပါ။"
+
+#: csml/tipline.csml
+#, fuzzy
+msgctxt "tipline"
+msgid "Please share your tip with us."
+msgstr "သင့်သတင်းကို ကျွန်ုပ်တို့နှင့် မျှဝေပါ။"
+
+#: csml/tipline.csml
+#, fuzzy
+msgctxt "tipline"
+msgid ""
+"Reply 'No' to confirm we will not contact you.\n"
+"\n"
+"Reply 'Back' to go to the previous menu of options"
+msgstr ""
+"သင့်ကို မဆက်သွယ်ရန် အတည်ပြုရန် 'မဟုတ်' ဟု ပြန်စာပို့ပါ။\n"
+"\n"
+"ယခင် ရွေးချယ်စရာမီနူးသို့ ပြန်သွားရန် 'နောက်သို့' ဟု ပြန်စာပို့ပါ"
+
+#: csml/tipline.csml
+#, fuzzy
+msgctxt "tipline"
+msgid ""
+"Reply with 'Agree' and continue to the main menu.\n"
+"  \n"
+"Reply with 'Delete' to delete your data."
+msgstr ""
+"ပင်မမီနူးသို့ ဆက်သွားရန် 'သဘောတူ' ဟု ပြန်စာပို့ပါ။\n"
+"  \n"
+"သင့်ဒေတာကို ဖျက်ရန် 'ဖျက်' ဟု ပြန်စာပို့ပါ။"
+
+#: csml/tipline.csml
+#, fuzzy
+msgctxt "tipline"
+msgid "Sorry, the bot did not understand 🤖"
+msgstr "တောင်းပန်ပါသည်၊ ဘော့က နားမလည်ပါ 🤖"
+
+#: csml/tipline.csml
+#, fuzzy
+msgctxt "tipline"
+msgid ""
+"Thank you for contacting [name].\n"
+"\n"
+"We use a service called Bitpart to relay messages, which collects the same information as the Signal app does (namely the public key information associated with each account that is needed to encrypt messages between recipients).  \n"
+"    \n"
+"This is a secure tipline. Messages are visible to our staff. Any information you share is stored on our systems.\n"
+"    \n"
+"For more information at any time, including how to delete your data, send a message with the words 'My data'.\n"
+"    \n"
+"Please share your tip with us."
+msgstr ""
+"[name] ကို ဆက်သွယ်သည့်အတွက် ကျေးဇူးတင်ပါသည်။\n"
+"\n"
+"မက်ဆေ့ချ်များကို ပို့ဆောင်ရန် Bitpart ဟုခေါ်သော ဝန်ဆောင်မှုကို ကျွန်ုပ်တို့ အသုံးပြုပါသည်။ ၎င်းသည် Signal အက်ပ် စုဆောင်းသည့် အချက်အလက်များအတိုင်းသာ စုဆောင်းပါသည် (လက်ခံသူများအကြား မက်ဆေ့ချ်များကို ကုဒ်ဝှက်ရန် လိုအပ်သော အကောင့်တစ်ခုစီနှင့် ဆက်စပ်သည့် public key အချက်အလက်)။  \n"
+"    \n"
+"ဤသည်မှာ လုံခြုံသော သတင်းပေးလိုင်း ဖြစ်ပါသည်။ မက်ဆေ့ချ်များကို ကျွန်ုပ်တို့၏ ဝန်ထမ်းများ မြင်နိုင်ပါသည်။ သင်မျှဝေသော အချက်အလက်မှန်သမျှကို ကျွန်ုပ်တို့၏ စနစ်များတွင် သိမ်းဆည်းထားပါသည်။\n"
+"    \n"
+"သင့်ဒေတာကို ဖျက်နည်း အပါအဝင် နောက်ထပ် အချက်အလက်များအတွက် 'ကျွန်ုပ်၏ဒေတာ' ဟူသော စကားလုံးများပါသည့် မက်ဆေ့ချ်ကို အချိန်မရွေး ပို့ပါ။\n"
+"    \n"
+"သင့်သတင်းကို ကျွန်ုပ်တို့နှင့် မျှဝေပါ။"
+
+#: csml/tipline.csml
+#, fuzzy
+msgctxt "tipline"
+msgid ""
+"Thank you. Our team will look into your tip and assess its suitability for our outlet.\n"
+"  \n"
+"We may want to follow up with you. Do you give permission for one of our team to contact you? You can reply with yes or no."
+msgstr ""
+"ကျေးဇူးတင်ပါသည်။ ကျွန်ုပ်တို့အဖွဲ့က သင့်သတင်းကို စစ်ဆေးပြီး ကျွန်ုပ်တို့၏ မီဒီယာအတွက် သင့်တော်မှုကို အကဲဖြတ်ပါမည်။\n"
+"  \n"
+"သင့်ထံ နောက်ဆက်တွဲ ဆက်သွယ်လိုနိုင်ပါသည်။ ကျွန်ုပ်တို့အဖွဲ့ဝင်တစ်ဦးက သင့်ကို ဆက်သွယ်ရန် ခွင့်ပြုပါသလား။ 'ဟုတ်' သို့မဟုတ် 'မဟုတ်' ဟု ပြန်စာပို့နိုင်ပါသည်။"
+
+#: csml/tipline.csml
+#, fuzzy
+msgctxt "tipline"
+msgid ""
+"Thank you. When you provide contact information, please note that if we have forwarding set up, it will be forwarded to team members' Signal accounts. \n"
+"\n"
+"How do you prefer we contact you? Please choose the number that corresponds with your preferred method.\n"
+"  \n"
+"1. Signal call\n"
+"2. Signal text message\n"
+"3. Phone call\n"
+"4. Any\n"
+"5. None, don't contact me"
+msgstr ""
+"ကျေးဇူးတင်ပါသည်။ ဆက်သွယ်ရန် အချက်အလက် ပေးသည့်အခါ ကျွန်ုပ်တို့က ထပ်ဆင့်ပို့ခြင်း (forwarding) သတ်မှတ်ထားပါက ၎င်းကို အဖွဲ့ဝင်များ၏ Signal အကောင့်များသို့ ထပ်ဆင့်ပို့မည်ဖြစ်ကြောင်း သတိပြုပါ။ \n"
+"\n"
+"သင့်ကို မည်သို့ ဆက်သွယ်စေလိုပါသလဲ။ သင်နှစ်သက်သော နည်းလမ်းနှင့် သက်ဆိုင်သည့် နံပါတ်ကို ရွေးပါ။\n"
+"  \n"
+"1. Signal ဖုန်းခေါ်ဆိုမှု\n"
+"2. Signal စာသားမက်ဆေ့ချ်\n"
+"3. ဖုန်းခေါ်ဆိုမှု\n"
+"4. မည်သည့်နည်းမဆို\n"
+"5. မဆက်သွယ်ပါနှင့်"
+
+#: csml/tipline.csml
+#, fuzzy
+msgctxt "tipline"
+msgid "Thank you. Your preference is noted. Please share your preferred phone number or Signal username, if applicable."
+msgstr "ကျေးဇူးတင်ပါသည်။ သင့်ရွေးချယ်မှုကို မှတ်သားထားပါပြီ။ သက်ဆိုင်ပါက သင်နှစ်သက်သော ဖုန်းနံပါတ် သို့မဟုတ် Signal အသုံးပြုသူအမည်ကို မျှဝေပါ။"
+
+#: csml/tipline.csml
+#, fuzzy
+msgctxt "tipline"
+msgid "Thanks, we will send your information to our team. Please message us again if you have another tip."
+msgstr "ကျေးဇူးတင်ပါသည်၊ သင့်အချက်အလက်ကို ကျွန်ုပ်တို့အဖွဲ့ထံ ပို့ပါမည်။ နောက်ထပ် သတင်းရှိပါက ကျွန်ုပ်တို့ထံ ထပ်မံ မက်ဆေ့ချ်ပို့ပါ။"
+
+#: csml/tipline.csml
+#, fuzzy
+msgctxt "tipline"
+msgid "Welcome, you are now set up as a bot administrator who will receive tips. You will receive messages from bot users as they come in. Otherwise, send a message that says 'help' at any time to exit the conversation or delete your data."
+msgstr "ကြိုဆိုပါသည်၊ သင်သည် ယခု သတင်းများ လက်ခံမည့် ဘော့စီမံသူအဖြစ် သတ်မှတ်ခံရပါပြီ။ ဘော့အသုံးပြုသူများ၏ မက်ဆေ့ချ်များ ရောက်လာသည်နှင့် လက်ခံရရှိပါမည်။ သို့မဟုတ်ပါက စကားဝိုင်းမှ ထွက်ရန် သို့မဟုတ် သင့်ဒေတာကို ဖျက်ရန် 'အကူအညီ' ဟု ရေးထားသော မက်ဆေ့ချ်ကို အချိန်မရွေး ပို့ပါ။"
+
+#: csml/tipline.csml
+#, fuzzy
+msgctxt "tipline"
+msgid ""
+"What would you like to do? Enter a number:\n"
+"\n"
+"1. Exit this conversation and interact as a bot user\n"
+"2. Delete my data\n"
+"\n"
+"You do not need to do anything else to receive messages."
+msgstr ""
+"သင် ဘာလုပ်လိုပါသလဲ။ နံပါတ်တစ်ခု ထည့်ပါ-\n"
+"\n"
+"1. ဤစကားဝိုင်းမှ ထွက်ပြီး ဘော့အသုံးပြုသူအဖြစ် ဆက်သွယ်ရန်\n"
+"2. ကျွန်ုပ်၏ဒေတာကို ဖျက်ရန်\n"
+"\n"
+"မက်ဆေ့ချ်များ လက်ခံရရှိရန် အခြားဘာမှ လုပ်ဆောင်ရန် မလိုအပ်ပါ။"
+
+#: csml/tipline.csml
+#, fuzzy
+msgctxt "tipline"
+msgid "You can send a message that says 'Admin' at any time to return to this menu."
+msgstr "ဤမီနူးသို့ ပြန်လာရန် 'Admin' ဟု ရေးထားသော မက်ဆေ့ချ်ကို အချိန်မရွေး ပို့နိုင်ပါသည်။"
+
+#: csml/tipline.csml
+#, fuzzy
+msgctxt "tipline"
+msgid ""
+"You have asked that all your data be deleted from the system.\n"
+"  \n"
+"Once this happens, you will no longer receive messages from this number, unless you send a message to it again.\n"
+"  \n"
+"Reply with 'Delete' to confirm.\n"
+"  \n"
+"Reply with 'Back' to go back to the data rights."
+msgstr ""
+"သင့်ဒေတာအားလုံးကို စနစ်မှ ဖျက်ပေးရန် သင် တောင်းဆိုထားပါသည်။\n"
+"  \n"
+"ဤသို့ ပြီးသည်နှင့် ဤနံပါတ်သို့ မက်ဆေ့ချ် ထပ်မံ မပို့မချင်း ဤနံပါတ်မှ မက်ဆေ့ချ်များကို လက်ခံရရှိတော့မည် မဟုတ်ပါ။\n"
+"  \n"
+"အတည်ပြုရန် 'ဖျက်' ဟု ပြန်စာပို့ပါ။\n"
+"  \n"
+"ဒေတာအခွင့်အရေးများသို့ ပြန်သွားရန် 'နောက်သို့' ဟု ပြန်စာပို့ပါ။"
+
+#: csml/tipline.csml
+#, fuzzy
+msgctxt "tipline"
+msgid ""
+"You have asked that you be removed from the conversation and all your data be deleted from the system.\n"
+"  \n"
+"Once this happens, you will no longer be able to receive messages from this number, unless you send a message to it again.\n"
+"  \n"
+"Reply with 'Delete' to confirm.\n"
+"  \n"
+"Reply with 'Back' to go back to the beginning."
+msgstr ""
+"စကားဝိုင်းမှ သင့်ကို ဖယ်ရှားပြီး သင့်ဒေတာအားလုံးကို စနစ်မှ ဖျက်ပေးရန် သင် တောင်းဆိုထားပါသည်။\n"
+"  \n"
+"ဤသို့ ပြီးသည်နှင့် ဤနံပါတ်သို့ မက်ဆေ့ချ် ထပ်မံ မပို့မချင်း ဤနံပါတ်မှ မက်ဆေ့ချ်များကို လက်ခံရရှိနိုင်တော့မည် မဟုတ်ပါ။\n"
+"  \n"
+"အတည်ပြုရန် 'ဖျက်' ဟု ပြန်စာပို့ပါ။\n"
+"  \n"
+"အစသို့ ပြန်သွားရန် 'နောက်သို့' ဟု ပြန်စာပို့ပါ။"
+
+#: csml/tipline.csml
+#, fuzzy
+msgctxt "tipline"
+msgid "You have tried to login too many times. Please contact an administrator for help."
+msgstr "သင် ဝင်ရောက်ရန် အကြိမ်များလွန်းစွာ ကြိုးစားခဲ့ပါသည်။ အကူအညီအတွက် စီမံသူကို ဆက်သွယ်ပါ။"
+
+#: csml/tipline.csml
+#, fuzzy
+msgctxt "tipline"
+msgid "Your information has been deleted from the bot's system and you will no longer receive messages."
+msgstr "သင့်အချက်အလက်များကို ဘော့၏စနစ်မှ ဖျက်ပြီးပါပြီ၊ မက်ဆေ့ချ်များကို လက်ခံရရှိတော့မည် မဟုတ်ပါ။"
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid "[faq]"
+msgstr "[faq]"
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid ""
+"A user had a problem not covered by the help section, and provided the following contact information: Via {{contact_preference}}, contact {{contact_number}}.\n"
+"  \n"
+"Here is the information they shared: {{problem}}"
+msgstr ""
+"အသုံးပြုသူတစ်ဦးသည် အကူအညီကဏ္ဍတွင် မပါဝင်သော ပြဿနာတစ်ခု ကြုံတွေ့ခဲ့ပြီး အောက်ပါ ဆက်သွယ်ရန် အချက်အလက်ကို ပေးထားပါသည်- {{contact_preference}} မှတစ်ဆင့် {{contact_number}} ကို ဆက်သွယ်ပါ။\n"
+"  \n"
+"သူတို့ မျှဝေခဲ့သော အချက်အလက်မှာ- {{problem}}"
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid ""
+"A user had a problem not covered by the help section: {{problem}}.\n"
+"    \n"
+"They sent this problem anonymously and did not wish to be contacted."
+msgstr ""
+"အသုံးပြုသူတစ်ဦးသည် အကူအညီကဏ္ဍတွင် မပါဝင်သော အောက်ပါပြဿနာကို ကြုံတွေ့ခဲ့ပါသည်- {{problem}}။\n"
+"    \n"
+"သူတို့သည် ဤပြဿနာကို အမည်မဖော်ဘဲ ပို့ခဲ့ပြီး ဆက်သွယ်ခံရန် မလိုလားပါ။"
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid ""
+"Did that solve your problem?\n"
+"\n"
+"Reply Yes or No."
+msgstr ""
+"၎င်းက သင့်ပြဿနာကို ဖြေရှင်းပေးနိုင်ခဲ့ပါသလား။\n"
+"\n"
+"'ဟုတ်' သို့မဟုတ် 'မဟုတ်' ဟု ပြန်စာပို့ပါ။"
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid ""
+"Here are instructions on how to activate the VPN codes.\n"
+"\n"
+"[activationInstructions]"
+msgstr ""
+"VPN ကုဒ်များကို အသက်သွင်းနည်း လမ်းညွှန်ချက်များမှာ-\n"
+"\n"
+"[activationInstructions]"
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid ""
+"Here is the list of VPN codes:\n"
+"  \n"
+"{{codes}}"
+msgstr ""
+"VPN ကုဒ်စာရင်းမှာ-\n"
+"  \n"
+"{{codes}}"
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid "How many codes do you need? (Note that admin approval is needed for a request higher than [maxCodes] and will take longer.) Please enter the amount:"
+msgstr "ကုဒ် မည်မျှ လိုအပ်ပါသလဲ။ ([maxCodes] ထက်ပိုသော တောင်းဆိုမှုအတွက် စီမံသူ၏ ခွင့်ပြုချက် လိုအပ်ပြီး ပိုကြာနိုင်ကြောင်း သတိပြုပါ။) အရေအတွက်ကို ထည့်ပါ-"
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid ""
+"If you need further support please type 'Help'\n"
+"\n"
+"Otherwise, please wait at least 1 day and message next time you need VPN codes."
+msgstr ""
+"နောက်ထပ် အကူအညီ လိုအပ်ပါက 'အကူအညီ' ဟု ရိုက်ပါ\n"
+"\n"
+"မဟုတ်ပါက အနည်းဆုံး 1 ရက် စောင့်ပြီး နောက်တစ်ကြိမ် VPN ကုဒ်များ လိုအပ်သည့်အခါ မက်ဆေ့ချ်ပို့ပါ။"
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid "Incorrect passcode."
+msgstr "လျှို့ဝှက်ကုဒ် မှားနေပါသည်။"
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid "Ok, we will not contact you."
+msgstr "ကောင်းပါပြီ၊ သင့်ကို ဆက်သွယ်မည် မဟုတ်ပါ။"
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid "Please contact us again if you need us."
+msgstr "လိုအပ်ပါက ကျွန်ုပ်တို့ကို ထပ်မံ ဆက်သွယ်ပါ။"
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid "Please enter your admin passcode now, or reply with 'Exit' to exit administrator mode."
+msgstr "သင့် စီမံသူ လျှို့ဝှက်ကုဒ်ကို ယခု ထည့်ပါ၊ သို့မဟုတ် စီမံသူမုဒ်မှ ထွက်ရန် 'ထွက်' ဟု ပြန်စာပို့ပါ။"
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid ""
+"Reply 'No' to confirm we will not contact you.\n"
+"\n"
+"Reply 'Back' to go to the previous menu of options"
+msgstr ""
+"သင့်ကို မဆက်သွယ်ရန် အတည်ပြုရန် 'မဟုတ်' ဟု ပြန်စာပို့ပါ။\n"
+"\n"
+"ယခင် ရွေးချယ်စရာမီနူးသို့ ပြန်သွားရန် 'နောက်သို့' ဟု ပြန်စာပို့ပါ"
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid "Reply with 'help' to see the list of questions again. You can also say 'End' or 'Delete'"
+msgstr "မေးခွန်းစာရင်းကို ထပ်မံကြည့်ရန် 'အကူအညီ' ဟု ပြန်စာပို့ပါ။ 'ပြီးပြီ' သို့မဟုတ် 'ဖျက်' ဟုလည်း ပို့နိုင်ပါသည်"
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid "Sorry, the bot did not understand 🤖"
+msgstr "တောင်းပန်ပါသည်၊ ဘော့က နားမလည်ပါ 🤖"
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid ""
+"Sorry, the bot did not understand 🤖\n"
+"\n"
+"If you want to contact the team directly, reply with 'Human'."
+msgstr ""
+"တောင်းပန်ပါသည်၊ ဘော့က နားမလည်ပါ 🤖\n"
+"\n"
+"အဖွဲ့ကို တိုက်ရိုက် ဆက်သွယ်လိုပါက 'လူ' ဟု ပြန်စာပို့ပါ။"
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid ""
+"Sorry, your request is higher than the available limit of codes.\n"
+"\n"
+"You can either:\n"
+"Send a number lower than [maxCodes]\n"
+"or\n"
+"Reply with the number of codes you would like to request, for a team member to meet your request manually."
+msgstr ""
+"တောင်းပန်ပါသည်၊ သင့်တောင်းဆိုမှုသည် ရရှိနိုင်သော ကုဒ်အရေအတွက် ကန့်သတ်ချက်ထက် ကျော်လွန်နေပါသည်။\n"
+"\n"
+"အောက်ပါတို့ကို ပြုလုပ်နိုင်ပါသည်-\n"
+"[maxCodes] ထက်နည်းသော နံပါတ်ကို ပို့ပါ\n"
+"သို့မဟုတ်\n"
+"အဖွဲ့ဝင်တစ်ဦးက သင့်တောင်းဆိုမှုကို ကိုယ်တိုင် ဆောင်ရွက်ပေးနိုင်ရန် သင်တောင်းဆိုလိုသော ကုဒ်အရေအတွက်ဖြင့် ပြန်စာပို့ပါ။"
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid ""
+"Thank you for contacting [name].\n"
+"\n"
+"[description]\n"
+"\n"
+"We use a service called Bitpart to relay messages, which collects the same information as the Signal app does (namely the public key information associated with each account that is needed to encrypt messages between recipients)."
+msgstr ""
+"[name] ကို ဆက်သွယ်သည့်အတွက် ကျေးဇူးတင်ပါသည်။\n"
+"\n"
+"[description]\n"
+"\n"
+"မက်ဆေ့ချ်များကို ပို့ဆောင်ရန် Bitpart ဟုခေါ်သော ဝန်ဆောင်မှုကို ကျွန်ုပ်တို့ အသုံးပြုပါသည်။ ၎င်းသည် Signal အက်ပ် စုဆောင်းသည့် အချက်အလက်များအတိုင်းသာ စုဆောင်းပါသည် (လက်ခံသူများအကြား မက်ဆေ့ချ်များကို ကုဒ်ဝှက်ရန် လိုအပ်သော အကောင့်တစ်ခုစီနှင့် ဆက်စပ်သည့် public key အချက်အလက်)။"
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid "Thank you. An admin will continue this conversation. Please note that it might take some time for them to get in touch."
+msgstr "ကျေးဇူးတင်ပါသည်။ စီမံသူတစ်ဦးက ဤစကားဝိုင်းကို ဆက်လက်ဆောင်ရွက်ပါမည်။ သူတို့ ဆက်သွယ်လာရန် အချိန်အနည်းငယ် ကြာနိုင်ကြောင်း သတိပြုပါ။"
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid ""
+"Thank you. When you provide contact information, please note that if we have forwarding set up, it will be forwarded to team members' Signal accounts. \n"
+"\n"
+"How do you prefer we contact you? Please choose the number that corresponds with your preferred method.\n"
+"  \n"
+"1. Signal call\n"
+"2. Signal text message\n"
+"3. Phone call\n"
+"4. Any\n"
+"5. None, don't contact me"
+msgstr ""
+"ကျေးဇူးတင်ပါသည်။ ဆက်သွယ်ရန် အချက်အလက် ပေးသည့်အခါ ကျွန်ုပ်တို့က ထပ်ဆင့်ပို့ခြင်း (forwarding) သတ်မှတ်ထားပါက ၎င်းကို အဖွဲ့ဝင်များ၏ Signal အကောင့်များသို့ ထပ်ဆင့်ပို့မည်ဖြစ်ကြောင်း သတိပြုပါ။ \n"
+"\n"
+"သင့်ကို မည်သို့ ဆက်သွယ်စေလိုပါသလဲ။ သင်နှစ်သက်သော နည်းလမ်းနှင့် သက်ဆိုင်သည့် နံပါတ်ကို ရွေးပါ။\n"
+"  \n"
+"1. Signal ဖုန်းခေါ်ဆိုမှု\n"
+"2. Signal စာသားမက်ဆေ့ချ်\n"
+"3. ဖုန်းခေါ်ဆိုမှု\n"
+"4. မည်သည့်နည်းမဆို\n"
+"5. မဆက်သွယ်ပါနှင့်"
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid "Thank you. Your preference is noted. Please share your preferred phone number or Signal username, if applicable."
+msgstr "ကျေးဇူးတင်ပါသည်။ သင့်ရွေးချယ်မှုကို မှတ်သားထားပါပြီ။ သက်ဆိုင်ပါက သင်နှစ်သက်သော ဖုန်းနံပါတ် သို့မဟုတ် Signal အသုံးပြုသူအမည်ကို မျှဝေပါ။"
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid "They requested {{request}} VPN codes."
+msgstr "သူတို့သည် VPN ကုဒ် {{request}} ခု တောင်းဆိုခဲ့ပါသည်။"
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid ""
+"We hope this answers your question.\n"
+"\n"
+"Reply with 'Other' if your question was not answered.\n"
+"\n"
+"Reply with 'Help' to go back to the list of questions.\n"
+"\n"
+"Reply with 'End' to end the conversation for now."
+msgstr ""
+"ဤအဖြေက သင့်မေးခွန်းကို ဖြေဆိုပေးနိုင်မည်ဟု မျှော်လင့်ပါသည်။\n"
+"\n"
+"သင့်မေးခွန်းကို မဖြေဆိုရသေးပါက 'အခြား' ဟု ပြန်စာပို့ပါ။\n"
+"\n"
+"မေးခွန်းစာရင်းသို့ ပြန်သွားရန် 'အကူအညီ' ဟု ပြန်စာပို့ပါ။\n"
+"\n"
+"ယခုအတွက် စကားဝိုင်းကို အဆုံးသတ်ရန် 'ပြီးပြီ' ဟု ပြန်စာပို့ပါ။"
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid ""
+"We've understood that you have a question not covered by the help section.\n"
+"\n"
+"Please note that if we have forwarding set up, your question will be forwarded to team members' Signal accounts.\n"
+"\n"
+"Reply with 'FAQ' to go back to the list of questions, or type your question:"
+msgstr ""
+"အကူအညီကဏ္ဍတွင် မပါဝင်သော မေးခွန်းတစ်ခု သင့်တွင် ရှိကြောင်း နားလည်ပါသည်။\n"
+"\n"
+"ကျွန်ုပ်တို့က ထပ်ဆင့်ပို့ခြင်း သတ်မှတ်ထားပါက သင့်မေးခွန်းကို အဖွဲ့ဝင်များ၏ Signal အကောင့်များသို့ ထပ်ဆင့်ပို့မည်ဖြစ်ကြောင်း သတိပြုပါ။\n"
+"\n"
+"မေးခွန်းစာရင်းသို့ ပြန်သွားရန် 'FAQ' ဟု ပြန်စာပို့ပါ၊ သို့မဟုတ် သင့်မေးခွန်းကို ရိုက်ထည့်ပါ-"
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid "Welcome, you are now set up as a bot administrator who can receive messages from people who have asked for human support. You will receive messages from bot users as they come in. Otherwise, send a message that says 'help' at any time to exit the conversation or delete your data."
+msgstr "ကြိုဆိုပါသည်၊ သင်သည် ယခု လူ၏အကူအညီ တောင်းခံထားသူများထံမှ မက်ဆေ့ချ်များ လက်ခံနိုင်သော ဘော့စီမံသူအဖြစ် သတ်မှတ်ခံရပါပြီ။ ဘော့အသုံးပြုသူများ၏ မက်ဆေ့ချ်များ ရောက်လာသည်နှင့် လက်ခံရရှိပါမည်။ သို့မဟုတ်ပါက စကားဝိုင်းမှ ထွက်ရန် သို့မဟုတ် သင့်ဒေတာကို ဖျက်ရန် 'အကူအညီ' ဟု ရေးထားသော မက်ဆေ့ချ်ကို အချိန်မရွေး ပို့ပါ။"
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid ""
+"What would you like to do? Enter a number:\n"
+"\n"
+"1. Exit this conversation and interact as a bot user\n"
+"2. Delete my data\n"
+"\n"
+"You do not need to do anything else to receive messages."
+msgstr ""
+"သင် ဘာလုပ်လိုပါသလဲ။ နံပါတ်တစ်ခု ထည့်ပါ-\n"
+"\n"
+"1. ဤစကားဝိုင်းမှ ထွက်ပြီး ဘော့အသုံးပြုသူအဖြစ် ဆက်သွယ်ရန်\n"
+"2. ကျွန်ုပ်၏ဒေတာကို ဖျက်ရန်\n"
+"\n"
+"မက်ဆေ့ချ်များ လက်ခံရရှိရန် အခြားဘာမှ လုပ်ဆောင်ရန် မလိုအပ်ပါ။"
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid "You can send a message that says 'Admin' at any time to return to this menu."
+msgstr "ဤမီနူးသို့ ပြန်လာရန် 'Admin' ဟု ရေးထားသော မက်ဆေ့ချ်ကို အချိန်မရွေး ပို့နိုင်ပါသည်။"
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid "You have asked for {{codesNumber}} codes."
+msgstr "သင်သည် ကုဒ် {{codesNumber}} ခု တောင်းဆိုထားပါသည်။"
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid "You have asked for {{event}} codes. The limit is [maxCodes]. Please enter a lower number."
+msgstr "သင်သည် ကုဒ် {{event}} ခု တောင်းဆိုထားပါသည်။ ကန့်သတ်ချက်မှာ [maxCodes] ဖြစ်ပါသည်။ ပိုနည်းသော နံပါတ်ကို ထည့်ပါ။"
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid ""
+"You have asked that you be removed from the conversation and all your data be deleted from the system.\n"
+"\n"
+"Once this happens, you will no longer be able to receive messages from this number, unless you send a message to it again.\n"
+"\n"
+"Reply with 'Delete' to confirm.\n"
+"\n"
+"Reply with 'Back' to go back to the beginning."
+msgstr ""
+"စကားဝိုင်းမှ သင့်ကို ဖယ်ရှားပြီး သင့်ဒေတာအားလုံးကို စနစ်မှ ဖျက်ပေးရန် သင် တောင်းဆိုထားပါသည်။\n"
+"\n"
+"ဤသို့ ပြီးသည်နှင့် ဤနံပါတ်သို့ မက်ဆေ့ချ် ထပ်မံ မပို့မချင်း ဤနံပါတ်မှ မက်ဆေ့ချ်များကို လက်ခံရရှိနိုင်တော့မည် မဟုတ်ပါ။\n"
+"\n"
+"အတည်ပြုရန် 'ဖျက်' ဟု ပြန်စာပို့ပါ။\n"
+"\n"
+"အစသို့ ပြန်သွားရန် 'နောက်သို့' ဟု ပြန်စာပို့ပါ။"
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid ""
+"You have asked that you be removed from the conversation and all your data be deleted from the system.\n"
+"  \n"
+"Once this happens, you will no longer be able to receive messages from this number, unless you send a message to it again.\n"
+"  \n"
+"Reply with 'Delete' to confirm.\n"
+"  \n"
+"Reply with 'Back' to go back to the beginning."
+msgstr ""
+"စကားဝိုင်းမှ သင့်ကို ဖယ်ရှားပြီး သင့်ဒေတာအားလုံးကို စနစ်မှ ဖျက်ပေးရန် သင် တောင်းဆိုထားပါသည်။\n"
+"  \n"
+"ဤသို့ ပြီးသည်နှင့် ဤနံပါတ်သို့ မက်ဆေ့ချ် ထပ်မံ မပို့မချင်း ဤနံပါတ်မှ မက်ဆေ့ချ်များကို လက်ခံရရှိနိုင်တော့မည် မဟုတ်ပါ။\n"
+"  \n"
+"အတည်ပြုရန် 'ဖျက်' ဟု ပြန်စာပို့ပါ။\n"
+"  \n"
+"အစသို့ ပြန်သွားရန် 'နောက်သို့' ဟု ပြန်စာပို့ပါ။"
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid "You have tried to login too many times. Please contact an administrator for help."
+msgstr "သင် ဝင်ရောက်ရန် အကြိမ်များလွန်းစွာ ကြိုးစားခဲ့ပါသည်။ အကူအညီအတွက် စီမံသူကို ဆက်သွယ်ပါ။"
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid "Your information has been deleted from the bot's system and you will no longer receive messages."
+msgstr "သင့်အချက်အလက်များကို ဘော့၏စနစ်မှ ဖျက်ပြီးပါပြီ၊ မက်ဆေ့ချ်များကို လက်ခံရရှိတော့မည် မဟုတ်ပါ။"
+
+#: csml/vpn.csml
+#, fuzzy
+msgctxt "vpn"
+msgid "Your request will be flagged with the team, who will be in touch as soon as possible (this may take up to [responseTime]) through another Signal account. Is there any additional information you would like to share? Please share now, or reply with 'No' if not."
+msgstr "သင့်တောင်းဆိုမှုကို အဖွဲ့ထံ အသိပေးပါမည်၊ အဖွဲ့က အခြား Signal အကောင့်တစ်ခုမှတစ်ဆင့် အမြန်ဆုံး ဆက်သွယ်ပါမည် (၎င်းသည် [responseTime] အထိ ကြာနိုင်ပါသည်)။ မျှဝေလိုသော နောက်ထပ် အချက်အလက် ရှိပါသလား။ ယခု မျှဝေပါ၊ မရှိပါက 'မဟုတ်' ဟု ပြန်စာပို့ပါ။"
+

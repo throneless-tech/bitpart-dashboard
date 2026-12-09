@@ -59,10 +59,19 @@ describe("localeDir", () => {
 
 describe("availableLocales", () => {
   it("offers the RTL test locale outside production only", () => {
-    expect(availableLocales({ NODE_ENV: "production" })).toEqual(["en", "es"]);
-    expect(availableLocales({ NODE_ENV: "development" })).toEqual([
+    const shipped = [
       "en",
       "es",
+      "fr",
+      "pt-BR",
+      "ar",
+      "sr-Cyrl",
+      "sr-Latn",
+      "my",
+    ];
+    expect(availableLocales({ NODE_ENV: "production" })).toEqual(shipped);
+    expect(availableLocales({ NODE_ENV: "development" })).toEqual([
+      ...shipped,
       "ar-XB",
     ]);
   });

@@ -1,0 +1,3002 @@
+# Machine translation for testing only — replace before production.
+msgid ""
+msgstr ""
+"POT-Creation-Date: 2026-12-09 22:48+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: @lingui/cli\n"
+"Language: pt-BR\n"
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Plural-Forms: \n"
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid " The bot will try again after {time}."
+msgstr " O bot tentará novamente após {time}."
+
+#: app/_components/forms/fileUpload.jsx
+#, fuzzy
+msgid ".csv files only accepted"
+msgstr "Apenas arquivos .csv são aceitos"
+
+#: app/_components/forms/summary.jsx
+#, fuzzy
+msgid "(Uploaded)"
+msgstr "(Enviado)"
+
+#. placeholder {0}: template._count.bots
+#: app/_actions/admin.js
+#, fuzzy
+msgid "{0} bots use this template. Delete them first."
+msgstr "{0} bots usam este modelo. Apague-os primeiro."
+
+#. placeholder {0}: server.latencyMs
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "{0} ms"
+msgstr "{0} ms"
+
+#. placeholder {0}: selected.length
+#. placeholder {0}: selection.selected.length
+#: app/_components/manageBots.jsx
+#: app/_components/manageTemplates.jsx
+#: app/_components/manageUsers.jsx
+#, fuzzy
+msgid "{0} selected"
+msgstr "{0} selecionado(s)"
+
+#. placeholder {0}: security.backupCodesRemaining
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "{0} unused backup codes left."
+msgstr "Restam {0} códigos de backup não usados."
+
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "{bots} bots use this template, so it can't be deleted."
+msgstr "{bots} bots usam este modelo, então ele não pode ser apagado."
+
+#: app/_components/manageAudit.jsx
+#: app/_components/manageBots.jsx
+#: app/_components/manageUsers.jsx
+#, fuzzy
+msgid "{label}: any"
+msgstr "{label}: qualquer"
+
+#: app/_components/managePager.jsx
+#, fuzzy
+msgid "{option} per page"
+msgstr "{option} por página"
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "<0>Your data policy<1/></0>If you are part of an organization that has a privacy policy or data policy, include a <2> brief </2> few lines summarising it in <3> plain language </3> and link to the full policy."
+msgstr "<0>Sua política de dados<1/></0>Se você faz parte de uma organização que tem uma política de privacidade ou de dados, inclua <2> algumas poucas </2> linhas resumindo-a em <3> linguagem simples </3> e um link para a política completa."
+
+#: app/_lib/forms.js
+#, fuzzy
+msgid "A length of time is required"
+msgstr "É necessário informar um período de tempo"
+
+#: app/_lib/forms.js
+#, fuzzy
+msgid "A location is required"
+msgstr "É necessário informar um local"
+
+#: app/_lib/forms.js
+#, fuzzy
+msgid "A problem is required"
+msgstr "É necessário informar um problema"
+
+#: app/_lib/forms.js
+#, fuzzy
+msgid "A referral or emergency contact person or place is required"
+msgstr "É necessário informar uma pessoa ou local de encaminhamento ou de contato de emergência"
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "a right to edit and access their own information;"
+msgstr "o direito de editar e acessar suas próprias informações;"
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "a right to privacy;"
+msgstr "o direito à privacidade;"
+
+#: app/_lib/forms.js
+#, fuzzy
+msgid "A solution is required"
+msgstr "É necessário informar uma solução"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "A template with this name already exists."
+msgstr "Já existe um modelo com este nome."
+
+#: app/_actions/register.js
+#, fuzzy
+msgid "A user with these credentials already exists."
+msgstr "Já existe um usuário com essas credenciais."
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "A user with this username or email already exists."
+msgstr "Já existe um usuário com este nome de usuário ou e-mail."
+
+#: app/_components/forms/broadcast.jsx
+#: app/_components/forms/esim.jsx
+#: app/_components/forms/helpdesk.jsx
+#: app/_components/forms/vpn.jsx
+#, fuzzy
+msgid "About"
+msgstr "Sobre"
+
+#: app/_components/header.js
+#, fuzzy
+msgid "About Us"
+msgstr "Quem somos"
+
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "Account"
+msgstr "Conta"
+
+#: app/_components/manageAudit.jsx
+#: app/_components/manageAudit.jsx
+#, fuzzy
+msgid "Action"
+msgstr "Ação"
+
+#: app/_components/forms/esim.jsx
+#: app/_components/forms/vpn.jsx
+#, fuzzy
+msgid "Activation instructions"
+msgstr "Instruções de ativação"
+
+#: app/_components/languageTabs.jsx
+#, fuzzy
+msgid "Add a language"
+msgstr "Adicionar um idioma"
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Add a passkey"
+msgstr "Adicionar uma chave de acesso"
+
+#: app/_components/forms/broadcast.jsx
+#, fuzzy
+msgid "Add a phone number, Signal username, or email that a person should contact if they need assistance with an issue not covered in the menu or FAQ."
+msgstr "Adicione um número de telefone, nome de usuário do Signal ou e-mail que uma pessoa deve contatar se precisar de ajuda com um problema não abordado no menu ou nas perguntas frequentes."
+
+#: app/_components/forms/helpdesk.jsx
+#, fuzzy
+msgid "Add a phone number, Signal username, or link to a service that a person should contact if they need emergency assistance. For example, this could be emergency services or your work phone. It depends on your helpdesk as to what is appropriate."
+msgstr "Adicione um número de telefone, nome de usuário do Signal ou link para um serviço que uma pessoa deve contatar se precisar de ajuda de emergência. Por exemplo, podem ser os serviços de emergência ou o seu telefone de trabalho. O que é apropriado depende do seu helpdesk."
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Add an email address to send a reset link, or set a password."
+msgstr "Adicione um endereço de e-mail para enviar um link de redefinição ou defina uma senha."
+
+#: app/_actions/account.js
+#, fuzzy
+msgid "Add an email address to turn on notifications."
+msgstr "Adicione um endereço de e-mail para ativar as notificações."
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Add and confirm an email address above to use email sign-in codes."
+msgstr "Adicione e confirme um endereço de e-mail acima para usar códigos de login por e-mail."
+
+#: app/_actions/security.js
+#, fuzzy
+msgid "Add and confirm an email address before turning on email sign-in codes."
+msgstr "Adicione e confirme um endereço de e-mail antes de ativar os códigos de login por e-mail."
+
+#: app/_components/forms/broadcast.jsx
+#: app/_components/forms/helpdesk.jsx
+#: app/_components/forms/vpn.jsx
+#, fuzzy
+msgid "Add FAQ"
+msgstr "Adicionar pergunta frequente"
+
+#: app/_components/languageTabs.jsx
+#, fuzzy
+msgid "Add language"
+msgstr "Adicionar idioma"
+
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "Add template"
+msgstr "Adicionar modelo"
+
+#: app/_components/manageAddUser.jsx
+#: app/_components/manageUsers.jsx
+#, fuzzy
+msgid "Add user"
+msgstr "Adicionar usuário"
+
+#. placeholder {0}: new Date(passkey.createdAt).toLocaleDateString()
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "added {0}"
+msgstr "adicionou {0}"
+
+#: app/_components/manageUsers.jsx
+#, fuzzy
+msgid "admin"
+msgstr "admin"
+
+#: app/_components/manageAudit.jsx
+#: app/_components/manageAudit.jsx
+#, fuzzy
+msgid "Admin"
+msgstr "Admin"
+
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "Admin code"
+msgstr "Código de admin"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Admin code changed and the bot re-saved."
+msgstr "Código de admin alterado e bot salvo novamente."
+
+#: app/_components/needsSecondFactor.jsx
+#, fuzzy
+msgid "Admin tools need two-step verification. Set up an authenticator app, email codes or a passkey first."
+msgstr "As ferramentas de admin exigem verificação em duas etapas. Configure primeiro um aplicativo autenticador, códigos por e-mail ou uma chave de acesso."
+
+#: app/_components/privacyConsent.jsx
+#, fuzzy
+msgid "Agree to Terms of Use and Privacy Policy here"
+msgstr "Aceite os Termos de Uso e a Política de Privacidade aqui"
+
+#: app/_lib/forms.js
+#, fuzzy
+msgid "An amount is required"
+msgstr "É necessário informar uma quantidade"
+
+#: app/_actions/security.js
+#, fuzzy
+msgid "An authenticator app is already set up."
+msgstr "Um aplicativo autenticador já está configurado."
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "An explanation of why collecting any personal data is required."
+msgstr "Uma explicação do motivo pelo qual é necessário coletar quaisquer dados pessoais."
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "and a right to be forgotten (i.e. to erase their data)."
+msgstr "e o direito ao esquecimento (ou seja, de apagar seus dados)."
+
+#: app/_components/forms/broadcast.jsx
+#: app/_components/forms/helpdesk.jsx
+#: app/_components/forms/vpn.jsx
+#, fuzzy
+msgid "Answer"
+msgstr "Resposta"
+
+#: app/_lib/forms.js
+#, fuzzy
+msgid "Answer is required"
+msgstr "A resposta é obrigatória"
+
+#: app/_components/forms/esim.jsx
+#: app/_components/forms/helpdesk.jsx
+#: app/_components/forms/tipline.jsx
+#, fuzzy
+msgid "Anyone interacting or using your bot will be able to send the bot 'My data' to access this information. Customize the above text to reflect your organization's data rights policy."
+msgstr "Qualquer pessoa que interaja com seu bot ou o use poderá enviar 'Meus dados' ao bot para acessar estas informações. Personalize o texto acima para refletir a política de direitos sobre dados da sua organização."
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Anyone who has consented to receive messages from your bot will be able to request to see a menu, which offers them the option to learn about the bot. Fill out these sections below to customize the text."
+msgstr "Qualquer pessoa que tenha consentido em receber mensagens do seu bot poderá pedir para ver um menu, que oferece a opção de saber mais sobre o bot. Preencha as seções abaixo para personalizar o texto."
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Ask for a code as well as your password when you log in. You can use an authenticator app, codes sent to your email, or both."
+msgstr "Peça um código além da sua senha ao fazer login. Você pode usar um aplicativo autenticador, códigos enviados para o seu e-mail ou ambos."
+
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "Assign to users"
+msgstr "Atribuir a usuários"
+
+#: app/_components/manageAddUser.jsx
+#: app/_components/resetPassword.jsx
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "At least {MIN_PASSWORD_LENGTH} characters."
+msgstr "Pelo menos {MIN_PASSWORD_LENGTH} caracteres."
+
+#: app/_components/signup.js
+#, fuzzy
+msgid "At least {MIN_PASSWORD_LENGTH} characters. A few random words strung together make a strong password that's easy to remember."
+msgstr "Pelo menos {MIN_PASSWORD_LENGTH} caracteres. Algumas palavras aleatórias juntas formam uma senha forte e fácil de lembrar."
+
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "Audit log"
+msgstr "Registro de auditoria"
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Authenticator app"
+msgstr "Aplicativo autenticador"
+
+#: app/_components/signup.js
+#: app/_components/signup.js
+#, fuzzy
+msgid "AVeryGoodPassword"
+msgstr "UmaSenhaMuitoBoa"
+
+#: app/_components/forgotPassword.jsx
+#, fuzzy
+msgid "Back to login"
+msgstr "Voltar ao login"
+
+#: app/_components/challenge.jsx
+#, fuzzy
+msgid "Back to My Bots"
+msgstr "Voltar para Meus Bots"
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Backup codes"
+msgstr "Códigos de backup"
+
+#: app/_components/header.js
+#, fuzzy
+msgid "Bitpart"
+msgstr "Bitpart"
+
+#: app/(new)/layout.js
+#: app/(returning)/layout.js
+#: app/layout.js
+#, fuzzy
+msgid "Bitpart is a one-to-many messaging tool that plugs into Signal. It was designed with rights defenders, activists and journalists operating in risky or repressive environments, and is intended for anyone needing to communicate with a large network safely over Signal."
+msgstr "O Bitpart é uma ferramenta de mensagens de um para muitos que se conecta ao Signal. Foi projetado pensando em defensores de direitos, ativistas e jornalistas que atuam em ambientes arriscados ou repressivos, e destina-se a qualquer pessoa que precise se comunicar com segurança com uma grande rede pelo Signal."
+
+#. placeholder {0}: validation.error
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Bitpart rejected the CSML: {0}"
+msgstr "O Bitpart rejeitou o CSML: {0}"
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "Bitpart seeks to minimize the amount of personal information that is collected from you and works to promptly delete that data once it is no longer required. For instance, after you finish a conversation <0> [after X days] </0> we will delete your data from our system."
+msgstr "O Bitpart procura minimizar a quantidade de informações pessoais coletadas de você e trabalha para apagar esses dados prontamente quando não forem mais necessários. Por exemplo, depois que você termina uma conversa, <0> [after X days] </0> apagaremos seus dados do nosso sistema."
+
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "BITPART_SERVER_HOSTS is not set."
+msgstr "BITPART_SERVER_HOSTS não está definido."
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "Bitpart's data policy"
+msgstr "Política de dados do Bitpart"
+
+#: app/_components/manageEditUser.jsx
+#, fuzzy
+msgid "Bot limit"
+msgstr "Limite de bots"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Bot limit saved."
+msgstr "Limite de bots salvo."
+
+#: app/_components/forms/basics.jsx
+#, fuzzy
+msgid "Bot name"
+msgstr "Nome do bot"
+
+#: app/_lib/forms.js
+#, fuzzy
+msgid "Bot name is required"
+msgstr "O nome do bot é obrigatório"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Bot re-saved to bitpart."
+msgstr "Bot salvo novamente no bitpart."
+
+#: app/_components/edit.jsx
+#, fuzzy
+msgid "Bot specifics"
+msgstr "Detalhes do bot"
+
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "Bot status"
+msgstr "Status do bot"
+
+#: app/_components/manage.jsx
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "Bots"
+msgstr "Bots"
+
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "Bots by type"
+msgstr "Bots por tipo"
+
+#. placeholder {0}: bots.owners.join(", ")
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "Bots owned by {0}"
+msgstr "Bots de {0}"
+
+#: app/_components/forms/broadcast.jsx
+#, fuzzy
+msgid "Broadcast channel"
+msgstr "Canal de transmissão"
+
+#: app/_components/edit.jsx
+#: app/_components/manage.jsx
+#: app/_components/manageBots.jsx
+#: app/_components/manageBulk.jsx
+#: app/_components/manageDeleteUsers.jsx
+#: app/_components/manageEditUser.jsx
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "Cancel email change"
+msgstr "Cancelar alteração de e-mail"
+
+#: app/_components/challenge.jsx
+#, fuzzy
+msgid "Captcha link"
+msgstr "Link do captcha"
+
+#: app/_actions/linkBot.js
+#, fuzzy
+msgid "Captcha submitted. Your bot should be able to send messages again shortly."
+msgstr "Captcha enviado. Seu bot deve conseguir enviar mensagens novamente em breve."
+
+#: app/_components/challenge.jsx
+#, fuzzy
+msgid "Captchas expire quickly, so paste the link straight away. If Signal rejects it, solve a new one."
+msgstr "Os captchas expiram rapidamente, então cole o link imediatamente. Se o Signal rejeitá-lo, resolva um novo."
+
+#: app/_components/manageEditUser.jsx
+#, fuzzy
+msgid "Change"
+msgstr "Alterar"
+
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "Change password"
+msgstr "Alterar senha"
+
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "Changing your password logs you out on every device, including this one."
+msgstr "Alterar sua senha desconecta você de todos os dispositivos, incluindo este."
+
+#: app/_components/botLinkStatus.jsx
+#, fuzzy
+msgid "Checking Signal status..."
+msgstr "Verificando o status do Signal..."
+
+#: app/_lib/forms.js
+#, fuzzy
+msgid "Choose a bot type"
+msgstr "Escolha um tipo de bot"
+
+#: app/_components/languageTabs.jsx
+#, fuzzy
+msgid "Choose a language"
+msgstr "Escolha um idioma"
+
+#: app/_components/resetPassword.jsx
+#, fuzzy
+msgid "Choose a new password"
+msgstr "Escolha uma nova senha"
+
+#: app/_components/signup.js
+#, fuzzy
+msgid "Choose a password"
+msgstr "Escolha uma senha"
+
+#: app/(new)/signup/page.js
+#, fuzzy
+msgid "Choose a unique username and password, and store this somewhere safe. If you need to change your password, email us: <0>contact@bitp.art</0>"
+msgstr "Escolha um nome de usuário e uma senha únicos e guarde-os em um lugar seguro. Se precisar alterar sua senha, envie um e-mail para: <0>contact@bitp.art</0>"
+
+#: app/_components/signup.js
+#, fuzzy
+msgid "Choose a username"
+msgstr "Escolha um nome de usuário"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Choose some users to delete."
+msgstr "Escolha alguns usuários para apagar."
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Choose some users."
+msgstr "Escolha alguns usuários."
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Choose your bot type"
+msgstr "Escolha o tipo do seu bot"
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Choose your bot type:"
+msgstr "Escolha o tipo do seu bot:"
+
+#: app/_components/manageSearch.jsx
+#, fuzzy
+msgid "Clear search"
+msgstr "Limpar pesquisa"
+
+#: app/_components/manageBots.jsx
+#: app/_components/manageTemplates.jsx
+#: app/_components/manageUsers.jsx
+#, fuzzy
+msgid "Clear selection"
+msgstr "Limpar seleção"
+
+#: app/_components/manageAddUser.jsx
+#: app/_components/manageBulk.jsx
+#: app/_components/manageDeleteUsers.jsx
+#: app/_components/manageEmailUsers.jsx
+#, fuzzy
+msgid "Close"
+msgstr "Fechar"
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Code"
+msgstr "Código"
+
+#: app/_components/verifyEmail.jsx
+#, fuzzy
+msgid "Confirm email address"
+msgstr "Confirmar endereço de e-mail"
+
+#: app/_components/resetPassword.jsx
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "Confirm new password"
+msgstr "Confirmar nova senha"
+
+#: app/_components/manageAddUser.jsx
+#: app/_components/signup.js
+#, fuzzy
+msgid "Confirm password"
+msgstr "Confirmar senha"
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid "Confirm your Bitpart email address"
+msgstr "Confirme seu endereço de e-mail do Bitpart"
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Confirm your data"
+msgstr "Confirme seus dados"
+
+#: app/_actions/account.js
+#, fuzzy
+msgid "Confirmation email sent. Check your inbox."
+msgstr "E-mail de confirmação enviado. Verifique sua caixa de entrada."
+
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "Confirmed email"
+msgstr "E-mail confirmado"
+
+#: app/_components/createFlow.jsx
+#: app/_components/customCreate.jsx
+#, fuzzy
+msgid "Connect Bitpart to Signal"
+msgstr "Conectar o Bitpart ao Signal"
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Connect your bot"
+msgstr "Conecte seu bot"
+
+#: app/_components/privacyConsent.jsx
+#, fuzzy
+msgid "Consent to Terms of Use and Privacy Policy"
+msgstr "Consentimento com os Termos de Uso e a Política de Privacidade"
+
+#: app/_components/forms/broadcast.jsx
+#, fuzzy
+msgid "Contact"
+msgstr "Contato"
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "Contact us at <0>contact@bitp.art</0> with any questions"
+msgstr "Entre em contato conosco em <0>contact@bitp.art</0> se tiver dúvidas"
+
+#: app/_actions/security.js
+#, fuzzy
+msgid "Couldn't remove that passkey."
+msgstr "Não foi possível remover essa chave de acesso."
+
+#: app/_actions/security.js
+#, fuzzy
+msgid "Couldn't rename that passkey."
+msgstr "Não foi possível renomear essa chave de acesso."
+
+#: app/_components/login.js
+#, fuzzy
+msgid "Couldn't send a code. Try again shortly."
+msgstr "Não foi possível enviar um código. Tente novamente em instantes."
+
+#: app/_components/login.js
+#, fuzzy
+msgid "Couldn't sign in with a passkey."
+msgstr "Não foi possível entrar com uma chave de acesso."
+
+#: app/_components/botsList.jsx
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Create a new bot"
+msgstr "Criar um novo bot"
+
+#: app/_components/customCreate.jsx
+#, fuzzy
+msgid "Create bot"
+msgstr "Criar bot"
+
+#: app/_components/manageAddUser.jsx
+#, fuzzy
+msgid "Create user"
+msgstr "Criar usuário"
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Creating your bot..."
+msgstr "Criando seu bot..."
+
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "CSML"
+msgstr "CSML"
+
+#: app/_components/securitySettings.jsx
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "Current password"
+msgstr "Senha atual"
+
+#: app/_components/forms/basics.jsx
+#, fuzzy
+msgid "Custom"
+msgstr "Personalizado"
+
+#: app/_components/manageEditUser.jsx
+#, fuzzy
+msgid "Custom bot templates"
+msgstr "Modelos de bot personalizados"
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Customize your bot"
+msgstr "Personalize seu bot"
+
+#: app/_components/forms/helpdesk.jsx
+#, fuzzy
+msgid "Data retention policy"
+msgstr "Política de retenção de dados"
+
+#: app/_components/forms/esim.jsx
+#: app/_components/forms/helpdesk.jsx
+#: app/_components/forms/tipline.jsx
+#, fuzzy
+msgid "Data rights"
+msgstr "Direitos sobre dados"
+
+#: app/_components/languageTabs.jsx
+#, fuzzy
+msgid "Default language"
+msgstr "Idioma padrão"
+
+#: app/_components/botCard.jsx
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "Delete"
+msgstr "Apagar"
+
+#: app/_components/manageBots.jsx
+#: app/_components/manageTemplates.jsx
+#: app/_components/manageUsers.jsx
+#, fuzzy
+msgid "Delete selected"
+msgstr "Apagar selecionados"
+
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "Delete template"
+msgstr "Apagar modelo"
+
+#: app/_components/manageDeleteUsers.jsx
+#, fuzzy
+msgid "Delete users"
+msgstr "Apagar usuários"
+
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "Delete…"
+msgstr "Apagar…"
+
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "Description"
+msgstr "Descrição"
+
+#: app/_lib/forms.js
+#, fuzzy
+msgid "Description is required"
+msgstr "A descrição é obrigatória"
+
+#: app/_components/manageAudit.jsx
+#, fuzzy
+msgid "Details"
+msgstr "Detalhes"
+
+#: app/_components/forms/basics.jsx
+#: app/_components/forms/basics.jsx
+#, fuzzy
+msgid "Disappearing messages"
+msgstr "Mensagens temporárias"
+
+#: app/_components/privacyConsent.jsx
+#, fuzzy
+msgid "Do you agree to the Terms of Use and Privacy Policy?"
+msgstr "Você aceita os Termos de Uso e a Política de Privacidade?"
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Does the above information look correct? If not, go back and update it. If so, click \"Submit\" to create your bot. You will be able to edit your bot again later if needed."
+msgstr "As informações acima estão corretas? Se não, volte e atualize-as. Se sim, clique em \"Enviar\" para criar seu bot. Você poderá editar seu bot novamente mais tarde, se necessário."
+
+#: app/_components/login.js
+#, fuzzy
+msgid "Don't have an account? <0>Create one here</0>."
+msgstr "Não tem uma conta? <0>Crie uma aqui</0>."
+
+#: app/_components/header.js
+#: app/_components/header.js
+#, fuzzy
+msgid "Donate"
+msgstr "Doar"
+
+#: app/_components/botLinkStatus.jsx
+#: app/_components/forms/summary.jsx
+#, fuzzy
+msgid "Done"
+msgstr "Concluído"
+
+#: app/_components/forms/esim.jsx
+#: app/_components/forms/vpn.jsx
+#, fuzzy
+msgid "Download template"
+msgstr "Baixar modelo"
+
+#: app/_components/forms/fileUpload.jsx
+#, fuzzy
+msgid "Drag and drop files or click here to upload"
+msgstr "Arraste e solte arquivos ou clique aqui para enviar"
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "e.g. My laptop"
+msgstr "ex.: Meu notebook"
+
+#: app/_components/manageEmailUsers.jsx
+#, fuzzy
+msgid "Each person gets their own email, starting \"Hi username,\"."
+msgstr "Cada pessoa recebe seu próprio e-mail, começando com \"Olá, nome de usuário,\"."
+
+#: app/_components/botCard.jsx
+#: app/_components/forms/summary.jsx
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "Edit"
+msgstr "Editar"
+
+#. placeholder {0}: bot?.botName
+#: app/_components/edit.jsx
+#, fuzzy
+msgid "Edit {0}"
+msgstr "Editar {0}"
+
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "Edit fields"
+msgstr "Editar campos"
+
+#: app/_components/manageEditUser.jsx
+#: app/_components/manageUsers.jsx
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "Email"
+msgstr "E-mail"
+
+#: app/_components/manageAddUser.jsx
+#, fuzzy
+msgid "Email (optional)"
+msgstr "E-mail (opcional)"
+
+#: app/_components/manageAddUser.jsx
+#, fuzzy
+msgid "Email a reset link"
+msgstr "Enviar um link de redefinição por e-mail"
+
+#: app/_actions/account.js
+#, fuzzy
+msgid "Email change cancelled."
+msgstr "Alteração de e-mail cancelada."
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Email codes"
+msgstr "Códigos por e-mail"
+
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "Email me when one of my bots has a problem"
+msgstr "Receber um e-mail quando um dos meus bots tiver um problema"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Email removed."
+msgstr "E-mail removido."
+
+#: app/_components/manageUsers.jsx
+#, fuzzy
+msgid "Email selected"
+msgstr "Enviar e-mail aos selecionados"
+
+#: app/_components/manageEmailUsers.jsx
+#, fuzzy
+msgid "Email selected users"
+msgstr "Enviar e-mail aos usuários selecionados"
+
+#: app/_actions/security.js
+#, fuzzy
+msgid "Email sign-in codes are already off."
+msgstr "Os códigos de login por e-mail já estão desativados."
+
+#: app/_actions/security.js
+#, fuzzy
+msgid "Email sign-in codes are already on."
+msgstr "Os códigos de login por e-mail já estão ativados."
+
+#: app/_actions/security.js
+#, fuzzy
+msgid "Email sign-in codes are off."
+msgstr "Os códigos de login por e-mail estão desativados."
+
+#: app/_actions/security.js
+#, fuzzy
+msgid "Email sign-in codes are on."
+msgstr "Os códigos de login por e-mail estão ativados."
+
+#: app/_components/settings.jsx
+#: app/_components/signup.js
+#, fuzzy
+msgid "email@mail.org"
+msgstr "email@mail.org"
+
+#: app/_components/forms/helpdesk.jsx
+#, fuzzy
+msgid "Emergency support contact"
+msgstr "Contato de suporte de emergência"
+
+#: app/_components/manageEditUser.jsx
+#, fuzzy
+msgid "End all sessions"
+msgstr "Encerrar todas as sessões"
+
+#: app/_lib/forms.js
+#: app/_lib/forms.js
+#, fuzzy
+msgid "Enter a length of time, in hours, days or weeks etc."
+msgstr "Informe um período de tempo, em horas, dias, semanas etc."
+
+#: app/_actions/admin.js
+#: app/_actions/security.js
+#, fuzzy
+msgid "Enter a name."
+msgstr "Informe um nome."
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Enter a subject and a message."
+msgstr "Informe um assunto e uma mensagem."
+
+#: app/_lib/forms.js
+#, fuzzy
+msgid "Enter a time"
+msgstr "Informe um horário"
+
+#: app/_actions/account.js
+#: app/_actions/admin.js
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Enter a valid email address."
+msgstr "Informe um endereço de e-mail válido."
+
+#: app/_lib/forms.js
+#, fuzzy
+msgid "Enter a whole number greater than 0, up to about 68 years"
+msgstr "Informe um número inteiro maior que 0, até cerca de 68 anos"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Enter a whole number of 0 or more, or leave it blank."
+msgstr "Informe um número inteiro igual ou maior que 0, ou deixe em branco."
+
+#: app/_components/forms/helpdesk.jsx
+#, fuzzy
+msgid "Enter one sentence about who you are and what this helpline offers. This information will be shared in the first message, after the name of the helpdesk. "
+msgstr "Escreva uma frase sobre quem vocês são e o que esta linha de ajuda oferece. Esta informação será compartilhada na primeira mensagem, após o nome do helpdesk. "
+
+#: app/_components/forms/esim.jsx
+#, fuzzy
+msgid "Enter one sentence describing your group or organization, why you distribute eSIMs or who the eSIM distribution is for. Also include locations where the eSIMs work."
+msgstr "Escreva uma frase descrevendo seu grupo ou organização, por que vocês distribuem eSIMs ou para quem é a distribuição de eSIMs. Inclua também os locais onde os eSIMs funcionam."
+
+#: app/_components/forms/vpn.jsx
+#, fuzzy
+msgid "Enter one sentence describing your group or organization, why you distribute VPNs or who the VPN distribution is for. Also include locations where the VPN codes work."
+msgstr "Escreva uma frase descrevendo seu grupo ou organização, por que vocês distribuem VPNs ou para quem é a distribuição de VPNs. Inclua também os locais onde os códigos de VPN funcionam."
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Enter the CSML."
+msgstr "Informe o CSML."
+
+#: app/_components/forgotPassword.jsx
+#, fuzzy
+msgid "Enter the username or email address for your account. If the account has an email address, we'll send it a link to reset your password. Accounts without an email address can't reset their password."
+msgstr "Informe o nome de usuário ou o endereço de e-mail da sua conta. Se a conta tiver um endereço de e-mail, enviaremos para ele um link para redefinir sua senha. Contas sem endereço de e-mail não podem redefinir a senha."
+
+#: app/_components/signup.js
+#, fuzzy
+msgid "Enter your email address"
+msgstr "Informe seu endereço de e-mail"
+
+#: app/_lib/definitions.js
+#: app/_lib/definitions.js
+#, fuzzy
+msgid "Enter your password"
+msgstr "Informe sua senha"
+
+#: app/_lib/definitions.js
+#: app/_lib/definitions.js
+#, fuzzy
+msgid "Enter your username"
+msgstr "Informe seu nome de usuário"
+
+#: app/_actions/account.js
+#, fuzzy
+msgid "Enter your username or email address."
+msgstr "Informe seu nome de usuário ou endereço de e-mail."
+
+#: app/_components/forms/esim.jsx
+#, fuzzy
+msgid "eSIM Distributor"
+msgstr "Distribuidor de eSIM"
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "Everyone who uses Bitpart will have access to this data rights policy by messaging the bot with \"My data.\" This message contains 2 sections: space for your data policy, and information about Bitpart's Privacy policy. See below for our recommendations:"
+msgstr "Todos que usam o Bitpart terão acesso a esta política de direitos sobre dados enviando \"Meus dados\" ao bot. Esta mensagem contém 2 seções: espaço para a sua política de dados e informações sobre a Política de Privacidade do Bitpart. Veja abaixo nossas recomendações:"
+
+#: app/_components/forms/broadcast.jsx
+#: app/_components/forms/broadcast.jsx
+#: app/_components/forms/vpn.jsx
+#: app/_components/forms/vpn.jsx
+#: app/_components/header.js
+#, fuzzy
+msgid "FAQ"
+msgstr "Perguntas frequentes"
+
+#: app/_components/drawer/safetyTips.js
+#, fuzzy
+msgid "For instance, you might want to remind people that they can set a short disappearing message timer in Signal on the messages from this conversation, and direct them to how to do it: <0>https://support.signal.org/hc/en-us/articles/360007320771-Set-and-manage-disappearing-messages</0> Or, that they can use a pseudonym as their profile name on Signal."
+msgstr "Por exemplo, você pode lembrar as pessoas de que elas podem definir um temporizador curto de mensagens temporárias no Signal para as mensagens desta conversa, e indicar como fazer isso: <0>https://support.signal.org/hc/en-us/articles/360007320771-Set-and-manage-disappearing-messages</0> Ou que podem usar um pseudônimo como nome de perfil no Signal."
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "For our full terms of use and privacy policy, see <0>here</0>."
+msgstr "Para ver nossos termos de uso e política de privacidade completos, clique <0>aqui</0>."
+
+#: app/_components/login.js
+#, fuzzy
+msgid "Forgot your password?"
+msgstr "Esqueceu sua senha?"
+
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "From the alert poller's last check of each bot."
+msgstr "Da última verificação de cada bot feita pelo monitor de alertas."
+
+#. placeholder {0}: users.length
+#. placeholder {1}: templates.length
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Gave {0} users access to {1} templates."
+msgstr "{0} usuários receberam acesso a {1} modelos."
+
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "Generate"
+msgstr "Gerar"
+
+#: app/_components/botLinkStatus.jsx
+#, fuzzy
+msgid "Generating a new QR code..."
+msgstr "Gerando um novo código QR..."
+
+#: app/_components/forms/basics.jsx
+#, fuzzy
+msgid "Give your bot a name. This is also the bot's Signal profile name, which is only set when the bot is linked, so changing it later won't update Signal until the bot is re-linked. (Note that special characters are not allowed.)"
+msgstr "Dê um nome ao seu bot. Este também é o nome de perfil do bot no Signal, que só é definido quando o bot é vinculado; portanto, alterá-lo depois não atualizará o Signal até que o bot seja vinculado novamente. (Observe que caracteres especiais não são permitidos.)"
+
+#: app/_components/confirmation/broadcast.js
+#: app/_components/confirmation/esim.js
+#: app/_components/confirmation/helpdesk.js
+#: app/_components/confirmation/tipline.js
+#: app/_components/confirmation/vpn.js
+#, fuzzy
+msgid "Go to <0>My Bots</0> to see your bots and create a new one. You will also be able to find the passcode there."
+msgstr "Acesse <0>Meus Bots</0> para ver seus bots e criar um novo. Você também encontrará o código de acesso lá."
+
+#: app/_components/customCreate.jsx
+#, fuzzy
+msgid "Go to My Bots"
+msgstr "Ir para Meus Bots"
+
+#: app/_components/needsSecondFactor.jsx
+#, fuzzy
+msgid "Go to Settings"
+msgstr "Ir para Configurações"
+
+#: app/_components/verifyEmail.jsx
+#, fuzzy
+msgid "Go to your settings"
+msgstr "Ir para suas configurações"
+
+#: app/_components/forms/esim.jsx
+#, fuzzy
+msgid "Help section"
+msgstr "Seção de ajuda"
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Here is your new bot summary:"
+msgstr "Aqui está o resumo do seu novo bot:"
+
+#: app/_lib/sampleTexts.js
+#, fuzzy
+msgid "Here you'll receive messages about <ADD TOPIC> from <WHO? (OPTIONAL)>. We use this channel so that we are not in a group, which can potentially compromise everyone in the group. We promise not to spam you, but you can leave at any time. If you reply to this number, we won't receive it. So if you want to contact us, please message <ADD SIGNAL USERNAME / EMAIL> who runs this group."
+msgstr "Aqui você receberá mensagens sobre <ADD TOPIC> de <WHO? (OPTIONAL)>. Usamos este canal para não estarmos em um grupo, o que pode comprometer todas as pessoas do grupo. Prometemos não enviar spam, e você pode sair a qualquer momento. Se você responder a este número, não receberemos a mensagem. Então, se quiser falar conosco, envie uma mensagem para <ADD SIGNAL USERNAME / EMAIL>, que administra este grupo."
+
+#: app/_components/drawer/safetyTips.js
+#, fuzzy
+msgid "Here, you might want to encourage best digital safety practices that are best for your situation, context, and audience."
+msgstr "Aqui, você pode incentivar as boas práticas de segurança digital mais adequadas à sua situação, contexto e público."
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid ""
+"Hi {username},\n"
+"\n"
+"{text}\n"
+"\n"
+"{footer}"
+msgstr ""
+"Olá, {username},\n"
+"\n"
+"{text}\n"
+"\n"
+"{footer}"
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid ""
+"Hi {username},\n"
+"\n"
+"Please confirm this email address for your Bitpart account by opening the link below. The link expires in 24 hours.\n"
+"\n"
+"{link}\n"
+"\n"
+"If you didn't ask for this, you can ignore this email."
+msgstr ""
+"Olá, {username},\n"
+"\n"
+"Confirme este endereço de e-mail para sua conta do Bitpart abrindo o link abaixo. O link expira em 24 horas.\n"
+"\n"
+"{link}\n"
+"\n"
+"Se você não fez este pedido, pode ignorar este e-mail."
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid ""
+"Hi {username},\n"
+"\n"
+"Someone asked to reset the password for your Bitpart account. To choose a new password, open the link below. The link expires in 1 hour.\n"
+"\n"
+"{link}\n"
+"\n"
+"If you didn't ask for this, you can ignore this email. Your password won't change."
+msgstr ""
+"Olá, {username},\n"
+"\n"
+"Alguém pediu para redefinir a senha da sua conta do Bitpart. Para escolher uma nova senha, abra o link abaixo. O link expira em 1 hora.\n"
+"\n"
+"{link}\n"
+"\n"
+"Se você não fez este pedido, pode ignorar este e-mail. Sua senha não será alterada."
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid ""
+"Hi {username},\n"
+"\n"
+"The email address on your Bitpart account was changed to {newEmail}. This address will no longer be used for your account.\n"
+"\n"
+"If you didn't make this change, please contact us at contact@bitp.art."
+msgstr ""
+"Olá, {username},\n"
+"\n"
+"O endereço de e-mail da sua conta do Bitpart foi alterado para {newEmail}. Este endereço não será mais usado para a sua conta.\n"
+"\n"
+"Se você não fez esta alteração, entre em contato conosco em contact@bitp.art."
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid ""
+"Hi {username},\n"
+"\n"
+"The password for your Bitpart account was just changed, and you've been logged out everywhere.\n"
+"\n"
+"If you didn't make this change, reset your password straight away from the login page, or contact us at contact@bitp.art."
+msgstr ""
+"Olá, {username},\n"
+"\n"
+"A senha da sua conta do Bitpart acabou de ser alterada, e você foi desconectado de todos os lugares.\n"
+"\n"
+"Se você não fez esta alteração, redefina sua senha imediatamente na página de login ou entre em contato conosco em contact@bitp.art."
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid ""
+"Hi {username},\n"
+"\n"
+"Your Bitpart sign-in code is {code}. It expires in {minutes} minutes.\n"
+"\n"
+"If you didn't just try to log in, someone else may know your password. Change it from your settings page."
+msgstr ""
+"Olá, {username},\n"
+"\n"
+"Seu código de login do Bitpart é {code}. Ele expira em {minutes} minutos.\n"
+"\n"
+"Se você não acabou de tentar fazer login, outra pessoa pode saber sua senha. Altere-a na sua página de configurações."
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "how Bitpart works"
+msgstr "como o Bitpart funciona"
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "How can someone using your bot edit or delete their data? <0>(For instance this may be asking you to delete it.)</0>"
+msgstr "Como alguém que usa seu bot pode editar ou apagar seus dados? <0>(Por exemplo, pode ser pedindo a você que os apague.)</0>"
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "How is it processed? <0>(What will you do with the data you collect? How will you be storing it or using it?)</0>"
+msgstr "Como eles são processados? <0>(O que você fará com os dados que coletar? Como irá armazená-los ou usá-los?)</0>"
+
+#: app/_components/forms/helpdesk.jsx
+#, fuzzy
+msgid "How long the users' information will be stored by your team, and who will have access to the information stored."
+msgstr "Por quanto tempo as informações dos usuários serão armazenadas pela sua equipe e quem terá acesso às informações armazenadas."
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "How long will information be stored and used? <0>(What if someone accesses the information you are collecting, who isn't meant to? It's better to minimise what you have, and one way to do this is to regularly delete data.)</0>"
+msgstr "Por quanto tempo as informações serão armazenadas e usadas? <0>(E se alguém que não deveria acessar as informações que você coleta conseguir acessá-las? É melhor minimizar o que você tem, e uma forma de fazer isso é apagar os dados regularmente.)</0>"
+
+#: app/_components/forms/vpn.jsx
+#, fuzzy
+msgid "How long your users can expect to have to wait for a reply, eg., '24 hours' or '2 days' or '1 week'."
+msgstr "Quanto tempo seus usuários devem esperar por uma resposta, por exemplo, '24 horas', '2 dias' ou '1 semana'."
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "If possible, provide a way for people to contact you, like an email or phone number"
+msgstr "Se possível, ofereça uma forma de as pessoas entrarem em contato com você, como um e-mail ou número de telefone"
+
+#: app/_components/drawer/safetyTips.js
+#, fuzzy
+msgid "If you are planning an upcoming action, you may want to remind people to leave their phone at home if possible. If they must bring their phone, to delete photos you do not want others to see, delete messages and chats; delete apps; and set disappearing message times to 1 hour."
+msgstr "Se você estiver planejando uma ação, pode lembrar as pessoas de deixarem o telefone em casa, se possível. Se precisarem levar o telefone, que apaguem fotos que não querem que outras pessoas vejam, apaguem mensagens e conversas, apaguem aplicativos e definam o tempo das mensagens temporárias para 1 hora."
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "If you do not have a privacy policy, now is the time to think about data for the chatbot you are building."
+msgstr "Se você não tem uma política de privacidade, este é o momento de pensar nos dados do chatbot que você está criando."
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "If you have a full privacy policy, we recommend linking to it at the end of your message"
+msgstr "Se você tem uma política de privacidade completa, recomendamos incluir um link para ela no final da sua mensagem"
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "If you link your personal Signal account, the bot will reply to everyone who messages you."
+msgstr "Se você vincular sua conta pessoal do Signal, o bot responderá a todas as pessoas que enviarem mensagens para você."
+
+#: app/_components/forms/vpn.jsx
+#, fuzzy
+msgid "If you need Frequently Asked Questions, we recommend four (4) or fewer question/answer combos. Start with your most asked question at the top. Keep in mind Bitpart will automatically add an 'other' question for a freeform ask from a user."
+msgstr "Se você precisar de perguntas frequentes, recomendamos quatro (4) ou menos combinações de pergunta/resposta. Comece com a pergunta mais feita no topo. Lembre-se de que o Bitpart adicionará automaticamente uma opção 'outro' para uma pergunta livre do usuário."
+
+#: app/_components/drawer/tiplineMyData.js
+#, fuzzy
+msgid "If you would like your data deleted from our systems, please contact [ADD CONTACT METHOD]."
+msgstr "Se você quiser que seus dados sejam apagados dos nossos sistemas, entre em contato por [ADD CONTACT METHOD]."
+
+#: app/_components/forms/broadcast.jsx
+#, fuzzy
+msgid "If your channel needs Frequently Asked Questions, we recommend four (4) or fewer question/answer combos. Start with your most asked question at the top. Keep in mind Bitpart will automatically add an 'other' question for a freeform ask from a user."
+msgstr "Se o seu canal precisar de perguntas frequentes, recomendamos quatro (4) ou menos combinações de pergunta/resposta. Comece com a pergunta mais feita no topo. Lembre-se de que o Bitpart adicionará automaticamente uma opção 'outro' para uma pergunta livre do usuário."
+
+#: app/_components/privacyConsent.jsx
+#, fuzzy
+msgid "In addition, we store login and logout information through cookies, which includes your username. This is necessary for us to deliver login and logout functionality."
+msgstr "Além disso, armazenamos informações de login e logout por meio de cookies, incluindo seu nome de usuário. Isso é necessário para oferecermos a funcionalidade de login e logout."
+
+#: app/_components/privacyConsent.jsx
+#, fuzzy
+msgid "In order to use Bitpart, we require active consent to our Terms of Use and Privacy Policy."
+msgstr "Para usar o Bitpart, exigimos o consentimento ativo com nossos Termos de Uso e Política de Privacidade."
+
+#: app/_components/forms/esim.jsx
+#, fuzzy
+msgid "Include helpful instructions for what a user should do if their eSIM is not working."
+msgstr "Inclua instruções úteis sobre o que o usuário deve fazer se o eSIM não estiver funcionando."
+
+#: app/_components/forms/broadcast.jsx
+#, fuzzy
+msgid "Include safety tips for the recipients, such as what to do in an emergency or best practices for digital security hygiene."
+msgstr "Inclua dicas de segurança para os destinatários, como o que fazer em uma emergência ou boas práticas de higiene de segurança digital."
+
+#: app/_components/login.js
+#, fuzzy
+msgid "Invalid credentials. Please try again."
+msgstr "Credenciais inválidas. Tente novamente."
+
+#: app/_components/forms/summary.jsx
+#, fuzzy
+msgid "Invalid Fields"
+msgstr "Campos inválidos"
+
+#: app/_components/languageMenu.jsx
+#: app/_components/languageSelect.jsx
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "Language"
+msgstr "Idioma"
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Log in with your device's fingerprint, face or screen lock instead of your password. Logging in with a passkey doesn't ask for a code."
+msgstr "Faça login com a impressão digital, o rosto ou o bloqueio de tela do seu dispositivo em vez da senha. Fazer login com uma chave de acesso não pede código."
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Logged out of {count} sessions."
+msgstr "Desconectado de {count} sessões."
+
+#: app/_components/header.js
+#: app/_components/header.js
+#: app/_components/verifyEmail.jsx
+#, fuzzy
+msgid "Login"
+msgstr "Login"
+
+#: app/_components/header.js
+#: app/_components/header.js
+#, fuzzy
+msgid "Logout"
+msgstr "Sair"
+
+#: app/_components/header.js
+#: app/_components/header.js
+#, fuzzy
+msgid "Logout not successful. Contact an administrator."
+msgstr "Não foi possível sair. Entre em contato com um administrador."
+
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "Maintenance mode"
+msgstr "Modo de manutenção"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Maintenance mode is off."
+msgstr "O modo de manutenção está desativado."
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Maintenance mode is on. Only admins can use the dashboard."
+msgstr "O modo de manutenção está ativado. Apenas admins podem usar o dashboard."
+
+#: app/_components/maintenance.jsx
+#, fuzzy
+msgid "Maintenance mode is on. Only admins can use the dashboard. Turn it off in <0>Manage</0>."
+msgstr "O modo de manutenção está ativado. Apenas admins podem usar o dashboard. Desative-o em <0>Gerenciar</0>."
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Make new backup codes"
+msgstr "Gerar novos códigos de backup"
+
+#: app/_components/header.js
+#: app/_components/header.js
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "Manage"
+msgstr "Gerenciar"
+
+#: app/_components/manageAddUser.jsx
+#, fuzzy
+msgid "Mark the email as confirmed"
+msgstr "Marcar o e-mail como confirmado"
+
+#: app/_components/forms/vpn.jsx
+#, fuzzy
+msgid "Max downloads"
+msgstr "Máximo de downloads"
+
+#: app/_components/manageEmailUsers.jsx
+#, fuzzy
+msgid "Message"
+msgstr "Mensagem"
+
+#. placeholder {0}: props?.passcode
+#: app/_components/confirmation/esim.js
+#, fuzzy
+msgid "Message your bot the following passcode from a Signal account you'd like to use to provide human support: <0>{0}</0>"
+msgstr "Envie ao seu bot o seguinte código de acesso a partir de uma conta do Signal que você queira usar para oferecer atendimento humano: <0>{0}</0>"
+
+#. placeholder {0}: props?.passcode
+#: app/_components/confirmation/helpdesk.js
+#, fuzzy
+msgid "Message your bot with the following passcode from a Signal account you'd like to use to provide human support: <0>{0}</0>"
+msgstr "Envie ao seu bot o seguinte código de acesso a partir de uma conta do Signal que você queira usar para oferecer atendimento humano: <0>{0}</0>"
+
+#. placeholder {0}: props?.passcode
+#: app/_components/confirmation/broadcast.js
+#, fuzzy
+msgid "Message your bot with the following passcode to establish you as a broadcaster: <0>{0}</0>"
+msgstr "Envie ao seu bot o seguinte código de acesso para se registrar como responsável pelas transmissões: <0>{0}</0>"
+
+#. placeholder {0}: props?.passcode
+#: app/_components/confirmation/vpn.js
+#, fuzzy
+msgid "Message your bot with the following passcode to establish you as a provider of human support: <0>{0}</0>"
+msgstr "Envie ao seu bot o seguinte código de acesso para se tornar responsável pelo atendimento humano: <0>{0}</0>"
+
+#: app/_components/confirmation/broadcast.js
+#: app/_components/confirmation/esim.js
+#: app/_components/confirmation/helpdesk.js
+#: app/_components/confirmation/tipline.js
+#: app/_components/confirmation/vpn.js
+#, fuzzy
+msgid "Message your bot with the word \"Admin\" at any time to enter your passcode."
+msgstr "Envie a palavra \"Admin\" ao seu bot a qualquer momento para informar seu código de acesso."
+
+#: app/_components/forms/basics.jsx
+#, fuzzy
+msgid "Messages in new conversations with the bot will disappear after this amount of time."
+msgstr "As mensagens em novas conversas com o bot desaparecerão após este período."
+
+#: app/_components/botsList.jsx
+#, fuzzy
+msgid "My bots"
+msgstr "Meus bots"
+
+#: app/_components/header.js
+#: app/_components/header.js
+#, fuzzy
+msgid "My Bots"
+msgstr "Meus Bots"
+
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "Name"
+msgstr "Nome"
+
+#: app/_lib/forms.js
+#, fuzzy
+msgid "Name is required"
+msgstr "O nome é obrigatório"
+
+#: app/_components/forms/broadcast.jsx
+#, fuzzy
+msgid "Name your channel. This is the name that is visible to your users. It can mirror the bot name, organization name, or be different."
+msgstr "Dê um nome ao seu canal. Este é o nome visível para os seus usuários. Pode ser igual ao nome do bot, ao nome da organização ou diferente."
+
+#: app/_components/forms/helpdesk.jsx
+#, fuzzy
+msgid "Name your helpdesk. This is the name that is visible to your users. It can mirror the bot name, organization name, or be different."
+msgstr "Dê um nome ao seu helpdesk. Este é o nome visível para os seus usuários. Pode ser igual ao nome do bot, ao nome da organização ou diferente."
+
+#: app/_components/forms/tipline.jsx
+#, fuzzy
+msgid "Name your tipline. This is the name that is visible to your users. It can mirror the bot name, organization name, or be different."
+msgstr "Dê um nome à sua tipline. Este é o nome visível para os seus usuários. Pode ser igual ao nome do bot, ao nome da organização ou diferente."
+
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "New admin code"
+msgstr "Novo código de admin"
+
+#: app/_actions/security.js
+#, fuzzy
+msgid "New backup codes made. Your old ones no longer work."
+msgstr "Novos códigos de backup gerados. Os antigos não funcionam mais."
+
+#: app/_components/manageEditUser.jsx
+#, fuzzy
+msgid "New email address"
+msgstr "Novo endereço de e-mail"
+
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "New password"
+msgstr "Nova senha"
+
+#: app/_components/managePager.jsx
+#, fuzzy
+msgid "Next"
+msgstr "Próximo"
+
+#: app/_actions/security.js
+#, fuzzy
+msgid "No authenticator app is set up."
+msgstr "Nenhum aplicativo autenticador está configurado."
+
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "No bots match."
+msgstr "Nenhum bot corresponde."
+
+#: app/_components/manageEditUser.jsx
+#, fuzzy
+msgid "No passkeys."
+msgstr "Nenhuma chave de acesso."
+
+#: app/_components/manageEditUser.jsx
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "No templates yet."
+msgstr "Ainda não há modelos."
+
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "No users chosen yet."
+msgstr "Nenhum usuário escolhido ainda."
+
+#: app/_components/manageUsers.jsx
+#, fuzzy
+msgid "No users match."
+msgstr "Nenhum usuário corresponde."
+
+#: app/_components/privacyConsent.jsx
+#, fuzzy
+msgid "No, take me back"
+msgstr "Não, quero voltar"
+
+#: app/_components/notAuthenticated.jsx
+#, fuzzy
+msgid "Not authenticated"
+msgstr "Não autenticado"
+
+#: app/_components/manageAudit.jsx
+#, fuzzy
+msgid "Nothing has been logged yet."
+msgstr "Nada foi registrado ainda."
+
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "Notifications"
+msgstr "Notificações"
+
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "Off"
+msgstr "Desativado"
+
+#: app/_components/forms/broadcast.jsx
+#, fuzzy
+msgid "Offer a short description of why you set up this broadcast channel, who manages it, and why messages will be sent."
+msgstr "Escreva uma breve descrição de por que você criou este canal de transmissão, quem o gerencia e por que as mensagens serão enviadas."
+
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "On"
+msgstr "Ativado"
+
+#: app/_components/linkInstructions.jsx
+#, fuzzy
+msgid "On your phone, open Signal and navigate to Signal Settings > Linked devices."
+msgstr "No seu telefone, abra o Signal e vá em Configurações do Signal > Dispositivos vinculados."
+
+#: app/_components/challenge.jsx
+#, fuzzy
+msgid "Open <0>signalcaptchas.org</0> on a computer and complete the captcha."
+msgstr "Abra <0>signalcaptchas.org</0> em um computador e resolva o captcha."
+
+#. placeholder {0}: props?.passcode
+#: app/_components/confirmation/tipline.js
+#, fuzzy
+msgid "Optional: If you would like the tips forwarded to a different number than the one to which your bot is connected, send the following passcode from that number: <0>{0}</0>"
+msgstr "Opcional: se você quiser que as denúncias sejam encaminhadas para um número diferente daquele ao qual seu bot está conectado, envie o seguinte código de acesso a partir desse número: <0>{0}</0>"
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Or start from a custom bot made for you:"
+msgstr "Ou comece a partir de um bot personalizado feito para você:"
+
+#. placeholder {0}: bot.owner
+#. placeholder {1}: bot.instance
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "Owned by {0}, on {1}."
+msgstr "De {0}, em {1}."
+
+#: app/_components/managePager.jsx
+#, fuzzy
+msgid "Page {page} of {pages} ({total} total)"
+msgstr "Página {page} de {pages} ({total} no total)"
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Passkey name"
+msgstr "Nome da chave de acesso"
+
+#: app/_actions/security.js
+#, fuzzy
+msgid "Passkey removed."
+msgstr "Chave de acesso removida."
+
+#: app/_actions/security.js
+#, fuzzy
+msgid "Passkey renamed."
+msgstr "Chave de acesso renomeada."
+
+#: app/_components/manage.jsx
+#: app/_components/manageEditUser.jsx
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Passkeys"
+msgstr "Chaves de acesso"
+
+#: app/_components/login.js
+#: app/_components/manageAddUser.jsx
+#: app/_components/manageAddUser.jsx
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "Password"
+msgstr "Senha"
+
+#: app/_components/manageEditUser.jsx
+#, fuzzy
+msgid "Password and sessions"
+msgstr "Senha e sessões"
+
+#: app/_lib/definitions.js
+#, fuzzy
+msgid "Password must contain at least {length} characters"
+msgstr "A senha deve ter pelo menos {length} caracteres"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Password reset link sent."
+msgstr "Link de redefinição de senha enviado."
+
+#: app/_actions/admin.js
+#: app/_actions/register.js
+#, fuzzy
+msgid "Passwords do not match."
+msgstr "As senhas não coincidem."
+
+#: app/_components/challenge.jsx
+#, fuzzy
+msgid "Paste the link below. It starts with"
+msgstr "Cole o link abaixo. Ele começa com"
+
+#: app/_actions/linkBot.js
+#, fuzzy
+msgid "Paste the whole link from the \"Open Signal\" button. It starts with signalcaptcha://"
+msgstr "Cole o link completo do botão \"Abrir Signal\". Ele começa com signalcaptcha://"
+
+#: app/_components/drawer/tiplineMyData.js
+#, fuzzy
+msgid "Personal data attached to your tip is any information that is visible on your Signal profile (e.g. your profile name, your phone number if you choose to share or username if visible). Remember, you can adjust your Signal profile settings to give you more anonymity."
+msgstr "Os dados pessoais vinculados à sua denúncia são todas as informações visíveis no seu perfil do Signal (por exemplo, seu nome de perfil, seu número de telefone se você optar por compartilhá-lo ou seu nome de usuário, se visível). Lembre-se: você pode ajustar as configurações do seu perfil do Signal para ter mais anonimato."
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Please <0>return to My Bots</0> and either complete the privacy consent form, or delete a bot if you would like to create a new one."
+msgstr "<0>Volte para Meus Bots</0> e preencha o formulário de consentimento de privacidade ou apague um bot se quiser criar um novo."
+
+#: app/_components/forms/esim.jsx
+#, fuzzy
+msgid "Please add instructions for the steps people should take in order to activate their eSIM. The eSIM provider may have instructions you can copy and paste here. If the text is long you could link to a web page, but remember that people in low connectivity settings may be more able to receive a message on Signal than open a web page."
+msgstr "Adicione instruções com os passos que as pessoas devem seguir para ativar o eSIM. O provedor do eSIM pode ter instruções que você pode copiar e colar aqui. Se o texto for longo, você pode incluir um link para uma página da web, mas lembre-se de que pessoas com pouca conectividade podem ter mais facilidade para receber uma mensagem no Signal do que para abrir uma página da web."
+
+#: app/_components/forms/vpn.jsx
+#, fuzzy
+msgid "Please add instructions for the steps people should take in order to use their VPN code. The  VPN provider may have instructions you can copy and paste here. If the text is long you could link to a web page, but remember that people in low connectivity settings may be more able to receive a message on Signal than open a web page."
+msgstr "Adicione instruções com os passos que as pessoas devem seguir para usar o código de VPN. O provedor da VPN pode ter instruções que você pode copiar e colar aqui. Se o texto for longo, você pode incluir um link para uma página da web, mas lembre-se de que pessoas com pouca conectividade podem ter mais facilidade para receber uma mensagem no Signal do que para abrir uma página da web."
+
+#: app/_components/maintenance.jsx
+#, fuzzy
+msgid "Please check back soon. Your bots keep running as usual in the meantime."
+msgstr "Volte em breve. Enquanto isso, seus bots continuam funcionando normalmente."
+
+#: app/_components/forms/esim.jsx
+#, fuzzy
+msgid "Please provide a CSV file of your eSIM codes for use. Note that the list should only include the mobile network and the code. You must download the following template, save and export as a .csv, and upload it here. Do not make any changes to the header row."
+msgstr "Envie um arquivo CSV com os códigos de eSIM a serem usados. Observe que a lista deve incluir apenas a rede móvel e o código. Você deve baixar o modelo a seguir, salvá-lo e exportá-lo como .csv e enviá-lo aqui. Não faça nenhuma alteração na linha de cabeçalho."
+
+#: app/_components/forms/vpn.jsx
+#, fuzzy
+msgid "Please provide a CSV file of your VPN codes for use. Note that the list should only include the provider and the code. You must download the following template, save and export as a .csv, and upload it here. Do not make any changes to the header row."
+msgstr "Envie um arquivo CSV com os códigos de VPN a serem usados. Observe que a lista deve incluir apenas o provedor e o código. Você deve baixar o modelo a seguir, salvá-lo e exportá-lo como .csv e enviá-lo aqui. Não faça nenhuma alteração na linha de cabeçalho."
+
+#: app/_components/verifyEmail.jsx
+#, fuzzy
+msgid "Press the button below to confirm your email address."
+msgstr "Clique no botão abaixo para confirmar seu endereço de e-mail."
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Prev"
+msgstr "Anterior"
+
+#: app/_components/managePager.jsx
+#, fuzzy
+msgid "Previous"
+msgstr "Anterior"
+
+#: app/_lib/forms.js
+#, fuzzy
+msgid "Privacy policy is required"
+msgstr "A política de privacidade é obrigatória"
+
+#: app/_components/customCreate.jsx
+#: app/_components/forms/broadcast.jsx
+#: app/_components/forms/custom.jsx
+#: app/_components/forms/esim.jsx
+#: app/_components/forms/helpdesk.jsx
+#: app/_components/forms/tipline.jsx
+#: app/_components/forms/vpn.jsx
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "Public name"
+msgstr "Nome público"
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "QR code for your authenticator app"
+msgstr "Código QR para seu aplicativo autenticador"
+
+#: app/_components/forms/broadcast.jsx
+#: app/_components/forms/helpdesk.jsx
+#: app/_components/forms/vpn.jsx
+#, fuzzy
+msgid "Question"
+msgstr "Pergunta"
+
+#: app/_lib/forms.js
+#, fuzzy
+msgid "Question is required"
+msgstr "A pergunta é obrigatória"
+
+#. placeholder {0}: bot.botName
+#: app/_components/botLinkStatus.jsx
+#, fuzzy
+msgid "Re-link {0} to Signal"
+msgstr "Vincular {0} ao Signal novamente"
+
+#: app/_components/botLinkStatus.jsx
+#, fuzzy
+msgid "Re-link this bot"
+msgstr "Vincular este bot novamente"
+
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "Re-save selected"
+msgstr "Salvar novamente os selecionados"
+
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "Re-save to bitpart"
+msgstr "Salvar novamente no bitpart"
+
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "Relink"
+msgstr "Vincular novamente"
+
+#: app/_components/manageEditUser.jsx
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Remove"
+msgstr "Remover"
+
+#: app/_components/manageEditUser.jsx
+#, fuzzy
+msgid "Remove all passkeys"
+msgstr "Remover todas as chaves de acesso"
+
+#: app/_components/manageEditUser.jsx
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "Remove email"
+msgstr "Remover e-mail"
+
+#: app/_components/languageTabs.jsx
+#, fuzzy
+msgid "Remove this language"
+msgstr "Remover este idioma"
+
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "Remove your email address. You won't be able to reset your password if you forget it."
+msgstr "Remova seu endereço de e-mail. Você não poderá redefinir sua senha se a esquecer."
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Rename"
+msgstr "Renomear"
+
+#: app/_components/resetPassword.jsx
+#, fuzzy
+msgid "Request a new link"
+msgstr "Solicitar um novo link"
+
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "Resend confirmation email"
+msgstr "Reenviar e-mail de confirmação"
+
+#: app/_components/resetPassword.jsx
+#, fuzzy
+msgid "Reset password"
+msgstr "Redefinir senha"
+
+#: app/_components/manageEditUser.jsx
+#, fuzzy
+msgid "Reset two-step verification"
+msgstr "Redefinir verificação em duas etapas"
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid "Reset your Bitpart password"
+msgstr "Redefina sua senha do Bitpart"
+
+#: app/_components/resetPassword.jsx
+#, fuzzy
+msgid "Resetting your password logs you out on every device."
+msgstr "Redefinir sua senha desconecta você de todos os dispositivos."
+
+#: app/_components/forms/helpdesk.jsx
+#: app/_components/forms/vpn.jsx
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "Response time"
+msgstr "Tempo de resposta"
+
+#: app/(helpful)/error/page.jsx
+#, fuzzy
+msgid "Return to login"
+msgstr "Voltar ao login"
+
+#: app/_components/confirmation/tipline.js
+#, fuzzy
+msgid "Review the <0>FAQ</0> for more information on next steps."
+msgstr "Consulte as <0>perguntas frequentes</0> para mais informações sobre os próximos passos."
+
+#: app/_components/managePager.jsx
+#, fuzzy
+msgid "Rows per page"
+msgstr "Linhas por página"
+
+#: app/_components/forms/broadcast.jsx
+#, fuzzy
+msgid "Safety tips"
+msgstr "Dicas de segurança"
+
+#: app/_components/languageSelect.jsx
+#, fuzzy
+msgid "Same as my browser"
+msgstr "Igual ao meu navegador"
+
+#: app/_components/manageBots.jsx
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Save"
+msgstr "Salvar"
+
+#: app/_components/manageEditUser.jsx
+#, fuzzy
+msgid "Save limit"
+msgstr "Salvar limite"
+
+#: app/_components/manageEditUser.jsx
+#, fuzzy
+msgid "Save templates"
+msgstr "Salvar modelos"
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Save these somewhere safe. Each one works once, if you can't use your other sign-in method. You won't be able to see them again."
+msgstr "Guarde-os em um lugar seguro. Cada um funciona uma vez, caso você não possa usar seu outro método de login. Você não poderá vê-los novamente."
+
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "Save users"
+msgstr "Salvar usuários"
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Scan this link with the bot's phone, not your own"
+msgstr "Escaneie este link com o telefone do bot, não com o seu"
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Scan this QR code with your authenticator app, or enter the key by hand. Then enter the 6-digit code it shows."
+msgstr "Escaneie este código QR com seu aplicativo autenticador ou digite a chave manualmente. Depois, informe o código de 6 dígitos exibido."
+
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "Search bot, public name, id or owner"
+msgstr "Pesquisar bot, nome público, id ou proprietário"
+
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "Search name or description"
+msgstr "Pesquisar nome ou descrição"
+
+#: app/_components/manageAudit.jsx
+#, fuzzy
+msgid "Search target id"
+msgstr "Pesquisar id do alvo"
+
+#: app/_components/manageUsers.jsx
+#, fuzzy
+msgid "Search username or email"
+msgstr "Pesquisar nome de usuário ou e-mail"
+
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "Search users to add"
+msgstr "Pesquisar usuários para adicionar"
+
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "Security"
+msgstr "Segurança"
+
+#: app/_components/forms/countryCodes.jsx
+#, fuzzy
+msgid "Select a country code"
+msgstr "Selecione um código de país"
+
+#: app/_components/manageBots.jsx
+#: app/_components/manageTemplates.jsx
+#: app/_components/manageUsers.jsx
+#, fuzzy
+msgid "Select all on this page"
+msgstr "Selecionar todos nesta página"
+
+#: app/_components/manageEditUser.jsx
+#, fuzzy
+msgid "Send password reset link"
+msgstr "Enviar link de redefinição de senha"
+
+#: app/_components/forgotPassword.jsx
+#, fuzzy
+msgid "Send reset link"
+msgstr "Enviar link de redefinição"
+
+#: app/_components/manageEmailUsers.jsx
+#, fuzzy
+msgid "Send test to me"
+msgstr "Enviar teste para mim"
+
+#: app/_components/manageEmailUsers.jsx
+#, fuzzy
+msgid "Send to"
+msgstr "Enviar para"
+
+#. placeholder {0}: summary.sent
+#. placeholder {1}: summary.failed
+#. placeholder {2}: summary.skipped
+#: app/_components/manageEmailUsers.jsx
+#, fuzzy
+msgid "Sent {0}. Failed {1}. Skipped {2} without a confirmed email address."
+msgstr "Enviados: {0}. Falhas: {1}. Ignorados: {2} sem endereço de e-mail confirmado."
+
+#: app/_components/manage.jsx
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "Server"
+msgstr "Servidor"
+
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "Servers"
+msgstr "Servidores"
+
+#: app/_components/manageAddUser.jsx
+#, fuzzy
+msgid "Set it now"
+msgstr "Definir agora"
+
+#: app/_components/manageEditUser.jsx
+#, fuzzy
+msgid "Set password"
+msgstr "Definir senha"
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Set up a <0>separate Signal account</0>. You may need a separate SIM card and device or an online number. Once the bot is activated, the bot responds to all messages sent to that Signal account. <1>Learn more about why</1> we don't recommend using your personal account."
+msgstr "Configure uma <0>conta do Signal separada</0>. Talvez você precise de um chip e um dispositivo separados ou de um número on-line. Depois que o bot for ativado, ele responderá a todas as mensagens enviadas para essa conta do Signal. <1>Saiba mais sobre por que</1> não recomendamos usar sua conta pessoal."
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Set up authenticator app"
+msgstr "Configurar aplicativo autenticador"
+
+#: app/_components/header.js
+#: app/_components/header.js
+#, fuzzy
+msgid "Settings"
+msgstr "Configurações"
+
+#: app/_components/confirmation/broadcast.js
+#: app/_components/confirmation/esim.js
+#: app/_components/confirmation/helpdesk.js
+#: app/_components/confirmation/tipline.js
+#: app/_components/confirmation/vpn.js
+#, fuzzy
+msgid "Share your bot's Signal contact information with your target audience."
+msgstr "Compartilhe as informações de contato do Signal do seu bot com seu público-alvo."
+
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "Short description"
+msgstr "Descrição curta"
+
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "Show all owners"
+msgstr "Mostrar todos os proprietários"
+
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "Shown to users when they create a bot."
+msgstr "Exibido aos usuários quando eles criam um bot."
+
+#: app/_components/login.js
+#, fuzzy
+msgid "Sign in"
+msgstr "Entrar"
+
+#: app/_components/login.js
+#, fuzzy
+msgid "Sign in with a passkey"
+msgstr "Entrar com uma chave de acesso"
+
+#: app/_components/signup.js
+#, fuzzy
+msgid "Sign up"
+msgstr "Cadastrar-se"
+
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "Signal"
+msgstr "Signal"
+
+#. placeholder {0}: response.data?.response ?? "unknown error"
+#: app/_actions/linkBot.js
+#, fuzzy
+msgid "Signal didn't accept that captcha: {0}. Solve a new one and try again."
+msgstr "O Signal não aceitou esse captcha: {0}. Resolva um novo e tente novamente."
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid ""
+"Signal is asking your bot \"{name}\" to solve a captcha before it can send more messages. Until it's solved, the bot can't send messages.\n"
+"\n"
+"Open the link below for instructions:\n"
+"\n"
+"{link}"
+msgstr ""
+"O Signal está pedindo que seu bot \"{name}\" resolva um captcha antes de poder enviar mais mensagens. Até que seja resolvido, o bot não poderá enviar mensagens.\n"
+"\n"
+"Abra o link abaixo para ver as instruções:\n"
+"\n"
+"{link}"
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid ""
+"Signal is temporarily limiting how many messages your bot \"{name}\" can send.{retry}\n"
+"\n"
+"You don't need to do anything; this usually clears up by itself. If it keeps happening, the bot may be sending too many messages too quickly."
+msgstr ""
+"O Signal está limitando temporariamente quantas mensagens seu bot \"{name}\" pode enviar.{retry}\n"
+"\n"
+"Você não precisa fazer nada; isso costuma se resolver sozinho. Se continuar acontecendo, o bot pode estar enviando mensagens demais em pouco tempo."
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "Signal offers' end-to-end encryption and it is important you know that Bitpart acts as an \"end.\" Bitpart works by relaying messages between senders and receivers. In order for that to happen, message content is visible to our server momentarily, but we <0> do not store it</0>."
+msgstr "O Signal oferece criptografia de ponta a ponta, e é importante que você saiba que o Bitpart atua como uma \"ponta\". O Bitpart funciona retransmitindo mensagens entre remetentes e destinatários. Para que isso aconteça, o conteúdo das mensagens fica visível para o nosso servidor momentaneamente, mas nós <0> não o armazenamos</0>."
+
+#: app/_components/botLinkStatus.jsx
+#, fuzzy
+msgid "Signal:"
+msgstr "Signal:"
+
+#: app/_components/challenge.jsx
+#, fuzzy
+msgid "signalcaptcha://"
+msgstr "signalcaptcha://"
+
+#: app/_components/challenge.jsx
+#, fuzzy
+msgid "signalcaptcha://..."
+msgstr "signalcaptcha://..."
+
+#: app/_components/botLinkStatus.jsx
+#, fuzzy
+msgid "Solve captcha"
+msgstr "Resolver captcha"
+
+#: app/_components/createFlow.jsx
+#: app/_components/createFlow.jsx
+#: app/_components/edit.jsx
+#, fuzzy
+msgid "Some fields in another language need fixing."
+msgstr "Alguns campos em outro idioma precisam ser corrigidos."
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "Some top tips:"
+msgstr "Algumas dicas importantes:"
+
+#: app/(helpful)/error/page.jsx
+#, fuzzy
+msgid "Something went wrong"
+msgstr "Algo deu errado"
+
+#: app/_components/createFlow.jsx
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Something went wrong. Please contact a system administrator: no bot type selected."
+msgstr "Algo deu errado. Entre em contato com um administrador do sistema: nenhum tipo de bot selecionado."
+
+#: app/_components/forms/esim.jsx
+#: app/_components/forms/vpn.jsx
+#, fuzzy
+msgid "Start typing..."
+msgstr "Comece a digitar..."
+
+#: app/_components/manage.jsx
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "Status"
+msgstr "Status"
+
+#: app/_components/manageEmailUsers.jsx
+#, fuzzy
+msgid "Subject"
+msgstr "Assunto"
+
+#: app/_components/edit.jsx
+#, fuzzy
+msgid "Submit"
+msgstr "Enviar"
+
+#: app/_components/challenge.jsx
+#, fuzzy
+msgid "Submit captcha"
+msgstr "Enviar captcha"
+
+#: app/_components/linkInstructions.jsx
+#, fuzzy
+msgid "Tap the blue button: \"Link a new device\""
+msgstr "Toque no botão azul: \"Vincular novo dispositivo\""
+
+#: app/_components/manageAudit.jsx
+#: app/_components/manageAudit.jsx
+#, fuzzy
+msgid "Target"
+msgstr "Alvo"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Template deleted."
+msgstr "Modelo apagado."
+
+#: app/_components/forms/custom.jsx
+#, fuzzy
+msgid "template. Saving re-sends the template's current flow to the bot."
+msgstr "modelo. Salvar reenvia o fluxo atual do modelo para o bot."
+
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "Templates"
+msgstr "Modelos"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Templates saved."
+msgstr "Modelos salvos."
+
+#: app/_components/header.js
+#, fuzzy
+msgid "Terms of Use and Privacy"
+msgstr "Termos de Uso e Privacidade"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Test sent to your email address."
+msgstr "Teste enviado para o seu endereço de e-mail."
+
+#: app/_components/confirmation/broadcast.js
+#: app/_components/confirmation/esim.js
+#: app/_components/confirmation/helpdesk.js
+#: app/_components/confirmation/tipline.js
+#: app/_components/confirmation/vpn.js
+#, fuzzy
+msgid "Test your bot by using a different number to send a Signal message to your bot."
+msgstr "Teste seu bot usando um número diferente para enviar uma mensagem do Signal para ele."
+
+#. placeholder {0}: state.email
+#: app/_components/verifyEmail.jsx
+#, fuzzy
+msgid "Thanks, {0} is now confirmed for your account."
+msgstr "Obrigado, {0} agora está confirmado para a sua conta."
+
+#: app/_components/login.js
+#, fuzzy
+msgid "That code didn't work."
+msgstr "Esse código não funcionou."
+
+#: app/_actions/security.js
+#, fuzzy
+msgid "That code didn't work. Check the time on your phone is right, and try the newest code."
+msgstr "Esse código não funcionou. Verifique se o horário do seu telefone está correto e tente o código mais recente."
+
+#: app/_lib/sampleTexts.js
+#, fuzzy
+msgid ""
+"The automated system intentionally does not ask for your phone number or location, to help keep you safe. You will be asked to check if you have a compatible phone, and which mobile networks you can see where you use your phone, in order to give you an eSIM that will work.\n"
+"\n"
+"We keep records of which eSIMs are distributed or not, in order to provide you with a valid eSIM. This data may also be associated with the profile information you share on Signal (such as your profile name, username, and/or phone number if it's visible); and with metadata (like timestamps of when you contacted us.)\n"
+"\n"
+"We record and store this information <WHERE?>. It is deleted <HOW OFTEN?>"
+msgstr ""
+"O sistema automatizado intencionalmente não pede seu número de telefone nem sua localização, para ajudar a manter você em segurança. Perguntaremos se você tem um telefone compatível e quais redes móveis aparecem onde você usa o telefone, para que possamos fornecer um eSIM que funcione.\n"
+"\n"
+"Mantemos registros de quais eSIMs foram distribuídos ou não, para fornecer a você um eSIM válido. Esses dados também podem estar associados às informações de perfil que você compartilha no Signal (como seu nome de perfil, nome de usuário e/ou número de telefone, se estiver visível) e a metadados (como os horários em que você entrou em contato conosco).\n"
+"\n"
+"Registramos e armazenamos essas informações <WHERE?>. Elas são apagadas <HOW OFTEN?>"
+
+#: app/_lib/sampleTexts.js
+#, fuzzy
+msgid ""
+"The automated system we use for this helpdesk, Bitpart, does not ask you for any personal data.\n"
+"\n"
+"If what you need support with is not covered by the FAQ and you need to speak to a member of our team, we may ask intake questions and questions about the issue you are facing in order to support you. You can refuse to answer these at any time, but we may not be able to provide you with support."
+msgstr ""
+"O sistema automatizado que usamos para este helpdesk, o Bitpart, não pede nenhum dado pessoal.\n"
+"\n"
+"Se o que você precisa não estiver nas perguntas frequentes e você precisar falar com alguém da nossa equipe, podemos fazer perguntas iniciais e perguntas sobre o problema que você está enfrentando para poder ajudar. Você pode se recusar a responder a qualquer momento, mas talvez não consigamos oferecer suporte."
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "The Bitpart bot connects to a Signal account to send and receive messages."
+msgstr "O bot do Bitpart se conecta a uma conta do Signal para enviar e receber mensagens."
+
+#: app/_components/maintenance.jsx
+#, fuzzy
+msgid "The Bitpart web dashboard is under maintenance"
+msgstr "O dashboard web do Bitpart está em manutenção"
+
+#: app/_components/languageTabs.jsx
+#, fuzzy
+msgid "The bot name and disappearing messages timer are shared by every language, and the bot's Signal profile uses the default language's public name. People choose a language when they first message the bot, and can send \"language\" to choose again."
+msgstr "O nome do bot e o temporizador de mensagens temporárias são compartilhados por todos os idiomas, e o perfil do bot no Signal usa o nome público do idioma padrão. As pessoas escolhem um idioma ao enviar a primeira mensagem ao bot e podem enviar \"idioma\" para escolher novamente."
+
+#: app/_components/login.js
+#: app/_components/login.js
+#: app/_components/login.js
+#: app/_components/maintenance.jsx
+#, fuzzy
+msgid "The dashboard is under maintenance. Only admins can log in right now."
+msgstr "O dashboard está em manutenção. Apenas admins podem fazer login no momento."
+
+#: app/_components/customCreate.jsx
+#: app/_components/forms/custom.jsx
+#, fuzzy
+msgid "The name people see when they message your bot."
+msgstr "O nome que as pessoas veem quando enviam mensagens ao seu bot."
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "The people who will use your chatbot have rights over their data. They have:"
+msgstr "As pessoas que usarão seu chatbot têm direitos sobre seus dados. Elas têm:"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "The reset link couldn't be sent."
+msgstr "Não foi possível enviar o link de redefinição."
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "The test couldn't be sent."
+msgstr "Não foi possível enviar o teste."
+
+#: app/_components/drawer/tiplineMyData.js
+#, fuzzy
+msgid "The tips you share is recorded & stored [WHERE?]"
+msgstr "As denúncias que você compartilha são registradas e armazenadas [WHERE?]"
+
+#: app/(helpful)/error/page.jsx
+#, fuzzy
+msgid "There was a problem when trying to authenticate. Please contact us if this error persists. Unique error code:"
+msgstr "Houve um problema ao tentar autenticar. Entre em contato conosco se o erro persistir. Código de erro único:"
+
+#: app/_components/manageDeleteUsers.jsx
+#, fuzzy
+msgid "These users and all their bots will be deleted. Their bots are deleted from bitpart too, and this can't be undone."
+msgstr "Estes usuários e todos os seus bots serão apagados. Os bots deles também serão apagados do bitpart, e isso não pode ser desfeito."
+
+#: app/_actions/admin.js
+#: app/_actions/admin.js
+#: app/_actions/admin.js
+#, fuzzy
+msgid "They don't have an email address."
+msgstr "Essa pessoa não tem endereço de e-mail."
+
+#. placeholder {0}: user.bots
+#: app/_components/manageEditUser.jsx
+#, fuzzy
+msgid "They have {0} bots. Leave blank for the default."
+msgstr "Essa pessoa tem {0} bots. Deixe em branco para usar o padrão."
+
+#: app/_components/manageAddUser.jsx
+#, fuzzy
+msgid "They'll choose their own password from the link."
+msgstr "A pessoa escolherá a própria senha pelo link."
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "This bot or automated messaging system is built using a tool called Bitpart."
+msgstr "Este bot ou sistema de mensagens automatizado foi criado com uma ferramenta chamada Bitpart."
+
+#: app/_components/forms/custom.jsx
+#, fuzzy
+msgid "This bot was made from the"
+msgstr "Este bot foi criado a partir do"
+
+#: app/_actions/account.js
+#: app/_actions/account.js
+#: app/_actions/admin.js
+#, fuzzy
+msgid "This email address is already in use."
+msgstr "Este endereço de e-mail já está em uso."
+
+#: app/_components/signup.js
+#, fuzzy
+msgid "This field is optional. You may include an email for password recovery. Password recovery will not be possible without an email address."
+msgstr "Este campo é opcional. Você pode incluir um e-mail para recuperação de senha. A recuperação de senha não será possível sem um endereço de e-mail."
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "This is already their email address."
+msgstr "Este já é o endereço de e-mail dessa pessoa."
+
+#: app/_actions/account.js
+#, fuzzy
+msgid "This is already your email address."
+msgstr "Este já é o seu endereço de e-mail."
+
+#: app/_components/forms/basics.jsx
+#, fuzzy
+msgid "This is set when the bot is created and applies to new conversations."
+msgstr "Isto é definido quando o bot é criado e se aplica a novas conversas."
+
+#: app/_components/forms/esim.jsx
+#: app/_components/forms/vpn.jsx
+#, fuzzy
+msgid "This is the name that is visible to your users. It can mirror the bot name, organization name, or be different."
+msgstr "Este é o nome visível para os seus usuários. Pode ser igual ao nome do bot, ao nome da organização ou diferente."
+
+#: app/_components/forms/helpdesk.jsx
+#, fuzzy
+msgid "This is what your helpdesk will help people with. Keep in mind this will appear as a text message, so we recommend four (4) or fewer question/answer combos."
+msgstr "É com isso que o seu helpdesk ajudará as pessoas. Lembre-se de que isso aparecerá como uma mensagem de texto, por isso recomendamos quatro (4) ou menos combinações de pergunta/resposta."
+
+#: app/_components/resetPassword.jsx
+#, fuzzy
+msgid "This reset link is incomplete. <0>Request a new one</0>."
+msgstr "Este link de redefinição está incompleto. <0>Solicite um novo</0>."
+
+#: app/_actions/account.js
+#, fuzzy
+msgid "This reset link is invalid or has expired. Please request a new one."
+msgstr "Este link de redefinição é inválido ou expirou. Solicite um novo."
+
+#: app/_lib/sampleTexts.js
+#, fuzzy
+msgid ""
+"This tipline does not ask you for any personal data if you want to share a tip.\n"
+"\n"
+"Personal data attached to your tip is any information that is visible on your Signal profile (e.g. your profile name, your phone number or username if visible).\n"
+"\n"
+"Remember, you can adjust your Signal profile settings such as your profile name and image, to give you more anonymity.\n"
+"\n"
+"After sharing a tip, you will be asked if you would like to be contacted, which you can refuse.\n"
+"\n"
+"If you would like to be contacted you have the option to share your Signal username or phone number.\n"
+"\n"
+"Tips are recorded & stored <WHERE?>.\n"
+"\n"
+"We delete tips every <TIMEFRAME?>."
+msgstr ""
+"Esta tipline não pede nenhum dado pessoal se você quiser compartilhar uma denúncia.\n"
+"\n"
+"Os dados pessoais vinculados à sua denúncia são todas as informações visíveis no seu perfil do Signal (por exemplo, seu nome de perfil, seu número de telefone ou nome de usuário, se visíveis).\n"
+"\n"
+"Lembre-se: você pode ajustar as configurações do seu perfil do Signal, como nome e foto de perfil, para ter mais anonimato.\n"
+"\n"
+"Depois de compartilhar uma denúncia, perguntaremos se você gostaria de ser contatado, e você pode recusar.\n"
+"\n"
+"Se quiser ser contatado, você terá a opção de compartilhar seu nome de usuário do Signal ou seu número de telefone.\n"
+"\n"
+"As denúncias são registradas e armazenadas <WHERE?>.\n"
+"\n"
+"Apagamos as denúncias a cada <TIMEFRAME?>."
+
+#: app/_components/drawer/tiplineMyData.js
+#, fuzzy
+msgid "This tipline does not ask you for any personal data."
+msgstr "Esta tipline não pede nenhum dado pessoal."
+
+#: app/_actions/register.js
+#, fuzzy
+msgid "This username isn't available."
+msgstr "Este nome de usuário não está disponível."
+
+#: app/_components/forms/basics.jsx
+#: app/_components/manageAudit.jsx
+#, fuzzy
+msgid "Time"
+msgstr "Horário"
+
+#: app/_components/challenge.jsx
+#, fuzzy
+msgid "To solve it:"
+msgstr "Para resolver:"
+
+#: app/_actions/register.js
+#, fuzzy
+msgid "Too many accounts have been created from your network recently. Please try again later."
+msgstr "Muitas contas foram criadas a partir da sua rede recentemente. Tente novamente mais tarde."
+
+#: app/_components/notAuthenticated.jsx
+#, fuzzy
+msgid "Try <0>logging in</0> or <1>signing up</1>."
+msgstr "Tente <0>fazer login</0> ou <1>se cadastrar</1>."
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Turn off authenticator app"
+msgstr "Desativar aplicativo autenticador"
+
+#: app/_actions/account.js
+#, fuzzy
+msgid "Turn off email sign-in codes (under Security) before removing your email address."
+msgstr "Desative os códigos de login por e-mail (em Segurança) antes de remover seu endereço de e-mail."
+
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "Turn off maintenance mode"
+msgstr "Desativar modo de manutenção"
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Turn on"
+msgstr "Ativar"
+
+#: app/_actions/security.js
+#, fuzzy
+msgid "Turn on an authenticator app or email codes to get backup codes."
+msgstr "Ative um aplicativo autenticador ou códigos por e-mail para obter códigos de backup."
+
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "Turn on maintenance mode"
+msgstr "Ativar modo de manutenção"
+
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "Turn on maintenance mode? Users will be logged out of the dashboard until it's turned off. Bots keep running."
+msgstr "Ativar o modo de manutenção? Os usuários serão desconectados do dashboard até que ele seja desativado. Os bots continuam funcionando."
+
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "Turn on maintenance mode…"
+msgstr "Ativar modo de manutenção…"
+
+#: app/_components/manageUsers.jsx
+#, fuzzy
+msgid "Two-step"
+msgstr "Duas etapas"
+
+#: app/_components/manage.jsx
+#: app/_components/manageEditUser.jsx
+#, fuzzy
+msgid "Two-step verification"
+msgstr "Verificação em duas etapas"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Two-step verification reset. Passkeys weren't changed."
+msgstr "Verificação em duas etapas redefinida. As chaves de acesso não foram alteradas."
+
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "Type"
+msgstr "Tipo"
+
+#: app/_components/forms/basics.jsx
+#, fuzzy
+msgid "Unit"
+msgstr "Unidade"
+
+#: app/_components/manageBots.jsx
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "Unlink"
+msgstr "Desvincular"
+
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "Unlink this bot from Signal? It stops sending and receiving messages. The phone will still list the linked device until it's removed in Signal's settings."
+msgstr "Desvincular este bot do Signal? Ele deixará de enviar e receber mensagens. O telefone continuará listando o dispositivo vinculado até que ele seja removido nas configurações do Signal."
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Unlinked. The phone still lists the linked device until it's removed in Signal's settings."
+msgstr "Desvinculado. O telefone continua listando o dispositivo vinculado até que ele seja removido nas configurações do Signal."
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "Update it regularly and inform the people using your service of any changes"
+msgstr "Atualize-a regularmente e informe as pessoas que usam seu serviço sobre quaisquer alterações"
+
+#: app/_components/edit.jsx
+#, fuzzy
+msgid "Updating your bot..."
+msgstr "Atualizando seu bot..."
+
+#: app/_components/forms/esim.jsx
+#, fuzzy
+msgid "Upload eSIM codes"
+msgstr "Enviar códigos de eSIM"
+
+#: app/_components/forms/vpn.jsx
+#, fuzzy
+msgid "Upload VPN codes"
+msgstr "Enviar códigos de VPN"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Use 4 to 32 letters and numbers."
+msgstr "Use de 4 a 32 letras e números."
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Use a description of at most 500 characters."
+msgstr "Use uma descrição de no máximo 500 caracteres."
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Use a name of at most 100 characters."
+msgstr "Use um nome de no máximo 100 caracteres."
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "Use simple language"
+msgstr "Use linguagem simples"
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Use this"
+msgstr "Usar este"
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Use your bot"
+msgstr "Use seu bot"
+
+#: app/_components/linkInstructions.jsx
+#, fuzzy
+msgid "Use your phone to scan the QR code."
+msgstr "Use seu telefone para escanear o código QR."
+
+#: app/_components/languageSelect.jsx
+#, fuzzy
+msgid "Used for the dashboard and the emails we send you."
+msgstr "Usado para o dashboard e para os e-mails que enviamos para você."
+
+#. placeholder {0}: notes.length ? `; ${notes.join(", ")}` : ""
+#: app/_actions/admin.js
+#, fuzzy
+msgid "User {name} created{0}."
+msgstr "Usuário {name} criado{0}."
+
+#: app/_components/manageAddUser.jsx
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "Username"
+msgstr "Nome de usuário"
+
+#: app/_components/forgotPassword.jsx
+#: app/_components/login.js
+#, fuzzy
+msgid "Username or email"
+msgstr "Nome de usuário ou e-mail"
+
+#: app/_components/signup.js
+#, fuzzy
+msgid "username.here"
+msgstr "nome.de.usuario"
+
+#: app/_components/manageAddUser.jsx
+#, fuzzy
+msgid "Usernames can't be changed later."
+msgstr "Os nomes de usuário não podem ser alterados depois."
+
+#: app/_components/manageEditUser.jsx
+#, fuzzy
+msgid "Usernames can't be changed: they're part of each bot's id."
+msgstr "Os nomes de usuário não podem ser alterados: eles fazem parte do id de cada bot."
+
+#: app/_components/manage.jsx
+#: app/_components/manage.jsx
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "Users"
+msgstr "Usuários"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Users saved."
+msgstr "Usuários salvos."
+
+#: app/_components/login.js
+#, fuzzy
+msgid "Verify"
+msgstr "Verificar"
+
+#: app/_components/botCard.jsx
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "View"
+msgstr "Ver"
+
+#: app/_components/manageUsers.jsx
+#, fuzzy
+msgid "View bots"
+msgstr "Ver bots"
+
+#: app/_components/botCard.jsx
+#, fuzzy
+msgid "View passcode"
+msgstr "Ver código de acesso"
+
+#: app/_components/forms/vpn.jsx
+#, fuzzy
+msgid "VPN Distributor"
+msgstr "Distribuidor de VPN"
+
+#. placeholder {0}: account.pendingEmail
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "Waiting for you to confirm {0}. Until then, your current email address stays in use."
+msgstr "Aguardando você confirmar {0}. Até lá, seu endereço de e-mail atual continua em uso."
+
+#: app/_components/challenge.jsx
+#, fuzzy
+msgid "We couldn't find that bot."
+msgstr "Não conseguimos encontrar esse bot."
+
+#: app/_actions/linkBot.js
+#, fuzzy
+msgid "We couldn't reach the Bitpart server. Please try again in a few minutes."
+msgstr "Não conseguimos acessar o servidor do Bitpart. Tente novamente em alguns minutos."
+
+#: app/_actions/account.js
+#, fuzzy
+msgid "We couldn't send a confirmation email right now. If you just requested one, wait a couple of minutes and try again."
+msgstr "Não conseguimos enviar um e-mail de confirmação agora. Se você acabou de solicitar um, aguarde alguns minutos e tente novamente."
+
+#: app/_components/drawer/tiplineMyData.js
+#, fuzzy
+msgid "We delete tips every [TIMEFRAME?]"
+msgstr "Apagamos as denúncias a cada [TIMEFRAME?]"
+
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "We'll send a confirmation link to the new address."
+msgstr "Enviaremos um link de confirmação para o novo endereço."
+
+#: app/_components/login.js
+#, fuzzy
+msgid "We've emailed you a code."
+msgstr "Enviamos um código para o seu e-mail."
+
+#. placeholder {0}: session?.user?.name
+#: app/_components/dashboard.jsx
+#, fuzzy
+msgid "Welcome, {0}"
+msgstr "Boas-vindas, {0}"
+
+#: app/_components/forms/helpdesk.jsx
+#, fuzzy
+msgid "What do people need help with?"
+msgstr "Com o que as pessoas precisam de ajuda?"
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "What happens after this period? <0>(For instance you may wish to delete data that is more than 6 months old; and set reminders so that you actually do so.)</0>"
+msgstr "O que acontece após esse período? <0>(Por exemplo, você pode querer apagar dados com mais de 6 meses e definir lembretes para realmente fazer isso.)</0>"
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "What information is being collected? <0>(For instance are your recording usernames and phone numbers? What are you doing with the contents of messages?)</0>"
+msgstr "Quais informações estão sendo coletadas? <0>(Por exemplo, você está registrando nomes de usuário e números de telefone? O que está fazendo com o conteúdo das mensagens?)</0>"
+
+#: app/_components/forms/vpn.jsx
+#, fuzzy
+msgid "What is the maximum number of codes a user can request at a time?"
+msgstr "Qual é o número máximo de códigos que um usuário pode solicitar de uma vez?"
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "What is the minimum data needed in order for us to provide the service <0>(Such as helpdesk support or to send an eSIM?)</0>"
+msgstr "Quais são os dados mínimos necessários para prestarmos o serviço <0>(como suporte de helpdesk ou envio de um eSIM)?</0>"
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "What kind of bot do you want to create?"
+msgstr "Que tipo de bot você quer criar?"
+
+#: app/_components/confirmation/broadcast.js
+#: app/_components/confirmation/esim.js
+#: app/_components/confirmation/helpdesk.js
+#: app/_components/confirmation/tipline.js
+#: app/_components/confirmation/vpn.js
+#, fuzzy
+msgid "What should I do now?"
+msgstr "O que devo fazer agora?"
+
+#: app/_components/challenge.jsx
+#, fuzzy
+msgid "When it's done, the page shows an \"Open Signal\" link. Don't click it. Instead, right-click it and choose \"Copy link\" (or \"Copy link address\")."
+msgstr "Quando terminar, a página mostrará um link \"Abrir Signal\". Não clique nele. Em vez disso, clique com o botão direito e escolha \"Copiar link\" (ou \"Copiar endereço do link\")."
+
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "While it's on, everyone except admins sees a maintenance page. Admins can still log in at /login."
+msgstr "Enquanto estiver ativado, todos, exceto admins, verão uma página de manutenção. Os admins ainda podem fazer login em /login."
+
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "Who can use it"
+msgstr "Quem pode usar"
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Why?"
+msgstr "Por quê?"
+
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "Write [passcode] where the bot's admin code goes; each bot gets its own. The CSML is checked with bitpart before it's saved."
+msgstr "Escreva [passcode] onde vai o código de admin do bot; cada bot recebe o seu. O CSML é verificado com o bitpart antes de ser salvo."
+
+#: app/_components/manageEditUser.jsx
+#, fuzzy
+msgid "Yes, do it"
+msgstr "Sim, continuar"
+
+#: app/_components/privacyConsent.jsx
+#, fuzzy
+msgid "Yes, I agree"
+msgstr "Sim, aceito"
+
+#: app/_components/notAuthenticated.jsx
+#, fuzzy
+msgid "You are not authorized to view this page."
+msgstr "Você não tem autorização para ver esta página."
+
+#: app/_components/edit.jsx
+#: app/_components/forms/summary.jsx
+#, fuzzy
+msgid "You can <0>return to My Bots</0>."
+msgstr "Você pode <0>voltar para Meus Bots</0>."
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "You can delete at most {MAX_DELETE} users at once."
+msgstr "Você pode apagar no máximo {MAX_DELETE} usuários de uma vez."
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "You can email at most {MAX_RECIPIENTS} users at once."
+msgstr "Você pode enviar e-mail para no máximo {MAX_RECIPIENTS} usuários de uma vez."
+
+#: app/_components/linkInstructions.jsx
+#, fuzzy
+msgid "You can find more information or troubleshoot by following <0>this link</0>."
+msgstr "Você pode encontrar mais informações ou resolver problemas acessando <0>este link</0>."
+
+#: app/_components/privacyConsent.jsx
+#, fuzzy
+msgid "You can read the <0>Terms of Use and Privacy Policy</0> here."
+msgstr "Você pode ler os <0>Termos de Uso e a Política de Privacidade</0> aqui."
+
+#: app/_components/verifyEmail.jsx
+#, fuzzy
+msgid "You can request a new link from your settings page."
+msgstr "Você pode solicitar um novo link na sua página de configurações."
+
+#: app/_components/botsList.jsx
+#, fuzzy
+msgid "You can send the word \"Admin\" to your bot at any time to enter the passcode and view your bot as an administrator in Signal."
+msgstr "Você pode enviar a palavra \"Admin\" ao seu bot a qualquer momento para informar o código de acesso e ver seu bot como administrador no Signal."
+
+#: app/_components/edit.jsx
+#: app/_components/forms/summary.jsx
+#, fuzzy
+msgid "You do not have access rights to view or edit this bot."
+msgstr "Você não tem permissão para ver ou editar este bot."
+
+#: app/_components/botsList.jsx
+#, fuzzy
+msgid "You do not have any bots. Click below to create one."
+msgstr "Você não tem nenhum bot. Clique abaixo para criar um."
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "You either have not consented to the privacy policy, or have reached the limit on how many bots a user may create."
+msgstr "Ou você não consentiu com a política de privacidade, ou atingiu o limite de bots que um usuário pode criar."
+
+#: app/_components/botsList.jsx
+#, fuzzy
+msgid "You have reached the limit on how many bots a user may create. Please delete a bot if you would like to create a new one."
+msgstr "Você atingiu o limite de bots que um usuário pode criar. Apague um bot se quiser criar um novo."
+
+#: app/_components/toastalert.js
+#, fuzzy
+msgid "You have successfully logged out"
+msgstr "Você saiu com sucesso"
+
+#: app/_actions/account.js
+#: app/_actions/account.js
+#: app/_actions/account.js
+#: app/_actions/account.js
+#, fuzzy
+msgid "You must be logged in to do this."
+msgstr "Você precisa estar logado para fazer isso."
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "You need a confirmed email address to get a test."
+msgstr "Você precisa de um endereço de e-mail confirmado para receber um teste."
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "You'll get backup codes when you turn on an authenticator app or email codes."
+msgstr "Você receberá códigos de backup ao ativar um aplicativo autenticador ou códigos por e-mail."
+
+#. placeholder {0}: bot.ownerUsername
+#: app/_components/edit.jsx
+#, fuzzy
+msgid "You're editing {0}'s bot as an admin."
+msgstr "Você está editando o bot de {0} como admin."
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid ""
+"You're getting this because bot problem emails are turned on for your Bitpart account. You can turn them off on your settings page:\n"
+"\n"
+"{link}"
+msgstr ""
+"Você está recebendo isto porque os e-mails sobre problemas com bots estão ativados na sua conta do Bitpart. Você pode desativá-los na sua página de configurações:\n"
+"\n"
+"{link}"
+
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "Your account has no email address. Without one, you won't be able to reset your password if you forget it."
+msgstr "Sua conta não tem endereço de e-mail. Sem um, você não poderá redefinir sua senha se a esquecer."
+
+#: app/_components/login.js
+#, fuzzy
+msgid "Your account has two-factor authentication on. Enter a code to finish signing in."
+msgstr "Sua conta tem a autenticação de dois fatores ativada. Informe um código para concluir o login."
+
+#: app/_components/login.js
+#, fuzzy
+msgid "Your account needs a second factor, but none can be used. Contact us at contact@bitp.art."
+msgstr "Sua conta precisa de um segundo fator, mas nenhum pode ser usado. Entre em contato conosco em contact@bitp.art."
+
+#: app/_actions/security.js
+#, fuzzy
+msgid "Your authenticator app is off."
+msgstr "Seu aplicativo autenticador está desativado."
+
+#: app/_actions/security.js
+#, fuzzy
+msgid "Your authenticator app is on."
+msgstr "Seu aplicativo autenticador está ativado."
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Your backup codes"
+msgstr "Seus códigos de backup"
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid "Your Bitpart bot \"{name}\" couldn't send a message"
+msgstr "Seu bot do Bitpart \"{name}\" não conseguiu enviar uma mensagem"
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid "Your Bitpart bot \"{name}\" is being rate limited by Signal"
+msgstr "Seu bot do Bitpart \"{name}\" está com envio limitado pelo Signal"
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid "Your Bitpart bot \"{name}\" is no longer linked to Signal"
+msgstr "Seu bot do Bitpart \"{name}\" não está mais vinculado ao Signal"
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid "Your Bitpart bot \"{name}\" needs a captcha solved"
+msgstr "Seu bot do Bitpart \"{name}\" precisa que um captcha seja resolvido"
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid "Your Bitpart email address was changed"
+msgstr "Seu endereço de e-mail do Bitpart foi alterado"
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid "Your Bitpart password was changed"
+msgstr "Sua senha do Bitpart foi alterada"
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid "Your Bitpart sign-in code"
+msgstr "Seu código de login do Bitpart"
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid ""
+"Your bot \"{name}\" failed the last time it tried to send a message on Signal.\n"
+"\n"
+"If this keeps happening, check the bot's status on My Bots, and try re-linking it:\n"
+"\n"
+"{link}"
+msgstr ""
+"Seu bot \"{name}\" falhou na última vez que tentou enviar uma mensagem no Signal.\n"
+"\n"
+"Se isso continuar acontecendo, verifique o status do bot em Meus Bots e tente vinculá-lo novamente:\n"
+"\n"
+"{link}"
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid ""
+"Your bot \"{name}\" has stopped being linked to its Signal account, so it can't send or receive messages.\n"
+"\n"
+"To fix this, open My Bots and choose \"Re-link this bot\" on the bot's card, then scan the QR code with Signal:\n"
+"\n"
+"{link}"
+msgstr ""
+"Seu bot \"{name}\" deixou de estar vinculado à sua conta do Signal, então não pode enviar nem receber mensagens.\n"
+"\n"
+"Para corrigir isso, abra Meus Bots e escolha \"Vincular este bot novamente\" no cartão do bot; depois, escaneie o código QR com o Signal:\n"
+"\n"
+"{link}"
+
+#. placeholder {0}: created.passcode
+#: app/_components/customCreate.jsx
+#, fuzzy
+msgid "Your bot's admin code is <0>{0}</0>. You can also find it in My Bots."
+msgstr "O código de admin do seu bot é <0>{0}</0>. Você também pode encontrá-lo em Meus Bots."
+
+#: app/_components/confirmation/broadcast.js
+#, fuzzy
+msgid "Your broadcast channel has now been created!"
+msgstr "Seu canal de transmissão foi criado!"
+
+#: app/_actions/account.js
+#, fuzzy
+msgid "Your email address has been removed."
+msgstr "Seu endereço de e-mail foi removido."
+
+#: app/_components/confirmation/esim.js
+#, fuzzy
+msgid "Your eSIM distribution bot has now been created!"
+msgstr "Seu bot de distribuição de eSIM foi criado!"
+
+#: app/_components/forms/summary.jsx
+#, fuzzy
+msgid "Your form has some errors. Please go back and fix the following fields before submitting this form:"
+msgstr "Seu formulário tem alguns erros. Volte e corrija os seguintes campos antes de enviar este formulário:"
+
+#: app/_components/confirmation/helpdesk.js
+#, fuzzy
+msgid "Your helpdesk bot has now been created!"
+msgstr "Seu bot de helpdesk foi criado!"
+
+#: app/_components/confirmation/tipline.js
+#, fuzzy
+msgid "Your tipline bot has now been created!"
+msgstr "Sua tipline foi criada!"
+
+#: app/_components/confirmation/vpn.js
+#, fuzzy
+msgid "Your VPN code distribution bot has now been created!"
+msgstr "Seu bot de distribuição de códigos de VPN foi criado!"

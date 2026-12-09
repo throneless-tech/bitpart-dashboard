@@ -8,6 +8,12 @@ import { pickTranslatable } from "@/app/_lib/translatableFields";
 export const LANGUAGE_ENDONYMS = {
   en: "English",
   es: "Español",
+  fr: "Français",
+  "pt-BR": "Português (Brasil)",
+  ar: "العربية",
+  "sr-Cyrl": "Српски (ћирилица)",
+  "sr-Latn": "Srpski (latinica)",
+  my: "မြန်မာ",
   "ar-XB": "Pseudo RTL",
 };
 

@@ -1059,7 +1059,7 @@ msgid ""
 "\n"
 "Reply with 'FAQ' to go back to the list of questions, or type your question:"
 msgstr ""
-"Entendemos que tienes una pregunta que no está cubierta arriba.\n"
+"Entendemos que tienes una pregunta que no aparece arriba.\n"
 "  \n"
 "Ten en cuenta que, si tenemos el reenvío configurado, tu pregunta se reenviará a las cuentas de Signal de miembros del equipo.\n"
 "\n"
@@ -1330,7 +1330,7 @@ msgstr ""
 "\n"
 "[languageList]\n"
 "\n"
-"Di 'idioma' en cualquier momento para volver a este menú."
+"Escribe 'idioma' en cualquier momento para volver a este menú."
 
 #: csml/tipline.csml
 #, fuzzy
@@ -1456,7 +1456,7 @@ msgid ""
 msgstr ""
 "Gracias. Nuestro equipo revisará tu denuncia y valorará si es adecuada para nuestro medio.\n"
 "  \n"
-"Puede que queramos hacerte un seguimiento. ¿Nos das permiso para que alguien del equipo te contacte? Puedes responder sí o no."
+"Puede que queramos ponernos en contacto contigo más adelante. ¿Nos das permiso para que alguien del equipo te contacte? Puedes responder sí o no."
 
 #: csml/tipline.csml
 #, fuzzy
@@ -1700,7 +1700,7 @@ msgstr ""
 #, fuzzy
 msgctxt "vpn"
 msgid "Reply with 'help' to see the list of questions again. You can also say 'End' or 'Delete'"
-msgstr "Responde 'ayuda' para volver a ver la lista de preguntas. También puedes decir 'Fin' o 'Borrar'"
+msgstr "Responde 'ayuda' para volver a ver la lista de preguntas. También puedes escribir 'Fin' o 'Borrar'"
 
 #: csml/vpn.csml
 #, fuzzy
@@ -1930,5 +1930,5 @@ msgstr "Tu información se ha borrado del sistema del bot y ya no recibirás men
 #, fuzzy
 msgctxt "vpn"
 msgid "Your request will be flagged with the team, who will be in touch as soon as possible (this may take up to [responseTime]) through another Signal account. Is there any additional information you would like to share? Please share now, or reply with 'No' if not."
-msgstr "Tu solicitud se enviará al equipo, que se pondrá en contacto contigo lo antes posible (puede tardar hasta [responseTime]) desde otra cuenta de Signal. ¿Quieres compartir alguna información más? Compártela ahora, o responde 'No' si no."
+msgstr "Tu solicitud se enviará al equipo, que se pondrá en contacto contigo lo antes posible (puede tardar hasta [responseTime]) desde otra cuenta de Signal. ¿Quieres compartir alguna información más? Compártela ahora, o responde 'No' si no quieres añadir nada."
 

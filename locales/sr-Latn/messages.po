@@ -1,0 +1,3002 @@
+# Machine translation for testing only — replace before production.
+msgid ""
+msgstr ""
+"POT-Creation-Date: 2026-12-09 22:48+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=utf-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"X-Generator: @lingui/cli\n"
+"Language: sr-Latn\n"
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"PO-Revision-Date: \n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Plural-Forms: \n"
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid " The bot will try again after {time}."
+msgstr " Bot će pokušati ponovo nakon {time}."
+
+#: app/_components/forms/fileUpload.jsx
+#, fuzzy
+msgid ".csv files only accepted"
+msgstr "Prihvataju se samo .csv datoteke"
+
+#: app/_components/forms/summary.jsx
+#, fuzzy
+msgid "(Uploaded)"
+msgstr "(Otpremljeno)"
+
+#. placeholder {0}: template._count.bots
+#: app/_actions/admin.js
+#, fuzzy
+msgid "{0} bots use this template. Delete them first."
+msgstr "{0} botova koristi ovaj šablon. Prvo ih obriši."
+
+#. placeholder {0}: server.latencyMs
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "{0} ms"
+msgstr "{0} ms"
+
+#. placeholder {0}: selected.length
+#. placeholder {0}: selection.selected.length
+#: app/_components/manageBots.jsx
+#: app/_components/manageTemplates.jsx
+#: app/_components/manageUsers.jsx
+#, fuzzy
+msgid "{0} selected"
+msgstr "Izabrano: {0}"
+
+#. placeholder {0}: security.backupCodesRemaining
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "{0} unused backup codes left."
+msgstr "Preostalo neiskorišćenih rezervnih kodova: {0}."
+
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "{bots} bots use this template, so it can't be deleted."
+msgstr "{bots} botova koristi ovaj šablon, pa ne može da se obriše."
+
+#: app/_components/manageAudit.jsx
+#: app/_components/manageBots.jsx
+#: app/_components/manageUsers.jsx
+#, fuzzy
+msgid "{label}: any"
+msgstr "{label}: bilo šta"
+
+#: app/_components/managePager.jsx
+#, fuzzy
+msgid "{option} per page"
+msgstr "{option} po stranici"
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "<0>Your data policy<1/></0>If you are part of an organization that has a privacy policy or data policy, include a <2> brief </2> few lines summarising it in <3> plain language </3> and link to the full policy."
+msgstr "<0>Tvoja politika podataka<1/></0>Ako si deo organizacije koja ima politiku privatnosti ili politiku podataka, uključi <2> kratak </2> sažetak od nekoliko redova <3> jednostavnim jezikom </3> i link ka celoj politici."
+
+#: app/_lib/forms.js
+#, fuzzy
+msgid "A length of time is required"
+msgstr "Potrebno je trajanje"
+
+#: app/_lib/forms.js
+#, fuzzy
+msgid "A location is required"
+msgstr "Potrebna je lokacija"
+
+#: app/_lib/forms.js
+#, fuzzy
+msgid "A problem is required"
+msgstr "Potreban je problem"
+
+#: app/_lib/forms.js
+#, fuzzy
+msgid "A referral or emergency contact person or place is required"
+msgstr "Potrebna je osoba ili mesto za upućivanje ili hitni kontakt"
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "a right to edit and access their own information;"
+msgstr "pravo da menjaju i pristupaju svojim podacima;"
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "a right to privacy;"
+msgstr "pravo na privatnost;"
+
+#: app/_lib/forms.js
+#, fuzzy
+msgid "A solution is required"
+msgstr "Potrebno je rešenje"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "A template with this name already exists."
+msgstr "Šablon sa ovim nazivom već postoji."
+
+#: app/_actions/register.js
+#, fuzzy
+msgid "A user with these credentials already exists."
+msgstr "Korisnik sa ovim podacima za prijavu već postoji."
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "A user with this username or email already exists."
+msgstr "Korisnik sa ovim korisničkim imenom ili imejlom već postoji."
+
+#: app/_components/forms/broadcast.jsx
+#: app/_components/forms/esim.jsx
+#: app/_components/forms/helpdesk.jsx
+#: app/_components/forms/vpn.jsx
+#, fuzzy
+msgid "About"
+msgstr "O nama"
+
+#: app/_components/header.js
+#, fuzzy
+msgid "About Us"
+msgstr "O nama"
+
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "Account"
+msgstr "Nalog"
+
+#: app/_components/manageAudit.jsx
+#: app/_components/manageAudit.jsx
+#, fuzzy
+msgid "Action"
+msgstr "Radnja"
+
+#: app/_components/forms/esim.jsx
+#: app/_components/forms/vpn.jsx
+#, fuzzy
+msgid "Activation instructions"
+msgstr "Uputstva za aktivaciju"
+
+#: app/_components/languageTabs.jsx
+#, fuzzy
+msgid "Add a language"
+msgstr "Dodaj jezik"
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Add a passkey"
+msgstr "Dodaj pristupni ključ"
+
+#: app/_components/forms/broadcast.jsx
+#, fuzzy
+msgid "Add a phone number, Signal username, or email that a person should contact if they need assistance with an issue not covered in the menu or FAQ."
+msgstr "Dodaj broj telefona, Signal korisničko ime ili imejl koji osoba treba da kontaktira ako joj je potrebna pomoć oko pitanja koje nije obuhvaćeno menijem ili čestim pitanjima."
+
+#: app/_components/forms/helpdesk.jsx
+#, fuzzy
+msgid "Add a phone number, Signal username, or link to a service that a person should contact if they need emergency assistance. For example, this could be emergency services or your work phone. It depends on your helpdesk as to what is appropriate."
+msgstr "Dodaj broj telefona, Signal korisničko ime ili link ka službi koju osoba treba da kontaktira ako joj je potrebna hitna pomoć. Na primer, to mogu biti hitne službe ili tvoj poslovni telefon. Šta je prikladno zavisi od tvog helpdeska."
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Add an email address to send a reset link, or set a password."
+msgstr "Dodaj imejl adresu za slanje linka za resetovanje ili postavi lozinku."
+
+#: app/_actions/account.js
+#, fuzzy
+msgid "Add an email address to turn on notifications."
+msgstr "Dodaj imejl adresu da uključiš obaveštenja."
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Add and confirm an email address above to use email sign-in codes."
+msgstr "Dodaj i potvrdi imejl adresu iznad da bi koristio kodove za prijavu putem imejla."
+
+#: app/_actions/security.js
+#, fuzzy
+msgid "Add and confirm an email address before turning on email sign-in codes."
+msgstr "Dodaj i potvrdi imejl adresu pre nego što uključiš kodove za prijavu putem imejla."
+
+#: app/_components/forms/broadcast.jsx
+#: app/_components/forms/helpdesk.jsx
+#: app/_components/forms/vpn.jsx
+#, fuzzy
+msgid "Add FAQ"
+msgstr "Dodaj česta pitanja"
+
+#: app/_components/languageTabs.jsx
+#, fuzzy
+msgid "Add language"
+msgstr "Dodaj jezik"
+
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "Add template"
+msgstr "Dodaj šablon"
+
+#: app/_components/manageAddUser.jsx
+#: app/_components/manageUsers.jsx
+#, fuzzy
+msgid "Add user"
+msgstr "Dodaj korisnika"
+
+#. placeholder {0}: new Date(passkey.createdAt).toLocaleDateString()
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "added {0}"
+msgstr "dodato {0}"
+
+#: app/_components/manageUsers.jsx
+#, fuzzy
+msgid "admin"
+msgstr "admin"
+
+#: app/_components/manageAudit.jsx
+#: app/_components/manageAudit.jsx
+#, fuzzy
+msgid "Admin"
+msgstr "Admin"
+
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "Admin code"
+msgstr "Admin kod"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Admin code changed and the bot re-saved."
+msgstr "Admin kod je promenjen i bot je ponovo sačuvan."
+
+#: app/_components/needsSecondFactor.jsx
+#, fuzzy
+msgid "Admin tools need two-step verification. Set up an authenticator app, email codes or a passkey first."
+msgstr "Admin alati zahtevaju verifikaciju u dva koraka. Prvo podesi aplikaciju za autentifikaciju, kodove putem imejla ili pristupni ključ."
+
+#: app/_components/privacyConsent.jsx
+#, fuzzy
+msgid "Agree to Terms of Use and Privacy Policy here"
+msgstr "Prihvati Uslove korišćenja i Politiku privatnosti ovde"
+
+#: app/_lib/forms.js
+#, fuzzy
+msgid "An amount is required"
+msgstr "Potreban je iznos"
+
+#: app/_actions/security.js
+#, fuzzy
+msgid "An authenticator app is already set up."
+msgstr "Aplikacija za autentifikaciju je već podešena."
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "An explanation of why collecting any personal data is required."
+msgstr "Objašnjenje zašto je potrebno prikupljanje bilo kakvih ličnih podataka."
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "and a right to be forgotten (i.e. to erase their data)."
+msgstr "i pravo na zaborav (tj. na brisanje svojih podataka)."
+
+#: app/_components/forms/broadcast.jsx
+#: app/_components/forms/helpdesk.jsx
+#: app/_components/forms/vpn.jsx
+#, fuzzy
+msgid "Answer"
+msgstr "Odgovor"
+
+#: app/_lib/forms.js
+#, fuzzy
+msgid "Answer is required"
+msgstr "Odgovor je obavezan"
+
+#: app/_components/forms/esim.jsx
+#: app/_components/forms/helpdesk.jsx
+#: app/_components/forms/tipline.jsx
+#, fuzzy
+msgid "Anyone interacting or using your bot will be able to send the bot 'My data' to access this information. Customize the above text to reflect your organization's data rights policy."
+msgstr "Svako ko komunicira sa tvojim botom ili ga koristi moći će da pošalje botu 'Moji podaci' da bi pristupio ovim informacijama. Prilagodi gornji tekst tako da odražava politiku prava na podatke tvoje organizacije."
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Anyone who has consented to receive messages from your bot will be able to request to see a menu, which offers them the option to learn about the bot. Fill out these sections below to customize the text."
+msgstr "Svako ko je pristao da prima poruke od tvog bota moći će da zatraži meni, koji im nudi mogućnost da saznaju više o botu. Popuni odeljke ispod da prilagodiš tekst."
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Ask for a code as well as your password when you log in. You can use an authenticator app, codes sent to your email, or both."
+msgstr "Traži kod uz lozinku prilikom prijave. Možeš da koristiš aplikaciju za autentifikaciju, kodove poslate na tvoj imejl ili oboje."
+
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "Assign to users"
+msgstr "Dodeli korisnicima"
+
+#: app/_components/manageAddUser.jsx
+#: app/_components/resetPassword.jsx
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "At least {MIN_PASSWORD_LENGTH} characters."
+msgstr "Najmanje {MIN_PASSWORD_LENGTH} karaktera."
+
+#: app/_components/signup.js
+#, fuzzy
+msgid "At least {MIN_PASSWORD_LENGTH} characters. A few random words strung together make a strong password that's easy to remember."
+msgstr "Najmanje {MIN_PASSWORD_LENGTH} karaktera. Nekoliko nasumičnih reči spojenih zajedno čini jaku lozinku koju je lako zapamtiti."
+
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "Audit log"
+msgstr "Dnevnik revizije"
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Authenticator app"
+msgstr "Aplikacija za autentifikaciju"
+
+#: app/_components/signup.js
+#: app/_components/signup.js
+#, fuzzy
+msgid "AVeryGoodPassword"
+msgstr "VeomaDobraLozinka"
+
+#: app/_components/forgotPassword.jsx
+#, fuzzy
+msgid "Back to login"
+msgstr "Nazad na prijavu"
+
+#: app/_components/challenge.jsx
+#, fuzzy
+msgid "Back to My Bots"
+msgstr "Nazad na Moje botove"
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Backup codes"
+msgstr "Rezervni kodovi"
+
+#: app/_components/header.js
+#, fuzzy
+msgid "Bitpart"
+msgstr "Bitpart"
+
+#: app/(new)/layout.js
+#: app/(returning)/layout.js
+#: app/layout.js
+#, fuzzy
+msgid "Bitpart is a one-to-many messaging tool that plugs into Signal. It was designed with rights defenders, activists and journalists operating in risky or repressive environments, and is intended for anyone needing to communicate with a large network safely over Signal."
+msgstr "Bitpart je alat za slanje poruka jednog ka mnogima koji se povezuje sa Signal-om. Osmišljen je za branioce ljudskih prava, aktiviste i novinare koji rade u rizičnim ili represivnim okruženjima, i namenjen je svima kojima je potrebno da bezbedno komuniciraju sa velikom mrežom putem Signal-a."
+
+#. placeholder {0}: validation.error
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Bitpart rejected the CSML: {0}"
+msgstr "Bitpart je odbio CSML: {0}"
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "Bitpart seeks to minimize the amount of personal information that is collected from you and works to promptly delete that data once it is no longer required. For instance, after you finish a conversation <0> [after X days] </0> we will delete your data from our system."
+msgstr "Bitpart nastoji da svede na najmanju meru količinu ličnih podataka koji se prikupljaju od tebe i trudi se da te podatke brzo obriše kada više nisu potrebni. Na primer, nakon što završiš razgovor <0> [after X days] </0> obrisaćemo tvoje podatke iz našeg sistema."
+
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "BITPART_SERVER_HOSTS is not set."
+msgstr "BITPART_SERVER_HOSTS nije podešen."
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "Bitpart's data policy"
+msgstr "Bitpart politika podataka"
+
+#: app/_components/manageEditUser.jsx
+#, fuzzy
+msgid "Bot limit"
+msgstr "Ograničenje broja botova"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Bot limit saved."
+msgstr "Ograničenje broja botova je sačuvano."
+
+#: app/_components/forms/basics.jsx
+#, fuzzy
+msgid "Bot name"
+msgstr "Naziv bota"
+
+#: app/_lib/forms.js
+#, fuzzy
+msgid "Bot name is required"
+msgstr "Naziv bota je obavezan"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Bot re-saved to bitpart."
+msgstr "Bot je ponovo sačuvan u bitpart."
+
+#: app/_components/edit.jsx
+#, fuzzy
+msgid "Bot specifics"
+msgstr "Detalji bota"
+
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "Bot status"
+msgstr "Status bota"
+
+#: app/_components/manage.jsx
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "Bots"
+msgstr "Botovi"
+
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "Bots by type"
+msgstr "Botovi po tipu"
+
+#. placeholder {0}: bots.owners.join(", ")
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "Bots owned by {0}"
+msgstr "Botovi korisnika {0}"
+
+#: app/_components/forms/broadcast.jsx
+#, fuzzy
+msgid "Broadcast channel"
+msgstr "Kanal za emitovanje"
+
+#: app/_components/edit.jsx
+#: app/_components/manage.jsx
+#: app/_components/manageBots.jsx
+#: app/_components/manageBulk.jsx
+#: app/_components/manageDeleteUsers.jsx
+#: app/_components/manageEditUser.jsx
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "Cancel"
+msgstr "Otkaži"
+
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "Cancel email change"
+msgstr "Otkaži promenu imejla"
+
+#: app/_components/challenge.jsx
+#, fuzzy
+msgid "Captcha link"
+msgstr "Captcha link"
+
+#: app/_actions/linkBot.js
+#, fuzzy
+msgid "Captcha submitted. Your bot should be able to send messages again shortly."
+msgstr "Captcha je poslata. Tvoj bot bi uskoro trebalo ponovo da može da šalje poruke."
+
+#: app/_components/challenge.jsx
+#, fuzzy
+msgid "Captchas expire quickly, so paste the link straight away. If Signal rejects it, solve a new one."
+msgstr "Captcha brzo ističe, pa odmah nalepi link. Ako ga Signal odbije, reši novu."
+
+#: app/_components/manageEditUser.jsx
+#, fuzzy
+msgid "Change"
+msgstr "Promeni"
+
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "Change password"
+msgstr "Promeni lozinku"
+
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "Changing your password logs you out on every device, including this one."
+msgstr "Promena lozinke te odjavljuje na svakom uređaju, uključujući i ovaj."
+
+#: app/_components/botLinkStatus.jsx
+#, fuzzy
+msgid "Checking Signal status..."
+msgstr "Provera Signal statusa..."
+
+#: app/_lib/forms.js
+#, fuzzy
+msgid "Choose a bot type"
+msgstr "Izaberi tip bota"
+
+#: app/_components/languageTabs.jsx
+#, fuzzy
+msgid "Choose a language"
+msgstr "Izaberi jezik"
+
+#: app/_components/resetPassword.jsx
+#, fuzzy
+msgid "Choose a new password"
+msgstr "Izaberi novu lozinku"
+
+#: app/_components/signup.js
+#, fuzzy
+msgid "Choose a password"
+msgstr "Izaberi lozinku"
+
+#: app/(new)/signup/page.js
+#, fuzzy
+msgid "Choose a unique username and password, and store this somewhere safe. If you need to change your password, email us: <0>contact@bitp.art</0>"
+msgstr "Izaberi jedinstveno korisničko ime i lozinku i sačuvaj ih negde na bezbednom mestu. Ako treba da promeniš lozinku, piši nam: <0>contact@bitp.art</0>"
+
+#: app/_components/signup.js
+#, fuzzy
+msgid "Choose a username"
+msgstr "Izaberi korisničko ime"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Choose some users to delete."
+msgstr "Izaberi korisnike za brisanje."
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Choose some users."
+msgstr "Izaberi korisnike."
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Choose your bot type"
+msgstr "Izaberi tip svog bota"
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Choose your bot type:"
+msgstr "Izaberi tip svog bota:"
+
+#: app/_components/manageSearch.jsx
+#, fuzzy
+msgid "Clear search"
+msgstr "Obriši pretragu"
+
+#: app/_components/manageBots.jsx
+#: app/_components/manageTemplates.jsx
+#: app/_components/manageUsers.jsx
+#, fuzzy
+msgid "Clear selection"
+msgstr "Poništi izbor"
+
+#: app/_components/manageAddUser.jsx
+#: app/_components/manageBulk.jsx
+#: app/_components/manageDeleteUsers.jsx
+#: app/_components/manageEmailUsers.jsx
+#, fuzzy
+msgid "Close"
+msgstr "Zatvori"
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Code"
+msgstr "Kod"
+
+#: app/_components/verifyEmail.jsx
+#, fuzzy
+msgid "Confirm email address"
+msgstr "Potvrdi imejl adresu"
+
+#: app/_components/resetPassword.jsx
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "Confirm new password"
+msgstr "Potvrdi novu lozinku"
+
+#: app/_components/manageAddUser.jsx
+#: app/_components/signup.js
+#, fuzzy
+msgid "Confirm password"
+msgstr "Potvrdi lozinku"
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid "Confirm your Bitpart email address"
+msgstr "Potvrdi svoju Bitpart imejl adresu"
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Confirm your data"
+msgstr "Potvrdi svoje podatke"
+
+#: app/_actions/account.js
+#, fuzzy
+msgid "Confirmation email sent. Check your inbox."
+msgstr "Imejl za potvrdu je poslat. Proveri prijemno sanduče."
+
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "Confirmed email"
+msgstr "Potvrđen imejl"
+
+#: app/_components/createFlow.jsx
+#: app/_components/customCreate.jsx
+#, fuzzy
+msgid "Connect Bitpart to Signal"
+msgstr "Poveži Bitpart sa Signal-om"
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Connect your bot"
+msgstr "Poveži svog bota"
+
+#: app/_components/privacyConsent.jsx
+#, fuzzy
+msgid "Consent to Terms of Use and Privacy Policy"
+msgstr "Pristanak na Uslove korišćenja i Politiku privatnosti"
+
+#: app/_components/forms/broadcast.jsx
+#, fuzzy
+msgid "Contact"
+msgstr "Kontakt"
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "Contact us at <0>contact@bitp.art</0> with any questions"
+msgstr "Kontaktiraj nas na <0>contact@bitp.art</0> ako imaš pitanja"
+
+#: app/_actions/security.js
+#, fuzzy
+msgid "Couldn't remove that passkey."
+msgstr "Nije moguće ukloniti taj pristupni ključ."
+
+#: app/_actions/security.js
+#, fuzzy
+msgid "Couldn't rename that passkey."
+msgstr "Nije moguće preimenovati taj pristupni ključ."
+
+#: app/_components/login.js
+#, fuzzy
+msgid "Couldn't send a code. Try again shortly."
+msgstr "Nije moguće poslati kod. Pokušaj ponovo uskoro."
+
+#: app/_components/login.js
+#, fuzzy
+msgid "Couldn't sign in with a passkey."
+msgstr "Nije moguće prijaviti se pristupnim ključem."
+
+#: app/_components/botsList.jsx
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Create a new bot"
+msgstr "Napravi novog bota"
+
+#: app/_components/customCreate.jsx
+#, fuzzy
+msgid "Create bot"
+msgstr "Napravi bota"
+
+#: app/_components/manageAddUser.jsx
+#, fuzzy
+msgid "Create user"
+msgstr "Napravi korisnika"
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Creating your bot..."
+msgstr "Pravljenje tvog bota..."
+
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "CSML"
+msgstr "CSML"
+
+#: app/_components/securitySettings.jsx
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "Current password"
+msgstr "Trenutna lozinka"
+
+#: app/_components/forms/basics.jsx
+#, fuzzy
+msgid "Custom"
+msgstr "Prilagođeno"
+
+#: app/_components/manageEditUser.jsx
+#, fuzzy
+msgid "Custom bot templates"
+msgstr "Prilagođeni šabloni botova"
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Customize your bot"
+msgstr "Prilagodi svog bota"
+
+#: app/_components/forms/helpdesk.jsx
+#, fuzzy
+msgid "Data retention policy"
+msgstr "Politika čuvanja podataka"
+
+#: app/_components/forms/esim.jsx
+#: app/_components/forms/helpdesk.jsx
+#: app/_components/forms/tipline.jsx
+#, fuzzy
+msgid "Data rights"
+msgstr "Prava na podatke"
+
+#: app/_components/languageTabs.jsx
+#, fuzzy
+msgid "Default language"
+msgstr "Podrazumevani jezik"
+
+#: app/_components/botCard.jsx
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "Delete"
+msgstr "Obriši"
+
+#: app/_components/manageBots.jsx
+#: app/_components/manageTemplates.jsx
+#: app/_components/manageUsers.jsx
+#, fuzzy
+msgid "Delete selected"
+msgstr "Obriši izabrano"
+
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "Delete template"
+msgstr "Obriši šablon"
+
+#: app/_components/manageDeleteUsers.jsx
+#, fuzzy
+msgid "Delete users"
+msgstr "Obriši korisnike"
+
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "Delete…"
+msgstr "Obriši…"
+
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "Description"
+msgstr "Opis"
+
+#: app/_lib/forms.js
+#, fuzzy
+msgid "Description is required"
+msgstr "Opis je obavezan"
+
+#: app/_components/manageAudit.jsx
+#, fuzzy
+msgid "Details"
+msgstr "Detalji"
+
+#: app/_components/forms/basics.jsx
+#: app/_components/forms/basics.jsx
+#, fuzzy
+msgid "Disappearing messages"
+msgstr "Nestajuće poruke"
+
+#: app/_components/privacyConsent.jsx
+#, fuzzy
+msgid "Do you agree to the Terms of Use and Privacy Policy?"
+msgstr "Da li prihvataš Uslove korišćenja i Politiku privatnosti?"
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Does the above information look correct? If not, go back and update it. If so, click \"Submit\" to create your bot. You will be able to edit your bot again later if needed."
+msgstr "Da li gore navedene informacije izgledaju tačno? Ako nisu, vrati se i ažuriraj ih. Ako jesu, klikni „Pošalji“ da napraviš svog bota. Kasnije ćeš moći ponovo da uređuješ bota ako bude potrebno."
+
+#: app/_components/login.js
+#, fuzzy
+msgid "Don't have an account? <0>Create one here</0>."
+msgstr "Nemaš nalog? <0>Napravi ga ovde</0>."
+
+#: app/_components/header.js
+#: app/_components/header.js
+#, fuzzy
+msgid "Donate"
+msgstr "Doniraj"
+
+#: app/_components/botLinkStatus.jsx
+#: app/_components/forms/summary.jsx
+#, fuzzy
+msgid "Done"
+msgstr "Gotovo"
+
+#: app/_components/forms/esim.jsx
+#: app/_components/forms/vpn.jsx
+#, fuzzy
+msgid "Download template"
+msgstr "Preuzmi šablon"
+
+#: app/_components/forms/fileUpload.jsx
+#, fuzzy
+msgid "Drag and drop files or click here to upload"
+msgstr "Prevuci i ispusti datoteke ili klikni ovde za otpremanje"
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "e.g. My laptop"
+msgstr "npr. Moj laptop"
+
+#: app/_components/manageEmailUsers.jsx
+#, fuzzy
+msgid "Each person gets their own email, starting \"Hi username,\"."
+msgstr "Svaka osoba dobija svoj imejl koji počinje sa „Zdravo, korisničko ime,“."
+
+#: app/_components/botCard.jsx
+#: app/_components/forms/summary.jsx
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "Edit"
+msgstr "Uredi"
+
+#. placeholder {0}: bot?.botName
+#: app/_components/edit.jsx
+#, fuzzy
+msgid "Edit {0}"
+msgstr "Uredi {0}"
+
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "Edit fields"
+msgstr "Uredi polja"
+
+#: app/_components/manageEditUser.jsx
+#: app/_components/manageUsers.jsx
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "Email"
+msgstr "Imejl"
+
+#: app/_components/manageAddUser.jsx
+#, fuzzy
+msgid "Email (optional)"
+msgstr "Imejl (opciono)"
+
+#: app/_components/manageAddUser.jsx
+#, fuzzy
+msgid "Email a reset link"
+msgstr "Pošalji link za resetovanje imejlom"
+
+#: app/_actions/account.js
+#, fuzzy
+msgid "Email change cancelled."
+msgstr "Promena imejla je otkazana."
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Email codes"
+msgstr "Kodovi putem imejla"
+
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "Email me when one of my bots has a problem"
+msgstr "Pošalji mi imejl kada neki od mojih botova ima problem"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Email removed."
+msgstr "Imejl je uklonjen."
+
+#: app/_components/manageUsers.jsx
+#, fuzzy
+msgid "Email selected"
+msgstr "Pošalji imejl izabranima"
+
+#: app/_components/manageEmailUsers.jsx
+#, fuzzy
+msgid "Email selected users"
+msgstr "Pošalji imejl izabranim korisnicima"
+
+#: app/_actions/security.js
+#, fuzzy
+msgid "Email sign-in codes are already off."
+msgstr "Kodovi za prijavu putem imejla su već isključeni."
+
+#: app/_actions/security.js
+#, fuzzy
+msgid "Email sign-in codes are already on."
+msgstr "Kodovi za prijavu putem imejla su već uključeni."
+
+#: app/_actions/security.js
+#, fuzzy
+msgid "Email sign-in codes are off."
+msgstr "Kodovi za prijavu putem imejla su isključeni."
+
+#: app/_actions/security.js
+#, fuzzy
+msgid "Email sign-in codes are on."
+msgstr "Kodovi za prijavu putem imejla su uključeni."
+
+#: app/_components/settings.jsx
+#: app/_components/signup.js
+#, fuzzy
+msgid "email@mail.org"
+msgstr "email@mail.org"
+
+#: app/_components/forms/helpdesk.jsx
+#, fuzzy
+msgid "Emergency support contact"
+msgstr "Kontakt za hitnu podršku"
+
+#: app/_components/manageEditUser.jsx
+#, fuzzy
+msgid "End all sessions"
+msgstr "Završi sve sesije"
+
+#: app/_lib/forms.js
+#: app/_lib/forms.js
+#, fuzzy
+msgid "Enter a length of time, in hours, days or weeks etc."
+msgstr "Unesi trajanje, u satima, danima, nedeljama itd."
+
+#: app/_actions/admin.js
+#: app/_actions/security.js
+#, fuzzy
+msgid "Enter a name."
+msgstr "Unesi ime."
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Enter a subject and a message."
+msgstr "Unesi naslov i poruku."
+
+#: app/_lib/forms.js
+#, fuzzy
+msgid "Enter a time"
+msgstr "Unesi vreme"
+
+#: app/_actions/account.js
+#: app/_actions/admin.js
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Enter a valid email address."
+msgstr "Unesi važeću imejl adresu."
+
+#: app/_lib/forms.js
+#, fuzzy
+msgid "Enter a whole number greater than 0, up to about 68 years"
+msgstr "Unesi ceo broj veći od 0, do oko 68 godina"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Enter a whole number of 0 or more, or leave it blank."
+msgstr "Unesi ceo broj 0 ili veći, ili ostavi prazno."
+
+#: app/_components/forms/helpdesk.jsx
+#, fuzzy
+msgid "Enter one sentence about who you are and what this helpline offers. This information will be shared in the first message, after the name of the helpdesk. "
+msgstr "Unesi jednu rečenicu o tome ko ste i šta ova linija za pomoć nudi. Ova informacija će biti prikazana u prvoj poruci, nakon naziva helpdeska. "
+
+#: app/_components/forms/esim.jsx
+#, fuzzy
+msgid "Enter one sentence describing your group or organization, why you distribute eSIMs or who the eSIM distribution is for. Also include locations where the eSIMs work."
+msgstr "Unesi jednu rečenicu koja opisuje tvoju grupu ili organizaciju, zašto delite eSIM kartice ili kome je namenjena podela eSIM kartica. Navedi i lokacije na kojima eSIM kartice rade."
+
+#: app/_components/forms/vpn.jsx
+#, fuzzy
+msgid "Enter one sentence describing your group or organization, why you distribute VPNs or who the VPN distribution is for. Also include locations where the VPN codes work."
+msgstr "Unesi jednu rečenicu koja opisuje tvoju grupu ili organizaciju, zašto delite VPN ili kome je namenjena podela VPN-a. Navedi i lokacije na kojima VPN kodovi rade."
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Enter the CSML."
+msgstr "Unesi CSML."
+
+#: app/_components/forgotPassword.jsx
+#, fuzzy
+msgid "Enter the username or email address for your account. If the account has an email address, we'll send it a link to reset your password. Accounts without an email address can't reset their password."
+msgstr "Unesi korisničko ime ili imejl adresu svog naloga. Ako nalog ima imejl adresu, poslaćemo na nju link za resetovanje lozinke. Nalozi bez imejl adrese ne mogu da resetuju lozinku."
+
+#: app/_components/signup.js
+#, fuzzy
+msgid "Enter your email address"
+msgstr "Unesi svoju imejl adresu"
+
+#: app/_lib/definitions.js
+#: app/_lib/definitions.js
+#, fuzzy
+msgid "Enter your password"
+msgstr "Unesi svoju lozinku"
+
+#: app/_lib/definitions.js
+#: app/_lib/definitions.js
+#, fuzzy
+msgid "Enter your username"
+msgstr "Unesi svoje korisničko ime"
+
+#: app/_actions/account.js
+#, fuzzy
+msgid "Enter your username or email address."
+msgstr "Unesi svoje korisničko ime ili imejl adresu."
+
+#: app/_components/forms/esim.jsx
+#, fuzzy
+msgid "eSIM Distributor"
+msgstr "Distributer eSIM kartica"
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "Everyone who uses Bitpart will have access to this data rights policy by messaging the bot with \"My data.\" This message contains 2 sections: space for your data policy, and information about Bitpart's Privacy policy. See below for our recommendations:"
+msgstr "Svi koji koriste Bitpart imaće pristup ovoj politici prava na podatke tako što će botu poslati „Moji podaci“. Ova poruka sadrži 2 odeljka: prostor za tvoju politiku podataka i informacije o Bitpart politici privatnosti. Pogledaj naše preporuke ispod:"
+
+#: app/_components/forms/broadcast.jsx
+#: app/_components/forms/broadcast.jsx
+#: app/_components/forms/vpn.jsx
+#: app/_components/forms/vpn.jsx
+#: app/_components/header.js
+#, fuzzy
+msgid "FAQ"
+msgstr "Česta pitanja"
+
+#: app/_components/drawer/safetyTips.js
+#, fuzzy
+msgid "For instance, you might want to remind people that they can set a short disappearing message timer in Signal on the messages from this conversation, and direct them to how to do it: <0>https://support.signal.org/hc/en-us/articles/360007320771-Set-and-manage-disappearing-messages</0> Or, that they can use a pseudonym as their profile name on Signal."
+msgstr "Na primer, možda želiš da podsetiš ljude da u Signal-u mogu da podese kratak tajmer za nestajuće poruke za poruke iz ovog razgovora i uputiš ih kako to da urade: <0>https://support.signal.org/hc/en-us/articles/360007320771-Set-and-manage-disappearing-messages</0> Ili da mogu da koriste pseudonim kao ime profila na Signal-u."
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "For our full terms of use and privacy policy, see <0>here</0>."
+msgstr "Za naše pune uslove korišćenja i politiku privatnosti pogledaj <0>ovde</0>."
+
+#: app/_components/login.js
+#, fuzzy
+msgid "Forgot your password?"
+msgstr "Zaboravio si lozinku?"
+
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "From the alert poller's last check of each bot."
+msgstr "Prema poslednjoj proveri svakog bota koju je obavio sistem za upozorenja."
+
+#. placeholder {0}: users.length
+#. placeholder {1}: templates.length
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Gave {0} users access to {1} templates."
+msgstr "{0} korisnika dobilo je pristup šablonima ({1})."
+
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "Generate"
+msgstr "Generiši"
+
+#: app/_components/botLinkStatus.jsx
+#, fuzzy
+msgid "Generating a new QR code..."
+msgstr "Generisanje novog QR koda..."
+
+#: app/_components/forms/basics.jsx
+#, fuzzy
+msgid "Give your bot a name. This is also the bot's Signal profile name, which is only set when the bot is linked, so changing it later won't update Signal until the bot is re-linked. (Note that special characters are not allowed.)"
+msgstr "Daj ime svom botu. Ovo je i ime Signal profila bota, koje se postavlja samo kada se bot poveže, pa njegova kasnija promena neće ažurirati Signal dok se bot ponovo ne poveže. (Napomena: specijalni karakteri nisu dozvoljeni.)"
+
+#: app/_components/confirmation/broadcast.js
+#: app/_components/confirmation/esim.js
+#: app/_components/confirmation/helpdesk.js
+#: app/_components/confirmation/tipline.js
+#: app/_components/confirmation/vpn.js
+#, fuzzy
+msgid "Go to <0>My Bots</0> to see your bots and create a new one. You will also be able to find the passcode there."
+msgstr "Idi na <0>Moji botovi</0> da vidiš svoje botove i napraviš novog. Tamo ćeš naći i pristupni kod."
+
+#: app/_components/customCreate.jsx
+#, fuzzy
+msgid "Go to My Bots"
+msgstr "Idi na Moje botove"
+
+#: app/_components/needsSecondFactor.jsx
+#, fuzzy
+msgid "Go to Settings"
+msgstr "Idi na Podešavanja"
+
+#: app/_components/verifyEmail.jsx
+#, fuzzy
+msgid "Go to your settings"
+msgstr "Idi na svoja podešavanja"
+
+#: app/_components/forms/esim.jsx
+#, fuzzy
+msgid "Help section"
+msgstr "Odeljak za pomoć"
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Here is your new bot summary:"
+msgstr "Evo rezimea tvog novog bota:"
+
+#: app/_lib/sampleTexts.js
+#, fuzzy
+msgid "Here you'll receive messages about <ADD TOPIC> from <WHO? (OPTIONAL)>. We use this channel so that we are not in a group, which can potentially compromise everyone in the group. We promise not to spam you, but you can leave at any time. If you reply to this number, we won't receive it. So if you want to contact us, please message <ADD SIGNAL USERNAME / EMAIL> who runs this group."
+msgstr "Ovde ćeš primati poruke o <ADD TOPIC> od <WHO? (OPTIONAL)>. Koristimo ovaj kanal da ne bismo bili u grupi, što potencijalno može da ugrozi sve članove grupe. Obećavamo da te nećemo zatrpavati porukama, a možeš da izađeš u bilo kom trenutku. Ako odgovoriš na ovaj broj, nećemo primiti poruku. Ako želiš da nas kontaktiraš, piši osobi koja vodi ovu grupu: <ADD SIGNAL USERNAME / EMAIL>."
+
+#: app/_components/drawer/safetyTips.js
+#, fuzzy
+msgid "Here, you might want to encourage best digital safety practices that are best for your situation, context, and audience."
+msgstr "Ovde možeš da podstakneš najbolje prakse digitalne bezbednosti koje najviše odgovaraju tvojoj situaciji, kontekstu i publici."
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid ""
+"Hi {username},\n"
+"\n"
+"{text}\n"
+"\n"
+"{footer}"
+msgstr ""
+"Zdravo, {username},\n"
+"\n"
+"{text}\n"
+"\n"
+"{footer}"
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid ""
+"Hi {username},\n"
+"\n"
+"Please confirm this email address for your Bitpart account by opening the link below. The link expires in 24 hours.\n"
+"\n"
+"{link}\n"
+"\n"
+"If you didn't ask for this, you can ignore this email."
+msgstr ""
+"Zdravo, {username},\n"
+"\n"
+"Molimo te da potvrdiš ovu imejl adresu za svoj Bitpart nalog otvaranjem linka ispod. Link ističe za 24 sata.\n"
+"\n"
+"{link}\n"
+"\n"
+"Ako ovo nisi tražio, možeš da zanemariš ovaj imejl."
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid ""
+"Hi {username},\n"
+"\n"
+"Someone asked to reset the password for your Bitpart account. To choose a new password, open the link below. The link expires in 1 hour.\n"
+"\n"
+"{link}\n"
+"\n"
+"If you didn't ask for this, you can ignore this email. Your password won't change."
+msgstr ""
+"Zdravo, {username},\n"
+"\n"
+"Neko je zatražio resetovanje lozinke za tvoj Bitpart nalog. Da izabereš novu lozinku, otvori link ispod. Link ističe za 1 sat.\n"
+"\n"
+"{link}\n"
+"\n"
+"Ako ovo nisi tražio, možeš da zanemariš ovaj imejl. Tvoja lozinka se neće promeniti."
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid ""
+"Hi {username},\n"
+"\n"
+"The email address on your Bitpart account was changed to {newEmail}. This address will no longer be used for your account.\n"
+"\n"
+"If you didn't make this change, please contact us at contact@bitp.art."
+msgstr ""
+"Zdravo, {username},\n"
+"\n"
+"Imejl adresa na tvom Bitpart nalogu promenjena je u {newEmail}. Ova adresa se više neće koristiti za tvoj nalog.\n"
+"\n"
+"Ako nisi ti napravio ovu promenu, kontaktiraj nas na contact@bitp.art."
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid ""
+"Hi {username},\n"
+"\n"
+"The password for your Bitpart account was just changed, and you've been logged out everywhere.\n"
+"\n"
+"If you didn't make this change, reset your password straight away from the login page, or contact us at contact@bitp.art."
+msgstr ""
+"Zdravo, {username},\n"
+"\n"
+"Lozinka za tvoj Bitpart nalog je upravo promenjena i odjavljen si svuda.\n"
+"\n"
+"Ako nisi ti napravio ovu promenu, odmah resetuj lozinku sa stranice za prijavu ili nas kontaktiraj na contact@bitp.art."
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid ""
+"Hi {username},\n"
+"\n"
+"Your Bitpart sign-in code is {code}. It expires in {minutes} minutes.\n"
+"\n"
+"If you didn't just try to log in, someone else may know your password. Change it from your settings page."
+msgstr ""
+"Zdravo, {username},\n"
+"\n"
+"Tvoj Bitpart kod za prijavu je {code}. Ističe za {minutes} minuta.\n"
+"\n"
+"Ako upravo nisi pokušao da se prijaviš, neko drugi možda zna tvoju lozinku. Promeni je na stranici podešavanja."
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "how Bitpart works"
+msgstr "kako Bitpart funkcioniše"
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "How can someone using your bot edit or delete their data? <0>(For instance this may be asking you to delete it.)</0>"
+msgstr "Kako neko ko koristi tvog bota može da izmeni ili obriše svoje podatke? <0>(Na primer, tako što će tebe zamoliti da ih obrišeš.)</0>"
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "How is it processed? <0>(What will you do with the data you collect? How will you be storing it or using it?)</0>"
+msgstr "Kako se obrađuju? <0>(Šta ćeš raditi sa podacima koje prikupljaš? Kako ćeš ih čuvati ili koristiti?)</0>"
+
+#: app/_components/forms/helpdesk.jsx
+#, fuzzy
+msgid "How long the users' information will be stored by your team, and who will have access to the information stored."
+msgstr "Koliko dugo će tvoj tim čuvati informacije korisnika i ko će imati pristup sačuvanim informacijama."
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "How long will information be stored and used? <0>(What if someone accesses the information you are collecting, who isn't meant to? It's better to minimise what you have, and one way to do this is to regularly delete data.)</0>"
+msgstr "Koliko dugo će se informacije čuvati i koristiti? <0>(Šta ako neko ko ne bi trebalo pristupi informacijama koje prikupljaš? Bolje je imati što manje podataka, a jedan način za to je redovno brisanje podataka.)</0>"
+
+#: app/_components/forms/vpn.jsx
+#, fuzzy
+msgid "How long your users can expect to have to wait for a reply, eg., '24 hours' or '2 days' or '1 week'."
+msgstr "Koliko dugo korisnici mogu da očekuju da čekaju na odgovor, npr. '24 sata', '2 dana' ili '1 nedelja'."
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "If possible, provide a way for people to contact you, like an email or phone number"
+msgstr "Ako je moguće, navedi način na koji ljudi mogu da te kontaktiraju, kao što je imejl ili broj telefona"
+
+#: app/_components/drawer/safetyTips.js
+#, fuzzy
+msgid "If you are planning an upcoming action, you may want to remind people to leave their phone at home if possible. If they must bring their phone, to delete photos you do not want others to see, delete messages and chats; delete apps; and set disappearing message times to 1 hour."
+msgstr "Ako planiraš predstojeću akciju, možda želiš da podsetiš ljude da, ako je moguće, ostave telefon kod kuće. Ako moraju da ponesu telefon, neka obrišu fotografije koje ne žele da drugi vide, obrišu poruke i ćaskanja, obrišu aplikacije i podese nestajuće poruke na 1 sat."
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "If you do not have a privacy policy, now is the time to think about data for the chatbot you are building."
+msgstr "Ako nemaš politiku privatnosti, sada je vreme da razmisliš o podacima za čet-bota kojeg praviš."
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "If you have a full privacy policy, we recommend linking to it at the end of your message"
+msgstr "Ako imaš punu politiku privatnosti, preporučujemo da staviš link ka njoj na kraju poruke"
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "If you link your personal Signal account, the bot will reply to everyone who messages you."
+msgstr "Ako povežeš svoj lični Signal nalog, bot će odgovarati svima koji ti pišu."
+
+#: app/_components/forms/vpn.jsx
+#, fuzzy
+msgid "If you need Frequently Asked Questions, we recommend four (4) or fewer question/answer combos. Start with your most asked question at the top. Keep in mind Bitpart will automatically add an 'other' question for a freeform ask from a user."
+msgstr "Ako su ti potrebna česta pitanja, preporučujemo četiri (4) ili manje parova pitanje/odgovor. Počni sa najčešćim pitanjem na vrhu. Imaj na umu da će Bitpart automatski dodati pitanje 'drugo' za slobodno pitanje korisnika."
+
+#: app/_components/drawer/tiplineMyData.js
+#, fuzzy
+msgid "If you would like your data deleted from our systems, please contact [ADD CONTACT METHOD]."
+msgstr "Ako želiš da tvoji podaci budu obrisani iz naših sistema, kontaktiraj [ADD CONTACT METHOD]."
+
+#: app/_components/forms/broadcast.jsx
+#, fuzzy
+msgid "If your channel needs Frequently Asked Questions, we recommend four (4) or fewer question/answer combos. Start with your most asked question at the top. Keep in mind Bitpart will automatically add an 'other' question for a freeform ask from a user."
+msgstr "Ako su tvom kanalu potrebna česta pitanja, preporučujemo četiri (4) ili manje parova pitanje/odgovor. Počni sa najčešćim pitanjem na vrhu. Imaj na umu da će Bitpart automatski dodati pitanje 'drugo' za slobodno pitanje korisnika."
+
+#: app/_components/privacyConsent.jsx
+#, fuzzy
+msgid "In addition, we store login and logout information through cookies, which includes your username. This is necessary for us to deliver login and logout functionality."
+msgstr "Pored toga, čuvamo informacije o prijavi i odjavi putem kolačića, što uključuje tvoje korisničko ime. Ovo nam je neophodno da bismo omogućili funkciju prijave i odjave."
+
+#: app/_components/privacyConsent.jsx
+#, fuzzy
+msgid "In order to use Bitpart, we require active consent to our Terms of Use and Privacy Policy."
+msgstr "Da bi koristio Bitpart, potreban nam je tvoj aktivan pristanak na naše Uslove korišćenja i Politiku privatnosti."
+
+#: app/_components/forms/esim.jsx
+#, fuzzy
+msgid "Include helpful instructions for what a user should do if their eSIM is not working."
+msgstr "Uključi korisna uputstva šta korisnik treba da uradi ako njegov eSIM ne radi."
+
+#: app/_components/forms/broadcast.jsx
+#, fuzzy
+msgid "Include safety tips for the recipients, such as what to do in an emergency or best practices for digital security hygiene."
+msgstr "Uključi bezbednosne savete za primaoce, na primer šta da urade u hitnom slučaju ili najbolje prakse digitalne bezbednosti."
+
+#: app/_components/login.js
+#, fuzzy
+msgid "Invalid credentials. Please try again."
+msgstr "Nevažeći podaci za prijavu. Pokušaj ponovo."
+
+#: app/_components/forms/summary.jsx
+#, fuzzy
+msgid "Invalid Fields"
+msgstr "Nevažeća polja"
+
+#: app/_components/languageMenu.jsx
+#: app/_components/languageSelect.jsx
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "Language"
+msgstr "Jezik"
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Log in with your device's fingerprint, face or screen lock instead of your password. Logging in with a passkey doesn't ask for a code."
+msgstr "Prijavljuj se otiskom prsta, licem ili zaključavanjem ekrana svog uređaja umesto lozinkom. Prijava pristupnim ključem ne traži kod."
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Logged out of {count} sessions."
+msgstr "Odjavljeno iz {count} sesija."
+
+#: app/_components/header.js
+#: app/_components/header.js
+#: app/_components/verifyEmail.jsx
+#, fuzzy
+msgid "Login"
+msgstr "Prijava"
+
+#: app/_components/header.js
+#: app/_components/header.js
+#, fuzzy
+msgid "Logout"
+msgstr "Odjava"
+
+#: app/_components/header.js
+#: app/_components/header.js
+#, fuzzy
+msgid "Logout not successful. Contact an administrator."
+msgstr "Odjava nije uspela. Kontaktiraj administratora."
+
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "Maintenance mode"
+msgstr "Režim održavanja"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Maintenance mode is off."
+msgstr "Režim održavanja je isključen."
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Maintenance mode is on. Only admins can use the dashboard."
+msgstr "Režim održavanja je uključen. Samo admini mogu da koriste kontrolnu tablu."
+
+#: app/_components/maintenance.jsx
+#, fuzzy
+msgid "Maintenance mode is on. Only admins can use the dashboard. Turn it off in <0>Manage</0>."
+msgstr "Režim održavanja je uključen. Samo admini mogu da koriste kontrolnu tablu. Isključi ga u odeljku <0>Upravljanje</0>."
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Make new backup codes"
+msgstr "Napravi nove rezervne kodove"
+
+#: app/_components/header.js
+#: app/_components/header.js
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "Manage"
+msgstr "Upravljanje"
+
+#: app/_components/manageAddUser.jsx
+#, fuzzy
+msgid "Mark the email as confirmed"
+msgstr "Označi imejl kao potvrđen"
+
+#: app/_components/forms/vpn.jsx
+#, fuzzy
+msgid "Max downloads"
+msgstr "Maksimalan broj preuzimanja"
+
+#: app/_components/manageEmailUsers.jsx
+#, fuzzy
+msgid "Message"
+msgstr "Poruka"
+
+#. placeholder {0}: props?.passcode
+#: app/_components/confirmation/esim.js
+#, fuzzy
+msgid "Message your bot the following passcode from a Signal account you'd like to use to provide human support: <0>{0}</0>"
+msgstr "Pošalji svom botu sledeći pristupni kod sa Signal naloga koji želiš da koristiš za pružanje podrške uživo: <0>{0}</0>"
+
+#. placeholder {0}: props?.passcode
+#: app/_components/confirmation/helpdesk.js
+#, fuzzy
+msgid "Message your bot with the following passcode from a Signal account you'd like to use to provide human support: <0>{0}</0>"
+msgstr "Pošalji svom botu sledeći pristupni kod sa Signal naloga koji želiš da koristiš za pružanje podrške uživo: <0>{0}</0>"
+
+#. placeholder {0}: props?.passcode
+#: app/_components/confirmation/broadcast.js
+#, fuzzy
+msgid "Message your bot with the following passcode to establish you as a broadcaster: <0>{0}</0>"
+msgstr "Pošalji svom botu sledeći pristupni kod da se registruješ kao emiter: <0>{0}</0>"
+
+#. placeholder {0}: props?.passcode
+#: app/_components/confirmation/vpn.js
+#, fuzzy
+msgid "Message your bot with the following passcode to establish you as a provider of human support: <0>{0}</0>"
+msgstr "Pošalji svom botu sledeći pristupni kod da se registruješ kao pružalac podrške uživo: <0>{0}</0>"
+
+#: app/_components/confirmation/broadcast.js
+#: app/_components/confirmation/esim.js
+#: app/_components/confirmation/helpdesk.js
+#: app/_components/confirmation/tipline.js
+#: app/_components/confirmation/vpn.js
+#, fuzzy
+msgid "Message your bot with the word \"Admin\" at any time to enter your passcode."
+msgstr "Pošalji svom botu reč „Admin“ u bilo kom trenutku da uneseš pristupni kod."
+
+#: app/_components/forms/basics.jsx
+#, fuzzy
+msgid "Messages in new conversations with the bot will disappear after this amount of time."
+msgstr "Poruke u novim razgovorima sa botom nestaće nakon ovog vremena."
+
+#: app/_components/botsList.jsx
+#, fuzzy
+msgid "My bots"
+msgstr "Moji botovi"
+
+#: app/_components/header.js
+#: app/_components/header.js
+#, fuzzy
+msgid "My Bots"
+msgstr "Moji botovi"
+
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "Name"
+msgstr "Ime"
+
+#: app/_lib/forms.js
+#, fuzzy
+msgid "Name is required"
+msgstr "Ime je obavezno"
+
+#: app/_components/forms/broadcast.jsx
+#, fuzzy
+msgid "Name your channel. This is the name that is visible to your users. It can mirror the bot name, organization name, or be different."
+msgstr "Daj ime svom kanalu. Ovo je ime koje vide tvoji korisnici. Može biti isto kao naziv bota, naziv organizacije ili drugačije."
+
+#: app/_components/forms/helpdesk.jsx
+#, fuzzy
+msgid "Name your helpdesk. This is the name that is visible to your users. It can mirror the bot name, organization name, or be different."
+msgstr "Daj ime svom helpdesku. Ovo je ime koje vide tvoji korisnici. Može biti isto kao naziv bota, naziv organizacije ili drugačije."
+
+#: app/_components/forms/tipline.jsx
+#, fuzzy
+msgid "Name your tipline. This is the name that is visible to your users. It can mirror the bot name, organization name, or be different."
+msgstr "Daj ime svojoj liniji za dojave. Ovo je ime koje vide tvoji korisnici. Može biti isto kao naziv bota, naziv organizacije ili drugačije."
+
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "New admin code"
+msgstr "Novi admin kod"
+
+#: app/_actions/security.js
+#, fuzzy
+msgid "New backup codes made. Your old ones no longer work."
+msgstr "Novi rezervni kodovi su napravljeni. Stari više ne rade."
+
+#: app/_components/manageEditUser.jsx
+#, fuzzy
+msgid "New email address"
+msgstr "Nova imejl adresa"
+
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "New password"
+msgstr "Nova lozinka"
+
+#: app/_components/managePager.jsx
+#, fuzzy
+msgid "Next"
+msgstr "Dalje"
+
+#: app/_actions/security.js
+#, fuzzy
+msgid "No authenticator app is set up."
+msgstr "Aplikacija za autentifikaciju nije podešena."
+
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "No bots match."
+msgstr "Nijedan bot ne odgovara."
+
+#: app/_components/manageEditUser.jsx
+#, fuzzy
+msgid "No passkeys."
+msgstr "Nema pristupnih ključeva."
+
+#: app/_components/manageEditUser.jsx
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "No templates yet."
+msgstr "Još nema šablona."
+
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "No users chosen yet."
+msgstr "Još nisu izabrani korisnici."
+
+#: app/_components/manageUsers.jsx
+#, fuzzy
+msgid "No users match."
+msgstr "Nijedan korisnik ne odgovara."
+
+#: app/_components/privacyConsent.jsx
+#, fuzzy
+msgid "No, take me back"
+msgstr "Ne, vrati me nazad"
+
+#: app/_components/notAuthenticated.jsx
+#, fuzzy
+msgid "Not authenticated"
+msgstr "Nisi autentifikovan"
+
+#: app/_components/manageAudit.jsx
+#, fuzzy
+msgid "Nothing has been logged yet."
+msgstr "Još ništa nije zabeleženo."
+
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "Notifications"
+msgstr "Obaveštenja"
+
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "Off"
+msgstr "Isključeno"
+
+#: app/_components/forms/broadcast.jsx
+#, fuzzy
+msgid "Offer a short description of why you set up this broadcast channel, who manages it, and why messages will be sent."
+msgstr "Ukratko opiši zašto si pokrenuo ovaj kanal za emitovanje, ko njime upravlja i zašto će se slati poruke."
+
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "On"
+msgstr "Uključeno"
+
+#: app/_components/linkInstructions.jsx
+#, fuzzy
+msgid "On your phone, open Signal and navigate to Signal Settings > Linked devices."
+msgstr "Na telefonu otvori Signal i idi na Signal podešavanja > Povezani uređaji."
+
+#: app/_components/challenge.jsx
+#, fuzzy
+msgid "Open <0>signalcaptchas.org</0> on a computer and complete the captcha."
+msgstr "Otvori <0>signalcaptchas.org</0> na računaru i reši captcha."
+
+#. placeholder {0}: props?.passcode
+#: app/_components/confirmation/tipline.js
+#, fuzzy
+msgid "Optional: If you would like the tips forwarded to a different number than the one to which your bot is connected, send the following passcode from that number: <0>{0}</0>"
+msgstr "Opciono: ako želiš da se dojave prosleđuju na drugi broj, a ne na onaj sa kojim je tvoj bot povezan, pošalji sledeći pristupni kod sa tog broja: <0>{0}</0>"
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Or start from a custom bot made for you:"
+msgstr "Ili počni od prilagođenog bota napravljenog za tebe:"
+
+#. placeholder {0}: bot.owner
+#. placeholder {1}: bot.instance
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "Owned by {0}, on {1}."
+msgstr "Vlasnik: {0}, na {1}."
+
+#: app/_components/managePager.jsx
+#, fuzzy
+msgid "Page {page} of {pages} ({total} total)"
+msgstr "Stranica {page} od {pages} (ukupno {total})"
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Passkey name"
+msgstr "Naziv pristupnog ključa"
+
+#: app/_actions/security.js
+#, fuzzy
+msgid "Passkey removed."
+msgstr "Pristupni ključ je uklonjen."
+
+#: app/_actions/security.js
+#, fuzzy
+msgid "Passkey renamed."
+msgstr "Pristupni ključ je preimenovan."
+
+#: app/_components/manage.jsx
+#: app/_components/manageEditUser.jsx
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Passkeys"
+msgstr "Pristupni ključevi"
+
+#: app/_components/login.js
+#: app/_components/manageAddUser.jsx
+#: app/_components/manageAddUser.jsx
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "Password"
+msgstr "Lozinka"
+
+#: app/_components/manageEditUser.jsx
+#, fuzzy
+msgid "Password and sessions"
+msgstr "Lozinka i sesije"
+
+#: app/_lib/definitions.js
+#, fuzzy
+msgid "Password must contain at least {length} characters"
+msgstr "Lozinka mora da sadrži najmanje {length} karaktera"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Password reset link sent."
+msgstr "Link za resetovanje lozinke je poslat."
+
+#: app/_actions/admin.js
+#: app/_actions/register.js
+#, fuzzy
+msgid "Passwords do not match."
+msgstr "Lozinke se ne poklapaju."
+
+#: app/_components/challenge.jsx
+#, fuzzy
+msgid "Paste the link below. It starts with"
+msgstr "Nalepi link ispod. Počinje sa"
+
+#: app/_actions/linkBot.js
+#, fuzzy
+msgid "Paste the whole link from the \"Open Signal\" button. It starts with signalcaptcha://"
+msgstr "Nalepi ceo link sa dugmeta „Open Signal“. Počinje sa signalcaptcha://"
+
+#: app/_components/drawer/tiplineMyData.js
+#, fuzzy
+msgid "Personal data attached to your tip is any information that is visible on your Signal profile (e.g. your profile name, your phone number if you choose to share or username if visible). Remember, you can adjust your Signal profile settings to give you more anonymity."
+msgstr "Lični podaci povezani sa tvojom dojavom su sve informacije vidljive na tvom Signal profilu (npr. ime profila, broj telefona ako odlučiš da ga deliš ili korisničko ime ako je vidljivo). Zapamti, možeš da prilagodiš podešavanja Signal profila da bi imao veću anonimnost."
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Please <0>return to My Bots</0> and either complete the privacy consent form, or delete a bot if you would like to create a new one."
+msgstr "<0>Vrati se na Moje botove</0> i popuni obrazac za pristanak na privatnost ili obriši nekog bota ako želiš da napraviš novog."
+
+#: app/_components/forms/esim.jsx
+#, fuzzy
+msgid "Please add instructions for the steps people should take in order to activate their eSIM. The eSIM provider may have instructions you can copy and paste here. If the text is long you could link to a web page, but remember that people in low connectivity settings may be more able to receive a message on Signal than open a web page."
+msgstr "Dodaj uputstva o koracima koje ljudi treba da preduzmu da bi aktivirali svoj eSIM. Pružalac eSIM usluge možda ima uputstva koja možeš da kopiraš i nalepiš ovde. Ako je tekst dugačak, možeš da staviš link ka veb-stranici, ali imaj na umu da ljudi sa slabom vezom lakše mogu da prime poruku na Signal-u nego da otvore veb-stranicu."
+
+#: app/_components/forms/vpn.jsx
+#, fuzzy
+msgid "Please add instructions for the steps people should take in order to use their VPN code. The  VPN provider may have instructions you can copy and paste here. If the text is long you could link to a web page, but remember that people in low connectivity settings may be more able to receive a message on Signal than open a web page."
+msgstr "Dodaj uputstva o koracima koje ljudi treba da preduzmu da bi koristili svoj VPN kod. Pružalac VPN usluge možda ima uputstva koja možeš da kopiraš i nalepiš ovde. Ako je tekst dugačak, možeš da staviš link ka veb-stranici, ali imaj na umu da ljudi sa slabom vezom lakše mogu da prime poruku na Signal-u nego da otvore veb-stranicu."
+
+#: app/_components/maintenance.jsx
+#, fuzzy
+msgid "Please check back soon. Your bots keep running as usual in the meantime."
+msgstr "Proveri ponovo uskoro. Tvoji botovi u međuvremenu rade kao i obično."
+
+#: app/_components/forms/esim.jsx
+#, fuzzy
+msgid "Please provide a CSV file of your eSIM codes for use. Note that the list should only include the mobile network and the code. You must download the following template, save and export as a .csv, and upload it here. Do not make any changes to the header row."
+msgstr "Dostavi CSV datoteku sa svojim eSIM kodovima. Imaj na umu da lista treba da sadrži samo mobilnu mrežu i kod. Moraš da preuzmeš sledeći šablon, sačuvaš ga i izvezeš kao .csv i otpremiš ovde. Ne menjaj red sa zaglavljem."
+
+#: app/_components/forms/vpn.jsx
+#, fuzzy
+msgid "Please provide a CSV file of your VPN codes for use. Note that the list should only include the provider and the code. You must download the following template, save and export as a .csv, and upload it here. Do not make any changes to the header row."
+msgstr "Dostavi CSV datoteku sa svojim VPN kodovima. Imaj na umu da lista treba da sadrži samo pružaoca usluge i kod. Moraš da preuzmeš sledeći šablon, sačuvaš ga i izvezeš kao .csv i otpremiš ovde. Ne menjaj red sa zaglavljem."
+
+#: app/_components/verifyEmail.jsx
+#, fuzzy
+msgid "Press the button below to confirm your email address."
+msgstr "Pritisni dugme ispod da potvrdiš svoju imejl adresu."
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Prev"
+msgstr "Preth."
+
+#: app/_components/managePager.jsx
+#, fuzzy
+msgid "Previous"
+msgstr "Prethodno"
+
+#: app/_lib/forms.js
+#, fuzzy
+msgid "Privacy policy is required"
+msgstr "Politika privatnosti je obavezna"
+
+#: app/_components/customCreate.jsx
+#: app/_components/forms/broadcast.jsx
+#: app/_components/forms/custom.jsx
+#: app/_components/forms/esim.jsx
+#: app/_components/forms/helpdesk.jsx
+#: app/_components/forms/tipline.jsx
+#: app/_components/forms/vpn.jsx
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "Public name"
+msgstr "Javno ime"
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "QR code for your authenticator app"
+msgstr "QR kod za tvoju aplikaciju za autentifikaciju"
+
+#: app/_components/forms/broadcast.jsx
+#: app/_components/forms/helpdesk.jsx
+#: app/_components/forms/vpn.jsx
+#, fuzzy
+msgid "Question"
+msgstr "Pitanje"
+
+#: app/_lib/forms.js
+#, fuzzy
+msgid "Question is required"
+msgstr "Pitanje je obavezno"
+
+#. placeholder {0}: bot.botName
+#: app/_components/botLinkStatus.jsx
+#, fuzzy
+msgid "Re-link {0} to Signal"
+msgstr "Ponovo poveži {0} sa Signal-om"
+
+#: app/_components/botLinkStatus.jsx
+#, fuzzy
+msgid "Re-link this bot"
+msgstr "Ponovo poveži ovog bota"
+
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "Re-save selected"
+msgstr "Ponovo sačuvaj izabrano"
+
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "Re-save to bitpart"
+msgstr "Ponovo sačuvaj u bitpart"
+
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "Relink"
+msgstr "Ponovo poveži"
+
+#: app/_components/manageEditUser.jsx
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Remove"
+msgstr "Ukloni"
+
+#: app/_components/manageEditUser.jsx
+#, fuzzy
+msgid "Remove all passkeys"
+msgstr "Ukloni sve pristupne ključeve"
+
+#: app/_components/manageEditUser.jsx
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "Remove email"
+msgstr "Ukloni imejl"
+
+#: app/_components/languageTabs.jsx
+#, fuzzy
+msgid "Remove this language"
+msgstr "Ukloni ovaj jezik"
+
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "Remove your email address. You won't be able to reset your password if you forget it."
+msgstr "Ukloni svoju imejl adresu. Nećeš moći da resetuješ lozinku ako je zaboraviš."
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Rename"
+msgstr "Preimenuj"
+
+#: app/_components/resetPassword.jsx
+#, fuzzy
+msgid "Request a new link"
+msgstr "Zatraži novi link"
+
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "Resend confirmation email"
+msgstr "Ponovo pošalji imejl za potvrdu"
+
+#: app/_components/resetPassword.jsx
+#, fuzzy
+msgid "Reset password"
+msgstr "Resetuj lozinku"
+
+#: app/_components/manageEditUser.jsx
+#, fuzzy
+msgid "Reset two-step verification"
+msgstr "Resetuj verifikaciju u dva koraka"
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid "Reset your Bitpart password"
+msgstr "Resetuj svoju Bitpart lozinku"
+
+#: app/_components/resetPassword.jsx
+#, fuzzy
+msgid "Resetting your password logs you out on every device."
+msgstr "Resetovanje lozinke te odjavljuje na svakom uređaju."
+
+#: app/_components/forms/helpdesk.jsx
+#: app/_components/forms/vpn.jsx
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "Response time"
+msgstr "Vreme odgovora"
+
+#: app/(helpful)/error/page.jsx
+#, fuzzy
+msgid "Return to login"
+msgstr "Vrati se na prijavu"
+
+#: app/_components/confirmation/tipline.js
+#, fuzzy
+msgid "Review the <0>FAQ</0> for more information on next steps."
+msgstr "Pogledaj <0>Česta pitanja</0> za više informacija o sledećim koracima."
+
+#: app/_components/managePager.jsx
+#, fuzzy
+msgid "Rows per page"
+msgstr "Redova po stranici"
+
+#: app/_components/forms/broadcast.jsx
+#, fuzzy
+msgid "Safety tips"
+msgstr "Bezbednosni saveti"
+
+#: app/_components/languageSelect.jsx
+#, fuzzy
+msgid "Same as my browser"
+msgstr "Isto kao moj pregledač"
+
+#: app/_components/manageBots.jsx
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Save"
+msgstr "Sačuvaj"
+
+#: app/_components/manageEditUser.jsx
+#, fuzzy
+msgid "Save limit"
+msgstr "Sačuvaj ograničenje"
+
+#: app/_components/manageEditUser.jsx
+#, fuzzy
+msgid "Save templates"
+msgstr "Sačuvaj šablone"
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Save these somewhere safe. Each one works once, if you can't use your other sign-in method. You won't be able to see them again."
+msgstr "Sačuvaj ih negde na bezbednom mestu. Svaki radi jednom, ako ne možeš da koristiš drugi način prijave. Nećeš moći ponovo da ih vidiš."
+
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "Save users"
+msgstr "Sačuvaj korisnike"
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Scan this link with the bot's phone, not your own"
+msgstr "Skeniraj ovaj link telefonom bota, a ne svojim"
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Scan this QR code with your authenticator app, or enter the key by hand. Then enter the 6-digit code it shows."
+msgstr "Skeniraj ovaj QR kod aplikacijom za autentifikaciju ili ručno unesi ključ. Zatim unesi šestocifreni kod koji ona prikaže."
+
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "Search bot, public name, id or owner"
+msgstr "Pretraži bota, javno ime, ID ili vlasnika"
+
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "Search name or description"
+msgstr "Pretraži naziv ili opis"
+
+#: app/_components/manageAudit.jsx
+#, fuzzy
+msgid "Search target id"
+msgstr "Pretraži ID cilja"
+
+#: app/_components/manageUsers.jsx
+#, fuzzy
+msgid "Search username or email"
+msgstr "Pretraži korisničko ime ili imejl"
+
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "Search users to add"
+msgstr "Pretraži korisnike za dodavanje"
+
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "Security"
+msgstr "Bezbednost"
+
+#: app/_components/forms/countryCodes.jsx
+#, fuzzy
+msgid "Select a country code"
+msgstr "Izaberi pozivni broj zemlje"
+
+#: app/_components/manageBots.jsx
+#: app/_components/manageTemplates.jsx
+#: app/_components/manageUsers.jsx
+#, fuzzy
+msgid "Select all on this page"
+msgstr "Izaberi sve na ovoj stranici"
+
+#: app/_components/manageEditUser.jsx
+#, fuzzy
+msgid "Send password reset link"
+msgstr "Pošalji link za resetovanje lozinke"
+
+#: app/_components/forgotPassword.jsx
+#, fuzzy
+msgid "Send reset link"
+msgstr "Pošalji link za resetovanje"
+
+#: app/_components/manageEmailUsers.jsx
+#, fuzzy
+msgid "Send test to me"
+msgstr "Pošalji test meni"
+
+#: app/_components/manageEmailUsers.jsx
+#, fuzzy
+msgid "Send to"
+msgstr "Pošalji na"
+
+#. placeholder {0}: summary.sent
+#. placeholder {1}: summary.failed
+#. placeholder {2}: summary.skipped
+#: app/_components/manageEmailUsers.jsx
+#, fuzzy
+msgid "Sent {0}. Failed {1}. Skipped {2} without a confirmed email address."
+msgstr "Poslato: {0}. Neuspelo: {1}. Preskočeno (bez potvrđene imejl adrese): {2}."
+
+#: app/_components/manage.jsx
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "Server"
+msgstr "Server"
+
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "Servers"
+msgstr "Serveri"
+
+#: app/_components/manageAddUser.jsx
+#, fuzzy
+msgid "Set it now"
+msgstr "Postavi sada"
+
+#: app/_components/manageEditUser.jsx
+#, fuzzy
+msgid "Set password"
+msgstr "Postavi lozinku"
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Set up a <0>separate Signal account</0>. You may need a separate SIM card and device or an online number. Once the bot is activated, the bot responds to all messages sent to that Signal account. <1>Learn more about why</1> we don't recommend using your personal account."
+msgstr "Podesi <0>zaseban Signal nalog</0>. Možda će ti trebati zasebna SIM kartica i uređaj ili onlajn broj. Kada se bot aktivira, odgovara na sve poruke poslate na taj Signal nalog. <1>Saznaj više o tome zašto</1> ne preporučujemo korišćenje ličnog naloga."
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Set up authenticator app"
+msgstr "Podesi aplikaciju za autentifikaciju"
+
+#: app/_components/header.js
+#: app/_components/header.js
+#, fuzzy
+msgid "Settings"
+msgstr "Podešavanja"
+
+#: app/_components/confirmation/broadcast.js
+#: app/_components/confirmation/esim.js
+#: app/_components/confirmation/helpdesk.js
+#: app/_components/confirmation/tipline.js
+#: app/_components/confirmation/vpn.js
+#, fuzzy
+msgid "Share your bot's Signal contact information with your target audience."
+msgstr "Podeli Signal kontakt podatke svog bota sa svojom ciljnom publikom."
+
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "Short description"
+msgstr "Kratak opis"
+
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "Show all owners"
+msgstr "Prikaži sve vlasnike"
+
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "Shown to users when they create a bot."
+msgstr "Prikazuje se korisnicima kada prave bota."
+
+#: app/_components/login.js
+#, fuzzy
+msgid "Sign in"
+msgstr "Prijavi se"
+
+#: app/_components/login.js
+#, fuzzy
+msgid "Sign in with a passkey"
+msgstr "Prijavi se pristupnim ključem"
+
+#: app/_components/signup.js
+#, fuzzy
+msgid "Sign up"
+msgstr "Registruj se"
+
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "Signal"
+msgstr "Signal"
+
+#. placeholder {0}: response.data?.response ?? "unknown error"
+#: app/_actions/linkBot.js
+#, fuzzy
+msgid "Signal didn't accept that captcha: {0}. Solve a new one and try again."
+msgstr "Signal nije prihvatio tu captcha: {0}. Reši novu i pokušaj ponovo."
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid ""
+"Signal is asking your bot \"{name}\" to solve a captcha before it can send more messages. Until it's solved, the bot can't send messages.\n"
+"\n"
+"Open the link below for instructions:\n"
+"\n"
+"{link}"
+msgstr ""
+"Signal traži od tvog bota „{name}“ da reši captcha pre nego što bude mogao da šalje još poruka. Dok se ne reši, bot ne može da šalje poruke.\n"
+"\n"
+"Otvori link ispod za uputstva:\n"
+"\n"
+"{link}"
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid ""
+"Signal is temporarily limiting how many messages your bot \"{name}\" can send.{retry}\n"
+"\n"
+"You don't need to do anything; this usually clears up by itself. If it keeps happening, the bot may be sending too many messages too quickly."
+msgstr ""
+"Signal privremeno ograničava koliko poruka tvoj bot „{name}“ može da pošalje.{retry}\n"
+"\n"
+"Ne moraš ništa da radiš; ovo obično prođe samo od sebe. Ako se stalno ponavlja, bot možda šalje previše poruka prebrzo."
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "Signal offers' end-to-end encryption and it is important you know that Bitpart acts as an \"end.\" Bitpart works by relaying messages between senders and receivers. In order for that to happen, message content is visible to our server momentarily, but we <0> do not store it</0>."
+msgstr "Signal nudi enkripciju s kraja na kraj i važno je da znaš da Bitpart deluje kao jedan „kraj“. Bitpart radi tako što prenosi poruke između pošiljalaca i primalaca. Da bi se to desilo, sadržaj poruke je nakratko vidljiv našem serveru, ali ga <0> ne čuvamo</0>."
+
+#: app/_components/botLinkStatus.jsx
+#, fuzzy
+msgid "Signal:"
+msgstr "Signal:"
+
+#: app/_components/challenge.jsx
+#, fuzzy
+msgid "signalcaptcha://"
+msgstr "signalcaptcha://"
+
+#: app/_components/challenge.jsx
+#, fuzzy
+msgid "signalcaptcha://..."
+msgstr "signalcaptcha://..."
+
+#: app/_components/botLinkStatus.jsx
+#, fuzzy
+msgid "Solve captcha"
+msgstr "Reši captcha"
+
+#: app/_components/createFlow.jsx
+#: app/_components/createFlow.jsx
+#: app/_components/edit.jsx
+#, fuzzy
+msgid "Some fields in another language need fixing."
+msgstr "Neka polja na drugom jeziku treba ispraviti."
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "Some top tips:"
+msgstr "Nekoliko najvažnijih saveta:"
+
+#: app/(helpful)/error/page.jsx
+#, fuzzy
+msgid "Something went wrong"
+msgstr "Nešto nije u redu"
+
+#: app/_components/createFlow.jsx
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Something went wrong. Please contact a system administrator: no bot type selected."
+msgstr "Nešto nije u redu. Kontaktiraj sistemskog administratora: nije izabran tip bota."
+
+#: app/_components/forms/esim.jsx
+#: app/_components/forms/vpn.jsx
+#, fuzzy
+msgid "Start typing..."
+msgstr "Počni da kucaš..."
+
+#: app/_components/manage.jsx
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "Status"
+msgstr "Status"
+
+#: app/_components/manageEmailUsers.jsx
+#, fuzzy
+msgid "Subject"
+msgstr "Naslov"
+
+#: app/_components/edit.jsx
+#, fuzzy
+msgid "Submit"
+msgstr "Pošalji"
+
+#: app/_components/challenge.jsx
+#, fuzzy
+msgid "Submit captcha"
+msgstr "Pošalji captcha"
+
+#: app/_components/linkInstructions.jsx
+#, fuzzy
+msgid "Tap the blue button: \"Link a new device\""
+msgstr "Dodirni plavo dugme: „Poveži novi uređaj“"
+
+#: app/_components/manageAudit.jsx
+#: app/_components/manageAudit.jsx
+#, fuzzy
+msgid "Target"
+msgstr "Cilj"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Template deleted."
+msgstr "Šablon je obrisan."
+
+#: app/_components/forms/custom.jsx
+#, fuzzy
+msgid "template. Saving re-sends the template's current flow to the bot."
+msgstr "šablona. Čuvanje ponovo šalje trenutni tok šablona botu."
+
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "Templates"
+msgstr "Šabloni"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Templates saved."
+msgstr "Šabloni su sačuvani."
+
+#: app/_components/header.js
+#, fuzzy
+msgid "Terms of Use and Privacy"
+msgstr "Uslovi korišćenja i privatnost"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Test sent to your email address."
+msgstr "Test je poslat na tvoju imejl adresu."
+
+#: app/_components/confirmation/broadcast.js
+#: app/_components/confirmation/esim.js
+#: app/_components/confirmation/helpdesk.js
+#: app/_components/confirmation/tipline.js
+#: app/_components/confirmation/vpn.js
+#, fuzzy
+msgid "Test your bot by using a different number to send a Signal message to your bot."
+msgstr "Testiraj svog bota tako što ćeš sa drugog broja poslati Signal poruku svom botu."
+
+#. placeholder {0}: state.email
+#: app/_components/verifyEmail.jsx
+#, fuzzy
+msgid "Thanks, {0} is now confirmed for your account."
+msgstr "Hvala, {0} je sada potvrđen za tvoj nalog."
+
+#: app/_components/login.js
+#, fuzzy
+msgid "That code didn't work."
+msgstr "Taj kod nije uspeo."
+
+#: app/_actions/security.js
+#, fuzzy
+msgid "That code didn't work. Check the time on your phone is right, and try the newest code."
+msgstr "Taj kod nije uspeo. Proveri da li je vreme na telefonu tačno i probaj najnoviji kod."
+
+#: app/_lib/sampleTexts.js
+#, fuzzy
+msgid ""
+"The automated system intentionally does not ask for your phone number or location, to help keep you safe. You will be asked to check if you have a compatible phone, and which mobile networks you can see where you use your phone, in order to give you an eSIM that will work.\n"
+"\n"
+"We keep records of which eSIMs are distributed or not, in order to provide you with a valid eSIM. This data may also be associated with the profile information you share on Signal (such as your profile name, username, and/or phone number if it's visible); and with metadata (like timestamps of when you contacted us.)\n"
+"\n"
+"We record and store this information <WHERE?>. It is deleted <HOW OFTEN?>"
+msgstr ""
+"Automatizovani sistem namerno ne traži tvoj broj telefona ili lokaciju, kako bi ti pomogao da ostaneš bezbedan. Bićeš upitan da proveriš da li imaš kompatibilan telefon i koje mobilne mreže vidiš tamo gde koristiš telefon, kako bismo ti dali eSIM koji će raditi.\n"
+"\n"
+"Vodimo evidenciju o tome koji eSIM-ovi su podeljeni, a koji nisu, kako bismo ti obezbedili važeći eSIM. Ovi podaci mogu biti povezani i sa informacijama profila koje deliš na Signal-u (kao što su ime profila, korisničko ime i/ili broj telefona ako je vidljiv) i sa metapodacima (kao što su vremenske oznake kada si nas kontaktirao).\n"
+"\n"
+"Ove informacije beležimo i čuvamo <WHERE?>. Brišu se <HOW OFTEN?>"
+
+#: app/_lib/sampleTexts.js
+#, fuzzy
+msgid ""
+"The automated system we use for this helpdesk, Bitpart, does not ask you for any personal data.\n"
+"\n"
+"If what you need support with is not covered by the FAQ and you need to speak to a member of our team, we may ask intake questions and questions about the issue you are facing in order to support you. You can refuse to answer these at any time, but we may not be able to provide you with support."
+msgstr ""
+"Automatizovani sistem koji koristimo za ovaj helpdesk, Bitpart, ne traži od tebe nikakve lične podatke.\n"
+"\n"
+"Ako ono oko čega ti je potrebna podrška nije obuhvaćeno čestim pitanjima i treba da razgovaraš sa članom našeg tima, možda ćemo ti postaviti uvodna pitanja i pitanja o problemu sa kojim se suočavaš da bismo ti pomogli. Možeš da odbiješ da odgovoriš na njih u bilo kom trenutku, ali tada možda nećemo moći da ti pružimo podršku."
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "The Bitpart bot connects to a Signal account to send and receive messages."
+msgstr "Bitpart bot se povezuje sa Signal nalogom da bi slao i primao poruke."
+
+#: app/_components/maintenance.jsx
+#, fuzzy
+msgid "The Bitpart web dashboard is under maintenance"
+msgstr "Bitpart veb kontrolna tabla je na održavanju"
+
+#: app/_components/languageTabs.jsx
+#, fuzzy
+msgid "The bot name and disappearing messages timer are shared by every language, and the bot's Signal profile uses the default language's public name. People choose a language when they first message the bot, and can send \"language\" to choose again."
+msgstr "Naziv bota i tajmer nestajućih poruka zajednički su za sve jezike, a Signal profil bota koristi javno ime na podrazumevanom jeziku. Ljudi biraju jezik kada prvi put pišu botu i mogu da pošalju „jezik“ da ponovo izaberu."
+
+#: app/_components/login.js
+#: app/_components/login.js
+#: app/_components/login.js
+#: app/_components/maintenance.jsx
+#, fuzzy
+msgid "The dashboard is under maintenance. Only admins can log in right now."
+msgstr "Kontrolna tabla je na održavanju. Trenutno samo admini mogu da se prijave."
+
+#: app/_components/customCreate.jsx
+#: app/_components/forms/custom.jsx
+#, fuzzy
+msgid "The name people see when they message your bot."
+msgstr "Ime koje ljudi vide kada pišu tvom botu."
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "The people who will use your chatbot have rights over their data. They have:"
+msgstr "Ljudi koji će koristiti tvog čet-bota imaju prava nad svojim podacima. Oni imaju:"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "The reset link couldn't be sent."
+msgstr "Link za resetovanje nije mogao da bude poslat."
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "The test couldn't be sent."
+msgstr "Test nije mogao da bude poslat."
+
+#: app/_components/drawer/tiplineMyData.js
+#, fuzzy
+msgid "The tips you share is recorded & stored [WHERE?]"
+msgstr "Dojave koje deliš beleže se i čuvaju [WHERE?]"
+
+#: app/(helpful)/error/page.jsx
+#, fuzzy
+msgid "There was a problem when trying to authenticate. Please contact us if this error persists. Unique error code:"
+msgstr "Došlo je do problema pri autentifikaciji. Kontaktiraj nas ako se ova greška ponavlja. Jedinstveni kod greške:"
+
+#: app/_components/manageDeleteUsers.jsx
+#, fuzzy
+msgid "These users and all their bots will be deleted. Their bots are deleted from bitpart too, and this can't be undone."
+msgstr "Ovi korisnici i svi njihovi botovi biće obrisani. Njihovi botovi se brišu i iz bitpart-a, i ovo ne može da se poništi."
+
+#: app/_actions/admin.js
+#: app/_actions/admin.js
+#: app/_actions/admin.js
+#, fuzzy
+msgid "They don't have an email address."
+msgstr "Nemaju imejl adresu."
+
+#. placeholder {0}: user.bots
+#: app/_components/manageEditUser.jsx
+#, fuzzy
+msgid "They have {0} bots. Leave blank for the default."
+msgstr "Imaju {0} botova. Ostavi prazno za podrazumevanu vrednost."
+
+#: app/_components/manageAddUser.jsx
+#, fuzzy
+msgid "They'll choose their own password from the link."
+msgstr "Sami će izabrati lozinku preko linka."
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "This bot or automated messaging system is built using a tool called Bitpart."
+msgstr "Ovaj bot ili automatizovani sistem za slanje poruka napravljen je pomoću alata Bitpart."
+
+#: app/_components/forms/custom.jsx
+#, fuzzy
+msgid "This bot was made from the"
+msgstr "Ovaj bot je napravljen na osnovu"
+
+#: app/_actions/account.js
+#: app/_actions/account.js
+#: app/_actions/admin.js
+#, fuzzy
+msgid "This email address is already in use."
+msgstr "Ova imejl adresa je već u upotrebi."
+
+#: app/_components/signup.js
+#, fuzzy
+msgid "This field is optional. You may include an email for password recovery. Password recovery will not be possible without an email address."
+msgstr "Ovo polje je opciono. Možeš da uneseš imejl za oporavak lozinke. Oporavak lozinke neće biti moguć bez imejl adrese."
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "This is already their email address."
+msgstr "Ovo je već njihova imejl adresa."
+
+#: app/_actions/account.js
+#, fuzzy
+msgid "This is already your email address."
+msgstr "Ovo je već tvoja imejl adresa."
+
+#: app/_components/forms/basics.jsx
+#, fuzzy
+msgid "This is set when the bot is created and applies to new conversations."
+msgstr "Ovo se podešava kada se bot napravi i važi za nove razgovore."
+
+#: app/_components/forms/esim.jsx
+#: app/_components/forms/vpn.jsx
+#, fuzzy
+msgid "This is the name that is visible to your users. It can mirror the bot name, organization name, or be different."
+msgstr "Ovo je ime koje vide tvoji korisnici. Može biti isto kao naziv bota, naziv organizacije ili drugačije."
+
+#: app/_components/forms/helpdesk.jsx
+#, fuzzy
+msgid "This is what your helpdesk will help people with. Keep in mind this will appear as a text message, so we recommend four (4) or fewer question/answer combos."
+msgstr "Ovo je ono oko čega će tvoj helpdesk pomagati ljudima. Imaj na umu da će se ovo pojaviti kao tekstualna poruka, pa preporučujemo četiri (4) ili manje parova pitanje/odgovor."
+
+#: app/_components/resetPassword.jsx
+#, fuzzy
+msgid "This reset link is incomplete. <0>Request a new one</0>."
+msgstr "Ovaj link za resetovanje nije potpun. <0>Zatraži novi</0>."
+
+#: app/_actions/account.js
+#, fuzzy
+msgid "This reset link is invalid or has expired. Please request a new one."
+msgstr "Ovaj link za resetovanje nije važeći ili je istekao. Zatraži novi."
+
+#: app/_lib/sampleTexts.js
+#, fuzzy
+msgid ""
+"This tipline does not ask you for any personal data if you want to share a tip.\n"
+"\n"
+"Personal data attached to your tip is any information that is visible on your Signal profile (e.g. your profile name, your phone number or username if visible).\n"
+"\n"
+"Remember, you can adjust your Signal profile settings such as your profile name and image, to give you more anonymity.\n"
+"\n"
+"After sharing a tip, you will be asked if you would like to be contacted, which you can refuse.\n"
+"\n"
+"If you would like to be contacted you have the option to share your Signal username or phone number.\n"
+"\n"
+"Tips are recorded & stored <WHERE?>.\n"
+"\n"
+"We delete tips every <TIMEFRAME?>."
+msgstr ""
+"Ova linija za dojave ne traži od tebe nikakve lične podatke ako želiš da podeliš dojavu.\n"
+"\n"
+"Lični podaci povezani sa tvojom dojavom su sve informacije vidljive na tvom Signal profilu (npr. ime profila, broj telefona ili korisničko ime ako su vidljivi).\n"
+"\n"
+"Zapamti, možeš da prilagodiš podešavanja Signal profila, kao što su ime i slika profila, da bi imao veću anonimnost.\n"
+"\n"
+"Nakon što podeliš dojavu, bićeš upitan da li želiš da te kontaktiramo, što možeš da odbiješ.\n"
+"\n"
+"Ako želiš da te kontaktiramo, možeš da podeliš svoje Signal korisničko ime ili broj telefona.\n"
+"\n"
+"Dojave se beleže i čuvaju <WHERE?>.\n"
+"\n"
+"Dojave brišemo svakih <TIMEFRAME?>."
+
+#: app/_components/drawer/tiplineMyData.js
+#, fuzzy
+msgid "This tipline does not ask you for any personal data."
+msgstr "Ova linija za dojave ne traži od tebe nikakve lične podatke."
+
+#: app/_actions/register.js
+#, fuzzy
+msgid "This username isn't available."
+msgstr "Ovo korisničko ime nije dostupno."
+
+#: app/_components/forms/basics.jsx
+#: app/_components/manageAudit.jsx
+#, fuzzy
+msgid "Time"
+msgstr "Vreme"
+
+#: app/_components/challenge.jsx
+#, fuzzy
+msgid "To solve it:"
+msgstr "Da to rešiš:"
+
+#: app/_actions/register.js
+#, fuzzy
+msgid "Too many accounts have been created from your network recently. Please try again later."
+msgstr "Sa tvoje mreže je nedavno napravljeno previše naloga. Pokušaj ponovo kasnije."
+
+#: app/_components/notAuthenticated.jsx
+#, fuzzy
+msgid "Try <0>logging in</0> or <1>signing up</1>."
+msgstr "Pokušaj da se <0>prijaviš</0> ili <1>registruješ</1>."
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Turn off authenticator app"
+msgstr "Isključi aplikaciju za autentifikaciju"
+
+#: app/_actions/account.js
+#, fuzzy
+msgid "Turn off email sign-in codes (under Security) before removing your email address."
+msgstr "Isključi kodove za prijavu putem imejla (u odeljku Bezbednost) pre uklanjanja imejl adrese."
+
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "Turn off maintenance mode"
+msgstr "Isključi režim održavanja"
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Turn on"
+msgstr "Uključi"
+
+#: app/_actions/security.js
+#, fuzzy
+msgid "Turn on an authenticator app or email codes to get backup codes."
+msgstr "Uključi aplikaciju za autentifikaciju ili kodove putem imejla da dobiješ rezervne kodove."
+
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "Turn on maintenance mode"
+msgstr "Uključi režim održavanja"
+
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "Turn on maintenance mode? Users will be logged out of the dashboard until it's turned off. Bots keep running."
+msgstr "Uključiti režim održavanja? Korisnici će biti odjavljeni sa kontrolne table dok se ne isključi. Botovi nastavljaju da rade."
+
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "Turn on maintenance mode…"
+msgstr "Uključi režim održavanja…"
+
+#: app/_components/manageUsers.jsx
+#, fuzzy
+msgid "Two-step"
+msgstr "Dva koraka"
+
+#: app/_components/manage.jsx
+#: app/_components/manageEditUser.jsx
+#, fuzzy
+msgid "Two-step verification"
+msgstr "Verifikacija u dva koraka"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Two-step verification reset. Passkeys weren't changed."
+msgstr "Verifikacija u dva koraka je resetovana. Pristupni ključevi nisu promenjeni."
+
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "Type"
+msgstr "Tip"
+
+#: app/_components/forms/basics.jsx
+#, fuzzy
+msgid "Unit"
+msgstr "Jedinica"
+
+#: app/_components/manageBots.jsx
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "Unlink"
+msgstr "Prekini vezu"
+
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "Unlink this bot from Signal? It stops sending and receiving messages. The phone will still list the linked device until it's removed in Signal's settings."
+msgstr "Prekinuti vezu ovog bota sa Signal-om? Prestaće da šalje i prima poruke. Telefon će i dalje prikazivati povezani uređaj dok se ne ukloni u Signal podešavanjima."
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Unlinked. The phone still lists the linked device until it's removed in Signal's settings."
+msgstr "Veza je prekinuta. Telefon i dalje prikazuje povezani uređaj dok se ne ukloni u Signal podešavanjima."
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "Update it regularly and inform the people using your service of any changes"
+msgstr "Redovno je ažuriraj i obaveštavaj ljude koji koriste tvoju uslugu o svim promenama"
+
+#: app/_components/edit.jsx
+#, fuzzy
+msgid "Updating your bot..."
+msgstr "Ažuriranje tvog bota..."
+
+#: app/_components/forms/esim.jsx
+#, fuzzy
+msgid "Upload eSIM codes"
+msgstr "Otpremi eSIM kodove"
+
+#: app/_components/forms/vpn.jsx
+#, fuzzy
+msgid "Upload VPN codes"
+msgstr "Otpremi VPN kodove"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Use 4 to 32 letters and numbers."
+msgstr "Koristi od 4 do 32 slova i brojeva."
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Use a description of at most 500 characters."
+msgstr "Koristi opis od najviše 500 karaktera."
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Use a name of at most 100 characters."
+msgstr "Koristi ime od najviše 100 karaktera."
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "Use simple language"
+msgstr "Koristi jednostavan jezik"
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Use this"
+msgstr "Koristi ovo"
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Use your bot"
+msgstr "Koristi svog bota"
+
+#: app/_components/linkInstructions.jsx
+#, fuzzy
+msgid "Use your phone to scan the QR code."
+msgstr "Skeniraj QR kod telefonom."
+
+#: app/_components/languageSelect.jsx
+#, fuzzy
+msgid "Used for the dashboard and the emails we send you."
+msgstr "Koristi se za kontrolnu tablu i imejlove koje ti šaljemo."
+
+#. placeholder {0}: notes.length ? `; ${notes.join(", ")}` : ""
+#: app/_actions/admin.js
+#, fuzzy
+msgid "User {name} created{0}."
+msgstr "Korisnik {name} je napravljen{0}."
+
+#: app/_components/manageAddUser.jsx
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "Username"
+msgstr "Korisničko ime"
+
+#: app/_components/forgotPassword.jsx
+#: app/_components/login.js
+#, fuzzy
+msgid "Username or email"
+msgstr "Korisničko ime ili imejl"
+
+#: app/_components/signup.js
+#, fuzzy
+msgid "username.here"
+msgstr "korisnicko.ime"
+
+#: app/_components/manageAddUser.jsx
+#, fuzzy
+msgid "Usernames can't be changed later."
+msgstr "Korisnička imena ne mogu kasnije da se menjaju."
+
+#: app/_components/manageEditUser.jsx
+#, fuzzy
+msgid "Usernames can't be changed: they're part of each bot's id."
+msgstr "Korisnička imena ne mogu da se menjaju: deo su ID-ja svakog bota."
+
+#: app/_components/manage.jsx
+#: app/_components/manage.jsx
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "Users"
+msgstr "Korisnici"
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "Users saved."
+msgstr "Korisnici su sačuvani."
+
+#: app/_components/login.js
+#, fuzzy
+msgid "Verify"
+msgstr "Potvrdi"
+
+#: app/_components/botCard.jsx
+#: app/_components/manageBots.jsx
+#, fuzzy
+msgid "View"
+msgstr "Prikaži"
+
+#: app/_components/manageUsers.jsx
+#, fuzzy
+msgid "View bots"
+msgstr "Prikaži botove"
+
+#: app/_components/botCard.jsx
+#, fuzzy
+msgid "View passcode"
+msgstr "Prikaži pristupni kod"
+
+#: app/_components/forms/vpn.jsx
+#, fuzzy
+msgid "VPN Distributor"
+msgstr "Distributer VPN-a"
+
+#. placeholder {0}: account.pendingEmail
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "Waiting for you to confirm {0}. Until then, your current email address stays in use."
+msgstr "Čeka se da potvrdiš {0}. Do tada se koristi tvoja trenutna imejl adresa."
+
+#: app/_components/challenge.jsx
+#, fuzzy
+msgid "We couldn't find that bot."
+msgstr "Nismo mogli da pronađemo tog bota."
+
+#: app/_actions/linkBot.js
+#, fuzzy
+msgid "We couldn't reach the Bitpart server. Please try again in a few minutes."
+msgstr "Nismo mogli da se povežemo sa Bitpart serverom. Pokušaj ponovo za nekoliko minuta."
+
+#: app/_actions/account.js
+#, fuzzy
+msgid "We couldn't send a confirmation email right now. If you just requested one, wait a couple of minutes and try again."
+msgstr "Trenutno nismo mogli da pošaljemo imejl za potvrdu. Ako si ga upravo zatražio, sačekaj nekoliko minuta i pokušaj ponovo."
+
+#: app/_components/drawer/tiplineMyData.js
+#, fuzzy
+msgid "We delete tips every [TIMEFRAME?]"
+msgstr "Dojave brišemo svakih [TIMEFRAME?]"
+
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "We'll send a confirmation link to the new address."
+msgstr "Poslaćemo link za potvrdu na novu adresu."
+
+#: app/_components/login.js
+#, fuzzy
+msgid "We've emailed you a code."
+msgstr "Poslali smo ti kod imejlom."
+
+#. placeholder {0}: session?.user?.name
+#: app/_components/dashboard.jsx
+#, fuzzy
+msgid "Welcome, {0}"
+msgstr "Dobro došao/došla, {0}"
+
+#: app/_components/forms/helpdesk.jsx
+#, fuzzy
+msgid "What do people need help with?"
+msgstr "Oko čega je ljudima potrebna pomoć?"
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "What happens after this period? <0>(For instance you may wish to delete data that is more than 6 months old; and set reminders so that you actually do so.)</0>"
+msgstr "Šta se dešava nakon ovog perioda? <0>(Na primer, možda želiš da brišeš podatke starije od 6 meseci i postaviš podsetnike da to zaista i uradiš.)</0>"
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "What information is being collected? <0>(For instance are your recording usernames and phone numbers? What are you doing with the contents of messages?)</0>"
+msgstr "Koje informacije se prikupljaju? <0>(Na primer, da li beležiš korisnička imena i brojeve telefona? Šta radiš sa sadržajem poruka?)</0>"
+
+#: app/_components/forms/vpn.jsx
+#, fuzzy
+msgid "What is the maximum number of codes a user can request at a time?"
+msgstr "Koji je najveći broj kodova koje korisnik može da zatraži odjednom?"
+
+#: app/_components/drawer/privacyPolicy.js
+#, fuzzy
+msgid "What is the minimum data needed in order for us to provide the service <0>(Such as helpdesk support or to send an eSIM?)</0>"
+msgstr "Koji su minimalni podaci potrebni da bismo pružili uslugu <0>(kao što je podrška helpdeska ili slanje eSIM-a?)</0>"
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "What kind of bot do you want to create?"
+msgstr "Kakav bot želiš da napraviš?"
+
+#: app/_components/confirmation/broadcast.js
+#: app/_components/confirmation/esim.js
+#: app/_components/confirmation/helpdesk.js
+#: app/_components/confirmation/tipline.js
+#: app/_components/confirmation/vpn.js
+#, fuzzy
+msgid "What should I do now?"
+msgstr "Šta sada da radim?"
+
+#: app/_components/challenge.jsx
+#, fuzzy
+msgid "When it's done, the page shows an \"Open Signal\" link. Don't click it. Instead, right-click it and choose \"Copy link\" (or \"Copy link address\")."
+msgstr "Kada završiš, stranica prikazuje link „Open Signal“. Nemoj da klikneš na njega. Umesto toga, klikni desnim tasterom i izaberi „Kopiraj link“ (ili „Kopiraj adresu linka“)."
+
+#: app/_components/manage.jsx
+#, fuzzy
+msgid "While it's on, everyone except admins sees a maintenance page. Admins can still log in at /login."
+msgstr "Dok je uključen, svi osim admina vide stranicu o održavanju. Admini i dalje mogu da se prijave na /login."
+
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "Who can use it"
+msgstr "Ko može da ga koristi"
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "Why?"
+msgstr "Zašto?"
+
+#: app/_components/manageTemplates.jsx
+#, fuzzy
+msgid "Write [passcode] where the bot's admin code goes; each bot gets its own. The CSML is checked with bitpart before it's saved."
+msgstr "Napiši [passcode] na mesto admin koda bota; svaki bot dobija svoj. CSML se proverava u bitpart-u pre čuvanja."
+
+#: app/_components/manageEditUser.jsx
+#, fuzzy
+msgid "Yes, do it"
+msgstr "Da, uradi to"
+
+#: app/_components/privacyConsent.jsx
+#, fuzzy
+msgid "Yes, I agree"
+msgstr "Da, prihvatam"
+
+#: app/_components/notAuthenticated.jsx
+#, fuzzy
+msgid "You are not authorized to view this page."
+msgstr "Nemaš ovlašćenje da vidiš ovu stranicu."
+
+#: app/_components/edit.jsx
+#: app/_components/forms/summary.jsx
+#, fuzzy
+msgid "You can <0>return to My Bots</0>."
+msgstr "Možeš da se <0>vratiš na Moje botove</0>."
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "You can delete at most {MAX_DELETE} users at once."
+msgstr "Možeš da obrišeš najviše {MAX_DELETE} korisnika odjednom."
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "You can email at most {MAX_RECIPIENTS} users at once."
+msgstr "Možeš da pošalješ imejl najviše {MAX_RECIPIENTS} korisnika odjednom."
+
+#: app/_components/linkInstructions.jsx
+#, fuzzy
+msgid "You can find more information or troubleshoot by following <0>this link</0>."
+msgstr "Više informacija ili rešavanje problema možeš naći preko <0>ovog linka</0>."
+
+#: app/_components/privacyConsent.jsx
+#, fuzzy
+msgid "You can read the <0>Terms of Use and Privacy Policy</0> here."
+msgstr "<0>Uslove korišćenja i Politiku privatnosti</0> možeš pročitati ovde."
+
+#: app/_components/verifyEmail.jsx
+#, fuzzy
+msgid "You can request a new link from your settings page."
+msgstr "Novi link možeš da zatražiš na stranici podešavanja."
+
+#: app/_components/botsList.jsx
+#, fuzzy
+msgid "You can send the word \"Admin\" to your bot at any time to enter the passcode and view your bot as an administrator in Signal."
+msgstr "Možeš u bilo kom trenutku da pošalješ reč „Admin“ svom botu da uneseš pristupni kod i vidiš bota kao administrator u Signal-u."
+
+#: app/_components/edit.jsx
+#: app/_components/forms/summary.jsx
+#, fuzzy
+msgid "You do not have access rights to view or edit this bot."
+msgstr "Nemaš pravo pristupa da vidiš ili uređuješ ovog bota."
+
+#: app/_components/botsList.jsx
+#, fuzzy
+msgid "You do not have any bots. Click below to create one."
+msgstr "Nemaš nijednog bota. Klikni ispod da ga napraviš."
+
+#: app/_components/createFlow.jsx
+#, fuzzy
+msgid "You either have not consented to the privacy policy, or have reached the limit on how many bots a user may create."
+msgstr "Ili nisi pristao na politiku privatnosti ili si dostigao ograničenje broja botova koje korisnik može da napravi."
+
+#: app/_components/botsList.jsx
+#, fuzzy
+msgid "You have reached the limit on how many bots a user may create. Please delete a bot if you would like to create a new one."
+msgstr "Dostigao si ograničenje broja botova koje korisnik može da napravi. Obriši nekog bota ako želiš da napraviš novog."
+
+#: app/_components/toastalert.js
+#, fuzzy
+msgid "You have successfully logged out"
+msgstr "Uspešno si se odjavio"
+
+#: app/_actions/account.js
+#: app/_actions/account.js
+#: app/_actions/account.js
+#: app/_actions/account.js
+#, fuzzy
+msgid "You must be logged in to do this."
+msgstr "Moraš biti prijavljen da bi ovo uradio."
+
+#: app/_actions/admin.js
+#, fuzzy
+msgid "You need a confirmed email address to get a test."
+msgstr "Potrebna ti je potvrđena imejl adresa da bi dobio test."
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "You'll get backup codes when you turn on an authenticator app or email codes."
+msgstr "Dobićeš rezervne kodove kada uključiš aplikaciju za autentifikaciju ili kodove putem imejla."
+
+#. placeholder {0}: bot.ownerUsername
+#: app/_components/edit.jsx
+#, fuzzy
+msgid "You're editing {0}'s bot as an admin."
+msgstr "Uređuješ bota korisnika {0} kao admin."
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid ""
+"You're getting this because bot problem emails are turned on for your Bitpart account. You can turn them off on your settings page:\n"
+"\n"
+"{link}"
+msgstr ""
+"Ovo primaš jer su imejlovi o problemima sa botovima uključeni za tvoj Bitpart nalog. Možeš da ih isključiš na stranici podešavanja:\n"
+"\n"
+"{link}"
+
+#: app/_components/settings.jsx
+#, fuzzy
+msgid "Your account has no email address. Without one, you won't be able to reset your password if you forget it."
+msgstr "Tvoj nalog nema imejl adresu. Bez nje nećeš moći da resetuješ lozinku ako je zaboraviš."
+
+#: app/_components/login.js
+#, fuzzy
+msgid "Your account has two-factor authentication on. Enter a code to finish signing in."
+msgstr "Tvoj nalog ima uključenu dvofaktorsku autentifikaciju. Unesi kod da završiš prijavu."
+
+#: app/_components/login.js
+#, fuzzy
+msgid "Your account needs a second factor, but none can be used. Contact us at contact@bitp.art."
+msgstr "Tvom nalogu je potreban drugi faktor, ali nijedan ne može da se koristi. Kontaktiraj nas na contact@bitp.art."
+
+#: app/_actions/security.js
+#, fuzzy
+msgid "Your authenticator app is off."
+msgstr "Tvoja aplikacija za autentifikaciju je isključena."
+
+#: app/_actions/security.js
+#, fuzzy
+msgid "Your authenticator app is on."
+msgstr "Tvoja aplikacija za autentifikaciju je uključena."
+
+#: app/_components/securitySettings.jsx
+#, fuzzy
+msgid "Your backup codes"
+msgstr "Tvoji rezervni kodovi"
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid "Your Bitpart bot \"{name}\" couldn't send a message"
+msgstr "Tvoj Bitpart bot „{name}“ nije mogao da pošalje poruku"
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid "Your Bitpart bot \"{name}\" is being rate limited by Signal"
+msgstr "Signal ograničava brzinu slanja tvom Bitpart botu „{name}“"
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid "Your Bitpart bot \"{name}\" is no longer linked to Signal"
+msgstr "Tvoj Bitpart bot „{name}“ više nije povezan sa Signal-om"
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid "Your Bitpart bot \"{name}\" needs a captcha solved"
+msgstr "Tvoj Bitpart bot „{name}“ treba da reši captcha"
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid "Your Bitpart email address was changed"
+msgstr "Tvoja Bitpart imejl adresa je promenjena"
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid "Your Bitpart password was changed"
+msgstr "Tvoja Bitpart lozinka je promenjena"
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid "Your Bitpart sign-in code"
+msgstr "Tvoj Bitpart kod za prijavu"
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid ""
+"Your bot \"{name}\" failed the last time it tried to send a message on Signal.\n"
+"\n"
+"If this keeps happening, check the bot's status on My Bots, and try re-linking it:\n"
+"\n"
+"{link}"
+msgstr ""
+"Tvoj bot „{name}“ nije uspeo poslednji put kada je pokušao da pošalje poruku na Signal-u.\n"
+"\n"
+"Ako se ovo ponavlja, proveri status bota u odeljku Moji botovi i pokušaj da ga ponovo povežeš:\n"
+"\n"
+"{link}"
+
+#: app/_lib/accountEmails.js
+#, fuzzy
+msgid ""
+"Your bot \"{name}\" has stopped being linked to its Signal account, so it can't send or receive messages.\n"
+"\n"
+"To fix this, open My Bots and choose \"Re-link this bot\" on the bot's card, then scan the QR code with Signal:\n"
+"\n"
+"{link}"
+msgstr ""
+"Tvoj bot „{name}“ više nije povezan sa svojim Signal nalogom, pa ne može da šalje ni prima poruke.\n"
+"\n"
+"Da ovo popraviš, otvori odeljak Moji botovi i izaberi „Ponovo poveži ovog bota“ na kartici bota, a zatim skeniraj QR kod u Signal-u:\n"
+"\n"
+"{link}"
+
+#. placeholder {0}: created.passcode
+#: app/_components/customCreate.jsx
+#, fuzzy
+msgid "Your bot's admin code is <0>{0}</0>. You can also find it in My Bots."
+msgstr "Admin kod tvog bota je <0>{0}</0>. Možeš da ga nađeš i u odeljku Moji botovi."
+
+#: app/_components/confirmation/broadcast.js
+#, fuzzy
+msgid "Your broadcast channel has now been created!"
+msgstr "Tvoj kanal za emitovanje je napravljen!"
+
+#: app/_actions/account.js
+#, fuzzy
+msgid "Your email address has been removed."
+msgstr "Tvoja imejl adresa je uklonjena."
+
+#: app/_components/confirmation/esim.js
+#, fuzzy
+msgid "Your eSIM distribution bot has now been created!"
+msgstr "Tvoj bot za podelu eSIM kartica je napravljen!"
+
+#: app/_components/forms/summary.jsx
+#, fuzzy
+msgid "Your form has some errors. Please go back and fix the following fields before submitting this form:"
+msgstr "Tvoj obrazac ima neke greške. Vrati se i ispravi sledeća polja pre slanja obrasca:"
+
+#: app/_components/confirmation/helpdesk.js
+#, fuzzy
+msgid "Your helpdesk bot has now been created!"
+msgstr "Tvoj helpdesk bot je napravljen!"
+
+#: app/_components/confirmation/tipline.js
+#, fuzzy
+msgid "Your tipline bot has now been created!"
+msgstr "Tvoj bot za liniju za dojave je napravljen!"
+
+#: app/_components/confirmation/vpn.js
+#, fuzzy
+msgid "Your VPN code distribution bot has now been created!"
+msgstr "Tvoj bot za podelu VPN kodova je napravljen!"

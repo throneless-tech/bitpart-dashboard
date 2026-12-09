@@ -52,8 +52,8 @@ export default async function RootLayout({ children }) {
         <LinguiProvider locale={locale} messages={loadMessages(locale)}>
           <SiteLinksProvider links={siteLinks()}>
             <Provider dir={dir} locale={locale}>
-              {maintenance && session?.user?.isAdmin ? (
-                <MaintenanceBanner />
+              {maintenance ? (
+                <MaintenanceBanner admin={!!session?.user?.isAdmin} />
               ) : null}
               {blocked ? <Maintenance /> : children}
             </Provider>
