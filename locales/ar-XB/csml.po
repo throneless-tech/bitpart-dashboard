@@ -1056,6 +1056,7 @@ msgctxt "helpdesk"
 msgid "Your information has been deleted from the bot's system and you will no longer receive messages."
 msgstr "[!!Ŷōũŕ ĩńƒōŕḿàţĩōń ĥàś ƀēēń ďēĺēţēď ƒŕōḿ ţĥē ƀōţ'ś śŷśţēḿ àńď ŷōũ ŵĩĺĺ ńō ĺōńĝēŕ ŕēćēĩvē ḿēśśàĝēś.!!]"
 
+#. A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in "Reply with 'Delete'". People can always type the English word too.
 #: csml/broadcast.csml
 #: csml/esim.csml
 #: csml/helpdesk.csml
@@ -1065,6 +1066,7 @@ msgctxt "keyword"
 msgid "admin"
 msgstr "[!!àďḿĩń!!]"
 
+#. A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in "Reply with 'Delete'". People can always type the English word too.
 #: csml/broadcast.csml
 #: csml/helpdesk.csml
 #: csml/tipline.csml
@@ -1072,6 +1074,7 @@ msgctxt "keyword"
 msgid "agree"
 msgstr "[!!àĝŕēē!!]"
 
+#. A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in "Reply with 'Delete'". People can always type the English word too.
 #: csml/broadcast.csml
 #: csml/esim.csml
 #: csml/helpdesk.csml
@@ -1081,6 +1084,7 @@ msgctxt "keyword"
 msgid "back"
 msgstr "[!!ƀàćķ!!]"
 
+#. A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in "Reply with 'Delete'". People can always type the English word too.
 #: csml/broadcast.csml
 #: csml/esim.csml
 #: csml/helpdesk.csml
@@ -1090,11 +1094,13 @@ msgctxt "keyword"
 msgid "delete"
 msgstr "[!!ďēĺēţē!!]"
 
+#. A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in "Reply with 'Delete'". People can always type the English word too.
 #: csml/broadcast.csml
 msgctxt "keyword"
 msgid "disagree"
 msgstr "[!!ďĩśàĝŕēē!!]"
 
+#. A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in "Reply with 'Delete'". People can always type the English word too.
 #: csml/esim.csml
 #: csml/helpdesk.csml
 #: csml/vpn.csml
@@ -1102,6 +1108,7 @@ msgctxt "keyword"
 msgid "end"
 msgstr "[!!ēńď!!]"
 
+#. A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in "Reply with 'Delete'". People can always type the English word too.
 #: csml/broadcast.csml
 #: csml/esim.csml
 #: csml/helpdesk.csml
@@ -1111,6 +1118,7 @@ msgctxt "keyword"
 msgid "exit"
 msgstr "[!!ēxĩţ!!]"
 
+#. A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in "Reply with 'Delete'". People can always type the English word too.
 #: csml/broadcast.csml
 #: csml/helpdesk.csml
 #: csml/vpn.csml
@@ -1118,6 +1126,7 @@ msgctxt "keyword"
 msgid "faq"
 msgstr "[!!ƒàǫ!!]"
 
+#. A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in "Reply with 'Delete'". People can always type the English word too.
 #: csml/esim.csml
 #: csml/helpdesk.csml
 #: csml/tipline.csml
@@ -1126,12 +1135,14 @@ msgctxt "keyword"
 msgid "help"
 msgstr "[!!ĥēĺƥ!!]"
 
+#. A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in "Reply with 'Delete'". People can always type the English word too.
 #: csml/esim.csml
 #: csml/vpn.csml
 msgctxt "keyword"
 msgid "human"
 msgstr "[!!ĥũḿàń!!]"
 
+#. A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in "Reply with 'Delete'". People can always type the English word too.
 #: csml/broadcast.csml
 #: csml/esim.csml
 #: csml/helpdesk.csml
@@ -1141,11 +1152,13 @@ msgctxt "keyword"
 msgid "language"
 msgstr "[!!ĺàńĝũàĝē!!]"
 
+#. A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in "Reply with 'Delete'". People can always type the English word too.
 #: csml/broadcast.csml
 msgctxt "keyword"
 msgid "main menu"
 msgstr "[!!ḿàĩń ḿēńũ!!]"
 
+#. A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in "Reply with 'Delete'". People can always type the English word too.
 #: csml/broadcast.csml
 #: csml/esim.csml
 #: csml/helpdesk.csml
@@ -1153,6 +1166,7 @@ msgctxt "keyword"
 msgid "menu"
 msgstr "[!!ḿēńũ!!]"
 
+#. A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in "Reply with 'Delete'". People can always type the English word too.
 #: csml/esim.csml
 #: csml/helpdesk.csml
 #: csml/tipline.csml
@@ -1161,6 +1175,7 @@ msgctxt "keyword"
 msgid "my data"
 msgstr "[!!ḿŷ ďàţà!!]"
 
+#. A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in "Reply with 'Delete'". People can always type the English word too.
 #: csml/broadcast.csml
 #: csml/esim.csml
 #: csml/helpdesk.csml
@@ -1170,16 +1185,19 @@ msgctxt "keyword"
 msgid "no"
 msgstr "[!!ńō!!]"
 
+#. A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in "Reply with 'Delete'". People can always type the English word too.
 #: csml/vpn.csml
 msgctxt "keyword"
 msgid "other"
 msgstr "[!!ōţĥēŕ!!]"
 
+#. A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in "Reply with 'Delete'". People can always type the English word too.
 #: csml/esim.csml
 msgctxt "keyword"
 msgid "talk to a human"
 msgstr "[!!ţàĺķ ţō à ĥũḿàń!!]"
 
+#. A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in "Reply with 'Delete'". People can always type the English word too.
 #: csml/broadcast.csml
 #: csml/esim.csml
 #: csml/helpdesk.csml

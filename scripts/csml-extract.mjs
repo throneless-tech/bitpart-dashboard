@@ -36,6 +36,9 @@ const sorted = [...entries.values()].sort(
   (a, b) => a.context.localeCompare(b.context) || a.id.localeCompare(b.id),
 );
 
+const KEYWORD_NOTE =
+  "A word people type to the bot. Use the same word the translated bot messages tell people to type, e.g. in \"Reply with 'Delete'\". People can always type the English word too.";
+
 const fakeRtl = (text) =>
   text.replace(
     /(\[[^\]]*\]|\{\{[^}]*\}\}|\$\{[^}]*\})|([^[{$]+)/g,
@@ -47,7 +50,7 @@ for (const locale of locales) {
   const old = new Map(
     (previous?.items ?? []).map((i) => [
       `${i.msgctxt ?? ""}\u0004${i.msgid}`,
-      i.msgstr,
+      i,
     ]),
   );
   const po = new PO();
@@ -62,13 +65,20 @@ for (const locale of locales) {
     item.msgctxt = entry.context;
     item.msgid = entry.id;
     item.references = [...entry.references].sort();
+    if (entry.context === KEYWORD_CONTEXT) {
+      item.extractedComments = [KEYWORD_NOTE];
+    }
     const k = `${entry.context}\u0004${entry.id}`;
+    const kept = old.get(k);
     item.msgstr =
       locale === sourceLocale
         ? [""]
         : locale === pseudoLocale
           ? [fakeRtl(entry.id)]
-          : (old.get(k) ?? [""]);
+          : (kept?.msgstr ?? [""]);
+    if (kept?.flags?.fuzzy && locale !== pseudoLocale) {
+      item.flags = { fuzzy: true };
+    }
     po.items.push(item);
   }
   fs.mkdirSync(path.dirname(catalogPath(locale, root)), { recursive: true });

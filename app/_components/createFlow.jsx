@@ -619,7 +619,9 @@ export default function CreateBotFlow({ languageSettings, username }) {
                   ) : null}
                 </Text>
               </Alert>
-              <LinkInstructions color={color} qrLink={qrLink} />
+              <Box marginTop={8}>
+                <LinkInstructions color={color} qrLink={qrLink} />
+              </Box>
             </StepsContent>
             <StepsCompletedContent
               marginInlineStart="auto"
@@ -700,7 +702,14 @@ export default function CreateBotFlow({ languageSettings, username }) {
                     disabled={
                       isFetching || (stepCount === 1 && !formState.isValid)
                     }
-                    onClick={(e) => {
+                    onClick={async (e) => {
+                      if (
+                        stepCount === 1 &&
+                        !(await translationValidation.validateAll())
+                      ) {
+                        alert(t`Some fields in another language need fixing.`);
+                        return;
+                      }
                       if (stepCount >= 4) {
                         router.push("/my-bots");
                       }
