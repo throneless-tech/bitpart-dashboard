@@ -3,6 +3,7 @@
 // base imports
 import React from "react";
 import { auth } from "@/auth";
+import { botLanguageSettings } from "@/app/_lib/botLanguages";
 
 // chakra ui imports
 import { Box, Container } from "@chakra-ui/react";
@@ -23,7 +24,11 @@ export default async function Edit({ params }) {
       <Container py={6}>
         <Header session={session} />
       </Container>
-      <EditBotFlow botId={id} username={session?.user?.name} />
+      <EditBotFlow
+        botId={id}
+        languageSettings={botLanguageSettings()}
+        username={session?.user?.name}
+      />
     </Box>
   );
 }

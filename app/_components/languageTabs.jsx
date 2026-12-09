@@ -11,10 +11,6 @@ import { yupResolver } from "@hookform/resolvers/yup";
 import { Box, Field, Stack, Tabs, Text } from "@chakra-ui/react";
 import { Trans, useLingui } from "@lingui/react/macro";
 
-import {
-  getBotLanguageOptions,
-  getSampleTexts,
-} from "@/app/_actions/botLanguages";
 import { Button } from "@/app/_components/ui/button";
 import {
   NativeSelectField,
@@ -34,43 +30,9 @@ export const useTranslationValidation = () => {
   return { validators, validateAll };
 };
 
-const useSampleTexts = (code) => {
-  const { getValues } = useFormContext();
-  const botType = getValues("botType");
-  const [samples, setSamples] = useState(null);
-
-  useEffect(() => {
-    getSampleTexts(botType, code).then(setSamples);
-  }, [botType, code]);
-
-  return samples;
-};
-
-function DefaultForm({ code, FormComponent }) {
-  const samples = useSampleTexts(code);
-  return samples ? <FormComponent samples={samples} /> : null;
-}
-
-function TranslationForm({ code, FormComponent, validators }) {
-  const samples = useSampleTexts(code);
-
-  if (!samples) {
-    return null;
-  }
-
-  return (
-    <LoadedTranslationForm
-      code={code}
-      FormComponent={FormComponent}
-      samples={samples}
-      validators={validators}
-    />
-  );
-}
-
 // starts from the sample texts in the tab's language and the default
 // language's public name, for anything not translated yet
-function LoadedTranslationForm({ code, FormComponent, samples, validators }) {
+function TranslationForm({ code, FormComponent, samples, validators }) {
   const { i18n } = useLingui();
   const { getValues, setValue } = useFormContext();
   const [botType, botName, name] = getValues(["botType", "botName", "name"]);
@@ -111,19 +73,17 @@ function LoadedTranslationForm({ code, FormComponent, samples, validators }) {
   );
 }
 
-export default function LanguageTabs({ FormComponent, validators }) {
+export default function LanguageTabs({ FormComponent, settings, validators }) {
   const { t } = useLingui();
   const { control, setValue } = useFormContext();
+  const botType = useWatch({ control, name: "botType" });
   const languages = useWatch({ control, name: "languages" }) ?? ["en"];
   const defaultLanguage =
     useWatch({ control, name: "defaultLanguage" }) ?? "en";
-  const [options, setOptions] = useState([]);
+  const options = settings?.options ?? [];
+  const samplesFor = (code) => settings?.samples?.[code]?.[botType] ?? {};
   const [adding, setAdding] = useState("");
   const [activeTab, setActiveTab] = useState(defaultLanguage);
-
-  useEffect(() => {
-    getBotLanguageOptions().then(setOptions);
-  }, []);
 
   const names = Object.fromEntries([
     ["en", "English"],
@@ -144,7 +104,7 @@ export default function LanguageTabs({ FormComponent, validators }) {
   };
 
   if (!options.length && languages.length < 2) {
-    return <DefaultForm code={defaultLanguage} FormComponent={FormComponent} />;
+    return <FormComponent samples={samplesFor(defaultLanguage)} />;
   }
 
   return (
@@ -219,13 +179,14 @@ export default function LanguageTabs({ FormComponent, validators }) {
           ))}
         </Tabs.List>
         <Tabs.Content value={defaultLanguage}>
-          <DefaultForm code={defaultLanguage} FormComponent={FormComponent} />
+          <FormComponent samples={samplesFor(defaultLanguage)} />
         </Tabs.Content>
         {extra.map((code) => (
           <Tabs.Content key={code} value={code}>
             <TranslationForm
               code={code}
               FormComponent={FormComponent}
+              samples={samplesFor(code)}
               validators={validators}
             />
             <Button

@@ -154,7 +154,7 @@ const BOT_FORMS = {
   vpn: VpnForm,
 };
 
-export default function CreateBotFlow({ username }) {
+export default function CreateBotFlow({ languageSettings, username }) {
   const { i18n, t } = useLingui();
 
   const links = useSiteLinks();
@@ -539,6 +539,7 @@ export default function CreateBotFlow({ username }) {
               {BOT_FORMS[botType] ? (
                 <LanguageTabs
                   FormComponent={BOT_FORMS[botType]}
+                  settings={languageSettings}
                   validators={translationValidation.validators}
                 />
               ) : (

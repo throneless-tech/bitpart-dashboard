@@ -4,6 +4,9 @@ import { Prisma } from "@prisma/client";
 import { isCatalogComplete } from "@/app/_lib/csmlCatalog.mjs";
 import { PSEUDO_LOCALE, isPseudoEnabled } from "@/app/_i18n/locales";
 import { pickTranslatable } from "@/app/_lib/translatableFields";
+import { endonym } from "@/app/_lib/botFlows";
+import { i18nFor } from "@/app/_i18n/instance";
+import { sampleTexts } from "@/app/_lib/sampleTexts";
 
 export const availableBotLanguages = (
   env = process.env,
@@ -15,6 +18,16 @@ export const availableBotLanguages = (
     .filter((code) => code !== PSEUDO_LOCALE || isPseudoEnabled(env))
     .filter((code) => isCatalogComplete(code, root))
     .sort();
+
+export const botLanguageSettings = () => {
+  const codes = availableBotLanguages();
+  return {
+    options: codes.map((code) => ({ code, name: endonym(code) })),
+    samples: Object.fromEntries(
+      ["en", ...codes].map((code) => [code, sampleTexts(i18nFor(code))]),
+    ),
+  };
+};
 
 export const cleanLanguages = (
   data,

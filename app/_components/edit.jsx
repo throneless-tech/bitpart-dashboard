@@ -79,7 +79,7 @@ const BOT_FORMS = {
   vpn: VpnForm,
 };
 
-export default function EditBotFlow({ botId, username }) {
+export default function EditBotFlow({ botId, languageSettings, username }) {
   const { i18n, t } = useLingui();
   const translationValidation = useTranslationValidation();
   const router = useRouter();
@@ -242,6 +242,7 @@ export default function EditBotFlow({ botId, username }) {
           ) : BOT_FORMS[bot?.botType] ? (
             <LanguageTabs
               FormComponent={BOT_FORMS[bot.botType]}
+              settings={languageSettings}
               validators={translationValidation.validators}
             />
           ) : (

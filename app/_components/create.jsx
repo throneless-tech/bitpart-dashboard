@@ -9,7 +9,7 @@ import Header from "@/app/_components/header";
 import Footer from "@/app/_components/footer";
 import { useColorModeValue } from "@/app/_components/ui/color-mode";
 
-export default function Create({ session }) {
+export default function Create({ languageSettings, session }) {
   // color mode
   const color = useColorModeValue("purple.600", "purple.400");
 
@@ -18,7 +18,10 @@ export default function Create({ session }) {
       <Container py={6}>
         <Header session={session} />
       </Container>
-      <CreateBotFlow username={session?.user?.name} />
+      <CreateBotFlow
+        languageSettings={languageSettings}
+        username={session?.user?.name}
+      />
       <Footer color={color} />
     </Box>
   );

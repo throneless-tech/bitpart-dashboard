@@ -1,6 +1,7 @@
 // base imports
 import React from "react";
 import { auth } from "@/auth";
+import { botLanguageSettings } from "@/app/_lib/botLanguages";
 
 // chakra ui imports
 import { Box, Container } from "@chakra-ui/react";
@@ -14,5 +15,5 @@ export default async function CreatePage() {
 
   if (!session) return <NotAuthenticated />;
 
-  return <Create session={session} />;
+  return <Create languageSettings={botLanguageSettings()} session={session} />;
 }
