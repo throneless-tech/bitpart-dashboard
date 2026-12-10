@@ -68,7 +68,7 @@
     "yup": "^1.5.0"
   },
   "devDependencies": {
-    "@lingui/cli": "^5.9.5",
+    "@lingui/cli": "^6.12.0",
     "@lingui/format-po": "^5.9.5",
     "@lingui/swc-plugin": "5.7.0",
     "@opentelemetry/context-async-hooks": "^3.1.1",
@@ -76,7 +76,7 @@
     "@types/papaparse": "^5.3.15",
     "@types/react": "19.0.10",
     "@types/ws": "^8.18.1",
-    "eslint": "^8.57.1",
+    "eslint": "^10.16.0",
     "eslint-config-next": "^15.0.3",
     "eslint-plugin-react": "^7.37.5",
     "eslint-plugin-react-hooks": "^5.2.0",
