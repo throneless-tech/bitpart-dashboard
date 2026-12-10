@@ -30,7 +30,9 @@ const mocks = await vi.hoisted(async () => {
       }
     }
 
-    close() {}
+    close(code) {
+      this.closedWith = code;
+    }
 
     terminate() {
       this.terminated = true;
@@ -184,5 +186,12 @@ describe("TLS", () => {
     } finally {
       delete process.env.BITPART_SERVER_TLS;
     }
+  });
+});
+
+describe("closing", () => {
+  it("closes the socket normally after a reply", async () => {
+    await readBotBitpart("bot-123", HOST);
+    expect(mocks.sockets[0].closedWith).toBe(1000);
   });
 });

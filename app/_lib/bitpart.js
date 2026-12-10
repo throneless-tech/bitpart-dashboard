@@ -88,7 +88,7 @@ class WSConnection {
 
   close() {
     this._pending = null;
-    this._socket?.close();
+    this._socket?.close(1000);
   }
 
   terminate() {
