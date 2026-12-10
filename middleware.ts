@@ -1,5 +1,6 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { getSessionCookie } from "better-auth/cookies";
+import { availableLocales } from "@/app/_i18n/locales";
 
 // pages that need a logged in user. only checks the cookie is there; the
 // pages check the session itself with auth().
@@ -21,10 +22,25 @@ export function middleware(request: NextRequest) {
     return NextResponse.redirect(login);
   }
 
+  // the website passes its language along, e.g. /login?lang=fr
+  const lang = request.nextUrl.searchParams.get("lang");
+  const locale = lang && availableLocales().includes(lang) ? lang : null;
+  if (locale) {
+    request.cookies.set("locale", locale);
+  }
+
   const headers = new Headers(request.headers);
   headers.set("x-url", `${pathname}${search}`);
 
-  return NextResponse.next({ request: { headers } });
+  const response = NextResponse.next({ request: { headers } });
+  if (locale) {
+    response.cookies.set("locale", locale, {
+      path: "/",
+      sameSite: "lax",
+      maxAge: 31536000,
+    });
+  }
+  return response;
 }
 
 // Read more: https://nextjs.org/docs/app/building-your-application/routing/middleware#matcher
