@@ -1,3 +1,51 @@
+## 1.3.0 (2026-12-10)
+
+### Feat
+
+- Add additional placeholder languages.
+- Add maintenance mode switch to admin panel, update placeholder language content.
+- Add language tabs to the bot create and edit forms.
+- Save bot languages and their translated fields.
+- Generate a language picker and a flow per language for multi-language bots.
+- Add bot languages, default language and translations.
+- Translate bot templates from csml.po catalogs.
+- Translate country names and bot form validation.
+- Translate page metadata.
+- Translate server action and validation messages.
+- Translate the text in the dashboard's components.
+- Use logical properties and mirror arrows in right-to-left layouts.
+- Send emails in the recipient's language.
+- Add a language setting for users.
+- Add Lingui with locale resolution, User.locale and RTL direction.
+- Move the public pages to the website and link to them from env.
+- Add bulk actions to the admin bots and templates tabs.
+- Add a clear button to the admin search boxes.
+- Add a page size selector to the admin tables.
+- Add additional admin management tabs.
+- Add admin panel.
+
+### Fix
+
+- Close websocket normally.
+- Receive chosen language from queryparams or cookie.
+- Mark placeholder language catalogs as fuzzy.
+- Improve readability and fix some bot language tab state issues. Also make sure you can always get back to the language picker.
+- Load language options as props instead of fetching them after page load.
+- Make language keyword work properly across flows, template out picker.
+- Update language strings.
+- Change the way the language picker handles bot state.
+- Update language strings.
+- Stop infinite loop in component render during language selection.
+- Update catalogs.
+- Properly handle multiple languages in bot workflow selector.
+- Better support for RTL languages.
+- Compile test es catalog and update tests.
+- Compile test es catalog and update tests.
+- Remove trailing blank line from the Spanish catalog.
+- Import getI18n in the layouts.
+- Add missing manageTabs.js
+- Don't export MANAGE_TABS from a client component.
+
 ## 1.2.0 (2026-11-13)
 
 ### Feat
