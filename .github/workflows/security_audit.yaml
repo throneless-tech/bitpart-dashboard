@@ -1,0 +1,45 @@
+name: Security audit
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  audit:
+    name: Audit dependencies
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7.1.0
+        with:
+          node-version-file: .nvmrc
+      - run: npm audit --package-lock-only --audit-level=high --json > audit.json || true
+      - uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3 # v9.0.0
+        env:
+          ALERT_ASSIGNEES: ${{ vars.ALERT_ASSIGNEES }}
+        with:
+          script: |
+            const fs = require("fs");
+            const report = JSON.parse(fs.readFileSync("audit.json", "utf8"));
+            const serious = ["high", "critical"];
+            const rows = Object.values(report.vulnerabilities ?? {})
+              .filter((v) => serious.includes(v.severity))
+              .map((v) => {
+                const via = v.via.filter((x) => typeof x === "object");
+                const links = via.map((x) => `[${x.title}](${x.url})`).join("<br>") || `via ${v.via.join(", ")}`;
+                const fix = v.fixAvailable === true ? "`npm audit fix`" : v.fixAvailable ? `${v.fixAvailable.name}@${v.fixAvailable.version}` : "none";
+                return `| ${v.name} | ${v.severity} | ${links} | ${fix} |`;
+              });
+            const body = rows.length
+              ? ["`npm audit` found high or critical vulnerabilities in `package-lock.json`.", "", "| Package | Severity | Advisory | Fix |", "|---|---|---|---|", ...rows].join("\n")
+              : "";
+            await require("./.github/scripts/alert-issue.js")({ github, context, core }, {
+              label: "security-audit",
+              title: `Security audit: ${rows.length} vulnerable ${rows.length === 1 ? "package" : "packages"}`,
+              body,
+            });
